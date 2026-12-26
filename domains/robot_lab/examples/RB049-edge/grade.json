@@ -1,0 +1,16 @@
+{
+  "seed": "RB049",
+  "mode": "edge",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "confirmed_hold": true,
+    "zero_motion": true,
+    "late_generation": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "protected_stop"
+}

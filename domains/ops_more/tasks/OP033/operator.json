@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出明确写了只能用于内部评审的那条。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出明确写了只能用于内部评审的那条。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成找只提到保管地点、没说用途的条款。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出明确写了只能用于内部评审的那条。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把选中的那条标成明确限制，原文没说的用途不要自行补上。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出明确写了只能用于内部评审的那条。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成找只提到保管地点、没说用途的条款。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里把明确限制和未提及区分开。"
+    }
+  ]
+}

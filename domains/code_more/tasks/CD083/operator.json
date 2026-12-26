@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把编号保留成三位文本，金额转成数值。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "合作方改要求了，编号也转成十进制整数。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "金额那列里的 1,250.50 要正确读成一千二百五十点五。"
+  }
+]

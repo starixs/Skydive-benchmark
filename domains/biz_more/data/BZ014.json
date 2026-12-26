@@ -1,0 +1,29 @@
+{
+  "seed_id": "BZ014",
+  "category": "客户确认与内部规格",
+  "columns": [
+    "主机台数",
+    "托盘个数",
+    "客户确认",
+    "编辑次序"
+  ],
+  "sources": {
+    "V1": [
+      4,
+      8,
+      true,
+      1
+    ],
+    "V2": [
+      5,
+      5,
+      false,
+      2
+    ]
+  },
+  "state": {
+    "opportunity": "O8",
+    "sent": false,
+    "spec_preview": null
+  }
+}

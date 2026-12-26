@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "列表换筛选条件以后，页码都回第一页。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "尽量留在原页，超过总页数就退到最后一页。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "一条都没有时显示空状态，翻页按钮禁用。"
+  }
+]

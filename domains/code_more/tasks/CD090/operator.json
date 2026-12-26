@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我复核一下，去掉甲特征之后准确率差了多少。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我想看的是去掉乙的影响。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把对照组、实验组和变化方向都列出来。"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "reports": {
+    "totals": [
+      15,
+      {
+        "all": [
+          17,
+          20,
+          3,
+          85
+        ]
+      }
+    ],
+    "duplicates": [
+      16,
+      1
+    ]
+  },
+  "hold": null,
+  "position_trace": []
+}

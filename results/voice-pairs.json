@@ -1,0 +1,20 @@
+{
+  "slots": 3427,
+  "exact_both": 2103,
+  "exact_only_x": 204,
+  "exact_only_y": 134,
+  "neither_exact": 986,
+  "routed_references": {
+    "X": 11501,
+    "Y": 11501
+  },
+  "normalized_transcripts_disagree": 668,
+  "second_delta_median": 0.144,
+  "numeric_candidates": 244,
+  "per_voice_numeric": [
+    224,
+    226
+  ],
+  "pronunciation_adjustments": 109,
+  "high_error": 72
+}

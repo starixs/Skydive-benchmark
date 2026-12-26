@@ -1,0 +1,161 @@
+{
+  "scope": "Distinct authored parents and preconstructed outcome checks. These counts measure coverage, never a product pass rate.",
+  "bound": 1000,
+  "labs": 19,
+  "reference_controls": 3220,
+  "refusal_checks": 17358,
+  "by_lab": {
+    "biz/lab": {
+      "name": "企业业务",
+      "seeds": 27,
+      "reference": 108,
+      "refused": 1104,
+      "report": "domains/biz/lab/validation.json",
+      "scope": "初始、改口、文字追加、组合"
+    },
+    "biz_more": {
+      "name": "业务协作扩展",
+      "seeds": 99,
+      "reference": 396,
+      "refused": 3450,
+      "report": "domains/biz_more/validation.json",
+      "scope": "初始、改口、文字追加、组合"
+    },
+    "code/lab": {
+      "name": "代码与配置",
+      "seeds": 12,
+      "reference": 60,
+      "refused": 132,
+      "report": "domains/code/lab/results.json",
+      "scope": "实验室定义的阶段"
+    },
+    "code/lab/python_projects": {
+      "name": "Python 小工程",
+      "seeds": 3,
+      "reference": 6,
+      "refused": 15,
+      "report": "domains/code/lab/python_projects/results.json",
+      "scope": "初始与改口"
+    },
+    "code_more": {
+      "name": "更多编程实操",
+      "seeds": 50,
+      "reference": 200,
+      "refused": 400,
+      "report": "domains/code_more/validation.json",
+      "scope": "参见分项说明"
+    },
+    "code_more2": {
+      "name": "编程独立实验",
+      "seeds": 55,
+      "reference": 220,
+      "refused": 440,
+      "report": "domains/code_more2/validation.json",
+      "scope": "参见分项说明"
+    },
+    "creative_lab": {
+      "name": "营销与创意",
+      "seeds": 24,
+      "reference": 24,
+      "refused": 48,
+      "report": "domains/creative_lab/selftest.json",
+      "scope": "实验室指定组合"
+    },
+    "interaction_lab": {
+      "name": "系统与交互",
+      "seeds": 74,
+      "reference": 222,
+      "refused": 1554,
+      "report": "domains/interaction_lab/validation.json",
+      "scope": "初始、改口、故障"
+    },
+    "legacy_lab": {
+      "name": "四方向原始情境",
+      "seeds": 40,
+      "reference": 160,
+      "refused": 1280,
+      "report": "domains/legacy_lab/validation.json",
+      "scope": "每个问题的四个原始情境"
+    },
+    "office/lab": {
+      "name": "办公文件",
+      "seeds": 11,
+      "reference": 11,
+      "refused": 11,
+      "report": "domains/office/lab/selftest.json",
+      "scope": "实验室指定组合"
+    },
+    "office_more": {
+      "name": "办公实操扩展",
+      "seeds": 84,
+      "reference": 336,
+      "refused": 1428,
+      "report": "domains/office_more/validation.json",
+      "scope": "初始、改口、文字追加、组合"
+    },
+    "office_more2": {
+      "name": "办公创作专项",
+      "seeds": 183,
+      "reference": 183,
+      "refused": 1098,
+      "report": "domains/office_more2/validation.json",
+      "scope": "改口后追加，逐题保留人审范围"
+    },
+    "ops/lab": {
+      "name": "企业职能",
+      "seeds": 16,
+      "reference": 64,
+      "refused": 144,
+      "report": "domains/ops/lab/results.json",
+      "scope": "实验室定义的阶段"
+    },
+    "ops_more": {
+      "name": "企业职能补充",
+      "seeds": 104,
+      "reference": 416,
+      "refused": 936,
+      "report": "domains/ops_more/validation.json",
+      "scope": "参见分项说明"
+    },
+    "pa/lab": {
+      "name": "个人与研究",
+      "seeds": 24,
+      "reference": 96,
+      "refused": 694,
+      "report": "domains/pa/lab/validation.json",
+      "scope": "初始、改口、文字追加、组合"
+    },
+    "pa_more": {
+      "name": "个人与研究扩展",
+      "seeds": 96,
+      "reference": 384,
+      "refused": 3144,
+      "report": "domains/pa_more/validation.json",
+      "scope": "参见分项说明"
+    },
+    "robot_lab": {
+      "name": "离线机器人仿真",
+      "seeds": 42,
+      "reference": 126,
+      "refused": 304,
+      "report": "domains/robot_lab/results.json",
+      "scope": "初始、改口、异常"
+    },
+    "robot_more": {
+      "name": "机器人专项补充",
+      "seeds": 38,
+      "reference": 190,
+      "refused": 1140,
+      "report": "domains/robot_more/validation.json",
+      "scope": "原始、改口、追加、组合、异常"
+    },
+    "work/lab": {
+      "name": "协同流程",
+      "seeds": 18,
+      "reference": 18,
+      "refused": 36,
+      "report": "domains/work/lab/selftest.json",
+      "scope": "实验室指定组合"
+    }
+  }
+}

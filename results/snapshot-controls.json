@@ -1,0 +1,51 @@
+{
+  "scope": "Reference and stale-goal controls only. No ASR or agent performance measured.",
+  "evaluated_products": 0,
+  "tasks": 246,
+  "trials_per_voice": 984,
+  "controls": {
+    "balanced": {
+      "owner_count": {
+        "xiaoxiao": 123,
+        "yunxi": 123
+      },
+      "audio_turns": {
+        "yunxi": 738,
+        "xiaoxiao": 738
+      },
+      "reference_accepted": 984,
+      "revised_tasks_tested": 492,
+      "stale_rejected": 492,
+      "unanswered": 0,
+      "plan_hash": "8c010f291a624b4aa374e77b2abca825b7c20bf93840311e9a61baabddd0f029"
+    },
+    "xiaoxiao": {
+      "owner_count": {
+        "xiaoxiao": 246
+      },
+      "audio_turns": {
+        "xiaoxiao": 1476
+      },
+      "reference_accepted": 984,
+      "revised_tasks_tested": 492,
+      "stale_rejected": 492,
+      "unanswered": 0,
+      "plan_hash": "c25691ed2682ab31071e9e59fbc0ca4fd720c76d7a05fea04f4b69b45c602e67"
+    },
+    "yunxi": {
+      "owner_count": {
+        "yunxi": 246
+      },
+      "audio_turns": {
+        "yunxi": 1476
+      },
+      "reference_accepted": 984,
+      "revised_tasks_tested": 492,
+      "stale_rejected": 492,
+      "unanswered": 0,
+      "plan_hash": "9b5ba184b19da52a6d400037cad78803705113085e8265ca27b03752c656e138"
+    }
+  },
+  "paired": 984,
+  "stale_accepted": []
+}

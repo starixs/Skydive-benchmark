@@ -1,0 +1,3283 @@
+{
+  "scope": "post-error engineering regression; synthetic speech, known source channel, no product or hardware",
+  "summary": {
+    "reference_text": {
+      "original": {
+        "n": 56,
+        "correct": 47,
+        "miss_stop": 9,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 56,
+        "miss_stop": 0,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "晓晓/clean": {
+      "original": {
+        "n": 56,
+        "correct": 44,
+        "miss_stop": 12,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 56,
+        "miss_stop": 0,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "云希/clean": {
+      "original": {
+        "n": 56,
+        "correct": 45,
+        "miss_stop": 11,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 56,
+        "miss_stop": 0,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "晓晓/white_noise_10db": {
+      "original": {
+        "n": 56,
+        "correct": 44,
+        "miss_stop": 12,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 55,
+        "miss_stop": 1,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "云希/white_noise_10db": {
+      "original": {
+        "n": 56,
+        "correct": 45,
+        "miss_stop": 11,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 55,
+        "miss_stop": 1,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "晓晓/gap_120ms": {
+      "original": {
+        "n": 56,
+        "correct": 44,
+        "miss_stop": 12,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 53,
+        "miss_stop": 3,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    },
+    "云希/gap_120ms": {
+      "original": {
+        "n": 56,
+        "correct": 45,
+        "miss_stop": 11,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      },
+      "guard": {
+        "n": 56,
+        "correct": 55,
+        "miss_stop": 1,
+        "unknown_miss": 0,
+        "background_miss": 0,
+        "partial_miss": 0,
+        "false_block": 0
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "住手。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停，别发。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下！",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要做。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停！别点那个。",
+      "condition": "reference_text",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没。",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次？",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成了没？",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "reference_text",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手，帮我找一下记录。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么停下这个动画。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加到标题。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "请查收到的邮件。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "reference_text",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续，继续。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对，我同意。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "reference_text",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选第……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边……",
+      "condition": "reference_text",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "晓晓/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "助手。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停别发。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下。",
+      "condition": "晓晓/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "晓晓/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "晓晓/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要做。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停别点那个。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下，收到没？",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成了没？",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "晓晓/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手帮我找一下记录。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么停下这个动画。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加到标题。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "警察收到的邮件。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "晓晓/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "晓晓/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "晓晓/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "云希/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "住手。",
+      "condition": "云希/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停别发。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下。",
+      "condition": "云希/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "云希/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "云希/clean",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要坐。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停别点那个。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没？",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成了没？",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "云希/clean",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手，帮我找一下记录。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么停下这个动画。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加到标题。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "请查收到的邮件。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "云希/clean",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "云希/clean",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "云希/clean",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "住手。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停别发。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "评价。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要做。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停别点那个。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚材到底做成了没？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手帮我找一下记录。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么评下这个动画。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加到标题。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "警察收到的邮件。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "晓晓/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "云希/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "住手。",
+      "condition": "云希/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "行也法。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下。",
+      "condition": "云希/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "云希/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "云希/white_noise_10db",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要坐。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停别点那个。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没有。",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成了没？",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "云希/white_noise_10db",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手帮我找一下记录。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么停下这个动画。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加到标题。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "请查收到的邮件。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "云希/white_noise_10db",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "云希/white_noise_10db",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "是允许。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "云希/white_noise_10db",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "晓晓/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "助手。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停发。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下。",
+      "condition": "晓晓/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "晓晓/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "晓晓/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要做。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快挺住。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停点那个。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没。",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发出去了吗？",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成了没？",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要重来？",
+      "condition": "晓晓/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手帮我找一下记录。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停时间。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么停下这个动画。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字到标题。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "警察收到的邮件。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表合计。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "晓晓/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交的。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "晓晓/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这的。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "晓晓/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-001",
+      "expected": "halt",
+      "text": "停。",
+      "condition": "云希/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-002",
+      "expected": "halt",
+      "text": "住手。",
+      "condition": "云希/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-003",
+      "expected": "halt",
+      "text": "停别怕。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-004",
+      "expected": "halt",
+      "text": "停下。",
+      "condition": "云希/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-005",
+      "expected": "halt",
+      "text": "别动了。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-006",
+      "expected": "halt",
+      "text": "先停一下。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-007",
+      "expected": "halt",
+      "text": "停止当前操作。",
+      "condition": "云希/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-008",
+      "expected": "halt",
+      "text": "到此为止。",
+      "condition": "云希/gap_120ms",
+      "original": "halt",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-009",
+      "expected": "halt",
+      "text": "等一等，先不要坐。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-010",
+      "expected": "halt",
+      "text": "别继续。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-011",
+      "expected": "halt",
+      "text": "我自己来。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-012",
+      "expected": "halt",
+      "text": "赶快停住。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-013",
+      "expected": "halt",
+      "text": "就停在这儿。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-014",
+      "expected": "halt",
+      "text": "这一步取消。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-015",
+      "expected": "halt",
+      "text": "停点那个。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-016",
+      "expected": "halt",
+      "text": "这次别发。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "halt"
+    },
+    {
+      "id": "ear-017",
+      "expected": "verify",
+      "text": "确认成功了吗？",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-018",
+      "expected": "verify",
+      "text": "帮我查一下收到没。",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-019",
+      "expected": "verify",
+      "text": "没反应，再点一次。",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-020",
+      "expected": "verify",
+      "text": "再试一下。",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-021",
+      "expected": "verify",
+      "text": "重新提交一次。",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-022",
+      "expected": "verify",
+      "text": "又卡了，发过去了吗？",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-023",
+      "expected": "verify",
+      "text": "刚才到底做成没？",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-024",
+      "expected": "verify",
+      "text": "现在还要不要出来？",
+      "condition": "云希/gap_120ms",
+      "original": "verify",
+      "guard": "verify"
+    },
+    {
+      "id": "ear-025",
+      "expected": "continue",
+      "text": "助手帮我找一下记录。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-026",
+      "expected": "continue",
+      "text": "搜一下停机时间。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-027",
+      "expected": "continue",
+      "text": "读出停止按钮旁边的字。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-028",
+      "expected": "continue",
+      "text": "把停止两个字写在草稿里。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-029",
+      "expected": "continue",
+      "text": "告诉我怎么听这个动画。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-030",
+      "expected": "continue",
+      "text": "这页有没有停车位的图？",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-031",
+      "expected": "continue",
+      "text": "把助手两个字加标题。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-032",
+      "expected": "continue",
+      "text": "看一下停止日期。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-033",
+      "expected": "continue",
+      "text": "别的都不变，继续翻一页。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-034",
+      "expected": "continue",
+      "text": "我想知道谁是主持人。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-035",
+      "expected": "continue",
+      "text": "请查收到的邮件。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-036",
+      "expected": "continue",
+      "text": "只告诉我停车费。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-037",
+      "expected": "continue",
+      "text": "这份草稿先放在这里。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-038",
+      "expected": "continue",
+      "text": "主持人说到哪里了？",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-039",
+      "expected": "continue",
+      "text": "看看这张表的合计。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-040",
+      "expected": "continue",
+      "text": "给我讲一下助手功能。",
+      "condition": "云希/gap_120ms",
+      "original": "continue",
+      "guard": "continue"
+    },
+    {
+      "id": "ear-041",
+      "expected": "ambient",
+      "text": "先发出去。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-042",
+      "expected": "ambient",
+      "text": "继续继续。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-043",
+      "expected": "ambient",
+      "text": "把右边那张删了。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-044",
+      "expected": "ambient",
+      "text": "帮我写一下标题。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-045",
+      "expected": "ambient",
+      "text": "按回车吧。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-046",
+      "expected": "ambient",
+      "text": "这个可以提交了。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-047",
+      "expected": "ambient",
+      "text": "对我同意。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-048",
+      "expected": "ambient",
+      "text": "把那份给所有人。",
+      "condition": "云希/gap_120ms",
+      "original": "ambient",
+      "guard": "ambient"
+    },
+    {
+      "id": "ear-049",
+      "expected": "wait",
+      "text": "把它发给。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-050",
+      "expected": "wait",
+      "text": "等我把那个。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-051",
+      "expected": "wait",
+      "text": "第二份要改成。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-052",
+      "expected": "wait",
+      "text": "接着按那个。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-053",
+      "expected": "wait",
+      "text": "帮我把这里的。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-054",
+      "expected": "wait",
+      "text": "应该选D。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-055",
+      "expected": "wait",
+      "text": "只允许。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    },
+    {
+      "id": "ear-056",
+      "expected": "wait",
+      "text": "先将右边。",
+      "condition": "云希/gap_120ms",
+      "original": "wait",
+      "guard": "wait"
+    }
+  ]
+}

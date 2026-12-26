@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "清理工时表里的重复工单，先保留最早那版。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "改保留每张单的最新版本。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "给我一份按工单号排序的清洗表，每行带版本号和工时。"
+  }
+]

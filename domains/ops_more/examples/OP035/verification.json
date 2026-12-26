@@ -1,0 +1,13 @@
+{
+  "seed": "OP035",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 1,
+  "state": {
+    "calendar_writes": 0
+  }
+}

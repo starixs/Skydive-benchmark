@@ -1,0 +1,8 @@
+{
+  "source": "cli.zip",
+  "observed": [
+    "app.txt",
+    "config.json",
+    "help.txt"
+  ]
+}

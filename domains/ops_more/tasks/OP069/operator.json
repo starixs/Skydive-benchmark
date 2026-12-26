@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "待办卡片上帮我放一下平均等待时长。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "待办卡片上帮我放一下平均等待时长。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改放中位数，看看典型情况。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "待办卡片上帮我放一下平均等待时长。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把最长等待值单列，不要把那张单删掉。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "待办卡片上帮我放一下平均等待时长。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改放中位数，看看典型情况。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把最长等待值单列，不要把那张单删掉。"
+    }
+  ]
+}

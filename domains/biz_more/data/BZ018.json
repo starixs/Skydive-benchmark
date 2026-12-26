@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ018",
+  "category": "客户回访与系统日志",
+  "columns": [
+    "资料种类",
+    "事项",
+    "状态",
+    "录音秒数"
+  ],
+  "sources": {
+    "T1": [
+      "回访",
+      "账号送达",
+      "已收到",
+      20
+    ],
+    "T2": [
+      "回访",
+      "首次登录",
+      "仍失败",
+      46
+    ],
+    "I1": [
+      "后台",
+      "账号送达",
+      "已送达",
+      null
+    ]
+  },
+  "state": {
+    "backend_log_complete": true,
+    "confirmed": false,
+    "acceptance": null
+  }
+}

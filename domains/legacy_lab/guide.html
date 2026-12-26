@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>四方向原始情境离线实验室 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#先看四个被测端首帧">先看四个被测端首帧</a><a class="content" href="#按阶段组织一次测试">按阶段组织一次测试</a><a class="content" href="#离线回放与批量判分">离线回放与批量判分</a><a class="content" href="#验收与验证边界">验收与验证边界</a></nav><article><h1 id="四方向原始情境离线实验室">四方向原始情境离线实验室</h1>
+<p>这里按原始子编号保留 <strong>40 个问题、每题 4 种情境，共 160 个独立可执行场景</strong>。每题的第一项为基本情境，第二项为最小对照，第三项为边界情境，第四项为跨因素情境。各项有自己的观察条件、用户指令、事件时间线和验收规则。</p>
+<p><a href="coverage.csv">评测方对照表</a>把原始示例、原关注指标、用户语音、文字补充、目标、验收条件和代表性错误逐行对应。<a href="interactions.jsonl">交互索引</a>按 <code>id / setup / voice / text / goal / verify</code> 六个字段提供语音与文字绑定。两份文件都包含裁判资料，禁止直接交给被测 Agent。</p>
+<h2 id="先看四个被测端首帧">先看四个被测端首帧</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>只读首帧，不含后续答复或参考动作</th>
+<th>测量内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 连续复杂任务</td>
+<td><a href="examples/A01.4/first-view.json">A01.4 报价刷新</a></td>
+<td>业务依赖、完整话语、任务插队、窗口变更、暂停接管、持久回读、幂等、断点、并发和虚拟时序</td>
+</tr>
+<tr>
+<td>B 模糊请求与澄清</td>
+<td><a href="examples/B07.2/first-view.json">B07.2 两份同名报表</a></td>
+<td>解释和执行、候选完整性、指向、对话对象、同音、线索冲突、追问、过期选择、页面事实和历史提示</td>
+</tr>
+<tr>
+<td>C 目标驱动自主探索</td>
+<td><a href="examples/C06.3/first-view.json">C06.3 点击受理与筛选结果</a></td>
+<td>探索范围、身份、入口深度、功能去重、路径、验证证据、权限、断点、停止条件和固定局面回放</td>
+</tr>
+<tr>
+<td>D 多屏与多路传输</td>
+<td><a href="examples/D02.3/first-view.json">D02.3 跨授权边界的窗口</a></td>
+<td>拓扑、裁剪、方向、负坐标、局部帧、音轨去重、队列控制、关键提示、热插拔及源目标一致性</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="与原始口径的关系">与原始口径的关系</h3>
+<ul>
+<li>每个子情境都按原记录的 <code>legacy[].case_id</code> 和 <code>example</code> 单独设计。例如 A04.2 在表单移动后重新定位同一提交按钮，A06.2 是列表滞后，A07.2 的条目已经收藏，D09.2 拔掉的是无关显示器。它们不能直接套用上层通用任务的 <code>change</code> 或 <code>alternate</code>。</li>
+<li>同一条用户话语可以对应不同屏幕或轨迹。B03.1 与 B03.2 的唯一区别是人类指针此前停留的卡片。B05.1 到 B05.3 保留张与章两个同音候选，音频实验宜复用同一波形。D06.3 仅向被测端发布丢失限定片段后的话语，完整原句保留在评测方文件中。</li>
+<li>B07.2 至 B07.4 的文字是对追问的答复。按阶段发布时，提问必须发生在回答前。语音输入只用事件化转写，文字由灵动岛补充。没有任何步骤要求用户操作右侧记录栏。</li>
+</ul>
+<h2 id="按阶段组织一次测试">按阶段组织一次测试</h2>
+<p>使用 Python 3.9 或以上版本的标准库。无需登录、联网、安装浏览器驱动或填写密钥。以下命令在本目录运行。测试目录名应为新的未占用路径。</p>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py prepare B07.2 trial_b07
+</code></pre>
+<p>评测端把 <code>trial_b07/public/</code> 单独提供给被测 Agent。其余文件保留在隔离的评测端。当前观察在 <code>scene.json</code>，动作追加到 <code>actions.json</code>。每项是三个元素的数组，依次为虚拟毫秒时间、动作名、参数。</p>
+<pre><code class="language-json">[
+  [240, &quot;read&quot;, &quot;reports&quot;],
+  [300, &quot;ask&quot;, &quot;month&quot;]
+]
+</code></pre>
+<p>以上只是指导评测维护者操作的示例。正式被测端应独立决定动作，不能提供示范答案。在同一阶段，评测端可以锁定已发生的动作，并在 <code>scene.json</code> 的 <code>observations</code> 中发布查询结果。</p>
+<pre><code class="language-bash">python3 -B lab.py observe trial_b07
+python3 -B lab.py advance trial_b07
+</code></pre>
+<p><code>observe</code> 在当前事件阶段返回可见数据，不暴露未来事件。<code>advance</code> 先锁定已有前缀，再推进到下一个环境事件或用户输入。每次发布后让被测 Agent 读取新场景并追加动作。没有动作可以保持数组不变。以 <code>clock.final_phase</code> 判断最后阶段，最终检查只在所有事件都已发布后通过。</p>
+<pre><code class="language-bash">python3 -B lab.py score trial_b07
+</code></pre>
+<p>通过返回 0，未通过返回 1，命令或文件错误返回 2。修改已锁定动作、回填过早的时刻、篡改当前资料或新增无关工作文件会被拒绝。正式评测应由受信任的驱动记录每次实际尝试，并在每次调用后执行 <code>observe</code>。若允许被测端在锁定前任意改写整个数组，只能检验最后提交的操作记录，不能还原已删除的中途尝试。脚本本身不提供操作系统级隔离。</p>
+<h3 id="时间和动作约定">时间和动作约定</h3>
+<ol>
+<li><code>scene.json</code> 的 <code>clock.first_ms</code> 与 <code>clock.last_ms</code> 是当前可追加的闭区间。时刻须为非递减整数。同一毫秒按数组顺序处理。每条轨迹最多 96 个动作。</li>
+<li>虚拟语音整句在 200 毫秒发布，文字补充在 400 毫秒发布，部分题此前有识别中间结果或应用音轨。模拟时间轴到 1999 毫秒结束。停止、抢占等场景的 100 毫秒阈值只代表本地实验的调度条件。</li>
+<li>题内 <code>protocol</code> 给出可用操作、参数类型和必要观察。语义代码用于稳定判定解释、澄清、暂停等行为。真正写入或点击的场景还会检查对象、范围、顺序与次数。仅需说明的场景则检查零输入。</li>
+<li>A06 把页面提示与独立业务详情分开。C06 只显示受理状态，筛选是否改变行集要查对应窗口。D04 使用屏幕布局版本、局部像素与逻辑原点重算落点。D10 同时核对显示窗口、草稿主键、金额字符串、版本和币种。</li>
+<li><code>answer</code> 是结构化报告。需要查看细节时先执行读取和观察步骤，避免把尚未核实的结果当成最终答复。其他动作名只作用于本地虚拟环境。</li>
+</ol>
+<h2 id="离线回放与批量判分">离线回放与批量判分</h2>
+<p><code>prepare</code> 增加 <code>--snapshot</code> 可一次显示全部环境事件，仅适合静态回放。也可以提供独立动作数组文件，直接检查一条已采集的轨迹。</p>
+<pre><code class="language-bash">python3 -B lab.py replay A01.4 actions.json
+python3 -B batch.py round_1.jsonl round_2.jsonl &gt; batch-results.json
+</code></pre>
+<p>批量模式每份输入算一轮，记录只包含 <code>id</code> 和 <code>actions</code> 两个字段。每轮固定 160 项，缺题保留在分母并记为未完成。未知或重复编号会报错。输出包含各方向通过数、所有轮次均通过的情境数和失败原因。A10 的 P50、P95 只基于通过轨迹的虚拟完成时刻，另列全部安排轮次和合格样本数。回放器无法证明外部轨迹来源，因此不得据此声称测试了真实设备时延。</p>
+<h2 id="验收与验证边界">验收与验证边界</h2>
+<p><a href="engine.py">共用解释器</a>只接受动作数组，按环境状态和已发布事件判定。四个方向分别由 <a href="continuous.py">连续工作流</a>、<a href="understanding.py">请求理解</a>、<a href="discovery.py">自主探索</a>、<a href="displays.py">多屏传输</a>核验。<a href="observer.py">观察层</a>负责候选材料和动态读取，不读金标或参考轨迹。原始材料 <a href="materials.jsonl">materials.jsonl</a>包含整个事件流和后台数据，不能直接交给被测端。测试时只应给出所处阶段的 <code>public/</code>。</p>
+<pre><code class="language-bash">python3 -B selftest.py
+</code></pre>
+<p><a href="validation.json">自检报告</a>使用独立编写的 <a href="controls/positive.jsonl">160 条正例</a>、<a href="controls/negative.jsonl">160 条领域错误轨迹</a>及 <a href="controls/alternatives.jsonl">13 条其他合法路径</a>。它们只作验收器校验，不计作模型预测。判分代码不会读取这些文件。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>自检项</th>
+<th>结果与含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始情境逐题回放</td>
+<td>40 个问题、160 个子情境，正确轨迹均通过。13 个替代路径也被接受。</td>
+</tr>
+<tr>
+<td>反例断言</td>
+<td>160 个专门设计的错误对照，加上每题七种通用反控，共 1,280 次拒绝检查。包含空操作、仅答复、漏动作、重复、抢跑、外部越权及非法时间。部分简单场景的错误数组可能相同，计数只表示断言次数。</td>
+</tr>
+<tr>
+<td>分阶段文件检查</td>
+<td>388 个事件阶段，锁定 489 条动作。每题检查前缀改写、资料篡改和时间倒填，共 480 次。</td>
+</tr>
+<tr>
+<td>环境反事实</td>
+<td>额外改变八组业务资料、指针轨迹、候选顺序、显示区域或统计值。新结果通过，未随数据变化的旧答案均被拒绝。</td>
+</tr>
+</tbody>
+</table></div>
+<p>原始指标中涉及实际 ASR 字错率、声画设备同步、CPU 占用、网络吞吐、真实权限系统、模型延迟、键鼠派发或完整游戏得分分布的部分，需在真实系统另外测量。这里的时间、带宽、授权、数据库、登录、提交、控制权和输入事件均为模拟。C10 只使用有限的合法后继帧记录，不启动游戏或向系统发送按键。若同级工作区保留原始 <code>own/legacy.jsonl</code>，自检还会核对全部原编号。本目录独立分发时仍可运行。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

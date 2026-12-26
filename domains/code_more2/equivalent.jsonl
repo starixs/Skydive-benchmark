@@ -1,0 +1,10 @@
+{"seed": "CD008", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD015", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD026", "mode": "append", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD038", "mode": "change", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD046", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD051", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD054", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD074", "mode": "both", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD080", "mode": "append", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}
+{"seed": "CD092", "mode": "append", "probe": "equivalent_solution", "group": "equivalent", "expected": true, "result": true, "reason": "passed", "matched": true}

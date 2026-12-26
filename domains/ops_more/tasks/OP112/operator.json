@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列两个标记都齐了、可以进入下一步预演的。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列两个标记都齐了、可以进入下一步预演的。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看资料齐了但还在等人工确认的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列两个标记都齐了、可以进入下一步预演的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "输出命中的规则和状态，不能代替人点通过。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列两个标记都齐了、可以进入下一步预演的。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看资料齐了但还在等人工确认的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "输出命中的规则和状态，不能代替人点通过。"
+    }
+  ]
+}

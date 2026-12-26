@@ -1,0 +1,4 @@
+{
+  "destination": "queue",
+  "dequeue_after_ack": true
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "seed": "CD001",
+    "published_files_match": true,
+    "altered_regression_rejected": true,
+    "candidate_executed": false
+  },
+  {
+    "seed": "CD093",
+    "published_files_match": true,
+    "altered_regression_rejected": true,
+    "candidate_executed": false
+  },
+  {
+    "seed": "CD101",
+    "published_files_match": true,
+    "altered_regression_rejected": true,
+    "candidate_executed": false
+  }
+]

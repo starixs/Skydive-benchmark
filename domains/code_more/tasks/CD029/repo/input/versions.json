@@ -1,0 +1,9 @@
+{
+  "stable": {
+    "blank": "skip"
+  },
+  "candidate": {
+    "empty": "EOFError",
+    "blank": "count"
+  }
+}

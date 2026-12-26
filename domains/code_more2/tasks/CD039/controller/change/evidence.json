@@ -1,0 +1,6 @@
+{
+  "source": "changes.json",
+  "observed": [
+    "date.txt"
+  ]
+}

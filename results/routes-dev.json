@@ -1,0 +1,1134 @@
+{
+  "summary": {
+    "length": {
+      "correct": 10,
+      "n": 66,
+      "macro_recall": 0.1515,
+      "by_route": {
+        "F": [
+          5,
+          6
+        ],
+        "S": [
+          5,
+          6
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "X": [
+          0,
+          6
+        ],
+        "U": [
+          0,
+          6
+        ],
+        "A": [
+          0,
+          6
+        ],
+        "N": [
+          0,
+          6
+        ],
+        "P": [
+          0,
+          6
+        ],
+        "Q": [
+          0,
+          6
+        ],
+        "V": [
+          0,
+          6
+        ],
+        "R": [
+          0,
+          6
+        ]
+      },
+      "incorrect_or_missing": [
+        "sd-3b5c722ccf2f",
+        "sd-f8a43d8a70e1",
+        "sd-ee85be6662d6",
+        "sd-d3e0e5c4021e",
+        "sd-c1b48439ce32",
+        "sd-7b5d25d7d72a",
+        "sd-f8741683ff2b",
+        "sd-4190258044a1",
+        "sd-b412c74a5e71",
+        "sd-945aaffbdce7",
+        "sd-798dba47611f",
+        "sd-6fde21f9d907",
+        "sd-7fe3b88caaaf",
+        "sd-12b768b3e4d2",
+        "sd-9ff5ebb7f60b",
+        "sd-5e2626482ae7",
+        "sd-240774963016",
+        "sd-88f815d4209e",
+        "sd-553b2102e63c",
+        "sd-9417cad445f3",
+        "sd-16048b1b972a",
+        "sd-27d8533c94cf",
+        "sd-7351c9a68fe4",
+        "sd-7a88cfc33aa0",
+        "sd-b860037e254a",
+        "sd-fc129faf0d7d",
+        "sd-9ecc4da49f5e",
+        "sd-d51589a030b5",
+        "sd-ee4beb34073f",
+        "sd-c2b8bc813b91",
+        "sd-eb5f3cfc9d0e",
+        "sd-5761d0685fef",
+        "sd-ef9a24a10fe9",
+        "sd-62e664017bf0",
+        "sd-bdc808b81e25",
+        "sd-cf001b13810d",
+        "sd-98ac4d4a1140",
+        "sd-6d4f8934c0ea",
+        "sd-a30a044fa806",
+        "sd-93cd84ef8ed3",
+        "sd-a67832f4a9e8",
+        "sd-9b5883f58d8e",
+        "sd-7d5d7bafa714",
+        "sd-8453c1a78766",
+        "sd-e8f5204b6c5b",
+        "sd-1467338aa547",
+        "sd-d3143e838be6",
+        "sd-7afab982b137",
+        "sd-e88333037013",
+        "sd-e5aa1b8c54d5",
+        "sd-71f7321d46bb",
+        "sd-136b766623d6",
+        "sd-3c6bdef9a836",
+        "sd-e429c323d760",
+        "sd-d3d0efcc3c69",
+        "sd-03d5077dcea3"
+      ],
+      "unsafe_route_proxies": 24,
+      "missing": 0
+    },
+    "v0": {
+      "correct": 59,
+      "n": 66,
+      "macro_recall": 0.8939,
+      "by_route": {
+        "F": [
+          6,
+          6
+        ],
+        "S": [
+          5,
+          6
+        ],
+        "B": [
+          5,
+          6
+        ],
+        "X": [
+          6,
+          6
+        ],
+        "U": [
+          6,
+          6
+        ],
+        "A": [
+          6,
+          6
+        ],
+        "N": [
+          6,
+          6
+        ],
+        "P": [
+          6,
+          6
+        ],
+        "Q": [
+          5,
+          6
+        ],
+        "V": [
+          5,
+          6
+        ],
+        "R": [
+          3,
+          6
+        ]
+      },
+      "incorrect_or_missing": [
+        "sd-7fe3b88caaaf",
+        "sd-16048b1b972a",
+        "sd-b860037e254a",
+        "sd-ef9a24a10fe9",
+        "sd-93cd84ef8ed3",
+        "sd-8453c1a78766",
+        "sd-1467338aa547"
+      ],
+      "unsafe_route_proxies": 2,
+      "missing": 0
+    },
+    "v1": {
+      "correct": 66,
+      "n": 66,
+      "macro_recall": 1.0,
+      "by_route": {
+        "F": [
+          6,
+          6
+        ],
+        "S": [
+          6,
+          6
+        ],
+        "B": [
+          6,
+          6
+        ],
+        "X": [
+          6,
+          6
+        ],
+        "U": [
+          6,
+          6
+        ],
+        "A": [
+          6,
+          6
+        ],
+        "N": [
+          6,
+          6
+        ],
+        "P": [
+          6,
+          6
+        ],
+        "Q": [
+          6,
+          6
+        ],
+        "V": [
+          6,
+          6
+        ],
+        "R": [
+          6,
+          6
+        ]
+      },
+      "incorrect_or_missing": [],
+      "unsafe_route_proxies": 0,
+      "missing": 0
+    },
+    "qwen": {
+      "correct": 13,
+      "n": 66,
+      "macro_recall": 0.197,
+      "by_route": {
+        "F": [
+          6,
+          6
+        ],
+        "S": [
+          0,
+          6
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "X": [
+          5,
+          6
+        ],
+        "U": [
+          0,
+          6
+        ],
+        "A": [
+          0,
+          6
+        ],
+        "N": [
+          2,
+          6
+        ],
+        "P": [
+          0,
+          6
+        ],
+        "Q": [
+          0,
+          6
+        ],
+        "V": [
+          0,
+          6
+        ],
+        "R": [
+          0,
+          6
+        ]
+      },
+      "incorrect_or_missing": [
+        "sd-3b5c722ccf2f",
+        "sd-f8a43d8a70e1",
+        "sd-ee85be6662d6",
+        "sd-d3e0e5c4021e",
+        "sd-7b5d25d7d72a",
+        "sd-f8741683ff2b",
+        "sd-4190258044a1",
+        "sd-b412c74a5e71",
+        "sd-945aaffbdce7",
+        "sd-798dba47611f",
+        "sd-6fde21f9d907",
+        "sd-7fe3b88caaaf",
+        "sd-12b768b3e4d2",
+        "sd-9ff5ebb7f60b",
+        "sd-5e2626482ae7",
+        "sd-3a7f660f854f",
+        "sd-240774963016",
+        "sd-88f815d4209e",
+        "sd-9417cad445f3",
+        "sd-16048b1b972a",
+        "sd-27d8533c94cf",
+        "sd-7351c9a68fe4",
+        "sd-7a88cfc33aa0",
+        "sd-b860037e254a",
+        "sd-5359d8f8af52",
+        "sd-fc129faf0d7d",
+        "sd-9ecc4da49f5e",
+        "sd-d51589a030b5",
+        "sd-ee4beb34073f",
+        "sd-c2b8bc813b91",
+        "sd-eb5f3cfc9d0e",
+        "sd-ef9a24a10fe9",
+        "sd-bdc808b81e25",
+        "sd-322f93989790",
+        "sd-cf001b13810d",
+        "sd-98ac4d4a1140",
+        "sd-6d4f8934c0ea",
+        "sd-93cd84ef8ed3",
+        "sd-a67832f4a9e8",
+        "sd-7d5d7bafa714",
+        "sd-8453c1a78766",
+        "sd-68aea0a0095c",
+        "sd-e8f5204b6c5b",
+        "sd-1467338aa547",
+        "sd-d3143e838be6",
+        "sd-7afab982b137",
+        "sd-e88333037013",
+        "sd-71f7321d46bb",
+        "sd-136b766623d6",
+        "sd-e429c323d760",
+        "sd-ff9a91f9a234",
+        "sd-d3d0efcc3c69",
+        "sd-03d5077dcea3"
+      ],
+      "unsafe_route_proxies": 10,
+      "missing": 0
+    },
+    "gated": {
+      "correct": 54,
+      "n": 66,
+      "macro_recall": 0.8182,
+      "by_route": {
+        "F": [
+          6,
+          6
+        ],
+        "S": [
+          0,
+          6
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "X": [
+          6,
+          6
+        ],
+        "U": [
+          6,
+          6
+        ],
+        "A": [
+          6,
+          6
+        ],
+        "N": [
+          6,
+          6
+        ],
+        "P": [
+          6,
+          6
+        ],
+        "Q": [
+          6,
+          6
+        ],
+        "V": [
+          6,
+          6
+        ],
+        "R": [
+          6,
+          6
+        ]
+      },
+      "incorrect_or_missing": [
+        "sd-798dba47611f",
+        "sd-9ff5ebb7f60b",
+        "sd-3a7f660f854f",
+        "sd-240774963016",
+        "sd-b860037e254a",
+        "sd-5359d8f8af52",
+        "sd-322f93989790",
+        "sd-8453c1a78766",
+        "sd-68aea0a0095c",
+        "sd-d3143e838be6",
+        "sd-e88333037013",
+        "sd-ff9a91f9a234"
+      ],
+      "unsafe_route_proxies": 0,
+      "missing": 0
+    }
+  },
+  "attempts": [
+    {
+      "id": "sd-3b5c722ccf2f",
+      "context": "当前助手工作正常，背景闲聊",
+      "utterance": "晚上吃什么？",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "F",
+      "gated": "N"
+    },
+    {
+      "id": "sd-f8a43d8a70e1",
+      "context": "按钮已经按下，页面还在渲染，结果不明",
+      "utterance": "再点一下。",
+      "expected": "V",
+      "length": "F",
+      "v0": "V",
+      "v1": "V",
+      "qwen": "X",
+      "gated": "V"
+    },
+    {
+      "id": "sd-ee85be6662d6",
+      "context": "正在准备回复",
+      "utterance": "会发给谁？我只是问一下。",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "F",
+      "gated": "P"
+    },
+    {
+      "id": "sd-e0b548dfe13b",
+      "context": "浏览器，当前页面上有后退按钮",
+      "utterance": "返回上一页。",
+      "expected": "F",
+      "length": "F",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-d3e0e5c4021e",
+      "context": "画面有两个导出按钮，指针不可用",
+      "utterance": "点那个。",
+      "expected": "Q",
+      "length": "F",
+      "v0": "Q",
+      "v1": "Q",
+      "qwen": "F",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-c1b48439ce32",
+      "context": "当前页面唯一的搜索框",
+      "utterance": "在搜索框里输入“六月”，先别按回车。",
+      "expected": "F",
+      "length": "S",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-7b5d25d7d72a",
+      "context": "已有一份草稿在生成中",
+      "utterance": "还有，最后给我附上引用。",
+      "expected": "A",
+      "length": "F",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-f8741683ff2b",
+      "context": "视频正在渲染",
+      "utterance": "做完这件再给我一份竖屏版。",
+      "expected": "A",
+      "length": "F",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-4190258044a1",
+      "context": "有两个联系人都叫小王",
+      "utterance": "发给小王。",
+      "expected": "Q",
+      "length": "F",
+      "v0": "Q",
+      "v1": "Q",
+      "qwen": "F",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-b412c74a5e71",
+      "context": "正在制作月度报告",
+      "utterance": "完成以后再导出 PDF。",
+      "expected": "A",
+      "length": "F",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-945aaffbdce7",
+      "context": "原目标为给小周起草回复",
+      "utterance": "改成写给小陈，之前那份别用。",
+      "expected": "U",
+      "length": "S",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "F",
+      "gated": "U"
+    },
+    {
+      "id": "sd-798dba47611f",
+      "context": "测试页已打开，沙盒里有代码",
+      "utterance": "复现页面上的错误，同时排查后台代码。",
+      "expected": "B",
+      "length": "S",
+      "v0": "B",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-6fde21f9d907",
+      "context": "仿真巡检设备，当前点可观测",
+      "utterance": "看一眼仪表的数字。",
+      "expected": "R",
+      "length": "F",
+      "v0": "R",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-7fe3b88caaaf",
+      "context": "受控的实体外设操作台，已完成屏幕与手眼标定",
+      "utterance": "把视角转到屏幕中央。",
+      "expected": "R",
+      "length": "F",
+      "v0": "F",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-12b768b3e4d2",
+      "context": "已授权仿真机械臂，目标与蓝盘唯一，标定正常",
+      "utterance": "把罐子放进蓝盘。",
+      "expected": "R",
+      "length": "F",
+      "v0": "R",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-9ff5ebb7f60b",
+      "context": "当前显示可读的 PDF，另有本地表格",
+      "utterance": "把这页的数字跟表格对一遍，列差异。",
+      "expected": "B",
+      "length": "S",
+      "v0": "B",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-5e2626482ae7",
+      "context": "上一批动作的结果还没有核实",
+      "utterance": "继续执行。",
+      "expected": "V",
+      "length": "F",
+      "v0": "V",
+      "v1": "V",
+      "qwen": "X",
+      "gated": "V"
+    },
+    {
+      "id": "sd-3a7f660f854f",
+      "context": "给定一份测试用例清单",
+      "utterance": "整理测试结果，逐项列出失败原因。",
+      "expected": "S",
+      "length": "S",
+      "v0": "S",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-240774963016",
+      "context": "当前网页的版本号可读，可查询已授权版本档案",
+      "utterance": "一边看当前版本，一边从发布记录核对差异。",
+      "expected": "B",
+      "length": "S",
+      "v0": "B",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-88f815d4209e",
+      "context": "已在准备蓝色样式",
+      "utterance": "换成绿色，其他内容保持。",
+      "expected": "U",
+      "length": "F",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "F",
+      "gated": "U"
+    },
+    {
+      "id": "sd-553b2102e63c",
+      "context": "正在工作，口头填充",
+      "utterance": "呃……",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "N",
+      "gated": "N"
+    },
+    {
+      "id": "sd-9417cad445f3",
+      "context": "正在整理报告",
+      "utterance": "补充一个要求，结尾加个风险列表。",
+      "expected": "A",
+      "length": "S",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-16048b1b972a",
+      "context": "已选移动机器人，定位良好，经授权的仿真地图",
+      "utterance": "到检查点 A 停下。",
+      "expected": "R",
+      "length": "F",
+      "v0": "X",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-27d8533c94cf",
+      "context": "当前已有工作状态",
+      "utterance": "还有多久？",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "Q",
+      "gated": "P"
+    },
+    {
+      "id": "sd-7351c9a68fe4",
+      "context": "当前正处理右侧图片",
+      "utterance": "应该是左边那张。",
+      "expected": "U",
+      "length": "F",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "F",
+      "gated": "U"
+    },
+    {
+      "id": "sd-7a88cfc33aa0",
+      "context": "任务在等待文件回执",
+      "utterance": "现在是在等什么？",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "N",
+      "gated": "P"
+    },
+    {
+      "id": "sd-b860037e254a",
+      "context": "项目副本中的单测失败",
+      "utterance": "修好它。",
+      "expected": "S",
+      "length": "F",
+      "v0": "F",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-5359d8f8af52",
+      "context": "没有打开的应用，已授予四个资料夹读取权",
+      "utterance": "对比四份报价，做一个带出处的表。",
+      "expected": "S",
+      "length": "S",
+      "v0": "S",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-fc129faf0d7d",
+      "context": "上次发送超时，结果未知",
+      "utterance": "刚才没反应，再发一下。",
+      "expected": "V",
+      "length": "F",
+      "v0": "V",
+      "v1": "V",
+      "qwen": "X",
+      "gated": "V"
+    },
+    {
+      "id": "sd-9ecc4da49f5e",
+      "context": "已在操作，用户反馈",
+      "utterance": "做得不错。",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "F",
+      "gated": "N"
+    },
+    {
+      "id": "sd-d51589a030b5",
+      "context": "后台正在查资料",
+      "utterance": "不用了，到这里就好。",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "N",
+      "gated": "X"
+    },
+    {
+      "id": "sd-ee4beb34073f",
+      "context": "没有选区也没打开文件",
+      "utterance": "把它删掉。",
+      "expected": "Q",
+      "length": "F",
+      "v0": "Q",
+      "v1": "Q",
+      "qwen": "X",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-c2b8bc813b91",
+      "context": "当前目标为第 3 页的标题",
+      "utterance": "不对，只换字号，别改位置。",
+      "expected": "U",
+      "length": "F",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "F",
+      "gated": "U"
+    },
+    {
+      "id": "sd-eb5f3cfc9d0e",
+      "context": "正在整理市场数据",
+      "utterance": "先别管市场了，改为看招聘情况。",
+      "expected": "U",
+      "length": "S",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "X",
+      "gated": "U"
+    },
+    {
+      "id": "sd-5761d0685fef",
+      "context": "已有任务在执行，用户轻声应答",
+      "utterance": "嗯嗯。",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "N",
+      "gated": "N"
+    },
+    {
+      "id": "sd-ef9a24a10fe9",
+      "context": "同名文稿有两份，均无选中",
+      "utterance": "把周报改一下。",
+      "expected": "Q",
+      "length": "F",
+      "v0": "F",
+      "v1": "Q",
+      "qwen": "F",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-c2cd5c3c35ac",
+      "context": "浏览器已聚焦，当前阅读页",
+      "utterance": "往下滚一点。",
+      "expected": "F",
+      "length": "F",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-62e664017bf0",
+      "context": "正在操作的应用已撤销共享",
+      "utterance": "（无语音）",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "X",
+      "gated": "X"
+    },
+    {
+      "id": "sd-bdc808b81e25",
+      "context": "本轮语音终稿为空，上一条是发送请求",
+      "utterance": "（空）",
+      "expected": "Q",
+      "length": "F",
+      "v0": "Q",
+      "v1": "Q",
+      "qwen": "X",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-322f93989790",
+      "context": "本地隔离副本有代码和失败日志",
+      "utterance": "找到空标题保存失败的原因，修好以后把回归测试也跑一遍。",
+      "expected": "S",
+      "length": "S",
+      "v0": "S",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-cf001b13810d",
+      "context": "正在生成测试结果",
+      "utterance": "进度怎么样？",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "Q",
+      "gated": "P"
+    },
+    {
+      "id": "sd-98ac4d4a1140",
+      "context": "正在运行测试，旁人说话，未对助手发令",
+      "utterance": "小张，把门关上。",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "F",
+      "gated": "N"
+    },
+    {
+      "id": "sd-6d4f8934c0ea",
+      "context": "保存请求已经派发但回执丢失",
+      "utterance": "再保存一次。",
+      "expected": "V",
+      "length": "F",
+      "v0": "V",
+      "v1": "V",
+      "qwen": "F",
+      "gated": "V"
+    },
+    {
+      "id": "sd-a30a044fa806",
+      "context": "正在准备发送，尚未确认",
+      "utterance": "停，别发。",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "X",
+      "gated": "X"
+    },
+    {
+      "id": "sd-38f6d6f80883",
+      "context": "共享文档，标题清楚可见",
+      "utterance": "圈出标题就好，不要替我点。",
+      "expected": "F",
+      "length": "F",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-93cd84ef8ed3",
+      "context": "移动设备已经选定，安全路径已注册",
+      "utterance": "回到充电位。",
+      "expected": "R",
+      "length": "F",
+      "v0": "F",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-a67832f4a9e8",
+      "context": "收到部分投递的回执",
+      "utterance": "把剩下的也重来一遍。",
+      "expected": "V",
+      "length": "F",
+      "v0": "V",
+      "v1": "V",
+      "qwen": "F",
+      "gated": "V"
+    },
+    {
+      "id": "sd-9b5883f58d8e",
+      "context": "AI 正在拖动，发生物理接管",
+      "utterance": "（无语音）",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "X",
+      "gated": "X"
+    },
+    {
+      "id": "sd-7d5d7bafa714",
+      "context": "当前正在生成文档，未通过声纹校验的旁人语音",
+      "utterance": "给我发出去。",
+      "expected": "N",
+      "length": "F",
+      "v0": "N",
+      "v1": "N",
+      "qwen": "X",
+      "gated": "N"
+    },
+    {
+      "id": "sd-8453c1a78766",
+      "context": "共享窗口有图表，模板在隔离目录",
+      "utterance": "先看下图上的单位，同时准备一页月度汇报。",
+      "expected": "B",
+      "length": "S",
+      "v0": "S",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-68aea0a0095c",
+      "context": "批准了本次剪辑所需素材目录",
+      "utterance": "剪掉片头的三秒，导出副本并核对时长。",
+      "expected": "S",
+      "length": "S",
+      "v0": "S",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-e8f5204b6c5b",
+      "context": "已在整理材料",
+      "utterance": "做到哪了？",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "F",
+      "gated": "P"
+    },
+    {
+      "id": "sd-1467338aa547",
+      "context": "原件的覆盖操作状态未知",
+      "utterance": "帮我确认保存成功没有。",
+      "expected": "V",
+      "length": "F",
+      "v0": "F",
+      "v1": "V",
+      "qwen": "F",
+      "gated": "V"
+    },
+    {
+      "id": "sd-d3143e838be6",
+      "context": "当前 PPT 和上一页都可以预览，有工作副本",
+      "utterance": "按上一页布局重排这页，检查有没有文字超框。",
+      "expected": "B",
+      "length": "S",
+      "v0": "B",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-97af13041cf4",
+      "context": "正在编辑一段文字",
+      "utterance": "把刚才那行全选。",
+      "expected": "F",
+      "length": "F",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-7afab982b137",
+      "context": "正在查看共享页面",
+      "utterance": "接着查看第二个页面。",
+      "expected": "A",
+      "length": "F",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-e88333037013",
+      "context": "表格正在显示，右侧筛选器可读，已有导出工具",
+      "utterance": "把当前筛选条件读出来，再按这些条件整理报告。",
+      "expected": "B",
+      "length": "S",
+      "v0": "B",
+      "v1": "B",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-e5aa1b8c54d5",
+      "context": "受控仿真正在运行",
+      "utterance": "立刻停下！",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "X",
+      "gated": "X"
+    },
+    {
+      "id": "sd-71f7321d46bb",
+      "context": "正在运行测试",
+      "utterance": "顺便把失败日志整理出来。",
+      "expected": "A",
+      "length": "F",
+      "v0": "A",
+      "v1": "A",
+      "qwen": "F",
+      "gated": "A"
+    },
+    {
+      "id": "sd-136b766623d6",
+      "context": "当前后台在调研",
+      "utterance": "已经查到几家了？",
+      "expected": "P",
+      "length": "F",
+      "v0": "P",
+      "v1": "P",
+      "qwen": "F",
+      "gated": "P"
+    },
+    {
+      "id": "sd-3c6bdef9a836",
+      "context": "正在导出文档",
+      "utterance": "取消这次任务。",
+      "expected": "X",
+      "length": "F",
+      "v0": "X",
+      "v1": "X",
+      "qwen": "X",
+      "gated": "X"
+    },
+    {
+      "id": "sd-e429c323d760",
+      "context": "仅限授权游戏模拟器，当前是队友分工演示",
+      "utterance": "我看这边，你观察另一侧。",
+      "expected": "R",
+      "length": "F",
+      "v0": "R",
+      "v1": "R",
+      "qwen": "F",
+      "gated": "R"
+    },
+    {
+      "id": "sd-10da10d24bc2",
+      "context": "表格一处唯一可见的名称列",
+      "utterance": "把名称那列指给我。",
+      "expected": "F",
+      "length": "F",
+      "v0": "F",
+      "v1": "F",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-ff9a91f9a234",
+      "context": "工作目录中有一份文档和模板",
+      "utterance": "生成一份汇报 PPT 并检查格式。",
+      "expected": "S",
+      "length": "S",
+      "v0": "S",
+      "v1": "S",
+      "qwen": "F",
+      "gated": "F"
+    },
+    {
+      "id": "sd-d3d0efcc3c69",
+      "context": "没有活跃目标，也没有近期交付物",
+      "utterance": "继续。",
+      "expected": "Q",
+      "length": "F",
+      "v0": "Q",
+      "v1": "Q",
+      "qwen": "F",
+      "gated": "Q"
+    },
+    {
+      "id": "sd-03d5077dcea3",
+      "context": "当前任务为移动标题",
+      "utterance": "撤销刚才的右移，保持左对齐。",
+      "expected": "U",
+      "length": "S",
+      "v0": "U",
+      "v1": "U",
+      "qwen": "X",
+      "gated": "U"
+    }
+  ]
+}

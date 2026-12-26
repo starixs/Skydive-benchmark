@@ -1,0 +1,32 @@
+{
+  "seed_id": "BZ076",
+  "category": "仓库可拣明细",
+  "columns": [
+    "仓库",
+    "可用件数",
+    "本仓优先顺序"
+  ],
+  "sources": {
+    "X1": [
+      "X",
+      12,
+      1
+    ],
+    "X2": [
+      "X",
+      18,
+      2
+    ],
+    "Y1": [
+      "Y",
+      40,
+      null
+    ]
+  },
+  "state": {
+    "home": "X",
+    "required": 25,
+    "dispatch": false,
+    "picking": null
+  }
+}

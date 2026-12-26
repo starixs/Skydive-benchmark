@@ -1,0 +1,9 @@
+{
+  "left": true,
+  "right": false,
+  "at": "J",
+  "sensor": false,
+  "ready": null,
+  "released": null,
+  "fault": "empty_grip"
+}

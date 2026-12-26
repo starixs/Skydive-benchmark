@@ -1,0 +1,28 @@
+[
+  [
+    3,
+    "offer"
+  ],
+  [
+    4,
+    "receive"
+  ],
+  [
+    5,
+    "let_go"
+  ],
+  [
+    6,
+    "drop",
+    "blue"
+  ],
+  [
+    7,
+    "report",
+    "handshake",
+    [
+      4,
+      5
+    ]
+  ]
+]

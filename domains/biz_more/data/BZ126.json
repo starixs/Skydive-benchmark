@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ126",
+  "category": "订单双端可见性",
+  "columns": [
+    "CRM可见",
+    "仓库结果"
+  ],
+  "sources": {
+    "O1": [
+      true,
+      "可见"
+    ],
+    "O2": [
+      true,
+      "无权限"
+    ],
+    "O3": [
+      true,
+      "可见"
+    ]
+  },
+  "state": {
+    "escalation_requested": false,
+    "reconciliation": null
+  }
+}

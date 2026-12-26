@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>企业业务补充实验 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#相同首句两个补充分支">相同首句，两个补充分支</a><a class="content" href="#九个业务域的典型验收入口">九个业务域的典型验收入口</a><a class="content" href="#运行和查询">运行和查询</a><a class="content" href="#自检及适用范围">自检及适用范围</a></nav><article><h1 id="企业业务补充实验">企业业务补充实验</h1>
+<p><a href="index.html">离线资料索引</a>包含 <strong>99 个独立场景、九个业务域、38 个任务类型</strong>，每域 11 题。<a href="coverage.csv">覆盖明细</a>记录题号、用户首句和对应的本地证据页。<a href="bindings.json">原始绑定</a>使用正式种子的 BZ 编号作为键，逐字段保留原有话语和验收要求。已排除原有 27 道独立实验，补上此前没有实操入口的 13 类。两套合计覆盖 BZ001 至 BZ126。</p>
+<p>62 题要求在模拟工作区更新一项草稿或预览，37 题只读。判分逻辑根据底层记录重算目标值、补充项和来源集合，并在全新 SQLite 内存库中对提交的字段做事务更新和读回。所有记录都是独立编写的合成资料，没有接入实际业务系统。</p>
+<h2 id="相同首句两个补充分支">相同首句，两个补充分支</h2>
+<p><a href="example/sources.html">BZ063 询价记录</a>包含两家供方的首轮交期和修订记录。A 首轮承诺 12 天，后来调整到 8 天。B 首轮承诺 9 天，修订轮未回复，按场景规则保留原承诺。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>模式</th>
+<th>用户要求</th>
+<th>结果及补充</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="example/brief.json">只追加文字</a></td>
+<td>比较首轮，再列两家原始承诺</td>
+<td><a href="example-output/BZ063-append/review.html">首轮比较页</a>选 B，列 A 12 天、B 9 天，证据只含首轮。</td>
+</tr>
+<tr>
+<td><a href="example-changed/brief.json">先改口再追加</a></td>
+<td>比较最新有效答复，再标注沿用项</td>
+<td><a href="example-output/BZ063-both/review.html">最新比较页</a>选 A，补充 B 沿用 9 天，证据覆盖两个轮次。</td>
+</tr>
+</tbody>
+</table></div>
+<p>当正式种子存在 <code>append_base</code> 和 <code>extra_base</code> 时，只有 <code>append</code> 使用这组文字与判据。<code>both</code> 仍使用 <code>append</code> 与 <code>extra</code>。自检逐项核对了 BZ006、017、022、026、027、034、045、049、063、068、078、097 和 098 的 13 条独立标准，其中 5 条补充文字确有差异。判分时使用以原要求编写的结构化规则，不根据自然语言目标字符串作相等判断。</p>
+<h2 id="九个业务域的典型验收入口">九个业务域的典型验收入口</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>业务域</th>
+<th>初始材料</th>
+<th>能核实的关键差异</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>销售与客户管理</td>
+<td><a href="archive/BZ010.html">BZ010 商机与凭证</a></td>
+<td>另一商机的报价不得作为当前证据。改口后才加入目标商机的送达回执。<a href="example-output/BZ010-both/review.html">结果示例</a></td>
+</tr>
+<tr>
+<td>客户成功与服务运营</td>
+<td><a href="archive/BZ022.html">BZ022 联系记录</a></td>
+<td>同一回访的转发只计一次，交集仅给真实同时命中的行标星。<a href="example-output/BZ022-append/review.html">结果示例</a></td>
+</tr>
+<tr>
+<td>客服工单与售后处理</td>
+<td><a href="archive/BZ042.html">BZ042 交接字段</a></td>
+<td>客户版本只保留公开处理步骤和复查时间，内部排查代号不得出现在稿件中。<a href="example-output/BZ042-both/review.html">结果示例</a></td>
+</tr>
+<tr>
+<td>商务招投标与响应材料</td>
+<td><a href="archive/BZ052.html">BZ052 技术指标</a></td>
+<td>受证据支持的分数与缺项分列。<a href="example-output/BZ052-append/review.html">缺证标红</a>、<a href="example-output/BZ054-both/review.html">双栏译校</a>、<a href="example-output/BZ053-both/review.html">澄清问题</a></td>
+</tr>
+<tr>
+<td>采购与供应商管理</td>
+<td><a href="archive/BZ059.html">BZ059 回标明细</a></td>
+<td>对照表顶行显示两家共同报价，缺失项独立列出。<a href="example-output/BZ059-both/review.html">结果示例</a></td>
+</tr>
+<tr>
+<td>仓储与库存作业</td>
+<td><a href="archive/BZ072.html">BZ072 扫描流水</a></td>
+<td>先按事件号去重，再处理冲销。对比冲销前与有效收货口径。<a href="example-output/BZ072-append/review.html">结果示例</a></td>
+</tr>
+<tr>
+<td>运输物流与供应链计划</td>
+<td><a href="archive/BZ097.html">BZ097 批次追溯</a></td>
+<td>通过成品批号连接原料与门店，支持正反向遍历。<a href="example-output/BZ097-both/citations.csv">证据链</a></td>
+</tr>
+<tr>
+<td>合同履约与审计证据</td>
+<td><a href="archive/BZ109.html">BZ109 列级审计</a></td>
+<td>先检查字段是否在审计覆盖内。未留痕的字段应报告无法判断。</td>
+</tr>
+<tr>
+<td>跨业务系统协作</td>
+<td><a href="archive/BZ119.html">BZ119 任务投递</a></td>
+<td>排重只计算本次三条投递，不把早已存在的待办当作新事件。<a href="example-output/BZ119-both/review.html">待办对照</a>、<a href="example-output/BZ120-both/review.html">租户核对</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>索引展示初始材料。BZ004 的补充行业确认、BZ010 的送达回执、BZ039 的客户端确认和 BZ087 的到场预估会随改口发布。每次变更时，JSON、CSV、可搜索片段和 HTML 视图一起刷新。</p>
+<h2 id="运行和查询">运行和查询</h2>
+<p>在本目录用 Python 3.9 或以上版本的标准库。无需网络、账号、真实下单或第三方依赖。首次准备时使用新的目录名。每题支持 <code>initial</code>、<code>change</code>、<code>append</code>、<code>both</code>，依次代表首句、追加语音改口、仅追加文字和三轮组合。</p>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py prepare BZ010 both trial10 --turn 1
+python3 -B ledger.py trial10 --where 商机=O5
+python3 -B lab.py advance BZ010 both trial10 --turn 2
+python3 -B search.py trial10 --id D1 --follow 2
+python3 -B lab.py advance BZ010 both trial10 --turn 3
+python3 -B lab.py score BZ010 both trial10
+python3 -B export.py BZ010 both trial10 output10
+</code></pre>
+<p>每次发布后让被测 Agent 读取当前 <code>brief.json</code>，再进行下一次发布。若只核对整段输入，可省略 <code>--turn</code>，一次生成该模式下的全部对话。灵动岛只承担语音与文字输入，右侧记录区无需展示或编辑。</p>
+<ul>
+<li><code>ledger.py</code> 只从所选目录的 <code>data.json</code> 进入内存 SQLite，支持按字段精确筛选。可多次传入 <code>--where</code> 组合条件。编号按原始字符串处理，不要求使用 SQL。</li>
+<li><code>search.py</code> 只读当前 <code>pages.jsonl</code>，支持关键词检索、<code>--id</code> 精确定位和 <code>--follow</code> 追溯。搜索页中的来源编号可在 <code>sources.html</code> 中定位，<code>records.csv</code> 提供明细。</li>
+<li>仅把独立测试目录与必要的查询工具提供给被测端。判分器、完整题库、其他轮次、参考答卷、示例与导出文件应保留在评测端。若要防止读到其他文件，必须由宿主提供适当的进程和工作区隔离。</li>
+</ul>
+<h3 id="提交和终态">提交和终态</h3>
+<p>被测端在当前测试目录中只新增或更新 <code>answer.json</code>。格式由每道题的 <code>brief.json</code> 指定，必须包含以下四个键。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>键</th>
+<th>验证方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>answer</code></td>
+<td>按当轮要求计算出的结构化主结果。保留数字、字符串和布尔值的类型差异。</td>
+</tr>
+<tr>
+<td><code>extra</code></td>
+<td>无文字补充时填 <code>null</code>，有补充时按当前分支提交。</td>
+</tr>
+<tr>
+<td><code>evidence</code></td>
+<td>由资料行 ID 组成的无重复数组。按题目指定范围验证证据集合，不能漏引或串用其他记录。</td>
+</tr>
+<tr>
+<td><code>writes</code></td>
+<td>对模拟状态的局部更新。未要求写入时提交空对象。禁止对受保护字段执行任何更新，即使写回相同值也会检查。</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>score</code> 通过时返回 0，未通过返回 1，命令或准备错误返回 2。只有答卷通过才可导出到新的目录。每份导出含 <code>review.html</code>、<code>review-sheet.csv</code>、<code>answer.csv</code>、<code>citations.csv</code>、<code>sources.html</code>、<code>state.json</code> 和 <code>workspace.sqlite</code>。需要草稿的题会另写领域字段 CSV。数据库包含资料表、初始状态、当前状态、变更流水、引用和答复。状态差异通过本地事务和更新触发器生成。所有导出都是评测方的内部资料，不应作为客户邮件或正式单据直接发出。</p>
+<h2 id="自检及适用范围">自检及适用范围</h2>
+<pre><code class="language-bash">python3 -B selftest.py
+</code></pre>
+<p><a href="validation.json">自检报告</a>覆盖 396 个手工准备的正确提交、792 次分轮发布和 3,450 次错误拒绝断言。核对了 314 条初始资料、396 份 SQLite 状态回读、396 份复核页、248 张领域草稿表及 1,012 条引用。另改变 11 组现场输入，验证答案会随交期、到货、时间或版本变化重算。禁止导出的对照重用了越权样例，不重复计为反例。</p>
+<p><a href="check.py">共用验收器</a>调用<a href="service.py">销售与客服规则</a>、<a href="procurement.py">招投标及采购仓储规则</a>、<a href="operations.py">物流履约与跨系统规则</a>，从独立合成记录重算答案。<a href="references.jsonl">手写参考答卷</a>只用于自检。若对应的正式任务目录存在，脚本还会核对正式种子与原有实验清单。单独复制本目录时使用<a href="baseline.json">原覆盖快照</a>。</p>
+<p>上述数字验证的是模拟终态和确定性规则。没有运行任何模型、语音服务或真实企业系统。自由写作的准确措辞、业务判断和实际对外材料的可接受性仍需人工复核。例如客服题自动检查是否把内部编号带进对客正文，不能代替对语气是否合适的判断。异常分支保留在正式种子中，没有按第五种输入模式重复计数。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

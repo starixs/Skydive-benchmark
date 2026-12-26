@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "图上单独保留前两个渠道，剩下的合并成其他。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "图上单独保留前两个渠道，剩下的合并成其他。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "前三个都单列。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "图上单独保留前两个渠道，剩下的合并成其他。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "图例里写清合并项包括哪些原渠道。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "图上单独保留前两个渠道，剩下的合并成其他。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "前三个都单列。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "图例里写清合并项包括哪些原渠道。"
+    }
+  ]
+}

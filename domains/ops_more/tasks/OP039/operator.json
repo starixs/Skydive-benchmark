@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我查六月十五日那次按哪版材料流转，交到哪里。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我查六月十五日那次按哪版材料流转，交到哪里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "日期记错了，是七月一日当天。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我查六月十五日那次按哪版材料流转，交到哪里。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "答复中标出生效日和条号，只引用该版本。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我查六月十五日那次按哪版材料流转，交到哪里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "日期记错了，是七月一日当天。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "答复中标出生效日和条号，只引用该版本。"
+    }
+  ]
+}

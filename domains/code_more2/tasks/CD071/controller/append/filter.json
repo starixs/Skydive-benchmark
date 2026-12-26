@@ -1,0 +1,25 @@
+{
+  "levels": [
+    "warn",
+    "error"
+  ],
+  "order": "time",
+  "include_location": true,
+  "records": [
+    [
+      "W2",
+      "c.jsonl",
+      1
+    ],
+    [
+      "E1",
+      "b.jsonl",
+      1
+    ],
+    [
+      "W1",
+      "a.jsonl",
+      2
+    ]
+  ]
+}

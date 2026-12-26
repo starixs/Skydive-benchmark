@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算行政这块的预算用了多少比例。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算行政这块的预算用了多少比例。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成培训那块。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算行政这块的预算用了多少比例。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "再列一个剩余金额，单独注明未入账的不计。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算行政这块的预算用了多少比例。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成培训那块。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "再列一个剩余金额，单独注明未入账的不计。"
+    }
+  ]
+}

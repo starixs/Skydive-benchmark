@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把新同事里缺设备清单的工号挑出来。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "改查没有岗位确认书的。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "输出一张缺件表，工号旁边写明缺哪一项。"
+  }
+]

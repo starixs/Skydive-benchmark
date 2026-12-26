@@ -1,0 +1,11 @@
+{
+  "full": [
+    "oldest",
+    "newest",
+    "reject"
+  ],
+  "report": [
+    true,
+    false
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "seed": "OP079",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 2,
+  "detail_rows": 2,
+  "basis_count": 2,
+  "state": {
+    "orders": 0
+  }
+}

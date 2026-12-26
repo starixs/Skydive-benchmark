@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我挑能修空字符串那版，列一下会坏什么。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我更关心全是空格的输入，按这个选。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "如果有回归，报告里标记暂不可合入。"
+  }
+]

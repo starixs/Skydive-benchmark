@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我核对这个月净增人数。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我核对这个月净增人数。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看月底人数有没有对上。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我核对这个月净增人数。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "组内调动单列，不要当成新入职。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我核对这个月净增人数。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看月底人数有没有对上。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "组内调动单列，不要当成新入职。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我给重名跳过补一条测试。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先测自动改名，第二份应该也能留下。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把原文件内容没有变化也写进断言。"
+  }
+]

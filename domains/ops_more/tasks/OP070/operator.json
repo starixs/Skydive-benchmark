@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我看这个月归档目标完成了多少。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我看这个月归档目标完成了多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换看上个月，超过目标的也别截掉。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我看这个月归档目标完成了多少。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "旁边写差多少件，超过就用超出两个字。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我看这个月归档目标完成了多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换看上个月，超过目标的也别截掉。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "旁边写差多少件，超过就用超出两个字。"
+    }
+  ]
+}

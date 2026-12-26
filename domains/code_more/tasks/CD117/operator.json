@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我看下桌面候选包里的交付文件齐不齐。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我需要核对命令行那包。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把缺失和多出来的文件分开列，先别发布。"
+  }
+]

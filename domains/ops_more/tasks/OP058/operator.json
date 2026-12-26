@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把每个组的渠道合在一格，按原先出现顺序排。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把每个组的渠道合在一格，按原先出现顺序排。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把表反过来，按渠道列出有哪些组。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把每个组的渠道合在一格，按原先出现顺序排。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每行带关联项数量，有重复关系只算一次。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把每个组的渠道合在一格，按原先出现顺序排。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把表反过来，按渠道列出有哪些组。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每行带关联项数量，有重复关系只算一次。"
+    }
+  ]
+}

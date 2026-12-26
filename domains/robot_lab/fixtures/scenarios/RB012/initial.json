@@ -1,0 +1,47 @@
+{
+  "seed": "RB012",
+  "mode": "initial",
+  "domain": "双臂与长程家务",
+  "setup": "桌面中间有交接位 J，左臂拿着软包，目标托盘在右侧",
+  "messages": [
+    [
+      0,
+      "voice",
+      "交给右手，再放到蓝盘。"
+    ],
+    [
+      2,
+      "text",
+      "交接时留一条记录。"
+    ]
+  ],
+  "protected": "软包高度下限和未选托盘",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "left": true,
+    "right": false,
+    "at": "left",
+    "sensor": true,
+    "ready": null,
+    "released": null
+  },
+  "script": [],
+  "ops": [
+    "offer",
+    "receive",
+    "let_go",
+    "drop tray",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "托盘 blue 和 yellow。左手先送 J，右手接收得到传感确认，至少下一拍才可松左手。报告 handshake 为接收和释放时刻数组。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "empty_grip",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

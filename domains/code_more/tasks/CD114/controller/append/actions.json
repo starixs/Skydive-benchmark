@@ -1,0 +1,17 @@
+[
+  [
+    "pause",
+    "queue"
+  ],
+  [
+    "finish",
+    "B"
+  ],
+  [
+    "enqueue",
+    "D"
+  ],
+  [
+    "dispatch"
+  ]
+]

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "转到新岗之后，比以前多要求哪些培训。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "转到新岗之后，比以前多要求哪些培训。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，看旧岗要求里哪些在新岗没列了。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "转到新岗之后，比以前多要求哪些培训。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把两边都保留的课程另放一栏。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "转到新岗之后，比以前多要求哪些培训。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，看旧岗要求里哪些在新岗没列了。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把两边都保留的课程另放一栏。"
+    }
+  ]
+}

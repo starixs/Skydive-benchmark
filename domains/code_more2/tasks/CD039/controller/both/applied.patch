@@ -1,0 +1,5 @@
+--- a/date.txt
++++ b/date.txt
+@@ -1 +1 @@
+-format=MM/DD
++format=YYYY-MM-DD

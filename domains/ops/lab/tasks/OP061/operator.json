@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "给我一版北区看板，按月看受理量。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "换成南区。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "把每月的数标在图上，全局基准卡别跟着筛选。"
+  }
+]

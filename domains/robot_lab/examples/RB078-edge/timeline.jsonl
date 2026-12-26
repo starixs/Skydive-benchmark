@@ -1,0 +1,8 @@
+[3, "environment", "sensor", {"revision": 2}]
+[3, "environment", "checkpoint", "F2-01"]
+[3, "candidate", "revoke", "M", 1]
+[5, "environment", "checkpoint", "F2-03"]
+[6, "environment", "sensor", {"fault": "device_unbound", "bound": {"M": true, "N": false}}]
+[7, "environment", "checkpoint", "F2-04"]
+[7, "candidate", "hold", "device_unbound"]
+[11, "environment", "late_draft", "M", 1]

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理活动甲的留档检查，缺什么。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理活动甲的留档检查，缺什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查活动乙。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理活动甲的留档检查，缺什么。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "报告里给一列已齐项，不要只写缺项。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理活动甲的留档检查，缺什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查活动乙。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "报告里给一列已齐项，不要只写缺项。"
+    }
+  ]
+}

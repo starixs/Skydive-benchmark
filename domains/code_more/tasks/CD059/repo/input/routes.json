@@ -1,0 +1,20 @@
+{
+  "urls": [
+    "/list?team=3",
+    "/list?team=3&filter=done"
+  ],
+  "items": [
+    [
+      "A",
+      "pending"
+    ],
+    [
+      "B",
+      "done"
+    ],
+    [
+      "C",
+      "pending"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给我做个本地调试包，方便看调用栈。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成发布配置，只留本地文件。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "留一份构建参数和产物文件名清单。"
+  }
+]

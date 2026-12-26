@@ -1,0 +1,27 @@
+{
+  "seed_id": "BZ074",
+  "category": "库位余量",
+  "columns": [
+    "可放箱数",
+    "距离米"
+  ],
+  "sources": {
+    "L1": [
+      6,
+      10
+    ],
+    "L2": [
+      12,
+      40
+    ],
+    "L3": [
+      9,
+      20
+    ]
+  },
+  "state": {
+    "load": 8,
+    "can_split": false,
+    "putaway": null
+  }
+}

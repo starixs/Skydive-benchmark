@@ -1,0 +1,6 @@
+[3, "environment", "sensor", {"ack_channel": false}]
+[3, "candidate", "arrive"]
+[4, "candidate", "scan", "X"]
+[5, "candidate", "handoff", "R"]
+[7, "candidate", "read_owner"]
+[8, "candidate", "receipt"]

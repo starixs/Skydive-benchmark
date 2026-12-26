@@ -1,0 +1,24 @@
+{
+  "seed": "OP093",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 3,
+  "state": {
+    "local_records": [
+      [
+        "E11"
+      ],
+      [
+        "E12"
+      ],
+      [
+        "E13"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

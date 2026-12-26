@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我查甲店已完成的订单加起来多少钱，查询也存一下。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成乙店，还是只算已完成。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "结果再带上符合条件的订单数。"
+  }
+]

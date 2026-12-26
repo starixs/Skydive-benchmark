@@ -1,0 +1,4 @@
+{
+  "on_filter": "clamp",
+  "allow_empty_navigation": true
+}

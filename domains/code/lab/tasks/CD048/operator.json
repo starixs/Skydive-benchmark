@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "把甲那份测试报告整理一下，告诉我过了几条。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "还是两份合在一起看吧。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "失败和跳过分开列，再附失败用例名。",
+    "event": "append"
+  }
+]

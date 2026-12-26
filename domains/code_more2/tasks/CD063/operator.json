@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把四十八号会话的诊断导出来。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我说的是日志目录里那个叫四十八的文件。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "结果写到临时诊断目录，附来源类型。"
+  }
+]

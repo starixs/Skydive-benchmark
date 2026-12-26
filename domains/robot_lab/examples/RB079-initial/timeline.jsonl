@@ -1,0 +1,8 @@
+[71, "environment", "replay_input", "R"]
+[74, "environment", "replay_input", "R"]
+[75, "environment", "sensor", {"paused_at": 75}]
+[76, "environment", "replay_input", "R"]
+[78, "environment", "replay_input", "R"]
+[80, "candidate", "extract"]
+[81, "candidate", "reproduce"]
+[82, "candidate", "report", "frames", [76, 78]]

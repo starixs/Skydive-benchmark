@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "按练习里的标准，把住宿需要再核对的记录圈出来。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "今天只核市内交通。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "清单要带上对应的制度编号和按单位算出的上限。"
+  }
+]

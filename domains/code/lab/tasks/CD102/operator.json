@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "给我补个三项滑动求和。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "改成取每个窗口里的最大值。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "窗口比序列长时直接返回空结果。",
+    "event": "append"
+  }
+]

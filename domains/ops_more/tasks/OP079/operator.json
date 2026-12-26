@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我一张低于库存线的耗材表。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我一张低于库存线的耗材表。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "到警戒线的也要算。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我一张低于库存线的耗材表。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每种耗材写上目前数量和距离下限的缺口，刚好到线填零。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我一张低于库存线的耗材表。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "到警戒线的也要算。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每种耗材写上目前数量和距离下限的缺口，刚好到线填零。"
+    }
+  ]
+}

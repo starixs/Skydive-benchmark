@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "帮我把第一页对不上这个问题修掉，客户端从零数。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "对外也改成从一开始数。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "越界页码在本地就报错，别发无效请求。",
+    "event": "append"
+  }
+]

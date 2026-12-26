@@ -1,0 +1,12 @@
+{
+  "1": {
+    "assert_ms": 30,
+    "returns_ms": 5,
+    "late_assert": false
+  },
+  "2": {
+    "initial_count": 0,
+    "prior_write": 1,
+    "expected": 0
+  }
+}

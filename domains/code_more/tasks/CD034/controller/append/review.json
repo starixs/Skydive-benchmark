@@ -1,0 +1,5 @@
+{
+  "patch": "A",
+  "regression": "spaces",
+  "mergeable": false
+}

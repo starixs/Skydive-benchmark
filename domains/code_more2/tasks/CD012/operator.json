@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修一下热更新，先只让一号进程切到第二版。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "范围改成全部进程，都得切过去。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "重复收到第二版的通知别再加载一次。"
+  }
+]

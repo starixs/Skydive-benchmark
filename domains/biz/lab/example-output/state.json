@@ -1,0 +1,33 @@
+{
+  "seed_id": "BZ047",
+  "mode": "both",
+  "scope": "仅本地模拟副本，无实际业务执行。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "检测报告、技术承诺和正式响应文件",
+  "unchanged_keys": [
+    "原则"
+  ],
+  "artifact_files": [
+    "response.csv"
+  ],
+  "before": {
+    "原则": "指定包的澄清覆盖通用指标。所有材料均需检查。",
+    "response": null
+  },
+  "after": {
+    "原则": "指定包的澄清覆盖通用指标。所有材料均需检查。",
+    "response": {
+      "lot": "包二",
+      "delta": 3,
+      "minimum": 35
+    }
+  }
+}

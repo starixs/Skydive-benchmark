@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "按样例顺序做个提交文件，先交概率那一列。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成交分类结果，零点五以上算一。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "文件只留编号和结果两列，先放本地。"
+  }
+]

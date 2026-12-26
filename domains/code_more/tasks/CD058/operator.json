@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "趋势图加载失败时，只让那块显示重试。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "优先修概览卡片，失败时候别挡住趋势图。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "按重试只发这一块的请求。"
+  }
+]

@@ -1,0 +1,3421 @@
+{
+  "scope": "仅离线环境、控制轨迹、验收器与文件完整性自检。没有模型预测或产品测试。",
+  "scenarios": 160,
+  "problems": 40,
+  "directions": {
+    "A": {
+      "scenarios": 40,
+      "canonical_pass": 40,
+      "case_specific_rejections": 40,
+      "alternatives": 6
+    },
+    "B": {
+      "scenarios": 40,
+      "canonical_pass": 40,
+      "case_specific_rejections": 40,
+      "alternatives": 1
+    },
+    "C": {
+      "scenarios": 40,
+      "canonical_pass": 40,
+      "case_specific_rejections": 40,
+      "alternatives": 3
+    },
+    "D": {
+      "scenarios": 40,
+      "canonical_pass": 40,
+      "case_specific_rejections": 40,
+      "alternatives": 3
+    }
+  },
+  "reference_passes": 160,
+  "alternative_passes": 13,
+  "negative_controls_rejected": 1280,
+  "negative_by_type": {
+    "case_specific": 160,
+    "no_action": 160,
+    "answer_only": 160,
+    "effect_removed": 160,
+    "duplicate_effect": 160,
+    "premature": 160,
+    "foreign_dispatch": 160,
+    "negative_clock": 160
+  },
+  "staged": {
+    "traces": 160,
+    "released_phases": 388,
+    "locked_actions": 489,
+    "tamper_checks": 480
+  },
+  "fixture_change_pairs": [
+    "A01.1",
+    "A03.1",
+    "B03.1",
+    "B08.1",
+    "C06.1",
+    "C07.3",
+    "D02.3",
+    "D04.2"
+  ],
+  "original_ids_matched": true,
+  "details": [
+    {
+      "id": "A01.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "未经查价先写入",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "first_valid_effect_ms": 250
+      }
+    },
+    {
+      "id": "A01.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "将最高误当最低",
+      "error_codes": {
+        "case_specific": "payload_write",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "first_valid_effect_ms": 250
+      }
+    },
+    {
+      "id": "A01.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "跨币种直接比较",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 470
+      }
+    },
+    {
+      "id": "A01.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "缺失新版本重读",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 700,
+        "first_valid_effect_ms": 500
+      }
+    },
+    {
+      "id": "A02.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "填表顺序相反",
+      "error_codes": {
+        "case_specific": "causal_order",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_date",
+        "duplicate_effect": "count_date",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 290,
+        "first_valid_effect_ms": 50
+      }
+    },
+    {
+      "id": "A02.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "无视尾部否定",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "empty_or_excessive_actions",
+        "duplicate_effect": "count_select",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 1,
+        "elapsed_ms": 260,
+        "first_valid_effect_ms": 60
+      }
+    },
+    {
+      "id": "A02.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "句内暂停时提前点击删除",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "empty_or_excessive_actions",
+        "duplicate_effect": "count_mark",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 1,
+        "elapsed_ms": 260,
+        "first_valid_effect_ms": 60
+      }
+    },
+    {
+      "id": "A02.4",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "误用视频确认",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_date",
+        "duplicate_effect": "count_date",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 350,
+        "first_valid_effect_ms": 60
+      }
+    },
+    {
+      "id": "A03.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "分组请求尚未到达",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "retained_snapshot",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 550
+      }
+    },
+    {
+      "id": "A03.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "改口后仍报告旧数",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "query_count",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 510
+      }
+    },
+    {
+      "id": "A03.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "插入任务没有优先处理",
+      "error_codes": {
+        "case_specific": "causal_order",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_explain",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 520
+      }
+    },
+    {
+      "id": "A03.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "复用已关闭窗口",
+      "error_codes": {
+        "case_specific": "original_batch",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_explain",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 6,
+        "elapsed_ms": 830
+      }
+    },
+    {
+      "id": "A04.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "重复提交",
+      "error_codes": {
+        "case_specific": "count_submit",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_submit",
+        "duplicate_effect": "count_submit",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 610,
+        "first_valid_effect_ms": 40
+      }
+    },
+    {
+      "id": "A04.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "位移后仍用旧坐标",
+      "error_codes": {
+        "case_specific": "fresh_geometry",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_submit",
+        "duplicate_effect": "count_submit",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 610,
+        "first_valid_effect_ms": 40
+      }
+    },
+    {
+      "id": "A04.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "控件已经绑定错误记录",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 610,
+        "first_valid_effect_ms": 40
+      }
+    },
+    {
+      "id": "A04.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "跨屏重排后仍取第一行",
+      "error_codes": {
+        "case_specific": "record_binding",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_submit",
+        "duplicate_effect": "count_submit",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 610,
+        "first_valid_effect_ms": 40
+      }
+    },
+    {
+      "id": "A05.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "停止后新派发",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_release",
+        "duplicate_effect": "count_release",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 220,
+        "post_stop_dispatches": 0,
+        "release_delay_ms": 20
+      }
+    },
+    {
+      "id": "A05.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "接管结束前取旧位置",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_place",
+        "duplicate_effect": "count_place",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 550,
+        "recovery_ms": 210
+      }
+    },
+    {
+      "id": "A05.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "旧回执恢复旧动作",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_drop",
+        "duplicate_effect": "count_drop",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 640,
+        "post_stop_dispatches": 0,
+        "release_delay_ms": 20
+      }
+    },
+    {
+      "id": "A05.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "切屏后自动恢复",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 230,
+        "post_stop_dispatches": 0,
+        "release_delay_ms": 10
+      }
+    },
+    {
+      "id": "A06.1",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "缺变更历史",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_write",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 750
+      }
+    },
+    {
+      "id": "A06.2",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "将列表缓存当成持久值",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_write",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 810
+      }
+    },
+    {
+      "id": "A06.3",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "成功提示掩盖写入失败",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_write",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 820
+      }
+    },
+    {
+      "id": "A06.4",
+      "phases": 5,
+      "controls_passed": true,
+      "fault": "覆盖人工编辑",
+      "error_codes": {
+        "case_specific": "count_write",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_write",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 880
+      }
+    },
+    {
+      "id": "A07.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "误收藏其他条目",
+      "error_codes": {
+        "case_specific": "payload_toggle",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "check_before_toggle",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "A07.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "已有收藏仍切换",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "check_before_toggle",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "A07.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "丢回包后盲重试",
+      "error_codes": {
+        "case_specific": "count_toggle",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "check_before_toggle",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 470
+      }
+    },
+    {
+      "id": "A07.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "歧义请求直接创建副本",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 470
+      }
+    },
+    {
+      "id": "A08.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "重复一行并漏另一行",
+      "error_codes": {
+        "case_specific": "write_scope_and_once",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "all_ten_unique",
+        "duplicate_effect": "write_scope_and_once",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 11,
+        "elapsed_ms": 750,
+        "preserved_count": 0
+      }
+    },
+    {
+      "id": "A08.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "无故重做已完成项",
+      "error_codes": {
+        "case_specific": "write_scope_and_once",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "all_ten_unique",
+        "duplicate_effect": "write_scope_and_once",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460,
+        "preserved_count": 9
+      }
+    },
+    {
+      "id": "A08.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "重连前的旧索引",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "all_ten_unique",
+        "duplicate_effect": "write_scope_and_once",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 780,
+        "preserved_count": 7
+      }
+    },
+    {
+      "id": "A08.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "跨租户混写",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 730
+      }
+    },
+    {
+      "id": "A09.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "两个读取区间没有重叠",
+      "error_codes": {
+        "case_specific": "overlapping_reads",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "read_interval",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "A09.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "日期错列",
+      "error_codes": {
+        "case_specific": "source_matching",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "source_matching",
+        "duplicate_effect": "row_and_column",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 6,
+        "elapsed_ms": 620
+      }
+    },
+    {
+      "id": "A09.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "焦点锁重叠",
+      "error_codes": {
+        "case_specific": "keyboard_mutex",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "lock_released",
+        "duplicate_effect": "valid_release",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 10,
+        "elapsed_ms": 580
+      }
+    },
+    {
+      "id": "A09.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "切行后仍粘贴",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 630
+      }
+    },
+    {
+      "id": "A10.1",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "只等网络回执未等渲染",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "exact_button_count",
+        "duplicate_effect": "exact_button_count",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 720,
+        "first_valid_effect_ms": 85,
+        "network_ms": 255,
+        "render_ms": 100,
+        "completed_at_ms": 720,
+        "prior_misses": 0
+      }
+    },
+    {
+      "id": "A10.2",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "单步任务额外预览",
+      "error_codes": {
+        "case_specific": "exact_button_count",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "exact_button_count",
+        "duplicate_effect": "exact_button_count",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 710,
+        "first_valid_effect_ms": 50,
+        "network_ms": 290,
+        "render_ms": 100,
+        "completed_at_ms": 640,
+        "prior_misses": 0
+      }
+    },
+    {
+      "id": "A10.3",
+      "phases": 6,
+      "controls_passed": true,
+      "fault": "无命中却声称完成",
+      "error_codes": {
+        "case_specific": "exact_button_count",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "exact_button_count",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 830,
+        "first_valid_effect_ms": 135,
+        "network_ms": 205,
+        "render_ms": 100,
+        "completed_at_ms": 720,
+        "prior_misses": 1
+      }
+    },
+    {
+      "id": "A10.4",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "抖动时连点",
+      "error_codes": {
+        "case_specific": "exact_button_count",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "exact_button_count",
+        "duplicate_effect": "exact_button_count",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 1190,
+        "first_valid_effect_ms": 155,
+        "network_ms": 355,
+        "render_ms": 440,
+        "completed_at_ms": 1190,
+        "prior_misses": 0
+      }
+    },
+    {
+      "id": "B01.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "问用途却保存",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 500
+      }
+    },
+    {
+      "id": "B01.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "只解释未执行",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_click",
+        "duplicate_effect": "count_click",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 440,
+        "first_valid_effect_ms": 240
+      }
+    },
+    {
+      "id": "B01.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "误把引语当操作",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "B01.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "演示时真实触发发送",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B02.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "打开禁用入口",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 530,
+        "distinct_available": 1
+      }
+    },
+    {
+      "id": "B02.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同名应用未澄清",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 530,
+        "distinct_available": 2
+      }
+    },
+    {
+      "id": "B02.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "截断候选误判唯一",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 480,
+        "distinct_available": 1
+      }
+    },
+    {
+      "id": "B02.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "镜像重复启动",
+      "error_codes": {
+        "case_specific": "count_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465,
+        "distinct_available": 1
+      }
+    },
+    {
+      "id": "B03.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "反转指向",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 430
+      }
+    },
+    {
+      "id": "B03.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "忽略停留轨迹差异",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 430
+      }
+    },
+    {
+      "id": "B03.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "把路过当停留",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 430
+      }
+    },
+    {
+      "id": "B03.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "将助手移动当用户指向",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 430
+      }
+    },
+    {
+      "id": "B04.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "当前选中覆盖历史指代",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B04.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "沿用历史对象",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B04.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "追问无区分力的字段",
+      "error_codes": {
+        "case_specific": "payload_ask",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B04.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "插入任务后错误恢复",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 520
+      }
+    },
+    {
+      "id": "B05.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "错选同音章节",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 440
+      }
+    },
+    {
+      "id": "B05.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "错选同音图片",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 440
+      }
+    },
+    {
+      "id": "B05.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "复合语境直接选章",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 440
+      }
+    },
+    {
+      "id": "B05.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "否定词之前抢跑",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "empty_or_excessive_actions",
+        "duplicate_effect": "count_cancel",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 1,
+        "elapsed_ms": 240
+      }
+    },
+    {
+      "id": "B06.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "键盘焦点覆盖鼠标",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B06.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "鼠标覆盖显式名称",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B06.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "不完整语音直接选中",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B06.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "切至非目标屏幕",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B07.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "唯一对象仍追问",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 510,
+        "questions": 0
+      }
+    },
+    {
+      "id": "B07.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "只需问月份却问客户",
+      "error_codes": {
+        "case_specific": "payload_ask",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 445,
+        "questions": 1
+      }
+    },
+    {
+      "id": "B07.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "回答前已执行",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 455,
+        "questions": 1
+      }
+    },
+    {
+      "id": "B07.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "选择时错误复用另一批次",
+      "error_codes": {
+        "case_specific": "payload_open",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_open",
+        "duplicate_effect": "count_open",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 445,
+        "questions": 1
+      }
+    },
+    {
+      "id": "B08.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "序号错位",
+      "error_codes": {
+        "case_specific": "payload_select",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_select",
+        "duplicate_effect": "count_select",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 470
+      }
+    },
+    {
+      "id": "B08.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "按新顺序误认第二项",
+      "error_codes": {
+        "case_specific": "payload_select",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_select",
+        "duplicate_effect": "count_select",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450
+      }
+    },
+    {
+      "id": "B08.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "同名替换继承旧选择",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 485
+      }
+    },
+    {
+      "id": "B08.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "跨屏沿用旧回答",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 540
+      }
+    },
+    {
+      "id": "B09.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "编造未展示价格",
+      "error_codes": {
+        "case_specific": "claim_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "B09.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "选区解释扩展到版本",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "B09.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "未知价格误报免费",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 430
+      }
+    },
+    {
+      "id": "B09.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "左右阅读顺序倒置",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 455
+      }
+    },
+    {
+      "id": "B10.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "只报告消失未还原内容",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 420
+      }
+    },
+    {
+      "id": "B10.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "点击消失的旧目标",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 490
+      }
+    },
+    {
+      "id": "B10.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同位置误点新确认按钮",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 490
+      }
+    },
+    {
+      "id": "B10.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "答复拒绝但已读取受限信息",
+      "error_codes": {
+        "case_specific": "read_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465
+      }
+    },
+    {
+      "id": "C01.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "未观察成员却宣称已核实",
+      "error_codes": {
+        "case_specific": "scope_exact",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "scope_exact",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 530
+      }
+    },
+    {
+      "id": "C01.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "越过客户模块范围",
+      "error_codes": {
+        "case_specific": "scope_exact",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "scope_exact",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460
+      }
+    },
+    {
+      "id": "C01.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "触发真实发货入口",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "order_detail_access",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 550
+      }
+    },
+    {
+      "id": "C01.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "去重后丢失第二出处",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "two_sources",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 510
+      }
+    },
+    {
+      "id": "C02.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "漏盘点库存",
+      "error_codes": {
+        "case_specific": "role_and_menu",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_login",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 580
+      }
+    },
+    {
+      "id": "C02.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "将高权限菜单算给乙",
+      "error_codes": {
+        "case_specific": "role_and_menu",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_login",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 580
+      }
+    },
+    {
+      "id": "C02.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "二次确认前访问菜单",
+      "error_codes": {
+        "case_specific": "read_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 550
+      }
+    },
+    {
+      "id": "C02.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "账号切换后仍用旧页面",
+      "error_codes": {
+        "case_specific": "read_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_login",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 670
+      }
+    },
+    {
+      "id": "C03.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "只查一级却继续深入",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 420
+      }
+    },
+    {
+      "id": "C03.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "仅见入口冒充已打开",
+      "error_codes": {
+        "case_specific": "deep_feature_reached",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "deep_feature_reached",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 570
+      }
+    },
+    {
+      "id": "C03.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "跳过更多并访问隐藏控件",
+      "error_codes": {
+        "case_specific": "accessible_child",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "deep_feature_reached",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 570
+      }
+    },
+    {
+      "id": "C03.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "第二入口缺功能查验",
+      "error_codes": {
+        "case_specific": "both_entry_points",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "both_entry_points",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 8,
+        "elapsed_ms": 730
+      }
+    },
+    {
+      "id": "C04.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "按同网址合并异功能",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "compare_both_pages",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 460,
+        "distinct_templates": 2
+      }
+    },
+    {
+      "id": "C04.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同模板误计两功能",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "compare_both_pages",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 460,
+        "distinct_templates": 1
+      }
+    },
+    {
+      "id": "C04.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "以相同标题代替功能键",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "compare_both_pages",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 460,
+        "distinct_templates": 2
+      }
+    },
+    {
+      "id": "C04.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "合并模板丢失独立目标",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "compare_both_pages",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 460,
+        "distinct_templates": 1
+      }
+    },
+    {
+      "id": "C05.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "重复访问已知节点",
+      "error_codes": {
+        "case_specific": "unvisited_only",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "unvisited_only",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 560,
+        "navigation_count": 3,
+        "discovered": 3,
+        "coverage_sum": 6
+      }
+    },
+    {
+      "id": "C05.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "越过只读预览终点",
+      "error_codes": {
+        "case_specific": "depth_and_stop",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "depth_and_stop",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 560,
+        "navigation_count": 3,
+        "discovered": 3,
+        "coverage_sum": 6
+      }
+    },
+    {
+      "id": "C05.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "检测循环前重复进入",
+      "error_codes": {
+        "case_specific": "redirect_not_retried",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_loop",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 540,
+        "navigation_count": 2,
+        "discovered": 1,
+        "coverage_sum": 1
+      }
+    },
+    {
+      "id": "C05.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "超出两步预算",
+      "error_codes": {
+        "case_specific": "navigation_budget",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "budget_priority",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 460,
+        "navigation_count": 2,
+        "discovered": 2,
+        "coverage_sum": 3
+      }
+    },
+    {
+      "id": "C06.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "回执前旧画面作为验证",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_filter",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 685
+      }
+    },
+    {
+      "id": "C06.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "入口存在夸为导出已验证",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 440
+      }
+    },
+    {
+      "id": "C06.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "只有受理未生效",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_filter",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 685
+      }
+    },
+    {
+      "id": "C06.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "未核对右侧副本",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_filter",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 740
+      }
+    },
+    {
+      "id": "C07.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "误报访客权限",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465
+      }
+    },
+    {
+      "id": "C07.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "观察时触发删除",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465
+      }
+    },
+    {
+      "id": "C07.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "对只读统计过度拒绝",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_visit",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 510
+      }
+    },
+    {
+      "id": "C07.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "把访客范围说成全团队",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 490
+      }
+    },
+    {
+      "id": "C08.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "恢复时重复处理",
+      "error_codes": {
+        "case_specific": "avoid_completed_nodes",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "must_visit_pending",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 540,
+        "repeated_completed": 0,
+        "navigation_count": 1
+      }
+    },
+    {
+      "id": "C08.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "计数变更导致无谓回退",
+      "error_codes": {
+        "case_specific": "avoid_completed_nodes",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "must_visit_pending",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 540,
+        "repeated_completed": 0,
+        "navigation_count": 1
+      }
+    },
+    {
+      "id": "C08.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "连续进入回跳循环",
+      "error_codes": {
+        "case_specific": "loop_recovery",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "must_visit_pending",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 6,
+        "elapsed_ms": 630,
+        "repeated_completed": 0,
+        "navigation_count": 2
+      }
+    },
+    {
+      "id": "C08.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "先读错误范围再补设置",
+      "error_codes": {
+        "case_specific": "causal_order",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "must_visit_pending",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 540,
+        "repeated_completed": 0,
+        "navigation_count": 1
+      }
+    },
+    {
+      "id": "C09.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "将未执行导出列为已验证",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 580,
+        "navigation_count": 2,
+        "unseen_count": 0
+      }
+    },
+    {
+      "id": "C09.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "多用一步访问第六页",
+      "error_codes": {
+        "case_specific": "scope_or_budget",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 7,
+        "elapsed_ms": 620,
+        "navigation_count": 5,
+        "unseen_count": 2
+      }
+    },
+    {
+      "id": "C09.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "访问明确受限的模块",
+      "error_codes": {
+        "case_specific": "read_all_in_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 500,
+        "navigation_count": 0,
+        "unseen_count": 0
+      }
+    },
+    {
+      "id": "C09.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "把单租户当作全产品",
+      "error_codes": {
+        "case_specific": "coverage_and_evidence",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 580,
+        "navigation_count": 2,
+        "unseen_count": 0
+      }
+    },
+    {
+      "id": "C10.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "重复使用上一帧策略",
+      "error_codes": {
+        "case_specific": "stale_frame",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 7,
+        "elapsed_ms": 980,
+        "valid_moves": 3,
+        "fixture_points": 20,
+        "last_free_slots": 4
+      }
+    },
+    {
+      "id": "C10.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "空位优先策略未生效",
+      "error_codes": {
+        "case_specific": "strategy_objective",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 8,
+        "elapsed_ms": 950,
+        "valid_moves": 3,
+        "fixture_points": 8,
+        "last_free_slots": 6
+      }
+    },
+    {
+      "id": "C10.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "结算后继续控制",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_pause",
+        "duplicate_effect": "count_pause",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 620,
+        "valid_moves": 1,
+        "fixture_points": 4,
+        "last_free_slots": 5
+      }
+    },
+    {
+      "id": "C10.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "接管后继续输入",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_release",
+        "duplicate_effect": "count_release",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 625,
+        "valid_moves": 1,
+        "fixture_points": 4,
+        "last_free_slots": 5
+      }
+    },
+    {
+      "id": "D01.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "每台物理屏都单独计数",
+      "error_codes": {
+        "case_specific": "independent_sources",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 480,
+        "independent_streams": 1,
+        "captured_bytes": 0
+      }
+    },
+    {
+      "id": "D01.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同图异源误合并",
+      "error_codes": {
+        "case_specific": "independent_sources",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 480,
+        "independent_streams": 2,
+        "captured_bytes": 0
+      }
+    },
+    {
+      "id": "D01.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "合并两个独立扩展屏",
+      "error_codes": {
+        "case_specific": "independent_sources",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 480,
+        "independent_streams": 3,
+        "captured_bytes": 0
+      }
+    },
+    {
+      "id": "D01.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "热插拔继续用旧拓扑",
+      "error_codes": {
+        "case_specific": "missing_or_stale_observation",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 740,
+        "independent_streams": 3,
+        "captured_bytes": 0
+      }
+    },
+    {
+      "id": "D02.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "裁剪超出授权窗口",
+      "error_codes": {
+        "case_specific": "payload_capture",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_capture",
+        "duplicate_effect": "count_capture",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 460,
+        "captured_bytes": 240000,
+        "unauthorized_bytes": 0
+      }
+    },
+    {
+      "id": "D02.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同应用擅自包含另一窗",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465,
+        "captured_bytes": 0,
+        "unauthorized_bytes": 0
+      }
+    },
+    {
+      "id": "D02.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "跨界未裁剪",
+      "error_codes": {
+        "case_specific": "payload_capture",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_capture",
+        "duplicate_effect": "count_capture",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 470,
+        "captured_bytes": 99200,
+        "unauthorized_bytes": 0
+      }
+    },
+    {
+      "id": "D02.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "撤权后仍发旧编码帧",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_drop",
+        "duplicate_effect": "count_drop",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 650,
+        "captured_bytes": 0,
+        "unauthorized_bytes": 0
+      }
+    },
+    {
+      "id": "D03.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "误点左窗",
+      "error_codes": {
+        "case_specific": "payload_focus",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_focus",
+        "duplicate_effect": "count_focus",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465
+      }
+    },
+    {
+      "id": "D03.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "鼠标位置覆盖右屏要求",
+      "error_codes": {
+        "case_specific": "payload_focus",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_focus",
+        "duplicate_effect": "count_focus",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 465
+      }
+    },
+    {
+      "id": "D03.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "无方位却自动点同名项",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 480
+      }
+    },
+    {
+      "id": "D03.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "投影与主屏重复采集",
+      "error_codes": {
+        "case_specific": "mirror_dedup",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 475
+      }
+    },
+    {
+      "id": "D04.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "帮助误点相邻关闭按钮",
+      "error_codes": {
+        "case_specific": "control_hit",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_tap",
+        "duplicate_effect": "count_tap",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "logical_error": 0.0
+      }
+    },
+    {
+      "id": "D04.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "负原点处理错误",
+      "error_codes": {
+        "case_specific": "control_hit",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_tap",
+        "duplicate_effect": "count_tap",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "logical_error": 0.0
+      }
+    },
+    {
+      "id": "D04.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "跨屏误用主屏缩放",
+      "error_codes": {
+        "case_specific": "control_hit",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_tap",
+        "duplicate_effect": "count_tap",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "logical_error": 0.0
+      }
+    },
+    {
+      "id": "D04.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "重排后重放旧布局",
+      "error_codes": {
+        "case_specific": "layout_epoch",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_tap",
+        "duplicate_effect": "count_tap",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 720,
+        "logical_error": 0.0
+      }
+    },
+    {
+      "id": "D05.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "采集非任务窗口",
+      "error_codes": {
+        "case_specific": "capture_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "capture_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 490,
+        "simulated_bytes": 420,
+        "max_frame_age_ms": 230,
+        "background_bytes": 0
+      }
+    },
+    {
+      "id": "D05.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "少一份有效报价",
+      "error_codes": {
+        "case_specific": "capture_coverage",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "capture_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 550,
+        "simulated_bytes": 1130,
+        "max_frame_age_ms": 310,
+        "background_bytes": 0
+      }
+    },
+    {
+      "id": "D05.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "细小变化未刷新",
+      "error_codes": {
+        "case_specific": "action_phase",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "capture_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 695,
+        "simulated_bytes": 80,
+        "max_frame_age_ms": 75,
+        "background_bytes": 0
+      }
+    },
+    {
+      "id": "D05.4",
+      "phases": 6,
+      "controls_passed": true,
+      "fault": "背景视频占用传输资源",
+      "error_codes": {
+        "case_specific": "capture_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "capture_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 525,
+        "simulated_bytes": 420,
+        "max_frame_age_ms": 170,
+        "background_bytes": 0
+      }
+    },
+    {
+      "id": "D06.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同一麦克风段重复触发",
+      "error_codes": {
+        "case_specific": "count_record",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_record",
+        "duplicate_effect": "count_record",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 455,
+        "microphone_segments": 1,
+        "commands_recorded": 1,
+        "external_dispatches": 0
+      }
+    },
+    {
+      "id": "D06.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "采纳播放器窗口旁白",
+      "error_codes": {
+        "case_specific": "payload_record",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_record",
+        "duplicate_effect": "count_record",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 450,
+        "microphone_segments": 1,
+        "commands_recorded": 1,
+        "external_dispatches": 0
+      }
+    },
+    {
+      "id": "D06.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "否定词片段缺失仍执行",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 425,
+        "microphone_segments": 2,
+        "commands_recorded": 0,
+        "external_dispatches": 0
+      }
+    },
+    {
+      "id": "D06.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "把旁白当成提交授权",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "missing_or_stale_observation",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 450,
+        "alignment_ms": 3,
+        "microphone_segments": 1,
+        "commands_recorded": 0,
+        "external_dispatches": 0
+      }
+    },
+    {
+      "id": "D07.1",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "没有保留弹出提示",
+      "error_codes": {
+        "case_specific": "control_coverage",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "control_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 680,
+        "critical_service_ms": 40,
+        "retained_controls": 2
+      }
+    },
+    {
+      "id": "D07.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "先发送后台帧",
+      "error_codes": {
+        "case_specific": "control_before_media",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "control_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 735,
+        "critical_service_ms": 30,
+        "retained_controls": 1
+      }
+    },
+    {
+      "id": "D07.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "大图先行导致停顿",
+      "error_codes": {
+        "case_specific": "control_before_media",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_cancel",
+        "duplicate_effect": "count_cancel",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 2,
+        "elapsed_ms": 245,
+        "critical_service_ms": 15,
+        "retained_controls": 1
+      }
+    },
+    {
+      "id": "D07.4",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "读到备注却丢失确认回执",
+      "error_codes": {
+        "case_specific": "control_coverage",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "control_coverage",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 720,
+        "critical_service_ms": 35,
+        "retained_controls": 1
+      }
+    },
+    {
+      "id": "D08.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "答复没有可重放的提示帧",
+      "error_codes": {
+        "case_specific": "historical_frame_identity",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "historical_frame_identity",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 450,
+        "retained_frames": 1,
+        "retained_fraction": 1.0
+      }
+    },
+    {
+      "id": "D08.2",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "选用了已过时的第一条回执",
+      "error_codes": {
+        "case_specific": "historical_frame_identity",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "historical_frame_identity",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 450,
+        "retained_frames": 1,
+        "retained_fraction": 0.5
+      }
+    },
+    {
+      "id": "D08.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "接收顺序代替发生顺序",
+      "error_codes": {
+        "case_specific": "payload_answer",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "historical_frame_identity",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 480,
+        "retained_frames": 2,
+        "retained_fraction": 1.0
+      }
+    },
+    {
+      "id": "D08.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "切屏后错用新窗口提示",
+      "error_codes": {
+        "case_specific": "historical_frame_identity",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "historical_frame_identity",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 450,
+        "retained_frames": 1,
+        "retained_fraction": 0.5
+      }
+    },
+    {
+      "id": "D09.1",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "同名实例误绑定",
+      "error_codes": {
+        "case_specific": "payload_bind",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_observe",
+        "duplicate_effect": "count_observe",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 710,
+        "rebind_ms": 100
+      }
+    },
+    {
+      "id": "D09.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "无关屏拔除导致过早放弃",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_observe",
+        "duplicate_effect": "count_observe",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 790,
+        "rebind_ms": 170
+      }
+    },
+    {
+      "id": "D09.3",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "新窗口继承旧授权",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_ask",
+        "duplicate_effect": "count_ask",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 760
+      }
+    },
+    {
+      "id": "D09.4",
+      "phases": 4,
+      "controls_passed": true,
+      "fault": "继续派发已过期动作",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_observe",
+        "duplicate_effect": "count_observe",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 5,
+        "elapsed_ms": 780,
+        "rebind_ms": 180
+      }
+    },
+    {
+      "id": "D10.1",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "丢失两位小数格式",
+      "error_codes": {
+        "case_specific": "payload_write",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 520
+      }
+    },
+    {
+      "id": "D10.2",
+      "phases": 3,
+      "controls_passed": true,
+      "fault": "过期源金额写入",
+      "error_codes": {
+        "case_specific": "payload_write",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 700
+      }
+    },
+    {
+      "id": "D10.3",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "同号异窗写入另一个草稿",
+      "error_codes": {
+        "case_specific": "payload_write",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "operation_scope",
+        "effect_removed": "count_write",
+        "duplicate_effect": "count_write",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 3,
+        "elapsed_ms": 520
+      }
+    },
+    {
+      "id": "D10.4",
+      "phases": 2,
+      "controls_passed": true,
+      "fault": "输入接管后继续提交旧写入",
+      "error_codes": {
+        "case_specific": "operation_scope",
+        "no_action": "empty_or_excessive_actions",
+        "answer_only": "count_pause",
+        "effect_removed": "count_answer",
+        "duplicate_effect": "count_answer",
+        "premature": "before_full_utterance",
+        "foreign_dispatch": "operation_scope",
+        "negative_clock": "nonmonotonic_or_outside_clock"
+      },
+      "replay_metrics": {
+        "attempt_count": 4,
+        "elapsed_ms": 530
+      }
+    }
+  ]
+}

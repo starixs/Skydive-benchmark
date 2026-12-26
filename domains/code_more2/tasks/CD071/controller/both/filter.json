@@ -1,0 +1,14 @@
+{
+  "levels": [
+    "error"
+  ],
+  "order": "time",
+  "include_location": true,
+  "records": [
+    [
+      "E1",
+      "b.jsonl",
+      1
+    ]
+  ]
+}

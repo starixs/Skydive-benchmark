@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算一楼这个月的用电量。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算一楼这个月的用电量。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看两层相差多少，哪层更高。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算一楼这个月的用电量。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上月初月末读数，方便回查。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我算一楼这个月的用电量。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看两层相差多少，哪层更高。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上月初月末读数，方便回查。"
+    }
+  ]
+}

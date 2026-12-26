@@ -1,0 +1,34 @@
+{
+  "seed_id": "BZ084",
+  "category": "五日销售与可售状态",
+  "columns": [
+    "销量件",
+    "全天有货"
+  ],
+  "sources": {
+    "周一": [
+      12,
+      true
+    ],
+    "周二": [
+      0,
+      false
+    ],
+    "周三": [
+      18,
+      true
+    ],
+    "周四": [
+      0,
+      false
+    ],
+    "周五": [
+      10,
+      true
+    ]
+  },
+  "state": {
+    "prediction": "未调整",
+    "demand_note": null
+  }
+}

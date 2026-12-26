@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "帮我写个批量改名的预演，把预览文件名都转小写。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "先只统一扩展名，主文件名保持原样。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "只生成前后名字对照表，不实际改文件。",
+    "event": "append"
+  }
+]

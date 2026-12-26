@@ -1,0 +1,30 @@
+{
+  "seed": "OP111",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 3,
+  "basis_count": 3,
+  "state": {
+    "virtual_events": [
+      [
+        "1",
+        "0",
+        "忙"
+      ],
+      [
+        "2",
+        "5",
+        "忙"
+      ],
+      [
+        "3",
+        "10",
+        "成功"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

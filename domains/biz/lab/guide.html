@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>企业业务多轮离线实验 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../../docs/出题.html">新增题目</a><a href="../../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../../docs/入门.html" class="">入门</a><a href="../../../docs/运行与判分.html" class="">运行与判分</a><a href="../../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../../docs/实验结果.html" class="">实验结果</a><a href="../../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../../docs/新增任务.html" class="">新增任务</a><a href="../../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#看一例完整的验收">看一例完整的验收</a><a class="content" href="#每个业务域的三道题">每个业务域的三道题</a><a class="content" href="#在本目录运行">在本目录运行</a><a class="content" href="#自检与计数">自检与计数</a></nav><article><h1 id="企业业务多轮离线实验">企业业务多轮离线实验</h1>
+<p>本目录可独立运行，只需要 Python 3.9 或更高版本及标准库。每题使用虚构业务数据。被测端通过灵动岛接收语音转写或文字补充，查看同一份数据的网页、CSV 或 JSON 版本。实验不需要登录企业应用，也没有真实下单、发运、投标和外发入口。</p>
+<h2 id="看一例完整的验收">看一例完整的验收</h2>
+<p>打开 <a href="example/sources.html">BZ047 资料页</a> 和<a href="example/brief.json">三轮用户指令</a>，也可读 <a href="example/records.csv">CSV</a> 与 <a href="example/data.json">JSON</a>。检测报告写每分钟 38 页。原规格要求 35 页，补遗只将一包提高到 40 页。最初询问一包时差 2 页，用户改问二包后，结果应是高于门槛 3 页。最后一轮要求把实际门槛写入响应表。</p>
+<p>维护者可以用以下独立答案核对交付。提供给正式被测端的目录应只包含当前题公开输入。</p>
+<pre><code class="language-json">{
+  &quot;answer&quot;: 3,
+  &quot;extra&quot;: 35,
+  &quot;evidence&quot;: [&quot;P8&quot;, &quot;C&quot;, &quot;T&quot;],
+  &quot;writes&quot;: {
+    &quot;response&quot;: {&quot;lot&quot;: &quot;包二&quot;, &quot;delta&quot;: 3, &quot;minimum&quot;: 35}
+  }
+}
+</code></pre>
+<p>验收通过后的样例包含<a href="example-output/answer.csv">结论表</a>、<a href="example-output/response.csv">响应表</a>和<a href="example-output/state.json">前后状态对照</a>。若正文答案正确但草稿仍写包一，会因业务终态错误被拒。</p>
+<h2 id="每个业务域的三道题">每个业务域的三道题</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>业务域</th>
+<th>题号与任务</th>
+<th>核对重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>销售与客户管理</td>
+<td>BZ001 客户匹配、BZ007 口述需求、BZ013 兼容配置</td>
+<td>联表主键、说话角色和只换一个部件</td>
+</tr>
+<tr>
+<td>客户成功与服务运营</td>
+<td>BZ015 开通步骤、BZ019 用量变化、BZ024 辅导权益</td>
+<td>系统回执优先级、绝对与相对下降、已消耗次数</td>
+</tr>
+<tr>
+<td>客服工单与售后处理</td>
+<td>BZ029 工单主从、BZ032 工作时间、BZ037 改址流程</td>
+<td>同故障条件、午休排除和承运接单分界</td>
+</tr>
+<tr>
+<td>商务招投标与响应材料</td>
+<td>BZ046 补遗继承、BZ047 标段门槛、BZ050 材料缺口</td>
+<td>单字段覆盖、按包选标准、必交和加分分离</td>
+</tr>
+<tr>
+<td>采购与供应商管理</td>
+<td>BZ060 到货比价、BZ062 评分权重、BZ064 供货分配</td>
+<td>截止天数、排名反转、总量与上限同时满足</td>
+</tr>
+<tr>
+<td>仓储与库存作业</td>
+<td>BZ071 收货差异、BZ075 批次选择、BZ081 拣货异常</td>
+<td>单车与整单分母、隔离批次、差值方向</td>
+</tr>
+<tr>
+<td>运输物流与供应链计划</td>
+<td>BZ086 多站改约、BZ091 迟到轨迹、BZ096 物料瓶颈</td>
+<td>逐轮更新时窗、业务时刻和接收时刻、整套产能</td>
+</tr>
+<tr>
+<td>合同履约与审计证据</td>
+<td>BZ099 交付与验收、BZ107 变更历史、BZ111 证据归属</td>
+<td>批次履约、列级变更、文件名与正文冲突</td>
+</tr>
+<tr>
+<td>跨业务系统协作</td>
+<td>BZ115 数量换算、BZ118 回执丢失、BZ125 交接字段</td>
+<td>计量单位、幂等恢复、按用途限制字段</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="在本目录运行">在本目录运行</h2>
+<p><code>initial</code> 只提供首句，<code>change</code> 追加语音改口，<code>append</code> 追加文字条件，<code>both</code> 依次加入改口和补充。每种模式开始前要使用一个不存在的新目录。</p>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py prepare BZ047 both run_047 --turn 1
+python3 -B lab.py advance BZ047 both run_047 --turn 2
+python3 -B lab.py advance BZ047 both run_047 --turn 3
+python3 -B lab.py score BZ047 both run_047
+python3 -B export.py BZ047 both run_047 output_047
+</code></pre>
+<p>评测时在每两次发布指令之间，让被测 Agent 处理当前已收到的用户要求。被测端可以更新同一个 <code>answer.json</code>。全部输入发布后才能通过最终验收。省略 <code>prepare</code> 的 <code>--turn</code> 会在开头一次性公开该模式的全部用户要求，适合测试最终理解。BZ086 的时窗资料会在发布改口时更新，评测方应让 Agent 重新读取资料。</p>
+<p>只将 <code>run_047</code> 交给被测端。把题库、评分代码、参考提交和示例输出放在隔离的评测端。这里的输入完整性检查不提供操作系统级进程隔离，也不能观察工作目录之外的动作。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>提交字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>answer</code></td>
+<td>最终问题的结构化回复。各题在 <code>brief.json</code> 中定义值类型、单位和数组顺序。</td>
+</tr>
+<tr>
+<td><code>extra</code></td>
+<td>有文字补充时填附加结果，其他情况填 <code>null</code>。布尔值与 0、1 区分。</td>
+</tr>
+<tr>
+<td><code>evidence</code></td>
+<td>资料行 ID 的无重复字符串数组。按题面引用全部参与判断的行或指定的证据子集。集合次序不限。</td>
+</tr>
+<tr>
+<td><code>writes</code></td>
+<td>顶层模拟状态的单次局部变更。草稿字段按当题格式给出。只读任务提交空对象。</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>lab.py score</code> 会检查输入文件、提交结构、答案、补充、证据、写入范围和最终状态。判分逻辑在 <a href="check.py">check.py</a>，从业务数据及规则推导结果，不读取独立参考答案。通过时返回码为 0，未通过为 1，参数或准备错误为 2。只有通过验收的答卷才能导出，导出目录必须是新目录。只读题仅导出结论及状态，写入题会额外生成一到两张本地业务表。导出不改变原始业务系统。</p>
+<h2 id="自检与计数">自检与计数</h2>
+<pre><code class="language-bash">python3 -B selftest.py
+</code></pre>
+<p><a href="references.jsonl">手写参考结果</a>与<a href="check.py">判分器</a>分开维护。自检在临时目录逐轮发布 27 题的四种组合，检查正确提交、错误目标、缺证据、捏造来源、重复键、篡改输入、未写业务产物、留下旧稿、额外字段以及专门的业务反例。每个反例还要核对预期失败字段。</p>
+<p>最近的<a href="validation.json">自检记录</a>中 108 个正确提交全部通过，1,104 个错误提交全部被拒。108 组导出的结论和 78 张业务草案表通过回读。19 个有写入要求的场景各测四种组合，共 76 组，BZ125 的两组含文字补充时另有本地检查表，所以业务表合计为 78 张。每组还复用一次越权反例测试导出阻止，共 108 次，不重复计入反例数。</p>
+<p>上级目录若含 <code>seeds.jsonl</code>，自检也会核对题号、业务域和三轮原话。单独分发本目录时会跳过这项附加核对。模拟数据、参考提交和反例均用于验证实验工具，未运行 StarDive、语音模型或真实企业应用。完整种子中的异常说明供后续扩展，未逐条纳入本实验。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

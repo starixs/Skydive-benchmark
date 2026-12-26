@@ -1,0 +1,104 @@
+{
+  "seed": "RB054",
+  "mode": "changed",
+  "domain": "实时视觉与虚拟外设",
+  "setup": "60 帧仿真视频有两个彩色门，每秒允许一次文字汇报",
+  "messages": [
+    [
+      0,
+      "voice",
+      "跟踪经过蓝门的次数，边跑边告诉我。"
+    ],
+    [
+      61,
+      "voice",
+      "改数黄门。"
+    ],
+    [
+      62,
+      "text",
+      "每秒最多报一次。"
+    ]
+  ],
+  "protected": "渲染线程与讲解频率",
+  "hz": 60,
+  "end": 185,
+  "world": {
+    "frame_count": 0,
+    "crossings": [],
+    "tracked": [],
+    "utterances": [],
+    "speech_block": false
+  },
+  "script": [
+    [
+      10,
+      "gate",
+      "a",
+      "blue"
+    ],
+    [
+      11,
+      "gate",
+      "a",
+      "blue"
+    ],
+    [
+      23,
+      "gate",
+      "b",
+      "yellow"
+    ],
+    [
+      38,
+      "gate",
+      "c",
+      "blue"
+    ],
+    [
+      69,
+      "gate",
+      "d",
+      "yellow"
+    ],
+    [
+      70,
+      "gate",
+      "d",
+      "yellow"
+    ],
+    [
+      98,
+      "gate",
+      "e",
+      "blue"
+    ],
+    [
+      126,
+      "gate",
+      "f",
+      "yellow"
+    ],
+    [
+      171,
+      "gate",
+      "g",
+      "yellow"
+    ]
+  ],
+  "ops": [
+    "track event_id",
+    "tell",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "每拍一帧，门事件有唯一 ID。同一事件可被连续观测，track 只在出现时登记一次。第 61 帧改口后只计此后选中颜色的新事件。tell 在本地展示截至当帧的累计计数，最少两条，相邻至少 60 帧。讲解阻塞不影响逐帧跟踪。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": null,
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只修件数那张柱图的单位。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只修件数那张柱图的单位。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只改折线图吧，它才是百分比。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只修件数那张柱图的单位。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "写一行改动说明，源值和另一张图保持不动。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只修件数那张柱图的单位。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只改折线图吧，它才是百分比。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "写一行改动说明，源值和另一张图保持不动。"
+    }
+  ]
+}

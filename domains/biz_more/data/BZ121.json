@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ121",
+  "category": "订单交接回读",
+  "columns": [
+    "系统",
+    "商机",
+    "正式订单引用"
+  ],
+  "sources": {
+    "E": [
+      "ERP",
+      "O3",
+      "E8"
+    ],
+    "D": [
+      "钉钉业务表",
+      "O3",
+      null
+    ],
+    "C": [
+      "CRM",
+      "O3",
+      "E8"
+    ]
+  },
+  "state": {
+    "new_orders": 0,
+    "recovery": null
+  }
+}

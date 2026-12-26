@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把重复查客户的次数降下来，每个客户最多查一次。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这次统一批量取，一页最多发一次请求。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "第二次打开页面时要能看到刚更新的客户名。"
+  }
+]

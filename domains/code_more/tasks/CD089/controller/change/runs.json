@@ -1,0 +1,10 @@
+[
+  {
+    "seed": 11,
+    "dest": "run-a"
+  },
+  {
+    "seed": 11,
+    "dest": "run-b"
+  }
+]

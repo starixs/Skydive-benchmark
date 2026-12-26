@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这天知识库一共被访问了几次。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这天知识库一共被访问了几次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看不同用户有几位。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这天知识库一共被访问了几次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把每人平均访问次数也写在脚注，不展示个人编号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这天知识库一共被访问了几次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看不同用户有几位。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把每人平均访问次数也写在脚注，不展示个人编号。"
+    }
+  ]
+}

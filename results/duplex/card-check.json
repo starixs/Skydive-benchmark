@@ -1,0 +1,23 @@
+{
+  "scope": "synthetic web card shape only, no tasks or agents executed",
+  "by_type": {
+    "control": 1000,
+    "backchannel": 1000,
+    "stop": 1000,
+    "correction": 1000,
+    "append": 1000,
+    "background": 1000,
+    "distractor": 1000,
+    "disfl": 1000,
+    "ask": 1000,
+    "pause": 1000,
+    "selfcorr": 1000,
+    "undo": 1000,
+    "switch": 1000,
+    "insert": 1000
+  },
+  "verified": {
+    "local": 14000,
+    "overlay_id_check_only": 5152
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "先看甲套资料还少几个文件，带编号。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "换乙那一套。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "按清单原顺序输出缺件编号和所属套别。"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "file": "export.py",
+  "line": 42,
+  "counterexample": {
+    "selected": []
+  },
+  "actual": [
+    "E1",
+    "E2"
+  ]
+}

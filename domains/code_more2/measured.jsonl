@@ -1,0 +1,55 @@
+{"seed": "CD002", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"results": [["2026-03-30", "2026-03-31", "2026-04-01"], [], ["2024-02-28", "2024-02-29"], "DATE_ORDER"]}}
+{"seed": "CD003", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"field": "rate"}}
+{"seed": "CD005", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"merged": [[6], [6, 1]]}}
+{"seed": "CD006", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"fallback": 3}}
+{"seed": "CD007", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"state_changes": 1}}
+{"seed": "CD008", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"runs": [["新标题", "新标题"], ["旧标题", "旧标题"]]}}
+{"seed": "CD009", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"runs": [["MISSING", [2]], [["乙", "乙", "甲"], []], ["MISSING", [1, 3]]]}}
+{"seed": "CD011", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"badge_history": [2, 5]}}
+{"seed": "CD012", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"load_counts": {"1": 1, "2": 1}}}
+{"seed": "CD015", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"writer": [], "memory": ["L1", "L3"], "skipped": ["L2"]}}
+{"seed": "CD017", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"merges": [[[1, 3], [3, 5], [8, 9]], [[1, 7], [8, 9]], [[1, 3], [3, 5], [8, 9]]]}}
+{"seed": "CD018", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"duplicate_locations": [[1, 3]]}}
+{"seed": "CD020", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"checks": [["2024-02-29", true], ["2023-02-29", false]]}}
+{"seed": "CD021", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"converted": [7, 410, "PRECISION"]}}
+{"seed": "CD023", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"versions": [2, 1, 2]}}
+{"seed": "CD024", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"lookup": ["归档", "NotFound", "ConnectionError"]}}
+{"seed": "CD026", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"detected": ["direction"]}}
+{"seed": "CD027", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"implementations": {"correct": true, "swap": false, "clobber": false}}}
+{"seed": "CD028", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"hit": false, "real_wait_calls": 0}}
+{"seed": "CD032", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"actual": [" X ", "X", "003"], "expected": [" X ", "X", "002"]}}
+{"seed": "CD036", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"fault_state": "unrecovered"}}
+{"seed": "CD038", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"refs": {"main": "r00", "note": "r07", "rescue-ui": "rC3"}, "active": "main"}}
+{"seed": "CD039", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"tests_exit": 0}}
+{"seed": "CD040", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"merged": {"timeout": 45, "logging": true, "retries": 3}}}
+{"seed": "CD041", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"reverse_paths": ["stats.txt"]}}
+{"seed": "CD042", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"entries": 2}}
+{"seed": "CD044", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"members": ["app.txt", "flags.json"]}}
+{"seed": "CD046", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"jobs": [["X", "macOS"], ["X", "windows"], ["Y", "macOS"], ["Y", "windows"]]}}
+{"seed": "CD047", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"attempted": ["integration"], "started_services": ["mock_service"], "result": "passed"}}
+{"seed": "CD051", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"scroll_px": 584, "last_row_bottom": 296}}
+{"seed": "CD054", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"paths": {"button": ["open-detail", "close", "open-detail"], "escape": ["open-detail", "close", "open-detail"]}}}
+{"seed": "CD055", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"accessible_copies": 1, "visible": "警告"}}
+{"seed": "CD057", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"offline": [0, 1], "local_receipts": ["S8"]}}
+{"seed": "CD063", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"endpoint": "file", "temporary_output": "temp/report.txt"}}
+{"seed": "CD065", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"requests": ["first"]}}
+{"seed": "CD066", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"new_items": 1, "status": "unknown"}}
+{"seed": "CD071", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"matches": [[6, "E1", "b.jsonl", 1]]}}
+{"seed": "CD074", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"results": [[["甲", 1], ["乙", 6]], [["乙", 6], ["戊", 4]]]}}
+{"seed": "CD075", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"groups": [["A", 2, ["alpha", "beta"]], ["B", 1, ["gamma"]]]}}
+{"seed": "CD076", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"first_done": {"A": 4, "C": 2}}}
+{"seed": "CD077", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"runs": [[8, 5], [8, 5], [10.0, 6]]}}
+{"seed": "CD079", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"main": [[1, "纸张"], [2, "文具"]], "exceptions": [3]}}
+{"seed": "CD080", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"column": "priority", "round_trip": true}}
+{"seed": "CD084", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"untagged": [["D3"]]}}
+{"seed": "CD088", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"ordered": ["C", "A", "B"], "external_submissions": 0}}
+{"seed": "CD091", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"runs": [1, 7, 2]}}
+{"seed": "CD092", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"variance": 1.0}}
+{"seed": "CD096", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"calls": [3, 0, 1], "simulated_pixel_totals": [[194, 196, 198, 194, 196, 198], [194, 196, 198, 194, 196, 198], [201, 196, 198, 194, 196, 198]]}}
+{"seed": "CD098", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"stop_index": 3}}
+{"seed": "CD103", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"sequences": [["a1", "a10", "a2"], ["file10", "file100", "file2"], ["a1", "a10", "a2", "a2"]]}}
+{"seed": "CD105", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"expected": [480, 640]}}
+{"seed": "CD107", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"experiment": "virtual_event_order"}}
+{"seed": "CD108", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"rejected": 0}}
+{"seed": "CD111", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"mode": "review", "external_comments": 0}}
+{"seed": "CD120", "mode": "both", "passed": true, "files_ok": true, "behavior_ok": true, "evidence_ok": true, "reason": "passed", "metrics": {"missing": {"windows": "unverified"}, "shared": false}}

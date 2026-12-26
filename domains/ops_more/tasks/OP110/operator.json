@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做个导入规则预览，摘要取问题描述。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做个导入规则预览，摘要取问题描述。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成用留言内容作为摘要。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做个导入规则预览，摘要取问题描述。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "部门和工位继续对应归属组和位置，输出一行示例。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做个导入规则预览，摘要取问题描述。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成用留言内容作为摘要。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "部门和工位继续对应归属组和位置，输出一行示例。"
+    }
+  ]
+}

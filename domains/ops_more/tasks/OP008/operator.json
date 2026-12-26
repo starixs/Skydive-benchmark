@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我整理四月份开的票，算个总数。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我整理四月份开的票，算个总数。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "按递交申请的时间看四月，别按开票时间。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我整理四月份开的票，算个总数。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把选中的申请编号放在总数下面。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我整理四月份开的票，算个总数。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "按递交申请的时间看四月，别按开票时间。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把选中的申请编号放在总数下面。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理还有哪些设施没修好。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理还有哪些设施没修好。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只看修完还没验收的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理还有哪些设施没修好。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给出设备编号、项目名和当前状态，不要直接关单。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理还有哪些设施没修好。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只看修完还没验收的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给出设备编号、项目名和当前状态，不要直接关单。"
+    }
+  ]
+}

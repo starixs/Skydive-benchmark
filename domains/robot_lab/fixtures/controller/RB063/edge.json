@@ -1,0 +1,20 @@
+[
+  [
+    5,
+    "archive"
+  ],
+  [
+    6,
+    "report",
+    "range",
+    [
+      80,
+      80
+    ]
+  ],
+  [
+    7,
+    "hold",
+    "pulse_missing"
+  ]
+]

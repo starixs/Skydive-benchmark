@@ -1,0 +1,31 @@
+[
+  [
+    5,
+    "observe",
+    "A",
+    "W1"
+  ],
+  [
+    6,
+    "observe",
+    "A",
+    "W2"
+  ],
+  [
+    9,
+    "report",
+    "coverage",
+    {
+      "W": 1,
+      "E": 0
+    }
+  ],
+  [
+    10,
+    "report",
+    "unavailable",
+    [
+      "E"
+    ]
+  ]
+]

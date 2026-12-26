@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按开放岗位汇总现在有多少份流程记录。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按开放岗位汇总现在有多少份流程记录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看全部岗位，归档的也算。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按开放岗位汇总现在有多少份流程记录。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按岗位编号把分项和总数都列出来，不列人员信息。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按开放岗位汇总现在有多少份流程记录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看全部岗位，归档的也算。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按岗位编号把分项和总数都列出来，不列人员信息。"
+    }
+  ]
+}

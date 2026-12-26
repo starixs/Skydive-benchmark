@@ -1,0 +1,33 @@
+{
+  "seed_catalog_compared": true,
+  "declarative": {
+    "seed_ids": [
+      "CD004",
+      "CD010",
+      "CD016",
+      "CD022",
+      "CD025",
+      "CD037",
+      "CD048",
+      "CD064",
+      "CD072",
+      "CD078",
+      "CD085",
+      "CD102"
+    ],
+    "selfcheck_records": 216,
+    "all_checks_match": true,
+    "files_match": true
+  },
+  "python_projects": {
+    "seed_ids": [
+      "CD001",
+      "CD093",
+      "CD101"
+    ],
+    "selfcheck_records": 21,
+    "all_checks_match": true,
+    "files_match": true
+  },
+  "product_runs": 0
+}

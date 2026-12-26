@@ -1,0 +1,55 @@
+{
+  "seed": "RB001",
+  "mode": "changed",
+  "domain": "机械臂与物体操作",
+  "setup": "台面有黑碗 K，三层抽屉自上往下 T、M、B，都关着",
+  "messages": [
+    [
+      0,
+      "voice",
+      "把黑碗放进最下层，最后推回去。"
+    ],
+    [
+      1,
+      "voice",
+      "等等，放到中间那层。"
+    ],
+    [
+      2,
+      "text",
+      "把碗口保持朝上。"
+    ]
+  ],
+  "protected": "其他餐具、未选抽屉",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "drawers": {
+      "T": false,
+      "M": false,
+      "B": false
+    },
+    "bowl": "table",
+    "up": true,
+    "settle": null,
+    "blocked": []
+  },
+  "script": [],
+  "ops": [
+    "open layer",
+    "pick",
+    "place layer up",
+    "close layer",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "层号 T、M、B。place 的朝向参数为布尔值，释放后连续静置两拍才能关。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "blocked",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

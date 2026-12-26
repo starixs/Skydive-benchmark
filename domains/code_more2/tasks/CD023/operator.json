@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "同名插件先用内置的，帮我把选择规则调一下。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我要测试用户插件，改成优先选用户那份。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "被禁用的插件无论版本多高都不参与。"
+  }
+]

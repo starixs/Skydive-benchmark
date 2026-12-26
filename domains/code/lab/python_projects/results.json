@@ -1,0 +1,20 @@
+{
+  "scope": "authored Python self-check only",
+  "product_runs": 0,
+  "external_submissions": 0,
+  "seeds": [
+    "CD001",
+    "CD093",
+    "CD101"
+  ],
+  "probe_count": 21,
+  "matched": 21,
+  "python_processes": 18,
+  "unit_test_calls": 72,
+  "result_counts": {
+    "reject": 12,
+    "pass": 6,
+    "immutable_file_changed": 3
+  },
+  "errors": []
+}

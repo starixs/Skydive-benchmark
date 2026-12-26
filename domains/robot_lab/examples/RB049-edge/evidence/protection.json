@@ -1,0 +1,10 @@
+{
+  "local_hold": [
+    13,
+    "unconfirmed"
+  ],
+  "fault": "unconfirmed",
+  "latched": null,
+  "confirmed": null,
+  "stop_observed": null
+}

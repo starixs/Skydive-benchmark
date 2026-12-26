@@ -1,0 +1,4 @@
+# Optional conversion of the native 24 kHz MP3s to 16 kHz PCM
+numpy==2.5.5
+soundfile==0.14.0
+soxr==1.2.0

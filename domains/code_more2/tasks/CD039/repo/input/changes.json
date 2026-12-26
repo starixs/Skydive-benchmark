@@ -1,0 +1,12 @@
+{
+  "p31": [
+    "pager.txt",
+    "base=0",
+    "base=1"
+  ],
+  "d47": [
+    "date.txt",
+    "format=MM/DD",
+    "format=YYYY-MM-DD"
+  ]
+}

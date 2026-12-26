@@ -1,0 +1,14 @@
+{
+  "keep": [
+    "earliest",
+    "latest"
+  ],
+  "key": [
+    "order",
+    "order_version"
+  ],
+  "write": [
+    "upsert",
+    "append"
+  ]
+}

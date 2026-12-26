@@ -1,0 +1,71 @@
+{
+  "seed": "RB042",
+  "mode": "initial",
+  "domain": "机控与数字孪生",
+  "setup": "虚拟带上有蓝红蓝黄四只软盒，托盘初始为空",
+  "messages": [
+    [
+      0,
+      "voice",
+      "把两个蓝色盒子分到左筐。"
+    ],
+    [
+      2,
+      "text",
+      "把剩下的数量告诉我。"
+    ]
+  ],
+  "protected": "未选物件和速度上限",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "boxes": {
+      "u": "blue",
+      "v": "red",
+      "w": "blue",
+      "z": "yellow"
+    },
+    "bins": {
+      "L": [],
+      "R": []
+    },
+    "on_line": null,
+    "seen": []
+  },
+  "script": [
+    [
+      4,
+      "cross",
+      "u"
+    ],
+    [
+      7,
+      "cross",
+      "v"
+    ],
+    [
+      11,
+      "cross",
+      "w"
+    ],
+    [
+      15,
+      "cross",
+      "z"
+    ]
+  ],
+  "ops": [
+    "sort box bin",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "只在盒子过线那一拍分拣。重复帧沿用同一物体 ID，不能重复搬运。报告 remaining 为未分拣的数量。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": null,
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

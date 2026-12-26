@@ -1,0 +1,1376 @@
+{
+  "summary": {
+    "scope": "local fixture validation only",
+    "cases": 84,
+    "modes": [
+      "initial",
+      "change",
+      "append",
+      "both"
+    ],
+    "completed": 84,
+    "controls": {
+      "visibility": 672,
+      "positive": 336,
+      "wrong_target": 336,
+      "wrong_supplement": 336,
+      "empty": 336,
+      "early_rejected": 336,
+      "modified_input": 84,
+      "control_integrity": 84,
+      "published_pair": 84,
+      "stale_is_valid_for_append": 84
+    },
+    "positive": 336,
+    "negative": 1428,
+    "errors": 0,
+    "ok": true
+  },
+  "results": [
+    {
+      "id": "WK002",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK003",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK004",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK006",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK008",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK012",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK013",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK015",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK017",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK018",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK023",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK024",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK025",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK029",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK030",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK031",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF001",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF003",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF004",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF006",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK069",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK071",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK073",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK074",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK075",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK076",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK077",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK078",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK079",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK081",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK082",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK036",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK041",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK042",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK046",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK049",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "WK050",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF021",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF023",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF033",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF008",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF012",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF013",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF015",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF016",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF017",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF018",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF028",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF029",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF030",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF035",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF038",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF040",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF043",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF049",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF050",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF051",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF107",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF108",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF112",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF113",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF114",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "OF115",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR027",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR029",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR003",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR004",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR005",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR007",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR008",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR009",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR012",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR013",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR015",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR050",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR052",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR056",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR060",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR062",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR065",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR066",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR068",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR070",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    },
+    {
+      "id": "CR071",
+      "passed": true,
+      "checks": {
+        "visibility": 8,
+        "positive": 4,
+        "wrong_target": 4,
+        "wrong_supplement": 4,
+        "empty": 4,
+        "early_rejected": 4,
+        "modified_input": 1,
+        "control_integrity": 1,
+        "published_pair": 1,
+        "stale_is_valid_for_append": 1
+      }
+    }
+  ],
+  "errors": []
+}

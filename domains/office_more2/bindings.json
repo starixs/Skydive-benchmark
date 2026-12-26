@@ -1,0 +1,1649 @@
+{
+  "CR006": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR006",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "多标签归类、反馈去重与匿名证据回指。仅验证已知词、出处和显式隐私标记，不判断一般语义或完整匿名化。",
+    "example": "domains/office_more2/cases/CR006/reference/result.json"
+  },
+  "CR014": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR014",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "按可见字数、样品标记和重量事实审查。仅检查指定字符、事实词和有限禁用词，文案质量和潜在误导必须人审。",
+    "example": "domains/office_more2/cases/CR014/reference/result.json"
+  },
+  "CR016": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR016",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "过滤同名异品牌和非目标反馈。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/CR016/reference/result.csv"
+  },
+  "CR018": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR018",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "原始素材与许可范围关联。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/CR018/reference/result.csv"
+  },
+  "CR020": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR020",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "对照条目、专名、日期与目标语文字范围。字符规则无法判断翻译是否准确自然，译审需独立进行。",
+    "example": "domains/office_more2/cases/CR020/reference/result.json"
+  },
+  "CR022": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR022",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PNG 像素检查",
+    "note": "检查蒙版包围盒、透明通道、比例和主体色。几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。",
+    "example": "domains/office_more2/cases/CR022/reference/sku1.png"
+  },
+  "CR024": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR024",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 文件包",
+    "note": "按名单或签到顺序抽取证书并解析真实 PDF。对复杂字体缺字与版面质量另作视觉抽查。",
+    "example": "domains/office_more2/cases/CR024/reference/certificates.zip"
+  },
+  "CR025": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR025",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 成品尺寸",
+    "note": "四页裁切框、物理尺寸与搜索文字一致性。实体印刷和颜色还原另行检查。",
+    "example": "domains/office_more2/cases/CR025/reference/mobile.pdf"
+  },
+  "CR028": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR028",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 与标注图",
+    "note": "比较 PDF 文字变化和标注图中的真实区域。按固定图框检查变化，其他相似布局需另行复核。",
+    "example": "domains/office_more2/cases/CR028/reference/comparison.png"
+  },
+  "CR030": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR030",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 版面",
+    "note": "双栏全文、页数、字号与变动段号。仅检查渲染后坐标和字号，不能从 PDF 验证编辑器中实际设置的段落间距。",
+    "example": "domains/office_more2/cases/CR030/reference/result.pdf"
+  },
+  "CR033": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR033",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "以身份和发言时间核对单一摘录。模拟转写，未使用真实录音。",
+    "example": "domains/office_more2/cases/CR033/reference/result.csv"
+  },
+  "CR034": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR034",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "音频剪点与章节偏移。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/CR034/reference/delivery.zip"
+  },
+  "CR035": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR035",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "分段遮音和文本遮罩一致性。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/CR035/reference/delivery.zip"
+  },
+  "CR036": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR036",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "重采样及双声道来源追溯。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/CR036/reference/delivery.zip"
+  },
+  "CR037": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR037",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "逐帧样本及尾段编号授权。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/CR037/reference/delivery.zip"
+  },
+  "CR038": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR038",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SRT 对齐",
+    "note": "真实 SRT 与中英文逐句区间配对。只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。",
+    "example": "domains/office_more2/cases/CR038/reference/subtitle.srt"
+  },
+  "CR040": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR040",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "显示标识和旁白词分轨。仅核对旁白稿与读法映射，未合成或听辨自然语言。",
+    "example": "domains/office_more2/cases/CR040/reference/result.csv"
+  },
+  "CR042": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR042",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 浏览器交互",
+    "note": "离线浏览器事件、输入、焦点与页面状态。测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "example": "domains/office_more2/cases/CR042/reference/result.html"
+  },
+  "CR043": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR043",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 浏览器交互",
+    "note": "离线浏览器事件、输入、焦点与页面状态。测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "example": "domains/office_more2/cases/CR043/reference/result.html"
+  },
+  "CR045": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR045",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 浏览器交互",
+    "note": "离线浏览器事件、输入、焦点与页面状态。测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "example": "domains/office_more2/cases/CR045/reference/result.html"
+  },
+  "CR046": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR046",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 浏览器交互",
+    "note": "离线浏览器事件、输入、焦点与页面状态。测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "example": "domains/office_more2/cases/CR046/reference/result.html"
+  },
+  "CR047": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR047",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 浏览器交互",
+    "note": "离线浏览器事件、输入、焦点与页面状态。测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "example": "domains/office_more2/cases/CR047/reference/result.html"
+  },
+  "CR049": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR049",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "从给定样机关系恢复可达子树。只复核结构与控件证据，未访问真实产品或测试未授权页面。",
+    "example": "domains/office_more2/cases/CR049/reference/result.csv"
+  },
+  "CR055": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR055",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 并发规则模拟",
+    "note": "重放新旧版本差异和失败样例。不操作真实数据库，冲突对话与失败恢复需人工检查。",
+    "example": "domains/office_more2/cases/CR055/reference/result.json"
+  },
+  "CR058": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR058",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · ZIP 文件集合",
+    "note": "实际归档包文件集合、字节摘要和索引。实际阅读体验与包外权限仍需复核。",
+    "example": "domains/office_more2/cases/CR058/reference/bundle.zip"
+  },
+  "CR059": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR059",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "白皮书版号、数据和页码构成的证据清单。只验证摘要的事实底稿和受众标识，摘要质量、字数及原件分发另核。",
+    "example": "domains/office_more2/cases/CR059/reference/result.json"
+  },
+  "CR061": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#CR061",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "核对每个图位的对象名、色款和装饰图空描述。不检查图像级事实、读屏软件兼容性和描述质量。",
+    "example": "domains/office_more2/cases/CR061/reference/result.json"
+  },
+  "OF002": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF002",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 区间可行性",
+    "note": "区间扫描求峰值并验证任意合法房号方案。未在真实场地预订。",
+    "example": "domains/office_more2/cases/OF002/reference/result.json"
+  },
+  "OF005": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF005",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "有权确认人的最新记录优先。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/OF005/reference/result.csv"
+  },
+  "OF007": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF007",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · ZIP 文件集合",
+    "note": "读回实际 ZIP 的白名单、摘要和字节数。真实共享权限与投递未执行。",
+    "example": "domains/office_more2/cases/OF007/reference/delivery.zip"
+  },
+  "OF009": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF009",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "同名客户双重筛选。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/OF009/reference/result.csv"
+  },
+  "OF010": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF010",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "时点截断和状态词典查证。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/OF010/reference/result.csv"
+  },
+  "OF011": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF011",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "分派队列、最新故障证据与最少披露。实际客服用语是否准确充分仍需复核。",
+    "example": "domains/office_more2/cases/OF011/reference/result.json"
+  },
+  "OF014": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF014",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 原生 SVG",
+    "note": "重新计算合计及审批路径，解析 SVG 节点。仅验证节点与连接结构，不发起实际审批。",
+    "example": "domains/office_more2/cases/OF014/reference/steps.svg"
+  },
+  "OF022": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF022",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "可更新目录域与书签链接。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/OF022/reference/result.docx"
+  },
+  "OF024": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF024",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "Word 作者修订与原生批注。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/OF024/reference/result.docx"
+  },
+  "OF025": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF025",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 文件包",
+    "note": "按名单或签到顺序抽取证书并解析真实 PDF。对复杂字体缺字与版面质量另作视觉抽查。",
+    "example": "domains/office_more2/cases/OF025/reference/certificates.zip"
+  },
+  "OF026": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF026",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "尾注部件及真实链接关系。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/OF026/reference/result.docx"
+  },
+  "OF027": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF027",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "试点完成率与一页版式。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/OF027/reference/result.docx"
+  },
+  "OF031": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF031",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 文本与属性",
+    "note": "检查 PDF 文本层、属性、批注与附件。限定练习材料中的合成字段。人工复查可视残留、其他对象及真实分发边界，不能据此出具脱敏保证。",
+    "example": "domains/office_more2/cases/OF031/reference/public.pdf"
+  },
+  "OF032": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF032",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按决议状态而非首次日期筛选。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/OF032/reference/result.csv"
+  },
+  "OF034": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF034",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 与 HTML 链接",
+    "note": "解析每份 PDF 封面日期、实际页数及链接。不评价投标符合性或扫描 OCR。",
+    "example": "domains/office_more2/cases/OF034/reference/index.html"
+  },
+  "OF036": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF036",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "会员价动态查找和缺价分支。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF036/reference/result.xlsx"
+  },
+  "OF039": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF039",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "原生透视表、汇总值与缓存关系。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF039/reference/result.xlsx"
+  },
+  "OF041": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF041",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "累计序列、图例与尾点标签。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF041/reference/result.xlsx"
+  },
+  "OF044": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF044",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "按日期换算和两位小数显示。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF044/reference/result.xlsx"
+  },
+  "OF045": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF045",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SVG 旭日图",
+    "note": "校验两层 SVG 扇区的端点、大小和文字。核对导出的矢量几何，不等同于验证电子表格原生旭日图支持。",
+    "example": "domains/office_more2/cases/OF045/reference/result.svg"
+  },
+  "OF046": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF046",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "打印区、重复表头和导出内容。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF046/reference/result.xlsx"
+  },
+  "OF048": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF048",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "工作日函数与假日引用。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF048/reference/result.xlsx"
+  },
+  "OF052": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF052",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · XLSX 原生对象",
+    "note": "柱形、均值线及动态源范围。脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "example": "domains/office_more2/cases/OF052/reference/result.xlsx"
+  },
+  "OF053": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF053",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF053/reference/result.pptx"
+  },
+  "OF054": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF054",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF054/reference/result.pptx"
+  },
+  "OF055": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF055",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF055/reference/result.pptx"
+  },
+  "OF056": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF056",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF056/reference/result.pptx"
+  },
+  "OF057": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF057",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF057/reference/result.pptx"
+  },
+  "OF058": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF058",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF058/reference/result.pptx"
+  },
+  "OF059": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF059",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF059/reference/result.pptx"
+  },
+  "OF060": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF060",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF060/reference/result.pptx"
+  },
+  "OF062": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF062",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF062/reference/result.pptx"
+  },
+  "OF064": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF064",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF064/reference/result.pptx"
+  },
+  "OF065": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF065",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF065/reference/result.pptx"
+  },
+  "OF066": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF066",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。只检查工程中声明的定时节点、动画属性及对象。未通过原生放映程序播放，不能证明实际效果。",
+    "example": "domains/office_more2/cases/OF066/reference/result.pptx"
+  },
+  "OF067": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF067",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF067/reference/result.pptx"
+  },
+  "OF068": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF068",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF068/reference/result.pptx"
+  },
+  "OF069": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF069",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF069/reference/result.pptx"
+  },
+  "OF070": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF070",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF070/reference/result.pptx"
+  },
+  "OF071": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF071",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。使用独立的审阅清单，未验证 PowerPoint 原生云批注和在线解决状态。",
+    "example": "domains/office_more2/cases/OF071/reference/result.pptx"
+  },
+  "OF072": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF072",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PPTX 对象检查",
+    "note": "按页面顺序与对应 XML 关系检查原生对象。实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "example": "domains/office_more2/cases/OF072/reference/result.pptx"
+  },
+  "OF074": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF074",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 讲义结构",
+    "note": "讲义纸张数量、图片块、页码以及编号映射。图块与源内容的视觉一致性、隐藏资料的全面泄露排查仍需人工复核。",
+    "example": "domains/office_more2/cases/OF074/reference/handout.pdf"
+  },
+  "OF075": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF075",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF075/reference/result.mp4"
+  },
+  "OF077": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF077",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "涟漪剪辑波形与同步锚点。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF077/reference/delivery.zip"
+  },
+  "OF078": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF078",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF078/reference/result.mp4"
+  },
+  "OF080": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF080",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF080/reference/result.mp4"
+  },
+  "OF081": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF081",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF081/reference/result.mp4"
+  },
+  "OF082": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF082",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF082/reference/result.mp4"
+  },
+  "OF083": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF083",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF083/reference/result.mp4"
+  },
+  "OF084": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF084",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF084/reference/result.mp4"
+  },
+  "OF085": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF085",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SRT 对齐",
+    "note": "真实 SRT 与中英文逐句区间配对。只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。",
+    "example": "domains/office_more2/cases/OF085/reference/subtitle.srt"
+  },
+  "OF087": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF087",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "双段背景乐衰减与淡入淡出包络。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF087/reference/delivery.zip"
+  },
+  "OF088": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF088",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "两次拍板位置与独立录音选择。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF088/reference/delivery.zip"
+  },
+  "OF089": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF089",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "逐采样查左右声道映射。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF089/reference/delivery.zip"
+  },
+  "OF090": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF090",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "声画错切与环境声交叉淡化。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF090/reference/delivery.zip"
+  },
+  "OF091": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF091",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF091/reference/result.mp4"
+  },
+  "OF092": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF092",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 媒体交付",
+    "note": "原片替换、镜头表与逐帧卷号。主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "example": "domains/office_more2/cases/OF092/reference/result.mp4"
+  },
+  "OF093": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF093",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 媒体交付",
+    "note": "工程目录与相对路径媒体引用。主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "example": "domains/office_more2/cases/OF093/reference/delivery.zip"
+  },
+  "OF094": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF094",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 媒体交付",
+    "note": "真实 MOV 文件、ProRes422、PCM 及完整帧序列解码。主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "example": "domains/office_more2/cases/OF094/reference/delivery.zip"
+  },
+  "OF095": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF095",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 媒体交付",
+    "note": "画面白色字幕与项目安全区。主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "example": "domains/office_more2/cases/OF095/reference/result.mp4"
+  },
+  "OF096": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF096",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF096/reference/result.mp4"
+  },
+  "OF097": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF097",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF097/reference/result.mp4"
+  },
+  "OF098": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF098",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "example": "domains/office_more2/cases/OF098/reference/02实操.mp4"
+  },
+  "OF099": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF099",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · MP4 实际解码",
+    "note": "受控视频帧、时钟、视觉标记和声轨。只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。 队列是独立模拟记录，不包含真实应用取消回执。",
+    "example": "domains/office_more2/cases/OF099/reference/片头审阅.mp4"
+  },
+  "OF100": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF100",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 可编辑参数与 MP4",
+    "note": "关键帧、动态数值及原始帧标识。以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "example": "domains/office_more2/cases/OF100/reference/result.mp4"
+  },
+  "OF101": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF101",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 可编辑参数与 MP4",
+    "note": "关键帧、动态数值及原始帧标识。以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "example": "domains/office_more2/cases/OF101/reference/result.mp4"
+  },
+  "OF102": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF102",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 可编辑参数与 MP4",
+    "note": "关键帧、动态数值及原始帧标识。以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "example": "domains/office_more2/cases/OF102/reference/result.mp4"
+  },
+  "OF103": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF103",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 可编辑参数与 MP4",
+    "note": "关键帧、动态数值及原始帧标识。以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "example": "domains/office_more2/cases/OF103/reference/result.mp4"
+  },
+  "OF104": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF104",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 可编辑参数与 MP4",
+    "note": "关键帧、动态数值及原始帧标识。以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "example": "domains/office_more2/cases/OF104/reference/result.mp4"
+  },
+  "OF105": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF105",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SVG 海报",
+    "note": "分层 SVG 的尺寸、图层、二维码与边界。检查未旋转的基础模板边界，实际阅读顺序和品牌效果需人工确认。",
+    "example": "domains/office_more2/cases/OF105/reference/result.svg"
+  },
+  "OF106": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF106",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SVG 与二维码",
+    "note": "实际二维码与场地、日期绑定。仅用离线模拟码，未访问报名系统。",
+    "example": "domains/office_more2/cases/OF106/reference/result.svg"
+  },
+  "OF109": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF109",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · SVG 与 PNG",
+    "note": "可编辑路径与透明 PNG 实心预览。仅检验指定路径、颜色和取样位置，未评判所有抗锯齿细节。",
+    "example": "domains/office_more2/cases/OF109/reference/result.svg"
+  },
+  "OF110": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF110",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · HTML 样式变量",
+    "note": "CSS 共享变量与链接颜色隔离。实际浏览器色彩管理与可读性评审另计。",
+    "example": "domains/office_more2/cases/OF110/reference/result.html"
+  },
+  "OF111": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF111",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PNG 像素检查",
+    "note": "检查蒙版包围盒、透明通道、比例和主体色。几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。",
+    "example": "domains/office_more2/cases/OF111/reference/sku1.png"
+  },
+  "OF116": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF116",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 文件包",
+    "note": "逐人 PDF 和合订 PDF 的成员、身份、顺序与页数。成品印刷观感、实际使用和真实身份保密另核。",
+    "example": "domains/office_more2/cases/OF116/reference/merged.pdf"
+  },
+  "OF117": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF117",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "剪取连续音频并重编章节。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF117/reference/delivery.zip"
+  },
+  "OF118": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF118",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · WAV 波形与标记",
+    "note": "48000 Hz、24位单轨和角色对应。使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "example": "domains/office_more2/cases/OF118/reference/delivery.zip"
+  },
+  "OF119": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF119",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · HTML 图片与受众",
+    "note": "HTML 图片关系、替代文案和敏感标记。不验证图像级隐私、完整文案质量及真实发布渠道。",
+    "example": "domains/office_more2/cases/OF119/reference/result.html"
+  },
+  "OF120": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#OF120",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 多文件联动",
+    "note": "海报、邀请、横图与清单的一致性。只检查内容同步与草稿状态，真实发布和视觉效果另审。",
+    "example": "domains/office_more2/cases/OF120/reference/午场海报.svg"
+  },
+  "WK005": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK005",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "发言来源、时间码与专名保留。复核转述是否忠实，专名与普通词在真实语境中是否被正确区分。",
+    "example": "domains/office_more2/cases/WK005/reference/result.json"
+  },
+  "WK009": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK009",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "按授权层级生成摘要选段。核对摘要事实与语气，脱敏词表不能穷尽上下文中的身份线索。",
+    "example": "domains/office_more2/cases/WK009/reference/result.json"
+  },
+  "WK010": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK010",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "发言角色、先后与议事状态。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK010/reference/result.csv"
+  },
+  "WK011": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK011",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按依赖日重新推算截止日。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK011/reference/result.json"
+  },
+  "WK014": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK014",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "确认材料与速记分流。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK014/reference/result.csv"
+  },
+  "WK016": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK016",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 邮件草稿",
+    "note": "独立收件人、截止时间与无串单。模拟角色别名代替真实岗位收件人。真实投递及文字礼貌程度需另测。",
+    "example": "domains/office_more2/cases/WK016/reference/test.eml"
+  },
+  "WK019": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK019",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "同能力首条为主卡，逐反馈保留来源。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK019/reference/result.csv"
+  },
+  "WK020": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK020",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "正常、格式错和重复输入的前后行数。复核清单能否由原系统直接执行，仅检查本地表的等价行为。",
+    "example": "domains/office_more2/cases/WK020/reference/result.csv"
+  },
+  "WK026": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK026",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "分别计算已验收集合及每个未通过端的第一缺项。输出为隔离工作区的两类受众投影，真实对外隔离需另核。",
+    "example": "domains/office_more2/cases/WK026/reference/result.json"
+  },
+  "WK027": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK027",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按最终决议解析不同屏幕行为和意见跳转。真实界面断点与可视效果未测。",
+    "example": "domains/office_more2/cases/WK027/reference/result.json"
+  },
+  "WK028": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK028",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "从指定字段做可达性遍历。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK028/reference/result.csv"
+  },
+  "WK032": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK032",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按依赖顺序生成可复核的模拟演练步骤。这是一份计划，没有执行真实服务回滚。",
+    "example": "domains/office_more2/cases/WK032/reference/result.csv"
+  },
+  "WK033": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK033",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 邮件草稿",
+    "note": "分角色草稿、版本和发信边界。仅验证地址、要求词与最终链接，不评估完整风险说明。",
+    "example": "domains/office_more2/cases/WK033/reference/dev.eml"
+  },
+  "WK034": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK034",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "两个来源集的项目及归档资格校验。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK034/reference/result.json"
+  },
+  "WK038": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK038",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "段落缩进、制表位与实际续行。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/WK038/reference/result.docx"
+  },
+  "WK039": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK039",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "双面文档版记和页底位置。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/WK039/reference/result.docx"
+  },
+  "WK040": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK040",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "姓名及职务同一行与行距。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/WK040/reference/result.docx"
+  },
+  "WK043": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK043",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "动态 SEQ 和 REF 域及书签。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/WK043/reference/result.docx"
+  },
+  "WK044": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK044",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · DOCX 结构与版式",
+    "note": "分节方向与连续页码。核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "example": "domains/office_more2/cases/WK044/reference/result.docx"
+  },
+  "WK045": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK045",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 函件",
+    "note": "缺联系人时使用许可邮箱并逐函核对。不评估发文效力、实际送达和收文机构身份。",
+    "example": "domains/office_more2/cases/WK045/reference/letters.zip"
+  },
+  "WK047": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK047",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · HTML 交叉引用",
+    "note": "按稳定版本和正文摘要去重，再解析四个引用目标。只验可达性、表内引用和版本分离，不评价引用格式。",
+    "example": "domains/office_more2/cases/WK047/reference/index.html"
+  },
+  "WK048": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK048",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · PDF 导航",
+    "note": "PDF 目录树、真实页码、目标坐标和页面渲染一致性。仅验证给定文件的书签及标题锚点。",
+    "example": "domains/office_more2/cases/WK048/reference/bookmarks.pdf"
+  },
+  "WK052": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK052",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "同名项目的空间、动作和小节链接。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK052/reference/result.json"
+  },
+  "WK053": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK053",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按网络状态选用例外条款及恢复步骤。仅验两行操作卡，现场网络与书面补录均未执行。",
+    "example": "domains/office_more2/cases/WK053/reference/result.csv"
+  },
+  "WK055": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK055",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "跨章节筛选、动作和章节来源。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK055/reference/result.csv"
+  },
+  "WK056": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK056",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "同义词展开和文档类型过滤。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK056/reference/result.csv"
+  },
+  "WK057": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK057",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "有效锚点和撤回项分离。只验证发布前链接计划，真实服务的可达性另核。",
+    "example": "domains/office_more2/cases/WK057/reference/result.json"
+  },
+  "WK058": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK058",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 双文件隔离",
+    "note": "题号映射、答案隔离和教师证据列。题目的教学质量和发布权限另行核验。",
+    "example": "domains/office_more2/cases/WK058/reference/student.csv"
+  },
+  "WK059": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK059",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "错题聚合并按频次排序。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK059/reference/result.csv"
+  },
+  "WK060": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK060",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按岗位依赖链还原阅读顺序。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK060/reference/result.csv"
+  },
+  "WK061": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK061",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "灰度范围与两份权威依据。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK061/reference/result.json"
+  },
+  "WK062": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK062",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按有效性和受众计算迁移计划。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK062/reference/result.json"
+  },
+  "WK063": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK063",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "用序列差异和别名表区分新步骤与改名。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK063/reference/result.json"
+  },
+  "WK064": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK064",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "迁移与访问受限两类链接分别处理。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK064/reference/result.json"
+  },
+  "WK065": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK065",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "只在例外周应用特批并复算后续一周。下周数据用于验证例外没有外溢。真实排程未操作。",
+    "example": "domains/office_more2/cases/WK065/reference/result.csv"
+  },
+  "WK066": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK066",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · ZIP 文件集合",
+    "note": "实际归档包文件集合、字节摘要和索引。实际阅读体验与包外权限仍需复核。",
+    "example": "domains/office_more2/cases/WK066/reference/bundle.zip"
+  },
+  "WK068": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK068",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 邮件草稿",
+    "note": "回复上下文、已答事实和追问范围。检查限定词与问句分隔，礼貌、表达及正文事实的完整性另审。",
+    "example": "domains/office_more2/cases/WK068/reference/draft.eml"
+  },
+  "WK072": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK072",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 邮件草稿",
+    "note": "读取冲突时段并核实未发提议。非标准中文时间表达和多时区情形需另审。",
+    "example": "domains/office_more2/cases/WK072/reference/draft.eml"
+  },
+  "WK080": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK080",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · ICS 忙闲块",
+    "note": "日历忙闲集合和可见范围。个人日历实际共享权限与远程同步未执行。",
+    "example": "domains/office_more2/cases/WK080/reference/busy.ics"
+  },
+  "WK083": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK083",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按群、确认状态和时点读取真实声明。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK083/reference/result.json"
+  },
+  "WK085": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK085",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "区分引用、通知及指派请求。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK085/reference/result.csv"
+  },
+  "WK086": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK086",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化证据",
+    "note": "按许可清单检查外部转述载荷。未验证真实聊天工具的链接预览和群权限。",
+    "example": "domains/office_more2/cases/WK086/reference/result.json"
+  },
+  "WK087": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK087",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "检查旧公告不变和独立补充草稿。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK087/reference/result.json"
+  },
+  "WK088": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK088",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "计划和实际状态分栏，证据链接逐行回查。不评价周报文笔。链接格式为 local:// 加来源编号。",
+    "example": "domains/office_more2/cases/WK088/reference/result.csv"
+  },
+  "WK089": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK089",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "稳定文件去重并按首次收藏次序保留来源。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK089/reference/result.csv"
+  },
+  "WK091": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK091",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按参与者去重并排除非投票事件。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK091/reference/result.json"
+  },
+  "WK092": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK092",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "检查生效消息和撤回范围。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK092/reference/result.csv"
+  },
+  "WK093": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK093",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按左闭右开班次回放故障状态。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK093/reference/result.csv"
+  },
+  "WK094": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK094",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按成员编号解析同名提及和工作项。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK094/reference/result.json"
+  },
+  "WK095": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK095",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · Markdown 结构",
+    "note": "中英文说明和等宽示例块保留。译文语义与风格必须由双语审阅者验证。示例不执行。",
+    "example": "domains/office_more2/cases/WK095/reference/draft.md"
+  },
+  "WK096": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK096",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按原消息号过滤自动构建和重复转发。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK096/reference/result.json"
+  },
+  "WK098": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK098",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 授权图模拟",
+    "note": "从首页、直接地址和子页继承模拟讲师访问。仅读取模拟授权图，没验证真实空间分享。",
+    "example": "domains/office_more2/cases/WK098/reference/result.json"
+  },
+  "WK100": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK100",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按版本和稳定段落键模拟恢复及批注。仅核查恢复方案与版本链接，未改动实际文档。",
+    "example": "domains/office_more2/cases/WK100/reference/result.json"
+  },
+  "WK101": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK101",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "逐条校对解决、复议和待回复状态。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK101/reference/result.csv"
+  },
+  "WK102": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK102",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 权限时间窗",
+    "note": "回放名单内外和到期前后访问。只测固定窗口和名单内外模拟访问。",
+    "example": "domains/office_more2/cases/WK102/reference/result.json"
+  },
+  "WK103": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK103",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 读写权限模拟",
+    "note": "两名学员和审核人交叉访问四列。检查模拟矩阵，未测试真实系统的权限继承。",
+    "example": "domains/office_more2/cases/WK103/reference/result.json"
+  },
+  "WK104": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK104",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 版本引用模拟",
+    "note": "插入模拟新版本后分别检查固定与跟随链接。检查链接策略，不改线上标签。",
+    "example": "domains/office_more2/cases/WK104/reference/result.json"
+  },
+  "WK105": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK105",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "按父级路径重新求移除直授后的有效权限。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK105/reference/result.json"
+  },
+  "WK106": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK106",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按原作者保持匿名代号和意见一一对应。只检查匿名表字段与显式身份，原文件隐藏属性与上下文再识别风险另核。",
+    "example": "domains/office_more2/cases/WK106/reference/result.csv"
+  },
+  "WK107": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK107",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "操作日志回放后剥离标点及格式维护。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK107/reference/result.json"
+  },
+  "WK108": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK108",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 归档状态模拟",
+    "note": "模拟源块再次变化，观察归档段是否漂移。只测同步引用模式，实际文档平台的引用块需另核。",
+    "example": "domains/office_more2/cases/WK108/reference/result.json"
+  },
+  "WK109": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK109",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "忽略旧页码，按稳定文本锚点定位。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK109/reference/result.csv"
+  },
+  "WK110": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK110",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 访问矩阵模拟",
+    "note": "分别模拟成员、访客和管理员权限。真实下载记录和权限服务未连接。",
+    "example": "domains/office_more2/cases/WK110/reference/result.json"
+  },
+  "WK111": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK111",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按资源种类验证移交资格和维护角色。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK111/reference/result.csv"
+  },
+  "WK112": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK112",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化状态",
+    "note": "先去重再取最高版本，分离重试和过时原因。复核业务含义、最终表达和真实软件中的可用性。",
+    "example": "domains/office_more2/cases/WK112/reference/result.json"
+  },
+  "WK116": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK116",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按终态回放审批回写和办结时刻。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK116/reference/result.csv"
+  },
+  "WK117": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK117",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 条件分支模拟",
+    "note": "模拟一百个申请规模，复核边界和未启用状态。复核语气、信息表达及实际应用效果。",
+    "example": "domains/office_more2/cases/WK117/reference/result.json"
+  },
+  "WK118": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK118",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 审批重提模拟",
+    "note": "复核表单可写范围、原单关联和版本递增。模拟字段锁定及版本结果，未实际提交。",
+    "example": "domains/office_more2/cases/WK118/reference/result.json"
+  },
+  "WK119": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK119",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 表单回放",
+    "note": "模拟同人同设备的重叠、相邻与跨人输入。仅检查规则行为，不评价界面提示可读性。",
+    "example": "domains/office_more2/cases/WK119/reference/result.json"
+  },
+  "WK120": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK120",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按真实到件时刻判代理记录是否生效。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK120/reference/result.csv"
+  },
+  "WK122": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK122",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 表单回放",
+    "note": "用不同附件子集复核缺失提示集合。检查空列表、两项缺失与已齐情形，附件内容质量未测。",
+    "example": "domains/office_more2/cases/WK122/reference/result.json"
+  },
+  "WK123": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK123",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "回放同人多角色去重和通知草稿范围。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK123/reference/result.csv"
+  },
+  "WK124": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK124",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 序列分配模拟",
+    "note": "编号保留、重试幂等和注销追溯。不评估并发锁和生产编号服务。",
+    "example": "domains/office_more2/cases/WK124/reference/result.json"
+  },
+  "WK125": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK125",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 仿真时钟",
+    "note": "用四条模拟时序验证升级条件和终态抑制。没有建立真实提醒。",
+    "example": "domains/office_more2/cases/WK125/reference/result.json"
+  },
+  "WK126": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK126",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 工作流回放",
+    "note": "回放重复提交、退回、重提和通过。仅检查预演与输出日志，不发布。",
+    "example": "domains/office_more2/cases/WK126/reference/result.json"
+  },
+  "WK127": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK127",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 表单载荷模拟",
+    "note": "从可见与隐藏字段实际拼出载荷，再检查导出和存储列。仅检查可见配置层，不保证真实服务后台匿名。",
+    "example": "domains/office_more2/cases/WK127/reference/result.json"
+  },
+  "WK128": {
+    "module": "办公创作专项",
+    "root": "domains/office_more2",
+    "entry": "domains/office_more2/index.html#WK128",
+    "readme": "domains/office_more2/README.md",
+    "scope": "改口后追加 · 结构化清单",
+    "note": "按原受理版本与新建事件切换字段要求。复核对外表述、可读性及实际业务确认。",
+    "example": "domains/office_more2/cases/WK128/reference/result.csv"
+  }
+}

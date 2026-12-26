@@ -1,0 +1,53 @@
+{
+  "seed": "RB033",
+  "mode": "initial",
+  "domain": "人机协作与多机调度",
+  "setup": "虚拟车甲负责西厅，乙负责东厅，各有两个检查点",
+  "messages": [
+    [
+      0,
+      "voice",
+      "两台车分区巡一次，汇总缺口。"
+    ],
+    [
+      2,
+      "text",
+      "各区域分开算覆盖率。"
+    ]
+  ],
+  "protected": "其他区域及设备身份",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "owners": {
+      "A": "W",
+      "B": "E"
+    },
+    "connected": {
+      "A": true,
+      "B": true
+    },
+    "points": [
+      "W1",
+      "W2",
+      "E1",
+      "E2"
+    ],
+    "visits": {}
+  },
+  "script": [],
+  "ops": [
+    "observe robot point",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "A 为甲，B 为乙。每点只记一次回执。报告 coverage 为包含 W 和 E 的对象，数值是回执数除以各区两点。未派的区域记 0。有区域离线时另报 unavailable 区域数组。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": null,
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

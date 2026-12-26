@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把最后四条固定留给验证，其他用来训练。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "验证集扩大到最后六条。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "标准化参数只能从训练行算出来。"
+  }
+]

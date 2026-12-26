@@ -1,0 +1,29 @@
+{
+  "seed_id": "PA053",
+  "columns": [
+    "已读",
+    "公开代码",
+    "有方法图"
+  ],
+  "sources": {
+    "R1": [
+      true,
+      true,
+      true
+    ],
+    "R2": [
+      false,
+      true,
+      false
+    ],
+    "R3": [
+      false,
+      false,
+      true
+    ]
+  },
+  "state": {
+    "复现": "未读且有代码",
+    "导读": "未读且有图"
+  }
+}

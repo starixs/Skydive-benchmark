@@ -1,0 +1,8 @@
+{
+  "source": "queue.json",
+  "observed": {
+    "A": "done",
+    "B": "done",
+    "C": "paused"
+  }
+}

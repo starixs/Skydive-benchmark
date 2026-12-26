@@ -1,0 +1,5 @@
+{
+  "metric": "sum",
+  "join": "none",
+  "order": "desc"
+}

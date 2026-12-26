@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我给三号单做个派单草稿。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我给三号单做个派单草稿。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成四号单。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我给三号单做个派单草稿。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在草稿里附一行匹配到的目录项，别真指派。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我给三号单做个派单草稿。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成四号单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在草稿里附一行匹配到的目录项，别真指派。"
+    }
+  ]
+}

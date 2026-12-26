@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把销售模型改成没匹配到的也留着，分类叫未知。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先别放进主表，没匹配的单独进异常表。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "补一条检查，确保三条原始记录都有去处。"
+  }
+]

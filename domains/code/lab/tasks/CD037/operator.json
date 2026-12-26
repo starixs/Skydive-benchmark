@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "把分页的代码和测试单独导成一个补丁，别提交。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "先只给我测试改动，代码先别放进去。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "补丁得能在干净的基线上通过应用检查。",
+    "event": "append"
+  }
+]

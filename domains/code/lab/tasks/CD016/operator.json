@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "把队列写完，满的时候让新来的顶掉最早的。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "不行，排队顺序更重要，满了就拒收。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "让调用方知道最后一次到底有没有入队。",
+    "event": "append"
+  }
+]

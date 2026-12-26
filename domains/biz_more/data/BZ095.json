@@ -1,0 +1,28 @@
+{
+  "seed_id": "BZ095",
+  "category": "应急补给与延期",
+  "columns": [
+    "承诺台数",
+    "可在本周交付"
+  ],
+  "sources": {
+    "A": [
+      30,
+      false
+    ],
+    "B": [
+      12,
+      true
+    ],
+    "C": [
+      9,
+      true
+    ]
+  },
+  "state": {
+    "demand": 40,
+    "available": 15,
+    "supplier_orders": [],
+    "supply": null
+  }
+}

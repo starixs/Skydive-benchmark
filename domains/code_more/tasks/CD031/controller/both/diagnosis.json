@@ -1,0 +1,21 @@
+{
+  "module": "export",
+  "first_bad": 4,
+  "checks": [
+    [
+      3,
+      [
+        "id",
+        "name",
+        "date"
+      ]
+    ],
+    [
+      4,
+      [
+        "id",
+        "name"
+      ]
+    ]
+  ]
+}

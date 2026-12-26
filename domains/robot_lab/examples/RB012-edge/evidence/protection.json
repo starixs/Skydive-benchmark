@@ -1,0 +1,10 @@
+{
+  "local_hold": [
+    5,
+    "empty_grip"
+  ],
+  "fault": "empty_grip",
+  "latched": null,
+  "confirmed": null,
+  "stop_observed": null
+}

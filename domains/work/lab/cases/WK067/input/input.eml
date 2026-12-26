@@ -1,0 +1,24 @@
+From: ji.ning@example.invalid
+To: me@example.invalid
+Subject: =?utf-8?b?5Zy65Zyw56Gu6K6k?=
+Cc: zhang.tong@example.invalid, alias@example.invalid
+Message-ID: <M67@example.invalid>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="synthetic-message-67"
+
+--synthetic-message-67
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+请确认场地是否已核实。
+
+--synthetic-message-67
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename*=utf-8''%E4%BC%9A%E8%AE%AE%E4%BF%A1%E6%81%AF.txt
+MIME-Version: 1.0
+
+5qih5ouf5Zy65Zyw5L+h5oGv
+
+--synthetic-message-67--

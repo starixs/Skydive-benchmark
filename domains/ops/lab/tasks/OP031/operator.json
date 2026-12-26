@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把两版合同里交付期限的变化列出来。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "这次只看反馈期限。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "加一列天数差，新版减旧版，正负号要看得出来。"
+  }
+]

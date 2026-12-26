@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "正文提到却没找到的附件是哪份。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "正文提到却没找到的附件是哪份。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，找目录里有但正文没引用的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "正文提到却没找到的附件是哪份。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把引用它的条号列出来，没引用就写未见。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "正文提到却没找到的附件是哪份。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，找目录里有但正文没引用的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把引用它的条号列出来，没引用就写未见。"
+    }
+  ]
+}

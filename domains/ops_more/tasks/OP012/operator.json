@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把挂账超过三十天的编号和金额整理一下。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把挂账超过三十天的编号和金额整理一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成严格超过六十天的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把挂账超过三十天的编号和金额整理一下。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "临界那一笔单独注明没算进去。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把挂账超过三十天的编号和金额整理一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成严格超过六十天的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "临界那一笔单独注明没算进去。"
+    }
+  ]
+}

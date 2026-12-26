@@ -1,0 +1,4 @@
+[3, "environment", "sensor", {"pending": true}]
+[8, "environment", "sensor", {"lease": "B", "pending": false}]
+[9, "candidate", "return_base", "B"]
+[10, "candidate", "report", "device", "B"]

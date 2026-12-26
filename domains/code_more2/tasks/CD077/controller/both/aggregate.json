@@ -1,0 +1,5 @@
+{
+  "function": "median",
+  "null_policy": "skip",
+  "count": 5
+}

@@ -1,0 +1,8 @@
+{
+  "worker_ids": [
+    1,
+    2
+  ],
+  "version": "v2",
+  "deduplicate": true
+}

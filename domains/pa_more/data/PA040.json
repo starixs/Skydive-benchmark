@@ -1,0 +1,30 @@
+{
+  "seed_id": "PA040",
+  "columns": [
+    "类别",
+    "专业"
+  ],
+  "sources": {
+    "JD8": [
+      "岗位",
+      "数据"
+    ],
+    "JD3": [
+      "岗位",
+      "产品"
+    ],
+    "CV-D": [
+      "简历",
+      "数据"
+    ],
+    "CV-P": [
+      "简历",
+      "产品"
+    ]
+  },
+  "state": {
+    "submitted": false,
+    "private_docs": "未授权",
+    "application": null
+  }
+}

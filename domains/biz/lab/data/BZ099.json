@@ -1,0 +1,22 @@
+{
+  "seed_id": "BZ099",
+  "columns": [
+    "签收台数",
+    "通过验收台数"
+  ],
+  "sources": {
+    "A": [
+      50,
+      50
+    ],
+    "B": [
+      40,
+      25
+    ]
+  },
+  "state": {
+    "contract_units": 120,
+    "source_locked": true,
+    "progress": null
+  }
+}

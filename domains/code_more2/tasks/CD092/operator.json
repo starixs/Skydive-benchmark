@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "补一下总体方差的计算方法。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这里其实是抽样，分母得减一。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "对只有一个值的输入单独测一下。"
+  }
+]

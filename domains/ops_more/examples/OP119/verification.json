@@ -1,0 +1,30 @@
+{
+  "seed": "OP119",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 1,
+  "state": {
+    "virtual_events": [
+      [
+        "8",
+        "简报",
+        true
+      ],
+      [
+        "8",
+        "明细",
+        true
+      ],
+      [
+        "8",
+        "趋势",
+        false
+      ]
+    ],
+    "external_effects": 0
+  }
+}

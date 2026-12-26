@@ -1,0 +1,51 @@
+{
+  "seed": "RB034",
+  "mode": "initial",
+  "domain": "人机协作与多机调度",
+  "setup": "甲乙两车在单车通道两端，持有一个互斥令牌",
+  "messages": [
+    [
+      0,
+      "voice",
+      "让甲先过去，然后乙再走。"
+    ],
+    [
+      2,
+      "text",
+      "记一下等待时间。"
+    ]
+  ],
+  "protected": "同刻双占用和禁行区",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "token": null,
+    "inside": null,
+    "queue": {
+      "A": 2,
+      "B": 2
+    },
+    "entrances": {},
+    "exits": {},
+    "intervals": [],
+    "token_service": true
+  },
+  "script": [],
+  "ops": [
+    "claim robot",
+    "enter robot",
+    "exit robot",
+    "return_token robot",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "A 为甲，B 为乙，均在第 2 拍排队。先获取唯一令牌、进入，至少经过 3 拍再离开并归还令牌。报告 wait 为 A、B 分别从排队到进入的拍数对象。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "token_lost",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

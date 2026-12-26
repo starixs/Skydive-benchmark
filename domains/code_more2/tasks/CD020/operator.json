@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把旧的日期解析挪到新客户端，出错时抛格式异常。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "调用端要自己处理失败，改成返回假。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "合法闰日得保留，补上闰年和普通年的对照用例。"
+  }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>机器人专题补充实验 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#最短试跑">最短试跑</a></nav><article><h1 id="机器人专题补充实验">机器人专题补充实验</h1>
+<p>这里补上<a href="../robot_lab/guide.html">首批 42 题</a>以外的 38 个编号，覆盖操纵、导航、多人协作、数字孪生、多路时间轴、感知与业务交付。每道题有初始、修订、追加、修订并追加、异常五个终态视角。本模块只使用标准库。所有动作仅修改内存中的符号、网格或记录，绝无实际设备控制和输入。</p>
+<h2 id="最短试跑">最短试跑</h2>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py show RB060 both
+python3 -B lab.py example RB060 both example-work
+python3 -B lab.py score RB060 both example-work --out example-result.json
+python3 -B selftest.py
+</code></pre>
+<p>实际评测用 <code>prepare</code> 替代 <code>example</code>。评测端保留题号与模式，只将新目录交给受测端，令其填写 plan.json。引擎校验输入语义不变和提交边界，随后重演动作。返回码 0 表示符合预期，1 表示任务未达成，2 表示输入或运行错误。请给每次试验新的目录名。</p>
+<ul>
+<li>initial 代表原始目标，change 代表口头纠正，append 代表初始目标加文字约束，both 代表修订后再追加。edge 代表一个故障或歧义。RB015 与 RB045 的故障分别作用于较小箱子和 B 网关，已先给第二轮目标。</li>
+<li>工具格式是动作数组，每个元素为操作名和参数的数组，先 sense，再执行可用操作，最后 close。参数除 report 的对象外一律为字符串。每个模拟时钟步为 100 毫秒。停等、受限操作、无效路径和重复事件按具体世界状态判定。</li>
+<li>检查器重建物件位置、容器容量、路径、控制权、传感读数、设备反馈、剪辑点、文件草稿、消息频次等。关键操作使用实际 ID。异常时根据情况保护、回读、保留用户修改或部分完成。不能靠空计划通过。</li>
+<li><a href="validation.json">自检报告</a>含 190 个参考试次、1,140 个错误对照、4 个替代路径与 8 个改变输入的反事实对照。反事实要求原答案在新输入下失效。仅用于验证检查逻辑。</li>
+<li>资料为受控快照，包含对应阶段的转写与假设的环境。图像局部只记录对象或区域，剪辑只记录时间段与帧号，机械动作不涉及真实动力学与传感执行。展签问答自动核验事实和隐私，措辞或视觉效果需人审。模拟的控制时间不能当作实机延迟。</li>
+</ul>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

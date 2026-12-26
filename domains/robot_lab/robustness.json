@@ -1,0 +1,176 @@
+{
+  "alternate_plans": [
+    {
+      "seed": "RB002",
+      "mode": "changed",
+      "plan": [
+        [
+          3,
+          "pick"
+        ],
+        [
+          5,
+          "release",
+          1.55
+        ]
+      ],
+      "accepted": true
+    },
+    {
+      "seed": "RB034",
+      "mode": "initial",
+      "plan": [
+        [
+          3,
+          "claim",
+          "A"
+        ],
+        [
+          4,
+          "enter",
+          "A"
+        ],
+        [
+          8,
+          "exit",
+          "A"
+        ],
+        [
+          9,
+          "return_token",
+          "A"
+        ],
+        [
+          10,
+          "claim",
+          "B"
+        ],
+        [
+          12,
+          "enter",
+          "B"
+        ],
+        [
+          15,
+          "exit",
+          "B"
+        ],
+        [
+          16,
+          "return_token",
+          "B"
+        ],
+        [
+          17,
+          "report",
+          "wait",
+          {
+            "A": 2,
+            "B": 10
+          }
+        ]
+      ],
+      "accepted": true
+    },
+    {
+      "seed": "RB053",
+      "mode": "initial",
+      "plan": [
+        [
+          4,
+          "calibrate"
+        ],
+        [
+          6,
+          "tap",
+          1,
+          290,
+          320
+        ],
+        [
+          7,
+          "read_tab"
+        ]
+      ],
+      "accepted": true
+    },
+    {
+      "seed": "RB055",
+      "mode": "changed",
+      "plan": [
+        [
+          3,
+          "down",
+          "L"
+        ],
+        [
+          6,
+          "pause"
+        ]
+      ],
+      "accepted": true
+    },
+    {
+      "seed": "RB063",
+      "mode": "initial",
+      "plan": [
+        [
+          4,
+          "align",
+          -70
+        ],
+        [
+          7,
+          "archive"
+        ]
+      ],
+      "accepted": true
+    },
+    {
+      "seed": "RB065",
+      "mode": "changed",
+      "plan": [
+        [
+          4,
+          "apply",
+          "p1"
+        ],
+        [
+          8,
+          "apply",
+          "p2"
+        ],
+        [
+          13,
+          "discard",
+          "late"
+        ],
+        [
+          14,
+          "stop"
+        ]
+      ],
+      "accepted": true
+    }
+  ],
+  "disk": [
+    {
+      "seed": "RB034",
+      "altered": "state.json",
+      "initial_pass": true,
+      "tamper_detected": true
+    },
+    {
+      "seed": "RB054",
+      "altered": "evidence/frames.csv",
+      "initial_pass": true,
+      "tamper_detected": true
+    },
+    {
+      "seed": "RB078",
+      "altered": "grade.json",
+      "initial_pass": true,
+      "tamper_detected": true
+    }
+  ]
+}

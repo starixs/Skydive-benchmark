@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "写个小命令，把警告和错误一起筛出来。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "只要错误，警告先不看。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "结果按时间从早到晚排，原始行号一起留着。"
+  }
+]

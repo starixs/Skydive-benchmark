@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "从这四版里找出搜索排序最早坏在哪一版。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先追导出少列的问题，排序晚点看。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把上一版还正常的证据也给我。"
+  }
+]

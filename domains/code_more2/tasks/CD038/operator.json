@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我把之前那次深色主题找回来，单独留个本地恢复分支。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "刚想起来，是键盘导航那次。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "分支名用 rescue-ui，当前窗口保持原来的分支。"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "让编程助手跑完乙就停下来。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成只把丙搁置，队列里的其他任务可以继续。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "新来的丁可以排队，但不能偷偷恢复丙。"
+  }
+]

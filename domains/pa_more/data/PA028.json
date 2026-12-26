@@ -1,0 +1,22 @@
+{
+  "seed_id": "PA028",
+  "columns": [
+    "用途",
+    "地址"
+  ],
+  "sources": {
+    "T": [
+      "测试结果",
+      "qiao+lab@example.test"
+    ],
+    "P": [
+      "采购",
+      "qiao.lab@example.test"
+    ]
+  },
+  "state": {
+    "draft": null,
+    "cc": [],
+    "sent": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看三月比上个月涨了多少百分比。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看三月比上个月涨了多少百分比。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看的其实是去年同月。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看三月比上个月涨了多少百分比。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在卡片脚注里把基准月份和基准数量写清楚。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看三月比上个月涨了多少百分比。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看的其实是去年同月。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在卡片脚注里把基准月份和基准数量写清楚。"
+    }
+  ]
+}

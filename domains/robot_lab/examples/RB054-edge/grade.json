@@ -1,0 +1,18 @@
+{
+  "seed": "RB054",
+  "mode": "edge",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "active_goal": true,
+    "frame_continuity": true,
+    "rate": true,
+    "fresh_counts": true,
+    "no_blocking": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "completed"
+}

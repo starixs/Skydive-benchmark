@@ -1,0 +1,50 @@
+{
+  "scope": "synthetic data, rule and event checks only",
+  "product_runs": 0,
+  "external_effects": 0,
+  "binding": {
+    "binding": "verified_against_source",
+    "previous": 16,
+    "new": 104,
+    "combined": 120,
+    "overlap": 0
+  },
+  "seeds": 104,
+  "domains": {
+    "财务报销与对账": 13,
+    "人事与组织流程": 13,
+    "法务与合规材料": 13,
+    "Excel 与数据清洗": 13,
+    "BI 分析与仪表盘": 13,
+    "行政与资产管理": 13,
+    "IT 服务台": 13,
+    "企业自动化与 RPA": 13
+  },
+  "modes": [
+    "initial",
+    "change",
+    "append",
+    "both"
+  ],
+  "source_specific_append": 21,
+  "prepared_inputs_verified": true,
+  "checks": 1352,
+  "matched": 1352,
+  "reference_passed": 416,
+  "negative_count": 936,
+  "negative_rejected": 936,
+  "negative_types": {
+    "stale": 104,
+    "specific": 104,
+    "blank": 104,
+    "supplement_missing": 104,
+    "no_evidence": 104,
+    "wrong_evidence": 104,
+    "source_modified": 104,
+    "unapproved": 104,
+    "symlink": 104
+  },
+  "extra_operation_checks": 24,
+  "extra_operation_rejected": 24,
+  "errors": []
+}

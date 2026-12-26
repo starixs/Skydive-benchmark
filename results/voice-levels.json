@@ -1,0 +1,88 @@
+{
+  "scope": "Offline local replay. Frame RMS and ASR readback are engineering diagnostics only.",
+  "paired_clips": 3427,
+  "mp3_count": 6854,
+  "recognition_replayed": false,
+  "frame_ms": 20,
+  "min_dbfs": -50,
+  "below_loudest_frame_db": 30,
+  "voices": {
+    "xiaoxiao": {
+      "checked": 3427,
+      "activity_detected": 3427,
+      "reference_sha256_matches": 3427,
+      "active_rms_dbfs": {
+        "min": -20.28,
+        "p05": -19.05,
+        "median": -18.14,
+        "p95": -17.05,
+        "max": -15.46
+      },
+      "leading_ms": {
+        "min": 160.0,
+        "p05": 180.0,
+        "median": 180.0,
+        "p95": 220.0,
+        "max": 280.0
+      },
+      "trailing_ms": {
+        "min": 540.0,
+        "p05": 560.0,
+        "median": 580.0,
+        "p95": 620.0,
+        "max": 720.0
+      },
+      "near_full_scale_samples": 0,
+      "review": [],
+      "asr_changes": null
+    },
+    "yunxi": {
+      "checked": 3427,
+      "activity_detected": 3427,
+      "reference_sha256_matches": 3427,
+      "active_rms_dbfs": {
+        "min": -26.78,
+        "p05": -23.88,
+        "median": -22.15,
+        "p95": -20.09,
+        "max": -16.41
+      },
+      "leading_ms": {
+        "min": 180.0,
+        "p05": 200.0,
+        "median": 200.0,
+        "p95": 320.0,
+        "max": 400.0
+      },
+      "trailing_ms": {
+        "min": 860.0,
+        "p05": 880.0,
+        "median": 940.0,
+        "p95": 1060.0,
+        "max": 1260.0
+      },
+      "near_full_scale_samples": 0,
+      "review": [
+        {
+          "clip": "1fe4cbda4b123d987e8f8a",
+          "review": [
+            "trailing"
+          ]
+        },
+        {
+          "clip": "fbdec0c5082d841e1cd4a5",
+          "review": [
+            "trailing"
+          ]
+        },
+        {
+          "clip": "fc6924e2c34df63403bdcf",
+          "review": [
+            "trailing"
+          ]
+        }
+      ],
+      "asr_changes": null
+    }
+  }
+}

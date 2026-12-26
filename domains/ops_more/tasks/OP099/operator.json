@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找和甲变更撞时间的窗口。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找和甲变更撞时间的窗口。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看丙那段，首尾正好接上不算冲突。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找和甲变更撞时间的窗口。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上检查过的起止时间，结果只放在预览里。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找和甲变更撞时间的窗口。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看丙那段，首尾正好接上不算冲突。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上检查过的起止时间，结果只放在预览里。"
+    }
+  ]
+}

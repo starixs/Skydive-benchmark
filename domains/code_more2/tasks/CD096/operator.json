@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "相同内容不要重复算，先在这一次运行里复用。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "下次打开也得接着用缓存。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "替换其中一个副本的内容后，要能单独重新计算。"
+  }
+]

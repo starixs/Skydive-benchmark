@@ -1,0 +1,6 @@
+{
+  "入口": "https://campaign.example.invalid/start?ref=org",
+  "邮件": "news",
+  "应用内": "app",
+  "字段": "source"
+}

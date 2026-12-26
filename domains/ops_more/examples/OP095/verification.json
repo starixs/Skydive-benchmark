@@ -1,0 +1,27 @@
+{
+  "seed": "OP095",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 2,
+  "basis_count": 1,
+  "state": {
+    "public_steps": [
+      "4",
+      "5"
+    ],
+    "local_records": [
+      [
+        "K9",
+        "4"
+      ],
+      [
+        "K9",
+        "5"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

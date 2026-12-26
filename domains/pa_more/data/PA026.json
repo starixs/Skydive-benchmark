@@ -1,0 +1,21 @@
+{
+  "seed_id": "PA026",
+  "columns": [
+    "设备",
+    "序列号"
+  ],
+  "sources": {
+    "K": [
+      "键盘",
+      "AB-0O7"
+    ],
+    "M": [
+      "鼠标",
+      "AB-O07"
+    ]
+  },
+  "state": {
+    "submitted": false,
+    "memo": null
+  }
+}

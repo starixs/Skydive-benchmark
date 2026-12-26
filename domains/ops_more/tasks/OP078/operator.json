@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列下现场楼层和台账对不上的投影。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列下现场楼层和台账对不上的投影。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只要找不到调拨单的那部分。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列下现场楼层和台账对不上的投影。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里写上原地点、现地点和调拨依据。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列下现场楼层和台账对不上的投影。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只要找不到调拨单的那部分。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里写上原地点、现地点和调拨依据。"
+    }
+  ]
+}

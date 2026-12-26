@@ -1,0 +1,11 @@
+{
+  "start": 2,
+  "debounce_ms": 100,
+  "events": [
+    "press",
+    "offline",
+    "edit",
+    "online",
+    "old_reply"
+  ]
+}

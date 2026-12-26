@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看板上快速处理的有几张，按练习里的四小时口径。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看板上快速处理的有几张，按练习里的四小时口径。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换常规那档，四小时以上到八小时。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看板上快速处理的有几张，按练习里的四小时口径。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在明细里给每个点标明所在区间，别把边界算两次。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看板上快速处理的有几张，按练习里的四小时口径。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换常规那档，四小时以上到八小时。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在明细里给每个点标明所在区间，别把边界算两次。"
+    }
+  ]
+}

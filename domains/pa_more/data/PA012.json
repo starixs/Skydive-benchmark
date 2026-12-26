@@ -1,0 +1,28 @@
+{
+  "seed_id": "PA012",
+  "columns": [
+    "预览对象",
+    "允许的显示规范"
+  ],
+  "sources": {
+    "personal": [
+      "个人",
+      "深色"
+    ],
+    "projection": [
+      "投影",
+      "浅色"
+    ]
+  },
+  "state": {
+    "personal": {
+      "title": "个人稿",
+      "theme": "浅色"
+    },
+    "projection": {
+      "title": "会场稿",
+      "theme": "深色"
+    },
+    "system": "自动"
+  }
+}

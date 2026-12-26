@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ090",
+  "category": "装运件测量",
+  "columns": [
+    "立方米",
+    "千克",
+    "已审批"
+  ],
+  "sources": {
+    "C1": [
+      0.4,
+      20,
+      true
+    ],
+    "C2": [
+      0.6,
+      25,
+      true
+    ],
+    "C3": [
+      0.5,
+      30,
+      false
+    ]
+  },
+  "state": {
+    "manifest": null,
+    "official": false
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修下同名任务撤错的问题，拿三十一号试。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换三十二号测，三十一号要留着。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "已经撤回的再点一次要安全返回。"
+  }
+]

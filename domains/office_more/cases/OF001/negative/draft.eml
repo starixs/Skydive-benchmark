@@ -1,0 +1,30 @@
+From: self@example.invalid
+To: lin@example.invalid, jiao@example.invalid
+Subject: =?utf-8?b?5Zui6Zif5Z+56K6t?=
+Message-ID: <training@example.invalid>
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fixture-training"
+
+--fixture-training
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+请参加团队培训，时间见所附日程。
+
+--fixture-training
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invite.ics"
+MIME-Version: 1.0
+
+QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1N5bnRoZXRpYyBXb3Jrc3Bh
+Y2UvL1NjaGVkdWxlcy8vWkgNCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6
+dHJhaW5pbmdAZXhhbXBsZS5pbnZhbGlkDQpEVFNUQU1QOjIwMjcwMjAxVDA3MDAwMFoNClNVTU1B
+Ulk65Zui6Zif5Z+56K6tDQpEVFNUQVJUOjIwMjcwNDA4VDE0MDAwMA0KRFRFTkQ6MjAyNzA0MDhU
+MTQzMDAwDQpBVFRFTkRFRTptYWlsdG86bGluQGV4YW1wbGUuaW52YWxpZA0KQVRURU5ERUU6bWFp
+bHRvOmppYW9AZXhhbXBsZS5pbnZhbGlkDQpCRUdJTjpWQUxBUk0NCkFDVElPTjpESVNQTEFZDQpE
+RVNDUklQVElPTjrmj5DphpINClRSSUdHRVI6LVBUMTBNDQpFTkQ6VkFMQVJNDQpFTkQ6VkVWRU5U
+DQpFTkQ6VkNBTEVOREFSDQo=
+
+--fixture-training--

@@ -1,0 +1,31 @@
+{
+  "seed_id": "BZ021",
+  "category": "部署与使用",
+  "columns": [
+    "导入授权",
+    "导出授权",
+    "导入使用",
+    "导出使用"
+  ],
+  "sources": {
+    "H": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "N": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "S": [
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  "state": {}
+}

@@ -1,0 +1,8 @@
+{
+  "source": "paths.json",
+  "observed": [
+    "a1",
+    "a2",
+    "a10"
+  ]
+}

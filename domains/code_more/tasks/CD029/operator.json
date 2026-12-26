@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "做个最小复现，文件长度是零就能触发的那个。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成只有一个换行符会多一行的那个。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "脚本正常就退出零，复现到故障就退出一。"
+  }
+]

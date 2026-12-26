@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把工单甲标成已读后，列表的总数应该马上跟着变，修这个。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先拿乙测，甲的两条要保留。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "服务器拒绝这次操作时恢复原来的角标。"
+  }
+]

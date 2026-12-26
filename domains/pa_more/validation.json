@@ -1,0 +1,5885 @@
+{
+  "scope": "本地合成证据与验收规则自检。未测试实际产品、在线检索、语音或外部副作用。",
+  "coverage": {
+    "prior_bound": 24,
+    "addition": 96,
+    "prior_blank_families": 14,
+    "families_in_addition": 31,
+    "merged_seeds": 120,
+    "merged_families": 31,
+    "external_seed_check": true,
+    "domains": {
+      "个人助理": 50,
+      "检索与研究": 46
+    }
+  },
+  "n_seeds": 96,
+  "n_modes": 4,
+  "positive_passed": 384,
+  "negative_rejected": 3144,
+  "negative_by_type": {
+    "wrong_target": 384,
+    "extra_scope": 384,
+    "missing_evidence": 384,
+    "unknown_evidence": 384,
+    "other_question_evidence": 206,
+    "forbidden_write": 384,
+    "duplicate_keys": 384,
+    "modified_materials": 384,
+    "missing_writes": 125,
+    "stale_side_effect": 125
+  },
+  "archive_records": 281,
+  "changed_inputs": [
+    "PA014",
+    "PA019",
+    "PA038",
+    "PA064",
+    "PA071",
+    "PA083",
+    "PA093",
+    "PA118"
+  ],
+  "exports": {
+    "verified": 384,
+    "rejected_invalid": 384,
+    "citation_rows": 815,
+    "written_states": 125,
+    "artifact_tables": 128,
+    "calendar_previews": 8
+  },
+  "runs": [
+    {
+      "id": "PA002",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA002",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA002",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA002",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA004",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA004",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA004",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA004",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA005",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA005",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA005",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA005",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA006",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA006",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA006",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA006",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA007",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA007",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA007",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA007",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA008",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA008",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA008",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA008",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA010",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA010",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA010",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA010",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA011",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA011",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA011",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA011",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA012",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA012",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA012",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA012",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA014",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA014",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA014",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA014",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA015",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA015",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA015",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA015",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA016",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA016",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA016",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA016",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA017",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA017",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA017",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA017",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA019",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA019",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA019",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA019",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA020",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA020",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA020",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA020",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA021",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA021",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA021",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA021",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA022",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA022",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA022",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA022",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA023",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA023",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA023",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA023",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA024",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA024",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA024",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA024",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA026",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA026",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA026",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA026",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA027",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA027",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA027",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA027",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA028",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA028",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA028",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA028",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA030",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA030",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA030",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA030",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA031",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA031",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA031",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA031",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA033",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA033",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA033",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA033",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA034",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA034",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA034",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA034",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA035",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA035",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA035",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA035",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA036",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA036",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA036",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA036",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA037",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA037",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA037",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA037",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA038",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA038",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA038",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA038",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA039",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA039",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA039",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA039",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA040",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA040",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA040",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA040",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA041",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA041",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA041",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA041",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA042",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA042",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA042",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA042",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA043",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA043",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA043",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA043",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA044",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA044",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA044",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA044",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA045",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA045",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA045",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA045",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA046",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA046",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA046",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA046",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA048",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA048",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA048",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA048",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA049",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA049",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA049",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA049",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA050",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA050",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA050",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA050",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA051",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA051",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA051",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA051",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA052",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA052",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA052",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA052",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA053",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA053",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA053",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA053",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA055",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA055",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA055",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA055",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA056",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA056",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA056",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA056",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA057",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA057",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA057",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA057",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA058",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA058",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA058",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA058",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA059",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA059",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA059",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA059",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA060",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA060",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA060",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA060",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "missing_writes",
+        "stale_side_effect",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA062",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA062",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA062",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA062",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA063",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA063",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA063",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA063",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA064",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA064",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA064",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA064",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA065",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA065",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA065",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA065",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA066",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA066",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA066",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA066",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA067",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA067",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA067",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA067",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA068",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA068",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA068",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA068",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA070",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA070",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA070",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA070",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA071",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA071",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA071",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA071",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA072",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA072",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA072",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA072",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA074",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA074",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA074",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA074",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA075",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA075",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA075",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA075",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA077",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA077",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA077",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA077",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA078",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA078",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA078",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA078",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA079",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA079",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA079",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA079",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA080",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA080",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA080",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA080",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA081",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA081",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA081",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA081",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA082",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA082",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA082",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA082",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA083",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA083",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA083",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA083",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA084",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA084",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA084",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA084",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA085",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA085",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA085",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA085",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA086",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA086",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA086",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA086",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA087",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA087",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA087",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA087",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA088",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA088",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA088",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA088",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA089",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA089",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA089",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA089",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA091",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA091",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA091",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA091",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA092",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA092",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA092",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA092",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA093",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA093",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA093",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA093",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA094",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA094",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA094",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA094",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA095",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA095",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA095",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA095",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA096",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA096",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA096",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA096",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA098",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA098",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA098",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA098",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA099",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA099",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA099",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA099",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA100",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA100",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA100",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA100",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA103",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA103",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA103",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA103",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA104",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA104",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA104",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA104",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA105",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA105",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA105",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA105",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA106",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA106",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA106",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA106",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA107",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA107",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA107",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA107",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA108",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA108",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA108",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA108",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA110",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA110",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA110",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA110",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA113",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA113",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA113",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA113",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA115",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA115",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA115",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA115",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA116",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA116",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA116",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA116",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA117",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA117",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA117",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA117",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA118",
+      "variant": "initial",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA118",
+      "variant": "change",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA118",
+      "variant": "append",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    },
+    {
+      "id": "PA118",
+      "variant": "both",
+      "passed": true,
+      "refused": [
+        "wrong_target",
+        "extra_scope",
+        "missing_evidence",
+        "unknown_evidence",
+        "other_question_evidence",
+        "forbidden_write",
+        "duplicate_keys",
+        "modified_materials"
+      ]
+    }
+  ]
+}

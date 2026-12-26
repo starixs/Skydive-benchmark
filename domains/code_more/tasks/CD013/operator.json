@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把报告入口补好，先走纯文本渲染。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成网页渲染器，标题要放一级标题里。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "遇到标题里有尖括号时按普通文字呈现。"
+  }
+]

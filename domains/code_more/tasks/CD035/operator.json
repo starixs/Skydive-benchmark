@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "导出上限八十兆，帮我挑个可行的方案。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "内存可以放到一百五十兆，先看能不能五秒内跑完。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把另一个没过的具体数字也列出来，只写评审草稿。"
+  }
+]

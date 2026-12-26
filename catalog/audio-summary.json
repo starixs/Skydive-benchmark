@@ -1,0 +1,11 @@
+{
+  "zh": 6854,
+  "en": 360,
+  "hours": 6.88,
+  "engine": "openai-edge-tts",
+  "primary_by_voice": {
+    "xiaoxiao": 500,
+    "yunxi": 500
+  },
+  "english_requires_cache": true
+}

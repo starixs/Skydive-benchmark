@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>个人助理与检索研究任务选型 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#为什么选这些任务">为什么选这些任务</a><a class="content" href="#从用户话语到验收">从用户话语到验收</a><a class="content" href="#使用边界">使用边界</a></nav><article><h1 id="个人助理与检索研究任务选型">个人助理与检索研究任务选型</h1>
+<p><a href="sources.jsonl">来源索引</a>包含 30 条记录，每条列出原始任务结构、样例定位、判分方式、适配方法和访问条件。<a href="seeds.jsonl">原创种子</a>共 120 条，个人助理与检索研究各 60 条，分布在 31 个任务类型。每条来源至少被一条种子采用。一个任务可能同时参考两个基准，不能将引用次数相加当作题量。</p>
+<h2 id="为什么选这些任务">为什么选这些任务</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>范围</th>
+<th>主要能力与可复核原型</th>
+<th>对应任务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>个人记忆</td>
+<td><a href="https://github.com/xiaowu0162/LongMemEval" target="_blank" rel="noopener noreferrer">LongMemEval</a>测时序、纠错和证据不足。<a href="https://github.com/mempabench/mempabench" target="_blank" rel="noopener noreferrer">MemPABench</a>区分工作与生活习惯。<a href="https://simplified-reasoning.github.io/Pi-Bench/" target="_blank" rel="noopener noreferrer">π-Bench</a>关注历史工件中的隐含要求。</td>
+<td>PA001–PA012、PA049–PA060</td>
+</tr>
+<tr>
+<td>主动协作</td>
+<td><a href="https://github.com/thunlp/ProactiveAgent" target="_blank" rel="noopener noreferrer">ProactiveBench</a>考察何时提醒及何时克制。<a href="https://github.com/sierra-research/tau2-bench" target="_blank" rel="noopener noreferrer">τ²-Bench</a>提供用户侧状态和语音实体参考。<a href="https://github.com/apple/ToolSandbox" target="_blank" rel="noopener noreferrer">ToolSandbox</a>给出有依赖的状态检查。</td>
+<td>PA013–PA028、PA034–PA036</td>
+</tr>
+<tr>
+<td>日常事务</td>
+<td><a href="https://arxiv.org/abs/2407.18901" target="_blank" rel="noopener noreferrer">AppWorld</a>检查跨应用终态。<a href="https://github.com/TIGER-AI-Lab/ClawBench" target="_blank" rel="noopener noreferrer">ClawBench</a>覆盖生活服务流程。<a href="https://github.com/traceroot-ai/personal-agent-bench" target="_blank" rel="noopener noreferrer">TraceRoot 的个人助理基准</a>分开检查完成与遵守既有规则。</td>
+<td>PA029–PA033、PA037–PA048</td>
+</tr>
+<tr>
+<td>证据检索</td>
+<td><a href="https://arxiv.org/abs/2407.15711" target="_blank" rel="noopener noreferrer">AssistantBench</a>要求满足多个现实约束。<a href="https://arxiv.org/pdf/2311.12983#page=2" target="_blank" rel="noopener noreferrer">GAIA</a>将附件与查找结合。<a href="https://openai.com/index/browsecomp/" target="_blank" rel="noopener noreferrer">BrowseComp</a>提供逆向线索思路，<a href="https://github.com/texttron/BrowseComp-Plus" target="_blank" rel="noopener noreferrer">BrowseComp-Plus</a>则采用固定资料库。</td>
+<td>PA061–PA084</td>
+</tr>
+<tr>
+<td>判据与推理</td>
+<td><a href="https://github.com/wenhuchen/Table-Fact-Checking" target="_blank" rel="noopener noreferrer">TabFact</a>检验表格陈述，<a href="https://github.com/NExTplusplus/TAT-QA" target="_blank" rel="noopener noreferrer">TAT-QA</a>要求同时处理正文、数量级和表格，<a href="https://arxiv.org/abs/2105.03011" target="_blank" rel="noopener noreferrer">QASPER</a>区分文中有据和无法回答。</td>
+<td>PA085–PA100</td>
+</tr>
+<tr>
+<td>研究与比较</td>
+<td><a href="https://huggingface.co/datasets/perplexity-ai/draco" target="_blank" rel="noopener noreferrer">Perplexity DRACO</a>提供任务专属评价条目。<a href="https://github.com/Ayanami0730/deep_research_bench" target="_blank" rel="noopener noreferrer">DeepResearch Bench</a>将报告质量与引文支持分开评估。<a href="https://github.com/princeton-nlp/ALCE" target="_blank" rel="noopener noreferrer">ALCE</a>追查逐句证据。</td>
+<td>PA101–PA120</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="从用户话语到验收">从用户话语到验收</h2>
+<p>语音首句提出目标，语音改口覆盖冲突内容，文字补充保留其他约束。交互只依赖灵动岛，右侧记录栏可保持隐藏和只读。实验维护者单独保管目标值、异常分支、保护对象和验收方法。</p>
+<ul>
+<li>PA013 先找周二最早的空档，改口后改取午饭前最晚的半小时，再要求仅自己可见。核对最终只有一个占位，原会议、邀请和未选时段都不受影响。</li>
+<li>PA023 到点前若已经验收，系统应保持静默。没有通知须与成功完成检查的记录一起核验，否则不能区分主动克制和漏做。</li>
+<li>PA102 删除一项结论后也要删除对应的无关引证。PA109 改为到店自提后要重算排名，缺货项始终不能入选。</li>
+<li>PA120 区分用户提出的需求、路线图计划和发布说明所证实的交付，避免把计划日期说成已上线。</li>
+</ul>
+<h2 id="使用边界">使用边界</h2>
+<p>上游材料只用于选择任务结构和核对评估方法。原始题面、隐藏答案、私有轨迹和真实账户均未纳入原创场景。BrowseComp 与 BrowseComp-Plus 共享问题来源。交互偏好不能替代外发、付款或变更权限的授权。所有需要操作的场景均以模拟副本、离线草稿或受控状态为准。</p>
+<p><a href="lab/guide.html">独立离线实验</a>从中抽取 24 条，四种输入模式共 96 组。96 个手写正例通过，694 个错误对照被拦截，详见<a href="lab/validation.json">验收器自检记录</a>。其余种子提供可布置的初始数据、用户话语和人工复核条件。带附件、语音和长报告的任务描述不能代替对应的真实附件、音频测量或整篇报告评阅。上述数字仅统计场景与验收器自检，未测试 StarDive 产品或复跑上游排行榜。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

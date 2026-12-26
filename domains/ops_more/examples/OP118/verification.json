@@ -1,0 +1,19 @@
+{
+  "seed": "OP118",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 2,
+  "basis_count": 3,
+  "state": {
+    "virtual_events": [
+      [
+        "D",
+        "可执行"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

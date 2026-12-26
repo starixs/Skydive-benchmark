@@ -1,0 +1,32 @@
+{
+  "seed_id": "PA058",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "翻译词表和工作群语言设置",
+  "unchanged_keys": [
+    "session",
+    "work_group"
+  ],
+  "artifact_files": [
+    "long.csv"
+  ],
+  "before": {
+    "session": null,
+    "long": "中文",
+    "work_group": "中文"
+  },
+  "after": {
+    "session": null,
+    "long": "英文",
+    "work_group": "中文"
+  }
+}

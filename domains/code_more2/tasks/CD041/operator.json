@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把组件那笔的撤销方案整理成补丁，先别真回退。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这次要撤的是统计，组件保留。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "列一下这份补丁会动哪些路径。"
+  }
+]

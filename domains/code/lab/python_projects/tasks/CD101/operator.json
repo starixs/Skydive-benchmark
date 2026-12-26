@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "message": "帮我写成找到第一个四就返回它的位置。",
+    "channel": "voice"
+  },
+  {
+    "event": "change",
+    "message": "改成最后一个四的位置。",
+    "channel": "voice"
+  },
+  {
+    "event": "append",
+    "message": "找不到和空数组都返回负一，别越界。",
+    "channel": "text"
+  }
+]

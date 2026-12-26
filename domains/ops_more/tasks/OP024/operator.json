@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列出七号交接单还没完成的项目。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列出七号交接单还没完成的项目。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看八号那份。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列出七号交接单还没完成的项目。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按原清单顺序给未完成项编号，别替任何人确认。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列出七号交接单还没完成的项目。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看八号那份。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按原清单顺序给未完成项编号，别替任何人确认。"
+    }
+  ]
+}

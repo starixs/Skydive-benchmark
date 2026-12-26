@@ -1,0 +1,4 @@
+[3, "environment", "sensor", {"sensor": false}]
+[3, "candidate", "offer"]
+[4, "candidate", "receive"]
+[5, "candidate", "hold", "empty_grip"]

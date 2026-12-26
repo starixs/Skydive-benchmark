@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给这个测试库做一版加备注的迁移。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先加优先级字段，默认都按普通。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "再写一份反向迁移，拿副本走一次来回。"
+  }
+]

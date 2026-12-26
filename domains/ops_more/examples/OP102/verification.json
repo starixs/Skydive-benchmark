@@ -1,0 +1,21 @@
+{
+  "seed": "OP102",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 2,
+  "basis_count": 2,
+  "state": {
+    "local_records": [
+      [
+        "D2"
+      ],
+      [
+        "D3"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

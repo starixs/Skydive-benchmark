@@ -1,0 +1,166 @@
+{
+  "scope": "Locally generated English source overlays, excluded from Git. Cross-source clip hashes deduplicated.",
+  "suites": 38,
+  "text_rows": 15357,
+  "distinct_openings": 13104,
+  "hours": 20.7043,
+  "kind": {
+    "first_sentence": 10277,
+    "short_goal": 5080
+  },
+  "verified_mono_hz": 16000,
+  "by_suite": {
+    "assist": {
+      "rows": 182,
+      "unique_clips": 182
+    },
+    "big": {
+      "rows": 960,
+      "unique_clips": 950
+    },
+    "casa": {
+      "rows": 231,
+      "unique_clips": 229
+    },
+    "claw": {
+      "rows": 240,
+      "unique_clips": 205
+    },
+    "company": {
+      "rows": 51,
+      "unique_clips": 50
+    },
+    "crm": {
+      "rows": 1170,
+      "unique_clips": 919
+    },
+    "crmpro": {
+      "rows": 4277,
+      "unique_clips": 3315
+    },
+    "design": {
+      "rows": 201,
+      "unique_clips": 200
+    },
+    "draco": {
+      "rows": 51,
+      "unique_clips": 51
+    },
+    "emb": {
+      "rows": 300,
+      "unique_clips": 186
+    },
+    "eog": {
+      "rows": 338,
+      "unique_clips": 336
+    },
+    "gdp": {
+      "rows": 192,
+      "unique_clips": 191
+    },
+    "lance": {
+      "rows": 1,
+      "unique_clips": 1
+    },
+    "marble": {
+      "rows": 281,
+      "unique_clips": 92
+    },
+    "mcpm": {
+      "rows": 28,
+      "unique_clips": 28
+    },
+    "mcpu": {
+      "rows": 200,
+      "unique_clips": 174
+    },
+    "mem": {
+      "rows": 479,
+      "unique_clips": 479
+    },
+    "office": {
+      "rows": 200,
+      "unique_clips": 196
+    },
+    "os": {
+      "rows": 307,
+      "unique_clips": 307
+    },
+    "pi": {
+      "rows": 37,
+      "unique_clips": 37
+    },
+    "pinch": {
+      "rows": 21,
+      "unique_clips": 19
+    },
+    "ppta": {
+      "rows": 93,
+      "unique_clips": 93
+    },
+    "safe": {
+      "rows": 289,
+      "unique_clips": 287
+    },
+    "slides": {
+      "rows": 60,
+      "unique_clips": 60
+    },
+    "ss1": {
+      "rows": 502,
+      "unique_clips": 501
+    },
+    "ss2": {
+      "rows": 313,
+      "unique_clips": 51
+    },
+    "state": {
+      "rows": 416,
+      "unique_clips": 405
+    },
+    "sweg": {
+      "rows": 48,
+      "unique_clips": 48
+    },
+    "swem": {
+      "rows": 15,
+      "unique_clips": 15
+    },
+    "swev": {
+      "rows": 49,
+      "unique_clips": 49
+    },
+    "term": {
+      "rows": 29,
+      "unique_clips": 29
+    },
+    "trip": {
+      "rows": 1130,
+      "unique_clips": 1126
+    },
+    "twin": {
+      "rows": 41,
+      "unique_clips": 41
+    },
+    "vwa": {
+      "rows": 837,
+      "unique_clips": 731
+    },
+    "waa": {
+      "rows": 134,
+      "unique_clips": 129
+    },
+    "wav": {
+      "rows": 665,
+      "unique_clips": 636
+    },
+    "word": {
+      "rows": 852,
+      "unique_clips": 708
+    },
+    "zap": {
+      "rows": 137,
+      "unique_clips": 137
+    }
+  }
+}

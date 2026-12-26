@@ -1,0 +1,4 @@
+﻿文件,编号,版本,状态,修订自,起页,止页,SHA256,跳转
+scan-1.pdf,A017,1,历史,,1,2,17ca066665dd9d8db53ba20f13e30e2e6603a1c8b29b581e984cb68784d49e92,../input/scan-1.pdf#page=1
+scan-2.pdf,B008,1,现行,,1,1,3ee69989b8e8533c7bc0b1d8c6663277f8661cac662fe0c6166dd23af9ac194b,../input/scan-2.pdf#page=1
+scan-3.pdf,A017,2,现行,scan-1.pdf,1,3,24d22d48a07fe5d3404a0962e2e02ccae0743c033e3b6cd670b78b32874053e1,../input/scan-3.pdf#page=1

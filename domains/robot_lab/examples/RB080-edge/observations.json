@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "totals": [
+      15,
+      {
+        "new": [
+          5,
+          10,
+          5,
+          50
+        ],
+        "known": [
+          8,
+          10,
+          2,
+          80
+        ]
+      }
+    ],
+    "gap": [
+      16,
+      30
+    ],
+    "duplicates": [
+      17,
+      1
+    ]
+  },
+  "hold": null,
+  "position_trace": []
+}

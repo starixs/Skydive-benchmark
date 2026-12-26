@@ -1,0 +1,12 @@
+[
+  [
+    "grant",
+    "ui/title.css"
+  ],
+  [
+    "apply",
+    "ui/title.css",
+    "white-space",
+    "normal"
+  ]
+]

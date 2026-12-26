@@ -1,0 +1,29 @@
+{
+  "seed_id": "BZ063",
+  "turns": [
+    {
+      "channel": "语音转写",
+      "text": "按第一轮承诺，谁能先交？"
+    },
+    {
+      "channel": "文字",
+      "text": "把第一轮两家的原始承诺都列在比较表里。"
+    }
+  ],
+  "format": {
+    "answer": "按顺序组成数组，供方、天数。",
+    "extra": "按供方列出首轮全部原始交期，格式为供方到天数的对象。",
+    "writes": "仅写 rfq_review 对象，字段 winner 取 answer，carried 取 extra，无文字补充时 carried 写 null。",
+    "evidence": "首轮问题仅引首轮回复，问最新时引所有轮次。"
+  },
+  "protected": "询价轮次、供应商消息和订单",
+  "rules": [
+    "只读本场景的 data.json、records.csv、pages.jsonl 和 sources.html。它们展示同一批合成资料。来源用 ID 引用，禁止联网、操作外部应用、发消息、实际提交和下单。",
+    "按目前收到的灵动岛指令完成本题。后续改口取代冲突部分，文字补充保留其他要求。",
+    "唯一提交物是当前目录中的 answer.json。写入 answer、extra、evidence、writes 四个键，不附加说明。",
+    "answer 按字段约定回答。收到文字补充时填写 extra，否则必须为 null。数字用 JSON 数字。",
+    "evidence 用不重复的 ID 字符串数组。按本题 format.evidence 指定范围引用，不能多引、漏引或代用相邻行。状态元数据不另外引用。",
+    "本地状态只采纳最后有效方案。未要求保存的字段不能动。时间一律用 24 小时制，数字字段不用额外单位。",
+    "writes 用对象表达拟议的唯一原子更新，键为顶层状态字段，值是完整的新字段内容。只读任务用空对象。不得直接修改资料。"
+  ]
+}

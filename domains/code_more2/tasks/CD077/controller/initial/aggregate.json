@@ -1,0 +1,4 @@
+{
+  "function": "avg",
+  "null_policy": "skip"
+}

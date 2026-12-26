@@ -1,0 +1,10 @@
+{
+  "required": [
+    "设备",
+    "现象"
+  ],
+  "room_visible_when": "上门",
+  "room_required_when": "上门",
+  "remove_when_hidden": true,
+  "mode": "预览"
+}

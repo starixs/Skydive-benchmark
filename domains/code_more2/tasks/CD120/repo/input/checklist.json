@@ -1,0 +1,14 @@
+{
+  "A": {
+    "rollback": false,
+    "linux": "passed",
+    "mac": "passed",
+    "windows": "passed"
+  },
+  "B": {
+    "rollback": true,
+    "linux": "passed",
+    "mac": "passed",
+    "windows": "not_run"
+  }
+}

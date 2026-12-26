@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把一月的明细整理成干净的表，去掉汇总行。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把一月的明细整理成干净的表，去掉汇总行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把二月也接在后面。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把一月的明细整理成干净的表，去掉汇总行。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每条明细加来源月份，只保留一次表头。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把一月的明细整理成干净的表，去掉汇总行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把二月也接在后面。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每条明细加来源月份，只保留一次表头。"
+    }
+  ]
+}

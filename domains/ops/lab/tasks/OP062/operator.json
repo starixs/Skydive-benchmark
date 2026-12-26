@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "整体完成率按件数算，放到指标卡上。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "改成两个区域的完成率各占一半。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "保留一位小数，旁边列两个区域各自的比例。"
+  }
+]

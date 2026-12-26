@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟这次失败后，还有哪些步骤被挡住。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟这次失败后，还有哪些步骤被挡住。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "假设汇总这一步重试成功，现在能接着跑哪一步。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟这次失败后，还有哪些步骤被挡住。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "已经成功的步骤不要再执行，附上依赖状态表。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟这次失败后，还有哪些步骤被挡住。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "假设汇总这一步重试成功，现在能接着跑哪一步。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "已经成功的步骤不要再执行，附上依赖状态表。"
+    }
+  ]
+}

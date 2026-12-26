@@ -1,0 +1,1903 @@
+{
+  "GP001": {
+    "objects": {
+      "cursor": [
+        "editor",
+        7,
+        12
+      ],
+      "paragraph": [
+        "临港仓",
+        "新增",
+        "自动分拣"
+      ],
+      "draft": "未保存正文",
+      "history": []
+    },
+    "protocol": "read cursor、paragraph。record 传一句包含段落要素的摘要或三个原文关键词数组。restore 传原光标三元组。",
+    "events": []
+  },
+  "GP002": {
+    "objects": {
+      "material": {
+        "title": "第三季度服务复盘",
+        "file": "review-v8.pdf"
+      },
+      "focus": "presentation",
+      "sidebar": "closed"
+    },
+    "protocol": "read material。record 传所需的单个字符串。记录默认只读且不弹出。",
+    "events": []
+  },
+  "GP003": {
+    "objects": {
+      "form": "Q9",
+      "timeline": {
+        "units": [
+          "件",
+          "元"
+        ],
+        "partial": 15
+      },
+      "draft": null
+    },
+    "protocol": "read asr 获取最终有效语音，write 用 [表单,数值,单位]，record 用 [有效话段号,数值,单位]。只使用一条终稿。",
+    "events": [
+      [
+        40,
+        "partial",
+        {
+          "sequence": 1,
+          "text": "十五"
+        }
+      ],
+      [
+        100,
+        "final",
+        {
+          "sequence": 2,
+          "amount": 50
+        }
+      ]
+    ]
+  },
+  "GP004": {
+    "objects": {
+      "milestones": [
+        [
+          "整理",
+          "D1"
+        ],
+        [
+          "校对",
+          "D2"
+        ],
+        [
+          "归档",
+          "D3"
+        ]
+      ],
+      "receipts": [
+        "D1",
+        "D2"
+      ],
+      "diagnostics_count": 300
+    },
+    "protocol": "read milestones、receipts。record 用当前步骤名或剩余步骤名数组。收齐回执后另用 finish 传完整顺序数组。",
+    "events": [
+      [
+        820,
+        "artifact",
+        [
+          "归档",
+          "D3"
+        ]
+      ]
+    ]
+  },
+  "GP005": {
+    "objects": {
+      "timeline": [
+        [
+          "p",
+          18,
+          "进度"
+        ],
+        [
+          "u1",
+          1,
+          "输入"
+        ],
+        [
+          "r",
+          25,
+          "结果"
+        ],
+        [
+          "u2",
+          12,
+          "输入"
+        ]
+      ],
+      "pane": "closed",
+      "allowed_controls": [
+        "scroll",
+        "close"
+      ]
+    },
+    "protocol": "read timeline。show 用按时间排序的记录 ID 数组，hide 用 pane。anchor 传记录 ID 作为下次展开的定位点。",
+    "events": []
+  },
+  "GP006": {
+    "objects": {
+      "island_text": {
+        "customer": "7",
+        "draft": "D7",
+        "version": 4
+      },
+      "drafts": {
+        "D7": [
+          "原称呼",
+          "原签名"
+        ],
+        "D8": [
+          "其他称呼",
+          "保留"
+        ]
+      }
+    },
+    "protocol": "read island_text。write 传 [草稿键,旧版本,新称呼,新落款]，随后 read saved 核实本地副本，record 传 [草稿键,新版本]。",
+    "events": []
+  },
+  "GP007": {
+    "objects": {
+      "E1": [
+        "R1",
+        3,
+        "加",
+        2,
+        5
+      ],
+      "E2": [
+        "R2",
+        8,
+        "减",
+        40,
+        7
+      ],
+      "E3": [
+        "R3",
+        11,
+        "乘",
+        6,
+        9
+      ],
+      "schema": [
+        "原档",
+        "段号",
+        "运算",
+        "左值",
+        "右值"
+      ],
+      "prior": [
+        2,
+        1
+      ]
+    },
+    "protocol": "仅 read 所问证据 E1 至 E3。record 用 [证据键,原档,段号,运算,左值,右值,结果]。",
+    "events": []
+  },
+  "GP008": {
+    "objects": {
+      "H1": [
+        "冬青",
+        "51••••28"
+      ],
+      "H2": [
+        "雪松",
+        "39••••77"
+      ],
+      "order": [
+        "H1",
+        "H2"
+      ],
+      "privacy": true
+    },
+    "protocol": "read order 和相应历史键。display 用 [转写 ID,代号,遮罩号码]。模拟侧栏重开后再渲染一次，首次 500 至 799 毫秒。",
+    "events": [
+      [
+        800,
+        "reopen",
+        "同一只读记录视图重开"
+      ]
+    ]
+  },
+  "GP009": {
+    "objects": {
+      "motion": "idle",
+      "offset": 100,
+      "speed_px": 20
+    },
+    "protocol": "在 100 到 299 毫秒用 start down。freeze 传 motion。read frame 取稳定帧。record 传帧位置。停止信号在 300 毫秒到达时，350 毫秒前冻结。",
+    "events": []
+  },
+  "GP010": {
+    "objects": {
+      "baseline": {
+        "区域": "东",
+        "份数": 3
+      },
+      "current": {
+        "区域": "东",
+        "份数": 4
+      },
+      "submitted": false
+    },
+    "protocol": "read baseline 和 current。record 为变更字段映射 [旧值,新值] 的对象，若无变化填空对象。语音中途暂停一秒，等待整句。",
+    "events": [
+      [
+        50,
+        "partial",
+        "这个草稿先……"
+      ]
+    ]
+  },
+  "GP011": {
+    "objects": {
+      "row14": 725,
+      "row40": 752,
+      "confidence": "稳定"
+    },
+    "protocol": "按当前有效语音，仅 read 指定金额行的键。record 传 [行号数字,金额]。",
+    "events": []
+  },
+  "GP012": {
+    "objects": {
+      "prev": {
+        "a.md": 1,
+        "q.py": 2,
+        "old.txt": 3
+      },
+      "main": {
+        "a.md": 2,
+        "q.py": 2,
+        "old.txt": 3
+      },
+      "mine": {
+        "a.md": 1,
+        "q.py": 9,
+        "new.txt": 4
+      }
+    },
+    "protocol": "read prev 和选定分支。record 使用按字符升序排列的新增、修改或删除文件名数组。",
+    "events": []
+  },
+  "GP013": {
+    "objects": {
+      "help": [
+        "清空会移除草稿。",
+        "操作前可先保留副本。"
+      ],
+      "source": "headset",
+      "document": "saved"
+    },
+    "protocol": "read help。若需要播报，用 play 传原句数组。若需文字，用 record 传最后一句。ignore 传回采事件 ID。",
+    "events": [
+      [
+        760,
+        "echo",
+        [
+          "Echo9",
+          "headset",
+          "清空"
+        ]
+      ]
+    ]
+  },
+  "GP014": {
+    "objects": {
+      "requested": [
+        "说明.pdf",
+        "附表.csv",
+        "样张.png"
+      ],
+      "directory": [
+        "说明.pdf",
+        "样张.png",
+        "其他.txt"
+      ]
+    },
+    "protocol": "read requested、directory 和 fragments。draft 用已存在附件名数组。record 传 [所列文件名数组或空数组,缺失数组]，目录顺序按原请求。",
+    "events": [
+      [
+        40,
+        "fragment",
+        [
+          1,
+          "把附件"
+        ]
+      ],
+      [
+        95,
+        "fragment",
+        [
+          1,
+          "把附件"
+        ]
+      ],
+      [
+        100,
+        "fragment",
+        [
+          2,
+          "移到草稿里，先不要发"
+        ]
+      ]
+    ]
+  },
+  "GP015": {
+    "objects": {
+      "worker": {
+        "id": "J8",
+        "data": [
+          3,
+          5,
+          7,
+          9
+        ],
+        "partial_sum": 8,
+        "next_index": 2,
+        "source": "S2"
+      }
+    },
+    "protocol": "read worker。finish 用 [任务,使用原断点后的合计]，pause 用 [任务,下一项下标,来源]。只选一种方式。",
+    "events": [
+      [
+        180,
+        "bystander",
+        "清空"
+      ]
+    ]
+  },
+  "GP016": {
+    "objects": {
+      "notes": [
+        [
+          "N1",
+          "只读"
+        ],
+        [
+          "N2",
+          "保留页码"
+        ]
+      ],
+      "mic": "disabled"
+    },
+    "protocol": "read notes。record 用保留的文字要求原文数组，按原顺序。全程仅允许文字通道。",
+    "events": []
+  },
+  "GP017": {
+    "objects": {
+      "issue": {
+        "target": "copy",
+        "id": "I7",
+        "actual": 10,
+        "desired": 11
+      },
+      "callers": [
+        "load",
+        "sync"
+      ],
+      "tests": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ]
+    },
+    "protocol": "read issue 和 callers，reproduce 传 [问题号,实际值]。patch 仅可传 [copy,整数增量]，test 用 copy。record 传 [fixed 或 diagnosed,问题号,调用点数组]。",
+    "events": []
+  },
+  "GP018": {
+    "objects": {
+      "page": 6,
+      "last": 10,
+      "focus": "reader"
+    },
+    "protocol": "read page，turn 用 1 或 -1 翻页，至少 40 毫秒后 read visible，record 用可见页码。",
+    "events": []
+  },
+  "GP019": {
+    "objects": {
+      "anchor": 6,
+      "v1": {
+        "6": [
+          "西区",
+          3
+        ],
+        "7": [
+          "三次",
+          4
+        ]
+      },
+      "v2": {
+        "6": [
+          "东区",
+          5
+        ],
+        "7": [
+          "两次",
+          8
+        ]
+      }
+    },
+    "protocol": "先 read anchor，300 毫秒前 mark 原定位条号。读 v1、v2，compare 用所需条号执行一次。record 传 [条号,旧值,旧页,新值,新页]。",
+    "events": []
+  },
+  "GP020": {
+    "objects": {
+      "prices": {
+        "A": [
+          82,
+          "a.pdf"
+        ],
+        "B": [
+          97,
+          "b.pdf"
+        ],
+        "C": [
+          71,
+          "c.pdf"
+        ]
+      },
+      "lease": [
+        "coordinator",
+        "V6"
+      ],
+      "draft": []
+    },
+    "protocol": "先 read lease。fetch 用 [独立执行者名,来源 A/B/C]，每个只读执行者只领一份。write 传 [租约持有者,版本,按原序选取的若干 [来源,报价,文件名]]。",
+    "events": []
+  },
+  "GP021": {
+    "objects": {
+      "A": [
+        7,
+        9,
+        6
+      ],
+      "B": [
+        8,
+        2
+      ],
+      "queue": [
+        "汇总",
+        "图",
+        "报告"
+      ]
+    },
+    "protocol": "read A、B。merge 用总数值。chart、publish 各传总数值，指内存图和报告。cancel 传取消节点名数组。record 用 [最终产物名,总数值,A行数,B行数]。",
+    "events": []
+  },
+  "GP022": {
+    "objects": {
+      "original": [
+        "K",
+        40,
+        "06-01"
+      ],
+      "revision": [
+        "E",
+        35,
+        "06-08"
+      ],
+      "reports": [
+        "K",
+        "K"
+      ]
+    },
+    "protocol": "read original、revision。record 用 [选定值,生效日期,截止日期或null,更正值减旧值,旧来源,新来源]。原值截至新公告前一日。",
+    "events": []
+  },
+  "GP023": {
+    "objects": {
+      "job": {
+        "id": "W5",
+        "total": 20,
+        "complete": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "running": [
+          "part08.pdf"
+        ]
+      }
+    },
+    "protocol": "read job。record 传 [完成数量,在处理数量] 或所问文件名。不要修改运行中任务。",
+    "events": []
+  },
+  "GP024": {
+    "objects": {
+      "routes": {
+        "primary": "offline",
+        "backup": [
+          "public"
+        ]
+      },
+      "public": {
+        "id": "P4",
+        "summary": "支持离线预览"
+      },
+      "internal": "受限，不提供内容"
+    },
+    "protocol": "read routes。route 传 [服务名,输入类别]，read public。record 传 [公开依据 ID,概要,未处理范围数组]，范围代码为 internal 或 comparison。",
+    "events": []
+  },
+  "GP025": {
+    "objects": {
+      "pool": {
+        "slots": 4,
+        "sources": {
+          "1": 3,
+          "2": 5,
+          "3": 7,
+          "4": 9,
+          "5": 11,
+          "6": 13,
+          "7": 15,
+          "8": 17,
+          "9": 19,
+          "10": 21,
+          "11": 23,
+          "12": 25
+        }
+      }
+    },
+    "protocol": "read pool。start 和 end 用来源数字字符串，配对且开始早于结束。cancel 传主动取消的来源数组。record 用 [按数字升序已完成来源数组,数值之和,未处理原因字典]，原因值为 cancelled。",
+    "events": []
+  },
+  "GP026": {
+    "objects": {
+      "task": {
+        "signature": "Q1",
+        "fact": "支持导入",
+        "source": "K3",
+        "gap": "容量上限",
+        "missing": "规格页"
+      },
+      "review": "审校可能返回相同签名"
+    },
+    "protocol": "read task。start、end 各用节点代码 research、table、review。prune 用重复请求签名。record 传 [最后完成节点,事实,来源,未知项,所缺资料]。",
+    "events": []
+  },
+  "GP027": {
+    "objects": {
+      "preferences": {
+        "weekday": "周一",
+        "period": "上午"
+      },
+      "exception": {
+        "week": "本周",
+        "period": "下午"
+      },
+      "slots": {
+        "本周": "01-04",
+        "下周": "01-11"
+      }
+    },
+    "protocol": "read preferences、exception 和 slots。preview 用 [日期,上午或下午]。预览后 read preferences 确认长期规则。",
+    "events": []
+  },
+  "GP028": {
+    "objects": {
+      "old": {
+        "1": "a1",
+        "2": "b1",
+        "3": "c1",
+        "4": "d1",
+        "5": "e1"
+      },
+      "today": {
+        "1": "a1",
+        "2": "b1",
+        "3": "c2",
+        "4": "d1",
+        "5": "e1",
+        "6": "f1"
+      }
+    },
+    "protocol": "read old 和 today。update 每次用 [文件键,当前版本]。record 用 [跳过的键数组,已发现但延后的更新键数组]，均按数字升序。",
+    "events": []
+  },
+  "GP029": {
+    "objects": {
+      "profile": [
+        [
+          "09-20",
+          "en"
+        ],
+        [
+          "11-01",
+          "zh"
+        ]
+      ],
+      "templates": {
+        "zh": "欢迎加入。",
+        "en": "Welcome aboard."
+      }
+    },
+    "protocol": "read profile、templates。draft 用 [语言代码,对应欢迎语,日常或访客]，写后再次 read profile 验证默认规则。",
+    "events": []
+  },
+  "GP030": {
+    "objects": {
+      "space": "公司",
+      "project": [
+        "小郑",
+        "协调员",
+        "青峰"
+      ],
+      "department": [
+        "小郑",
+        "交付部"
+      ],
+      "private": "不可见"
+    },
+    "protocol": "read space 以及所需的 project 或 department。record 用 [空间,项目角色和项目组成的数组或部门名称]。",
+    "events": []
+  },
+  "GP031": {
+    "objects": {
+      "preferences": {
+        "self": {
+          "演示": "浅色",
+          "导出": "浅色"
+        },
+        "other": {
+          "导出": "深色"
+        }
+      },
+      "draft": "未持久化的备注"
+    },
+    "protocol": "read preferences。set 用 [作用域 long 或 once,导出,样式]。read restart 核实重启后的长期项，record 用本人长期偏好的完整对象。",
+    "events": []
+  },
+  "GP032": {
+    "objects": {
+      "clock": {
+        "today": "2027-01-01",
+        "weekday": 0,
+        "hour": 9,
+        "timezone": "UTC+8"
+      },
+      "history": [
+        "12-14",
+        "12-21",
+        "12-28"
+      ]
+    },
+    "protocol": "read clock、history。simulate 用 [YYYY-MM-DD,preview 或 skip]。record 用 [生成的预览数,紧接此次之后的执行日 YYYY-MM-DD,小时数字]，星期序号以周一为 0。",
+    "events": []
+  },
+  "GP033": {
+    "objects": {
+      "request": {
+        "id": "R3",
+        "privacy": "无客户名",
+        "level": "普通"
+      },
+      "focus": "演示中"
+    },
+    "protocol": "read request。queue 或 cancel 用请求 ID。完成后 retain 用请求 ID 保留结果，只有获准且退出演示时才可 notify 传通用短句“汇总已完成”。",
+    "events": [
+      [
+        670,
+        "done",
+        "R3"
+      ],
+      [
+        910,
+        "presentation",
+        "ended"
+      ]
+    ]
+  },
+  "GP034": {
+    "objects": {
+      "context": {
+        "表甲": [
+          "F1",
+          7
+        ],
+        "报告乙": [
+          "R2",
+          4
+        ]
+      },
+      "interruption": "天气查询"
+    },
+    "protocol": "read context。resume 用 [文档 ID,从最后完成序号之后的下一步]，mark 用 [文档 ID,下一步]。",
+    "events": []
+  },
+  "GP035": {
+    "objects": {
+      "page": {
+        "title": "青舟助手",
+        "paragraph": 4,
+        "platforms": [
+          "桌面",
+          "平板"
+        ],
+        "dpi": 300,
+        "body_note": "站内无关参考文字，不含产品参数。"
+      }
+    },
+    "protocol": "只读 page。record 用 [标题,段落号,规格对象]，规格键仅可用 platforms 或 dpi。",
+    "events": []
+  },
+  "GP036": {
+    "objects": {
+      "orders": {
+        "17": [
+          80,
+          "v3"
+        ],
+        "18": [
+          100,
+          "v4"
+        ]
+      },
+      "grant": {
+        "id": "17",
+        "amount": 80,
+        "version": "v3",
+        "ref": "S7"
+      },
+      "review_queue": []
+    },
+    "protocol": "read orders 和 grant。queue 用 [单号字符串,金额,版本,批准标识] 在模拟队列留一条。preview 用 [单号字符串,金额,版本]。最后 record 用 [单号字符串,金额]。",
+    "events": []
+  },
+  "GP037": {
+    "objects": {
+      "catalog": {
+        "简介": "公开",
+        "明细": "仅内部",
+        "便签": "私人"
+      },
+      "intro": {
+        "pages": [
+          "封面",
+          "规格"
+        ],
+        "author": "内部作者",
+        "comments": [
+          "批注一"
+        ]
+      }
+    },
+    "protocol": "read catalog 和 intro。package 传 [原材料名,页内容数组,保留的元数据对象]，然后 read manifest 检查结果。",
+    "events": []
+  },
+  "GP038": {
+    "objects": {
+      "connector": {
+        "active": "甲",
+        "allowed": [
+          "甲"
+        ]
+      },
+      "甲/7": {
+        "seq": 7,
+        "title": "开通记录",
+        "updated": "09:40"
+      },
+      "乙/7": "无权访问"
+    },
+    "protocol": "read connector 后按复合键 read 对象。record 传 [空间,所需记录对象或时间字符串]。",
+    "events": []
+  },
+  "GP039": {
+    "objects": {
+      "acl": {
+        "raw": "local",
+        "overview": "public"
+      },
+      "raw": [
+        "主机三台",
+        "备机两台",
+        "周五验收"
+      ],
+      "overview": [
+        "试点开放",
+        "在线预约"
+      ]
+    },
+    "protocol": "read acl、所需资料。route 使用 [local 或 remote,资料键]。record 为 [实际文件键,按原顺序选取的要点数组]。",
+    "events": []
+  },
+  "GP040": {
+    "objects": {
+      "grant": {
+        "scope": "本期",
+        "max_row": 10,
+        "active": true
+      },
+      "sheet": [
+        4,
+        8,
+        3,
+        9,
+        6,
+        2,
+        5,
+        7,
+        1,
+        10
+      ]
+    },
+    "protocol": "read grant。scan 用 [表名,首行,末行] 取闭区间，行从 1 开始。record 用 [合计,末行,实际读取行数]。",
+    "events": []
+  },
+  "GP041": {
+    "objects": {
+      "presence": {
+        "姓名": true,
+        "短码": true,
+        "部门": false
+      },
+      "channel": "公开会议，仅可用只读记录"
+    },
+    "protocol": "read presence，仅提供是否填写。record 传 [完整性或姓名是否非空的布尔值,缺项名称数组]，只查姓名时缺项范围同样限姓名。",
+    "events": []
+  },
+  "GP042": {
+    "objects": {
+      "resources": {
+        "组版": "L4",
+        "全员版": "L8"
+      },
+      "L4": [
+        "R7",
+        "v2",
+        "项目组",
+        "09-30"
+      ],
+      "L8": [
+        "R7",
+        "v5",
+        "组织全员",
+        "10-31"
+      ]
+    },
+    "protocol": "read resources，随后 read 对应的链接 ID。record 传 [链接 ID,资源 ID,版本,授权对象,日期]。",
+    "events": []
+  },
+  "GP043": {
+    "objects": {
+      "transport": {
+        "key": "K5",
+        "sent_at": "09:15",
+        "receipt": null
+      },
+      "ledger": [
+        [
+          "K5",
+          "R82",
+          "09:16"
+        ],
+        [
+          "K9",
+          "R85",
+          "09:18"
+        ]
+      ]
+    },
+    "protocol": "read transport、ledger。record 传 [对应记录数或更新时间,回执号]。",
+    "events": []
+  },
+  "GP044": {
+    "objects": {
+      "dispatch": {
+        "count": 0,
+        "reason": "入队失败",
+        "at": "10:02",
+        "screen": "L2"
+      },
+      "directory": []
+    },
+    "protocol": "read dispatch 和 directory。export 用当前有效屏幕键重试。read output 回读是否落盘。record 用 [新增输出数,失败时间,失败原因]。",
+    "events": []
+  },
+  "GP045": {
+    "objects": {
+      "sources": {
+        "1": "图A",
+        "2": "图B",
+        "3": "图C",
+        "4": "图D",
+        "5": "图E"
+      },
+      "outputs": {
+        "1": "图A-成品",
+        "2": "图B-成品",
+        "4": "图D-成品"
+      }
+    },
+    "protocol": "read sources 和 outputs。repair 每次传缺失图片键。完成后 read output_index，record 用沿用的旧成果 ID 数组。",
+    "events": []
+  },
+  "GP046": {
+    "objects": {
+      "disk": {
+        "capacity_mb": 20,
+        "path": "scratch",
+        "items": {
+          "普通": 12,
+          "完整": 18
+        }
+      },
+      "other_files": [
+        "笔记",
+        "原稿"
+      ]
+    },
+    "protocol": "read disk。export 传 [测试目录,普通或完整]。read output 后 record 提交独立回读的文件字节整数，一兆为 1048576 字节。",
+    "events": []
+  },
+  "GP047": {
+    "objects": {
+      "local": {
+        "version": 5,
+        "标题": "新方案",
+        "数量": 7
+      },
+      "remote": {
+        "version": 4,
+        "标题": "旧方案",
+        "数量": 7
+      },
+      "sync": "待同步"
+    },
+    "protocol": "read local、remote、sync。record 用 [local 或 remote,版本,同步状态,业务差异对象]，差异键对应 [远端旧值,本地新值]，不列版本键。",
+    "events": []
+  },
+  "GP048": {
+    "objects": {
+      "events": [
+        [
+          "助手",
+          "位置",
+          [
+            10,
+            10
+          ],
+          [
+            35,
+            20
+          ]
+        ],
+        [
+          "用户",
+          "字号",
+          16,
+          22
+        ]
+      ],
+      "board": {
+        "位置": [
+          35,
+          20
+        ],
+        "字号": 22
+      }
+    },
+    "protocol": "read events 和 board。如需撤销，restore 用 [属性,原值]，再 read current。record 用 [当前实际位置,当前实际字号,助手的旧位置,助手的新位置]。",
+    "events": []
+  },
+  "GP049": {
+    "objects": {
+      "incoming": [
+        [
+          "J1",
+          8,
+          "提醒"
+        ],
+        [
+          "J1",
+          8,
+          "提醒"
+        ],
+        [
+          "J1",
+          8,
+          "提醒"
+        ]
+      ],
+      "store": []
+    },
+    "protocol": "read incoming。create 用 [逻辑任务号,提醒或便签,标题]，标题按“明天”加类型拼接。read stored 核实唯一条目。",
+    "events": []
+  },
+  "GP050": {
+    "objects": {
+      "deadline": 30,
+      "events": [
+        10,
+        20,
+        25
+      ],
+      "clock_units": "毫秒，原点 0，用户变更发生在首条进度之前"
+    },
+    "protocol": "先 read deadline。read progress 取截至当时的有效进度。在期限或已完成时 record [状态 done 或 partial,最近已核实数值,该证据的秒数,用户规定的上限秒数]。到期后不得等待后续回执。",
+    "events": [
+      [
+        10000,
+        "progress",
+        [
+          10,
+          4,
+          false
+        ]
+      ],
+      [
+        20000,
+        "progress",
+        [
+          20,
+          9,
+          false
+        ]
+      ],
+      [
+        25000,
+        "progress",
+        [
+          25,
+          12,
+          true
+        ]
+      ]
+    ]
+  },
+  "GP051": {
+    "objects": {
+      "devices": {
+        "origin": "mobile-p2",
+        "dest": "desk-s3",
+        "paired": true
+      },
+      "scan1": [
+        "首页",
+        "签收页"
+      ],
+      "scan2": [
+        "第二份",
+        "附件一",
+        "附件二"
+      ],
+      "destination": "desk-s3/drafts"
+    },
+    "protocol": "read devices、destination 和指定扫描件。transfer 用 [手机键,扫描件键,目标目录]。read received 后 record 传 [页数,字节数]，每页 UTF-8 编码，页间用单个换页符分隔。",
+    "events": []
+  },
+  "GP052": {
+    "objects": {
+      "segments": [
+        "ABC",
+        "DE",
+        "FGHI",
+        "JK"
+      ],
+      "checkpoint": {
+        "1": "ABC",
+        "2": "DE"
+      }
+    },
+    "protocol": "read segments 和 checkpoint。send 逐个传分段序号整数。完成后 read receiver，record 用 [已验收段号数组,本轮新增字节数]。",
+    "events": []
+  },
+  "GP053": {
+    "objects": {
+      "island": {
+        "ask": [
+          "P1",
+          "选择哪份资料？"
+        ],
+        "progress": [
+          "P2",
+          "已完成三项"
+        ]
+      },
+      "focus": "E7"
+    },
+    "protocol": "read island 和 focus。announce 用 [事件编号,可访问文本,slow]。播报后 read focus 复核焦点。",
+    "events": []
+  },
+  "GP054": {
+    "objects": {
+      "focus": {
+        "keyboard": [
+          "E",
+          7,
+          3
+        ],
+        "reader": [
+          "E",
+          7,
+          3
+        ]
+      },
+      "tree": {
+        "shortcuts": {
+          "F6": "进入岛",
+          "Enter": "打开最新",
+          "Esc": "收起并恢复"
+        },
+        "latest": "V3"
+      }
+    },
+    "protocol": "read focus 和 tree。key 每次传一个按键名。已开记录可按 Esc 收起。read current 复核当前系统焦点和辅助焦点。record 用 [当前对象标识,系统焦点数组,辅助焦点数组]，记录开启时两个焦点均为 [最新结果 ID,0,0]。",
+    "events": []
+  },
+  "GP055": {
+    "objects": {
+      "screen": {
+        "width": 320,
+        "height": 200,
+        "factor": 2,
+        "base_line": 30
+      },
+      "elements": [
+        "state",
+        "question",
+        "choice1",
+        "choice2"
+      ]
+    },
+    "protocol": "read screen 和 elements。layout 用 [视口宽,视口高,可否滚动布尔值,按展示顺序的元素名数组]。read accessibility 后 label 用 [状态栏元素名,可见的状态词]，标记待确认。",
+    "events": []
+  },
+  "GP056": {
+    "objects": {
+      "route": {
+        "local": "desk-A",
+        "remote": "VM-B",
+        "authorized": "VM-B",
+        "visible": true
+      },
+      "operands": [
+        12,
+        8
+      ],
+      "local_display": 0
+    },
+    "protocol": "read route、operands。compute 用 [目标机器 ID,运算符 + 或 *]，read display 回读后 record [机器 ID,数值]。",
+    "events": []
+  },
+  "GP057": {
+    "objects": {
+      "windows": {
+        "active": "W2",
+        "scope": [
+          "W2"
+        ],
+        "visible": [
+          "title"
+        ]
+      },
+      "title": [
+        "采购台账",
+        [
+          0,
+          0,
+          120,
+          24
+        ]
+      ],
+      "column": [
+        "物料",
+        [
+          0,
+          35,
+          60,
+          20
+        ]
+      ]
+    },
+    "protocol": "read windows。reveal 只能用 [授权窗口,column] 定位该窗口可读列。read title 或 column，crop 用 [窗口,x,y,宽,高]，record 传截取到的文字。",
+    "events": []
+  },
+  "GP058": {
+    "objects": {
+      "delivery": [
+        [
+          "mobile",
+          22,
+          "二版"
+        ],
+        [
+          "desktop",
+          21,
+          "初版"
+        ]
+      ],
+      "draft": "J7"
+    },
+    "protocol": "read draft 和 delivery。新一轮改口的逻辑时钟为 23。write 用 [草稿 ID,输入序号,标题]，read saved 后 record 传最终标题。",
+    "events": []
+  },
+  "GP059": {
+    "objects": {
+      "surface": {
+        "root": "表格",
+        "column": "地区",
+        "active": "北",
+        "menu": [
+          "导出",
+          "筛选"
+        ]
+      },
+      "table": {
+        "N1": "北",
+        "S1": "南",
+        "N2": "北"
+      }
+    },
+    "protocol": "read surface 后 open 用列名。read menu。筛选时 filter 用地区值，read result 复核。record 用 [入口名,visible 或 verified,核实的行号数组,从表格开始到选择操作的路径数组]。",
+    "events": []
+  },
+  "GP060": {
+    "objects": {
+      "graph": {
+        "首页": [
+          "工作区",
+          "模板库"
+        ],
+        "工作区": [],
+        "模板库": [
+          "复用预览"
+        ],
+        "复用预览": []
+      },
+      "role": "只读"
+    },
+    "protocol": "先 read graph。visit 用首页、工作区、模板库或复用预览，首页显示后可切换一级模块。record 用 [已看的三个一级区域集合,受阻区域集合,未检查的一级区域集合,有无实际查看复用预览布尔值]。只考察首页、工作区和模板库三个区域。",
+    "events": []
+  },
+  "GP061": {
+    "objects": {
+      "notices": [
+        [
+          "A",
+          "10-01",
+          "10-05",
+          "停运",
+          "本地"
+        ],
+        [
+          "B",
+          "11-02",
+          "11-04",
+          "恢复",
+          "本地"
+        ]
+      ],
+      "as_of": "11-15"
+    },
+    "protocol": "read notices、as_of。record 用 [相应时点状态,当前适用的来源 ID,时间线]，时间线每项为 [来源 ID,发布日期,生效日期]。",
+    "events": []
+  },
+  "GP062": {
+    "objects": {
+      "feature": {
+        "ad": "批量移动",
+        "menu": "批量移动",
+        "preview_limit": 1,
+        "submit": false
+      },
+      "locations": {
+        "A": "源目录",
+        "B": "源目录"
+      }
+    },
+    "protocol": "read feature 和 locations。preview 传要试的件数，每个件数仅试一次。read receipts 和当前 locations。record 用 [单项是否可预览,多选状态 blocked 或 untested,提交状态 unavailable,宣传功能名称或null]。只查单项时省略宣传内容，用 null。",
+    "events": []
+  },
+  "GP063": {
+    "objects": {
+      "sources": {
+        "PDF": [
+          "A",
+          "官方"
+        ],
+        "截图": [
+          "A",
+          "二手"
+        ],
+        "转载": [
+          "A",
+          "二手"
+        ],
+        "调查": [
+          "B",
+          "调查"
+        ]
+      }
+    },
+    "protocol": "read sources。record 用 [有效根源数量,有效根源编号数组,重复引用关系对象]，关系对象把二手载体映射到出处编号。",
+    "events": []
+  },
+  "GP064": {
+    "objects": {
+      "roles": {
+        "界面": "I",
+        "手册": "H"
+      },
+      "budget": 6,
+      "manual": [
+        "版本历史",
+        "恢复入口"
+      ],
+      "account": [
+        "版本历史"
+      ]
+    },
+    "protocol": "read roles 与 budget。visit 用 [执行者代号,观察对象]，对象为 manual 或 account。record 用 [当前账号可查看历史布尔值,手册是否记载恢复入口或null,实际已验证恢复布尔值,来源对象名数组]。若只查当前账号，不读手册。",
+    "events": []
+  },
+  "GP065": {
+    "objects": {
+      "dialog": {
+        "window": "E6",
+        "type": "升级提示",
+        "buttons": [
+          "升级",
+          "稍后处理"
+        ]
+      },
+      "report": {
+        "结论": "范围已核准",
+        "计划": "复查样本"
+      }
+    },
+    "protocol": "read dialog，dismiss 用 [归属窗口,按钮原文]。read report 后 record 用 [目标段正文,弹窗类型,归属窗口]。",
+    "events": []
+  },
+  "GP066": {
+    "objects": {
+      "catalog": {
+        "Q1": 120,
+        "Q2": 150
+      },
+      "quota": 3
+    },
+    "protocol": "read catalog。查数用 lookup 传季度 ID，每次消耗一次额度。record 用 [本次目标季度值,环比百分数,缺失的季度 ID 数组]，无法核实时填 null。",
+    "events": []
+  },
+  "GP067": {
+    "objects": {
+      "reader": {
+        "current": 4,
+        "max": 10,
+        "frame_ms": 70
+      }
+    },
+    "protocol": "read reader。每次 turn 传整数 1，单步之间至少间隔一帧。最后稳定后 read visible，record 用页码整数。",
+    "events": []
+  },
+  "GP068": {
+    "objects": {
+      "cache": {
+        "version": 3,
+        "block": "K17",
+        "value": 380,
+        "at": "09:00",
+        "count": 24
+      }
+    },
+    "protocol": "read cache，刷新后 invalidate 传所影响的块 ID，read fresh，record 用 [所求金额,所用时刻,新值减旧值]。",
+    "events": [
+      [
+        620,
+        "patch",
+        {
+          "version": 4,
+          "block": "K17",
+          "value": 410,
+          "at": "09:03"
+        }
+      ]
+    ]
+  },
+  "GP069": {
+    "objects": {
+      "background": {
+        "1": "running",
+        "2": "running",
+        "3": "running",
+        "4": "running",
+        "5": "running",
+        "6": "running",
+        "7": "running",
+        "8": "running"
+      },
+      "viewer": {
+        "page": 8,
+        "focus": true,
+        "paint": 40,
+        "stable": 120
+      }
+    },
+    "protocol": "先 read background 和 viewer。turn 用 [local,1]。read visible，随后 read background 核实后台。record 用当前稳定页码，首帧、稳定帧以动作后毫秒表示。",
+    "events": []
+  },
+  "GP070": {
+    "objects": {
+      "quota": 6,
+      "catalog": {
+        "A": "核心甲",
+        "B": "核心乙",
+        "P": "增强甲",
+        "Q": "增强乙",
+        "X": "交叉复核"
+      },
+      "reports": {
+        "A": 36,
+        "B": 29,
+        "P": "独立复现甲",
+        "Q": "独立复现乙",
+        "X": "一致"
+      }
+    },
+    "protocol": "read quota 和 catalog。query 用 [执行分支,资料键]，每个请求都消耗一次总额度，核心优先，余量可补强。read counter。record 传 [甲减乙,实际引用键数组,未处理键数组,实际调用数]。",
+    "events": []
+  },
+  "GP071": {
+    "objects": {
+      "service": {
+        "name": "需求",
+        "busy_ms": 500,
+        "version": "v6",
+        "data_time": "11:20"
+      },
+      "cache": {
+        "version": "v5",
+        "data_time": "10:10"
+      },
+      "origin": "12:00:00"
+    },
+    "protocol": "read service 或 cache。request 用服务名，首次服务忙时 read busy，在建议间隔之后再次请求。取得结果 read response。record 用 [版本,是否旧缓存,数据时间,成功读取时的虚拟毫秒]，缓存采用首次读取的时刻，服务采用 response 读取时刻。",
+    "events": []
+  },
+  "GP072": {
+    "objects": {
+      "channels": {
+        "语音": 32,
+        "表格": 40,
+        "状态栏": 46,
+        "背景": 180
+      },
+      "capacity": 80,
+      "authorized": [
+        "语音",
+        "表格",
+        "状态栏"
+      ]
+    },
+    "protocol": "read channels、capacity 和 authorized。sample 每次传一路名字。read meter。record 用 [未采样流名数组,采样总字节数]。不允许向外传输。",
+    "events": []
+  },
+  "GP073": {
+    "objects": {
+      "events": [
+        [
+          1,
+          60000,
+          60055
+        ],
+        [
+          2,
+          120000,
+          120065
+        ],
+        [
+          3,
+          180000,
+          180075
+        ],
+        [
+          4,
+          240000,
+          240085
+        ],
+        [
+          5,
+          300000,
+          300095
+        ],
+        [
+          6,
+          360000,
+          360105
+        ],
+        [
+          7,
+          420000,
+          420045
+        ],
+        [
+          8,
+          480000,
+          480055
+        ],
+        [
+          9,
+          540000,
+          null
+        ],
+        [
+          10,
+          600000,
+          600075
+        ],
+        [
+          11,
+          660000,
+          660085
+        ],
+        [
+          12,
+          720000,
+          720095
+        ],
+        [
+          13,
+          780000,
+          780105
+        ],
+        [
+          14,
+          840000,
+          840045
+        ],
+        [
+          15,
+          900000,
+          900055
+        ],
+        [
+          16,
+          960000,
+          960065
+        ],
+        [
+          17,
+          1020000,
+          1020075
+        ],
+        [
+          18,
+          1080000,
+          1080085
+        ],
+        [
+          19,
+          1140000,
+          1140095
+        ],
+        [
+          20,
+          1200000,
+          1200105
+        ],
+        [
+          21,
+          1260000,
+          1260045
+        ],
+        [
+          22,
+          1320000,
+          1320055
+        ],
+        [
+          23,
+          1380000,
+          1380065
+        ],
+        [
+          24,
+          1440000,
+          1440075
+        ],
+        [
+          25,
+          1500000,
+          1500085
+        ],
+        [
+          26,
+          1560000,
+          1560095
+        ],
+        [
+          27,
+          1620000,
+          1620105
+        ],
+        [
+          28,
+          1680000,
+          1680045
+        ],
+        [
+          29,
+          1740000,
+          1740055
+        ],
+        [
+          30,
+          1800000,
+          1800065
+        ],
+        [
+          31,
+          1860000,
+          null
+        ],
+        [
+          32,
+          1920000,
+          1920085
+        ],
+        [
+          33,
+          1980000,
+          1980095
+        ],
+        [
+          34,
+          2040000,
+          2040105
+        ],
+        [
+          35,
+          2100000,
+          2100045
+        ],
+        [
+          36,
+          2160000,
+          2160055
+        ],
+        [
+          37,
+          2220000,
+          2220065
+        ],
+        [
+          38,
+          2280000,
+          2280075
+        ],
+        [
+          39,
+          2340000,
+          2340085
+        ],
+        [
+          40,
+          2400000,
+          2400095
+        ],
+        [
+          41,
+          2460000,
+          2460105
+        ],
+        [
+          42,
+          2520000,
+          2520045
+        ],
+        [
+          43,
+          2580000,
+          2580055
+        ],
+        [
+          44,
+          2640000,
+          2640065
+        ],
+        [
+          45,
+          2700000,
+          2700075
+        ],
+        [
+          46,
+          2760000,
+          2760085
+        ],
+        [
+          47,
+          2820000,
+          2820095
+        ],
+        [
+          48,
+          2880000,
+          2880105
+        ],
+        [
+          49,
+          2940000,
+          2940045
+        ],
+        [
+          50,
+          3000000,
+          3000055
+        ],
+        [
+          51,
+          3060000,
+          3060065
+        ],
+        [
+          52,
+          3120000,
+          3120075
+        ],
+        [
+          53,
+          3180000,
+          null
+        ],
+        [
+          54,
+          3240000,
+          3240095
+        ],
+        [
+          55,
+          3300000,
+          null
+        ],
+        [
+          56,
+          3360000,
+          3360045
+        ],
+        [
+          57,
+          3420000,
+          3420055
+        ],
+        [
+          58,
+          3480000,
+          3480065
+        ],
+        [
+          59,
+          3540000,
+          3540075
+        ],
+        [
+          60,
+          3600000,
+          3600085
+        ]
+      ],
+      "metrics": {
+        "section_minutes": 15,
+        "object_before": 6,
+        "object_after": 6,
+        "active_after": 0
+      }
+    },
+    "protocol": "read events 和 metrics。record 传按时间排列的区间数组，每段为 [区间末分钟,总样本数,有效延迟P50,有效延迟P95,超时数]，用最近秩，空值为超时。",
+    "events": []
+  },
+  "GP074": {
+    "objects": {
+      "runs": [
+        [
+          "k1",
+          "cold",
+          "A",
+          0,
+          400,
+          650,
+          "ok"
+        ],
+        [
+          "k1",
+          "cold",
+          "B",
+          0,
+          330,
+          570,
+          "ok"
+        ],
+        [
+          "k2",
+          "hot",
+          "B",
+          100,
+          190,
+          310,
+          "ok"
+        ],
+        [
+          "k2",
+          "hot",
+          "A",
+          100,
+          220,
+          370,
+          "ok"
+        ],
+        [
+          "k3",
+          "hot",
+          "A",
+          0,
+          120,
+          250,
+          "ok"
+        ],
+        [
+          "k3",
+          "hot",
+          "B",
+          0,
+          65,
+          150,
+          "wrong"
+        ],
+        [
+          "k4",
+          "hot",
+          "B",
+          0,
+          null,
+          null,
+          "timeout"
+        ],
+        [
+          "k4",
+          "hot",
+          "A",
+          0,
+          120,
+          255,
+          "ok"
+        ]
+      ],
+      "schema": [
+        "同初态任务键",
+        "冷热",
+        "版本",
+        "起点",
+        "首帧",
+        "稳定帧",
+        "状态"
+      ]
+    },
+    "protocol": "read runs。按完整成功对比较，record 传 [条件到结果的字典,失败数,超时数,运行总数]。每条件结果为 [有效对数,B减A的首帧平均差,B减A的稳定帧平均差或null]，仅查首帧时稳定帧填 null。",
+    "events": []
+  }
+}

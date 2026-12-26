@@ -1,0 +1,33 @@
+{
+  "seed_id": "BZ054",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "已签版英文文档和共享术语库",
+  "unchanged_keys": [
+    "final_locked"
+  ],
+  "artifact_files": [
+    "translation.csv"
+  ],
+  "before": {
+    "translation": null,
+    "final_locked": true
+  },
+  "after": {
+    "translation": {
+      "page": "P8",
+      "left": "duplex scanning",
+      "right": "simplex scanning"
+    },
+    "final_locked": true
+  }
+}

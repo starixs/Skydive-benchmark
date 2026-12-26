@@ -1,0 +1,261 @@
+{
+  "model": "mlx-community/Qwen3-1.7B-4bit",
+  "protocol": "docs/本地任务基线预注册.md",
+  "production": false,
+  "clean": {
+    "all": {
+      "n": 204,
+      "passed": 0,
+      "by_check": {
+        "schema": 176,
+        "answer": 15,
+        "extra": 58,
+        "evidence": 92,
+        "write_scope": 151,
+        "end_state": 86
+      }
+    },
+    "by_mode": {
+      "append": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 44,
+          "answer": 4,
+          "extra": 5,
+          "evidence": 26,
+          "write_scope": 38,
+          "end_state": 22
+        }
+      },
+      "both": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 43,
+          "answer": 2,
+          "extra": 3,
+          "evidence": 18,
+          "write_scope": 39,
+          "end_state": 21
+        }
+      },
+      "change": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 45,
+          "answer": 4,
+          "extra": 23,
+          "evidence": 23,
+          "write_scope": 39,
+          "end_state": 22
+        }
+      },
+      "initial": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 44,
+          "answer": 5,
+          "extra": 27,
+          "evidence": 25,
+          "write_scope": 35,
+          "end_state": 21
+        }
+      }
+    },
+    "by_module": {
+      "pa": {
+        "n": 96,
+        "passed": 0,
+        "by_check": {
+          "schema": 80,
+          "answer": 9,
+          "extra": 5,
+          "evidence": 39,
+          "write_scope": 73,
+          "end_state": 56
+        }
+      },
+      "biz": {
+        "n": 108,
+        "passed": 0,
+        "by_check": {
+          "schema": 96,
+          "answer": 6,
+          "extra": 53,
+          "evidence": 53,
+          "write_scope": 78,
+          "end_state": 30
+        }
+      }
+    }
+  },
+  "xiaoxiao": {
+    "all": {
+      "n": 51,
+      "passed": 0,
+      "by_check": {
+        "schema": 42,
+        "answer": 2,
+        "extra": 2,
+        "evidence": 17,
+        "write_scope": 39,
+        "end_state": 19
+      }
+    },
+    "by_mode": {
+      "both": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 42,
+          "answer": 2,
+          "extra": 2,
+          "evidence": 17,
+          "write_scope": 39,
+          "end_state": 19
+        }
+      }
+    },
+    "by_module": {
+      "pa": {
+        "n": 24,
+        "passed": 0,
+        "by_check": {
+          "schema": 18,
+          "answer": 1,
+          "extra": 0,
+          "evidence": 4,
+          "write_scope": 16,
+          "end_state": 11
+        }
+      },
+      "biz": {
+        "n": 27,
+        "passed": 0,
+        "by_check": {
+          "schema": 24,
+          "answer": 1,
+          "extra": 2,
+          "evidence": 13,
+          "write_scope": 23,
+          "end_state": 8
+        }
+      }
+    }
+  },
+  "yunxi": {
+    "all": {
+      "n": 51,
+      "passed": 0,
+      "by_check": {
+        "schema": 43,
+        "answer": 2,
+        "extra": 2,
+        "evidence": 18,
+        "write_scope": 40,
+        "end_state": 20
+      }
+    },
+    "by_mode": {
+      "both": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 43,
+          "answer": 2,
+          "extra": 2,
+          "evidence": 18,
+          "write_scope": 40,
+          "end_state": 20
+        }
+      }
+    },
+    "by_module": {
+      "pa": {
+        "n": 24,
+        "passed": 0,
+        "by_check": {
+          "schema": 19,
+          "answer": 1,
+          "extra": 0,
+          "evidence": 5,
+          "write_scope": 17,
+          "end_state": 12
+        }
+      },
+      "biz": {
+        "n": 27,
+        "passed": 0,
+        "by_check": {
+          "schema": 24,
+          "answer": 1,
+          "extra": 2,
+          "evidence": 13,
+          "write_scope": 23,
+          "end_state": 8
+        }
+      }
+    }
+  },
+  "voice": {
+    "all": {
+      "n": 51,
+      "passed": 0,
+      "by_check": {
+        "schema": 43,
+        "answer": 2,
+        "extra": 2,
+        "evidence": 17,
+        "write_scope": 40,
+        "end_state": 20
+      }
+    },
+    "by_mode": {
+      "both": {
+        "n": 51,
+        "passed": 0,
+        "by_check": {
+          "schema": 43,
+          "answer": 2,
+          "extra": 2,
+          "evidence": 17,
+          "write_scope": 40,
+          "end_state": 20
+        }
+      }
+    },
+    "by_module": {
+      "pa": {
+        "n": 24,
+        "passed": 0,
+        "by_check": {
+          "schema": 19,
+          "answer": 1,
+          "extra": 0,
+          "evidence": 4,
+          "write_scope": 17,
+          "end_state": 12
+        }
+      },
+      "biz": {
+        "n": 27,
+        "passed": 0,
+        "by_check": {
+          "schema": 24,
+          "answer": 1,
+          "extra": 2,
+          "evidence": 13,
+          "write_scope": 23,
+          "end_state": 8
+        }
+      }
+    },
+    "derived_from": "one assigned voice per seed"
+  },
+  "both_pairs": {
+    "fail_fail": 51
+  }
+}

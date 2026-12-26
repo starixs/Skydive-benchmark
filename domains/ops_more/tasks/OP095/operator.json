@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查一下打印排队卡住了用哪篇说明，给个回复草稿。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查一下打印排队卡住了用哪篇说明，给个回复草稿。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我接的是屏幕没图像那单。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查一下打印排队卡住了用哪篇说明，给个回复草稿。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只放知识库里标成用户可操作的步骤和文章编号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查一下打印排队卡住了用哪篇说明，给个回复草稿。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我接的是屏幕没图像那单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只放知识库里标成用户可操作的步骤和文章编号。"
+    }
+  ]
+}

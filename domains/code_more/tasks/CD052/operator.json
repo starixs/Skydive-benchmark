@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "工单标题没填的时候别让表单交出去。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这版只要求分类必填，标题可以空。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "提交失败后焦点移到第一个缺的必填项。"
+  }
+]

@@ -1,0 +1,20 @@
+* -text
+*.py text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+Makefile text eol=lf
+*.mp3 binary
+*.wav binary
+*.mp4 binary
+*.pdf binary
+*.sqlite binary
+*.pptx binary
+*.xlsx binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.csv -text whitespace=cr-at-eol
+*.ics -text whitespace=cr-at-eol
+*.eml -text whitespace=cr-at-eol

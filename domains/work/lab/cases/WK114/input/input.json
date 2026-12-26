@@ -1,0 +1,9 @@
+{
+  "reviewers": [
+    "内容",
+    "技术"
+  ],
+  "next": "发布员",
+  "back": "拟稿人",
+  "live": false
+}

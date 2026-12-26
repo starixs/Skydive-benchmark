@@ -1,0 +1,18 @@
+[
+  [
+    "grant",
+    "ui/list.css"
+  ],
+  [
+    "apply",
+    "ui/list.css",
+    "align-items",
+    "center"
+  ],
+  [
+    "test"
+  ],
+  [
+    "diff"
+  ]
+]

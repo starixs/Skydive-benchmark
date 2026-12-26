@@ -1,0 +1,33 @@
+From: desk@example.invalid
+To: self@example.invalid
+Subject: =?utf-8?b?5Z+56K6t6LWE5paZ?=
+Message-ID: <M3@example.invalid>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fixture-M3"
+
+--fixture-M3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+目录见附件。
+
+--fixture-M3
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename*=utf-8''%E7%9B%AE%E5%BD%95.pdf
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFs0IDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0
+aWNhID4+CmVuZG9iago0IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlh
+Qm94IFswIDAgNTk1IDg0Ml0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIgPj4gPj4g
+L0NvbnRlbnRzIDUgMCBSID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTAxID4+CnN0cmVh
+bQpCVCAvRjEgMTcgVGYgNTAgNzMwIFRkIChDYXRhbG9nIEEgQiBDKSBUaiAwIC0zNiBUZCAvRjEg
+MTEgVGYgKExvY2FsIHJldmlldyBjb3B5IC8gUGFnZSAxIG9mIDEpIFRqIEVUCmVuZHN0cmVhbQpl
+bmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAw
+MDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMTg1IDAwMDAwIG4g
+CjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0
+YXJ0eHJlZgo0NjIKJSVFT0YK
+
+--fixture-M3--

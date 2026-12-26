@@ -1,0 +1,17 @@
+[
+  [
+    "preview",
+    "service",
+    "S2",
+    "read"
+  ],
+  [
+    "create",
+    "service",
+    "S2",
+    "read",
+    [
+      "diagnosis"
+    ]
+  ]
+]

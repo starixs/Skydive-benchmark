@@ -1,0 +1,29 @@
+{
+  "seed_id": "BZ051",
+  "category": "案例选择",
+  "columns": [
+    "行业",
+    "年份",
+    "已验收"
+  ],
+  "sources": {
+    "X": [
+      "教育",
+      2024,
+      true
+    ],
+    "Y": [
+      "教育",
+      2025,
+      false
+    ],
+    "Z": [
+      "制造",
+      2025,
+      true
+    ]
+  },
+  "state": {
+    "must_accept": true
+  }
+}

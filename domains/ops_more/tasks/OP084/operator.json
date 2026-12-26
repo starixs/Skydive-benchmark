@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给没贴标签的设备生成一张补印清单。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给没贴标签的设备生成一张补印清单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把标签磨损的也包含进去。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给没贴标签的设备生成一张补印清单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只做本地打印预览，不给打印机发任务。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给没贴标签的设备生成一张补印清单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把标签磨损的也包含进去。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只做本地打印预览，不给打印机发任务。"
+    }
+  ]
+}

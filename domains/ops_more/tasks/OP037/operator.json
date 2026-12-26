@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下老版正文里用到了却没定义的词。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下老版正文里用到了却没定义的词。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换新版查同样的问题。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下老版正文里用到了却没定义的词。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把首次出现在哪条也记下来。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下老版正文里用到了却没定义的词。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换新版查同样的问题。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把首次出现在哪条也记下来。"
+    }
+  ]
+}

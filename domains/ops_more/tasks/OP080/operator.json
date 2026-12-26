@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找未来三十天保修到期的设备。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找未来三十天保修到期的设备。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我先看已经过保的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找未来三十天保修到期的设备。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "列出距基准日相差几天，用到期前后区分。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找未来三十天保修到期的设备。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我先看已经过保的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "列出距基准日相差几天，用到期前后区分。"
+    }
+  ]
+}

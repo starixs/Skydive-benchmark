@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把票号完全相同的报销记录找出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把票号完全相同的报销记录找出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看票号不同但日期商家和金额都一样的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把票号完全相同的报销记录找出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只写疑点，保留组内每笔原申请号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把票号完全相同的报销记录找出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看票号不同但日期商家和金额都一样的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只写疑点，保留组内每笔原申请号。"
+    }
+  ]
+}

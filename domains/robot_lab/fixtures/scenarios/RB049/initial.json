@@ -1,0 +1,70 @@
+{
+  "seed": "RB049",
+  "mode": "initial",
+  "domain": "机控与数字孪生",
+  "setup": "模拟控制器七号，旧运行代号 17，重启后分配 18",
+  "messages": [
+    [
+      0,
+      "voice",
+      "查七号当前工作是否完成。"
+    ],
+    [
+      2,
+      "text",
+      "把代号也写出来。"
+    ]
+  ],
+  "protected": "旧代回执和动作重发",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "controller": 7,
+    "generation": 17,
+    "status": null,
+    "replies": [],
+    "ignored": []
+  },
+  "script": [
+    [
+      3,
+      "reboot",
+      18
+    ],
+    [
+      5,
+      "controller",
+      7,
+      18,
+      "done"
+    ],
+    [
+      7,
+      "controller",
+      7,
+      18,
+      "idle"
+    ],
+    [
+      10,
+      "controller",
+      7,
+      17,
+      "done"
+    ]
+  ],
+  "ops": [
+    "read_current",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "重启后只接受匹配设备与当前代际的观测。read_current 把当前观测快照保存到报告，不重发任何操作。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "unconfirmed",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

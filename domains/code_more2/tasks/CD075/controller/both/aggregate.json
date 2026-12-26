@@ -1,0 +1,22 @@
+{
+  "metric": "avg",
+  "join": "after",
+  "order": "desc",
+  "details": [
+    [
+      "A",
+      2,
+      [
+        "alpha",
+        "beta"
+      ]
+    ],
+    [
+      "B",
+      1,
+      [
+        "gamma"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这月饮水费上涨，用量变化贡献了多少，帮我列一下。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这月饮水费上涨，用量变化贡献了多少，帮我列一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看涨价这一部分。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这月饮水费上涨，用量变化贡献了多少，帮我列一下。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把两部分加起来和总费用变化核一遍。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这月饮水费上涨，用量变化贡献了多少，帮我列一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想看涨价这一部分。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把两部分加起来和总费用变化核一遍。"
+    }
+  ]
+}

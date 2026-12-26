@@ -1,0 +1,27 @@
+{
+  "seed": "OP114",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 4,
+  "detail_rows": 1,
+  "basis_count": 2,
+  "state": {
+    "virtual_events": [
+      {
+        "groups": [
+          "A",
+          "B"
+        ],
+        "recipients": [
+          "联调岗",
+          "文档岗",
+          "测试岗",
+          "支持岗"
+        ]
+      }
+    ],
+    "external_effects": 0
+  }
+}

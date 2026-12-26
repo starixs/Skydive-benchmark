@@ -1,0 +1,27 @@
+{
+  "seed": "OP108",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 3,
+  "detail_rows": 1,
+  "basis_count": 3,
+  "state": {
+    "virtual_events": [
+      [
+        "三月统计.xlsx",
+        "XLSX"
+      ],
+      [
+        "四月汇总.pdf",
+        "PDF"
+      ],
+      [
+        "四月明细.pdf",
+        "PDF"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

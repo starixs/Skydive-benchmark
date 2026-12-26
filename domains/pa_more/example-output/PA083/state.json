@@ -1,0 +1,19 @@
+{
+  "seed_id": "PA083",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "原录音、文字稿和观测表",
+  "unchanged_keys": [],
+  "artifact_files": [],
+  "before": {},
+  "after": {}
+}

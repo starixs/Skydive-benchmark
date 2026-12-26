@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "先看甲这份，判断有没有必须挡住合并的问题。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换乙那份，还是按会不会让旧调用失败来判断。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "只写本地结论，注明受影响的调用数和文档问题。"
+  }
+]

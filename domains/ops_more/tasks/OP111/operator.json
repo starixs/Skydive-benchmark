@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这条自动流程失败后最多再试一次，跑个模拟看看。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这条自动流程失败后最多再试一次，跑个模拟看看。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "放宽到最多再试两次。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这条自动流程失败后最多再试一次，跑个模拟看看。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "重试之间等五秒，用模拟时间，别连真实系统。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "这条自动流程失败后最多再试一次，跑个模拟看看。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "放宽到最多再试两次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "重试之间等五秒，用模拟时间，别连真实系统。"
+    }
+  ]
+}

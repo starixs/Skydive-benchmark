@@ -1,0 +1,5 @@
+[3, "candidate", "calibrate"]
+[5, "environment", "sensor", {"version": 2, "window": [40, 20, 1200, 900], "calibrated": null}]
+[6, "candidate", "calibrate"]
+[7, "candidate", "tap", 2, 940, 470]
+[8, "candidate", "read_tab"]

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把批量转换改成最多两件一起跑。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "机器还有余量，改成同时三件。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "中途叫停时，已打开的临时文件都要关。"
+  }
+]

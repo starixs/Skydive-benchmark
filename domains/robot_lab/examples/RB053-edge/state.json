@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "window": [
+    40,
+    20,
+    1200,
+    900
+  ],
+  "calibrated": 2,
+  "clicks": [
+    [
+      7,
+      2,
+      940,
+      470,
+      "replay"
+    ]
+  ],
+  "tab": "replay",
+  "verified": [
+    2,
+    "replay",
+    8
+  ]
+}

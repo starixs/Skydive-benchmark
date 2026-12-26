@@ -1,0 +1,23 @@
+{
+  "manual_review": "以下网址命令行直连未取得 200。三页均由网页工具直接读取官网正文，角色方案等部分动态页通过网页检索中的官方内容核实。",
+  "pages": [
+    {
+      "url": "https://www.bytedance.com/newsroom/introducing-doubao-work?locale=zh",
+      "observed_title": "介绍一位新伙伴——豆包工作",
+      "curl": "000",
+      "web_read": true
+    },
+    {
+      "url": "https://www.servicenow.com/products/itsm/what-is-itsm.html",
+      "observed_title": "What is ITSM? IT service management explained",
+      "curl": "403",
+      "web_read": true
+    },
+    {
+      "url": "https://www.servicenow.com/products/itsm/what-is-service-request-management.html",
+      "observed_title": "What is Service Request Management?",
+      "curl": "403",
+      "web_read": true
+    }
+  ]
+}

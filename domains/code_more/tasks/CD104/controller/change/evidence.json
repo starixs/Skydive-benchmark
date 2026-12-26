@@ -1,0 +1,4 @@
+{
+  "source": "export.py",
+  "observed": "return options['selected'] or list(all_rows)"
+}

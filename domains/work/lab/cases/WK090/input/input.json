@@ -1,0 +1,37 @@
+[
+  {
+    "id": "E1",
+    "name": "赵宁",
+    "operation": "报名",
+    "device": "A",
+    "time": "10:10"
+  },
+  {
+    "id": "E2",
+    "name": "沈禾",
+    "operation": "报名",
+    "device": "B",
+    "time": "10:11"
+  },
+  {
+    "id": "E3",
+    "name": "陆航",
+    "operation": "报名",
+    "device": "D",
+    "time": "10:12"
+  },
+  {
+    "id": "E4",
+    "name": "赵宁",
+    "operation": "改选",
+    "device": "C",
+    "time": "10:13"
+  },
+  {
+    "id": "E5",
+    "name": "陆航",
+    "operation": "取消",
+    "device": "D",
+    "time": "10:14"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "flags": {
+    "symbols": true,
+    "optimization": 0
+  },
+  "files": [
+    "app.txt",
+    "flags.json"
+  ]
+}

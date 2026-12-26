@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把这两行统一成克，给个合计。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把这两行统一成克，给个合计。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "还是统一用千克。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把这两行统一成克，给个合计。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "原始数量和单位各留一列，换算依据也写上。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把这两行统一成克，给个合计。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "还是统一用千克。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "原始数量和单位各留一列，换算依据也写上。"
+    }
+  ]
+}

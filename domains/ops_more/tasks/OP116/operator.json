@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我预演只在新建文件时整理一次。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我预演只在新建文件时整理一次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只在内容保存时触发，同一份连续保存合成一次。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我预演只在新建文件时整理一次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把重复合并的次数和排除的临时文件数列出来，保存事件单独统计。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我预演只在新建文件时整理一次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只在内容保存时触发，同一份连续保存合成一次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上被合并和被排除的原始事件数量。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "base": "P",
+  "parcel": "X",
+  "owner": "R",
+  "checked": true,
+  "deliveries": 1,
+  "ack": false,
+  "verified": "R",
+  "receipt": [
+    "X",
+    "P",
+    "R",
+    8
+  ],
+  "ack_channel": false
+}

@@ -1,0 +1,8 @@
+{
+  "source": "predictions.csv",
+  "observed": [
+    1,
+    1,
+    0
+  ]
+}

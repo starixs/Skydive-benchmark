@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ061",
+  "category": "供方整箱约束",
+  "columns": [
+    "每箱套数",
+    "最少箱数",
+    "拆箱"
+  ],
+  "sources": {
+    "甲": [
+      10,
+      5,
+      false
+    ],
+    "乙": [
+      12,
+      6,
+      false
+    ]
+  },
+  "state": {
+    "demand": 48,
+    "ordered": false,
+    "packing": null
+  }
+}

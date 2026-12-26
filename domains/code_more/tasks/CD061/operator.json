@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把两个项目的预演命令配好，甲给三十秒，乙给一分钟。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "两个超时值交换一下。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "统一用测试环境，输出两条调用预览。"
+  }
+]

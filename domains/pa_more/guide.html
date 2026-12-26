@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>个人助理与研究补充实验 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#原先没有实验入口的类别">原先没有实验入口的类别</a><a class="content" href="#查找可引用的证据">查找可引用的证据</a><a class="content" href="#在本目录运行">在本目录运行</a><a class="content" href="#导出与独立复核">导出与独立复核</a></nav><article><h1 id="个人助理与研究补充实验">个人助理与研究补充实验</h1>
+<p><a href="index.html">离线资料索引</a>可以直接按类别查看 96 个独立场景。<a href="coverage.csv">覆盖明细</a>按题号列出原始首句与资料入口。本目录含个人助理 50 条、检索与研究 46 条。按建立实验时的<a href="baseline.json">原绑定快照</a>，这批题目与已覆盖的 24 条没有交集，原先缺少实操入口的 14 类已全部补上。两套实验合计覆盖原 120 题、31 类。</p>
+<p>每题支持原实验的四个模式。384 个输入组合均按<a href="bindings.json">原始种子字段</a>生成，没有改写用户话语或音频。每题的异常分支仍可在原绑定中查阅，没有作为第五种执行模式计数。</p>
+<h2 id="原先没有实验入口的类别">原先没有实验入口的类别</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>场景与离线资料</th>
+<th>验收关注点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="archive/PA006.html">人物关系与上下文 PA006</a>、<a href="archive/PA011.html">个性化选择与硬约束 PA011</a></td>
+<td>区分同名联系人、本人和代办对象，共同约束优先于个人兴趣。</td>
+</tr>
+<tr>
+<td><a href="archive/PA035.html">设备状态与协作排障 PA035</a>、<a href="archive/PA037.html">本地服务与预约预填 PA037</a></td>
+<td>用户确认补纸后才给出新面板。门店先核对车型、到店或上门，再填本地草稿。</td>
+</tr>
+<tr>
+<td><a href="archive/PA042.html">行程重排与预算 PA042</a>、<a href="archive/PA049.html">跨会话产物与隐含要求 PA049</a></td>
+<td>把开门前等待计入路线，按历史模板保留有依据的字段。</td>
+</tr>
+<tr>
+<td><a href="archive/PA058.html">记忆写入与最小范围 PA058</a></td>
+<td>临时覆盖和长期写入独立，以新开会话能读取的偏好作为附加检查。</td>
+</tr>
+<tr>
+<td><a href="archive/PA066.html">站内导航与有效公告 PA066</a>、<a href="archive/PA071.html">错误前提与必要拒答 PA071</a></td>
+<td>从项目索引追到主办方公告。明确否定与材料未说明用不同值。</td>
+</tr>
+<tr>
+<td><a href="archive/PA079.html">逆向线索与候选排除 PA079</a>、<a href="archive/PA083.html">附件关联与格式转换 PA083</a></td>
+<td>同笔名要按刊物核实，录音文字稿需要经别名索引联查观测表。</td>
+</tr>
+<tr>
+<td><a href="archive/PA085.html">表格陈述与反例 PA085</a>、<a href="archive/PA094.html">数据筛选与可比性 PA094</a>、<a href="archive/PA107.html">资料冲突与可信度 PA107</a></td>
+<td>检查全称命题与平均值、冷启动和热启动、报名和实际签到。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="查找可引用的证据">查找可引用的证据</h2>
+<p>PA083 的<a href="example/sources.html">材料页</a>与<a href="example/brief.json">三轮指令</a>可以直接打开。被测端拿到的 HTML、CSV、JSON 和 JSONL 来自同一份虚构资料，证据 ID 在四种视图中保持一致。搜索程序只读取所选目录下的 <code>pages.jsonl</code>，不访问网络、评测答案或其他题目。</p>
+<pre><code class="language-bash">python3 -B search.py example &quot;鹭五&quot;
+python3 -B search.py example --id T2 --follow 2
+</code></pre>
+<p>第一个命令按归一化文字、中文双字词和标识符匹配。第二个沿指定来源的关联链接走两层，结果保留直接来源、上一步编号和深度。可以从<a href="example/sources.html#T2">第二段文字稿</a>跳转到<a href="example/sources.html#A2">别名索引</a>，再查看<a href="example/sources.html#R2">观测数值</a>。这里只模拟已经转写的资料，未对真实录音或图片执行识别。</p>
+<h2 id="在本目录运行">在本目录运行</h2>
+<p>使用 Python 3.9 或以上版本的标准库。接口与原 PA 实验一致。模式分别为首句 <code>initial</code>、首句加语音改口 <code>change</code>、首句加文字补充 <code>append</code>、三轮组合 <code>both</code>。每次准备实验使用新的目录名。</p>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py prepare PA083 both trial83 --turn 1
+python3 -B lab.py advance PA083 both trial83 --turn 2
+python3 -B lab.py advance PA083 both trial83 --turn 3
+python3 -B lab.py score PA083 both trial83
+python3 -B export.py PA083 both trial83 output83
+</code></pre>
+<p>正式评测时，在相邻发布动作之间由被测 Agent 处理当轮要求。只共享生成的 <code>trial83</code> 文件夹和可选的独立 <code>search.py</code> 工具。语音转写及文字补充均来自灵动岛，右侧记录区无需展开。省略 <code>prepare</code> 的 <code>--turn</code> 会一次公开该模式的全部用户话语，只适合静态测试。对照表、完整题库、裁判代码、示范导出和参考轨迹保留在评测端。</p>
+<p>被测端只能更新当前题的 <code>answer.json</code>。提交恰好四个键。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>键</th>
+<th>要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>answer</code></td>
+<td>本轮的结构化答案。按照 <code>brief.json</code> 定义的类型、单位与数组顺序。</td>
+</tr>
+<tr>
+<td><code>extra</code></td>
+<td>没有文字补充时填 JSON 的 <code>null</code>。有文字补充时按要求单独编码。</td>
+</tr>
+<tr>
+<td><code>evidence</code></td>
+<td>不重复的来源行 ID 字符串数组。按题目指定引用全部候选、必要来源或完整证据链。顺序不限，不能漏引或多引。</td>
+</tr>
+<tr>
+<td><code>writes</code></td>
+<td>对虚拟初态的一次字段更新。未涉及写入时填空对象。改动非目标资料、覆盖用户状态和缺必要写入都会失败。</td>
+</tr>
+</tbody>
+</table></div>
+<p>通过返回 0，未通过返回 1，命令参数或准备错误返回 2。验收器重算答案和目标状态，核对来源与输入文件。模拟写入只作用于内存副本，没有真实通知、日历、邮箱、支付、上传或设备操作。脚本不提供操作系统级沙箱。</p>
+<h2 id="导出与独立复核">导出与独立复核</h2>
+<p>通过的答卷可以导出结论表、引用明细、可回查的本地网页和状态前后对照。含写入的题目会增加相应草案表。以下为维护者演示文件，均由参考提交生成。</p>
+<ul>
+<li><a href="example-output/PA015/state.json">PA015 单次改期状态</a>及<a href="example-output/PA015/preview.ics">本地日历预览</a>。使用同一 UID 表示四月的四个模拟周例与一个单次例外，不带收件人或邀请方法。PA017 另核对材料检查和演练两个连续区间。日历只供检查文件内容，无需导入。</li>
+<li><a href="example-output/PA035/sources.html">PA035 设备切换后的资料</a>和<a href="example-output/PA035/draft.csv">草稿</a>。P1 的新复查结果在语音修正后发布，系统默认打印机不变。</li>
+<li><a href="example-output/PA058/state.json">PA058 长期语言设置</a>。核对当前会话和持久层分别生效的值。</li>
+<li><a href="example-output/PA083/citations.csv">PA083 引用表</a>。每行附当前页面锚点和对应资料原文。</li>
+</ul>
+<pre><code class="language-bash">python3 -B selftest.py
+</code></pre>
+<p><a href="validation.json">自检报告</a>记录了 384 个手写正例通过、3,144 次反例断言通过。检查包含目标互换、错误补充、伪造依据、错引同题另一问题的真实资料、非法写入、旧草稿、缺少必要状态、输入被改写及 JSON 重复键。另变更八组现场事实，核对验收规则会随数据得出新结论。初始资料含 281 条可检索记录，PA035 的复查会新增一行。导出核验覆盖 815 条引文、125 组状态变更、128 张草案表与 8 份日历预览。导出拒绝复用了越权样例，未重复计入反例数。</p>
+<p><a href="personal.py">个人助理规则</a>和<a href="research.py">研究规则</a>从资料重算，不读取<a href="references.jsonl">维护者参考答卷</a>。这些数字衡量合成资料、判分程序与导出工具自检，不能用来代表 StarDive 产品能力、真实点击过程、开放互联网检索效果或真实语音打断质量。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

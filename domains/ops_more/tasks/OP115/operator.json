@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟一下，把缺数量的送到待补队列。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟一下，把缺数量的送到待补队列。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这轮只看负数走异常分支的情况。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟一下，把缺数量的送到待补队列。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把原编号、触发原因和模拟队列名都写上。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "模拟一下，把缺数量的送到待补队列。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这轮只看负数走异常分支的情况。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把原编号、触发原因和模拟队列名都写上。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "routes.json",
+  "observed": [
+    "A",
+    "B",
+    "C"
+  ]
+}

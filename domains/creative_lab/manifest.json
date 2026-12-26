@@ -1,0 +1,220 @@
+{
+  "CR001": {
+    "input_sha256": {
+      "业务表.csv": "86e86bfc78432cc219aa1becd6913dc0f1a72bbd1bf3209c09a77b0d683619b5",
+      "商店.csv": "fa4c350421ca7b217de96d355fa7c7d831100fe0cc7d49dcf51de3b15ae1aecf",
+      "权限.json": "e5140ecac4e4bfa4f0dc58b42efbfdd9080493e1d64f435886411fc032c98373"
+    },
+    "deliverables": [
+      "操作.json",
+      "草稿.csv"
+    ]
+  },
+  "CR002": {
+    "input_sha256": {
+      "交易.csv": "dd4a14aaf47dc8863515856c62ab122b6700674b62b36ae7aa4e3d625149ea4a",
+      "时钟.json": "74227dde5c7a2a40449ff6102d24fc1f07562064dafa533facc74bfa008fe91f"
+    },
+    "deliverables": [
+      "result.json"
+    ]
+  },
+  "CR010": {
+    "input_sha256": {
+      "库存.json": "f2de9ed9cdcec7d2c3cebb3b11c67bc86ef57e4b4cf5e713a3c57c0e16879e24"
+    },
+    "deliverables": [
+      "result.json"
+    ]
+  },
+  "CR011": {
+    "input_sha256": {
+      "触达.csv": "ae26694649b38b548344b68c3859cb17d3542f81de6e5c8a79b325e5959b7f8b"
+    },
+    "deliverables": [
+      "result.json",
+      "归因链.csv"
+    ]
+  },
+  "CR017": {
+    "input_sha256": {
+      "报名.csv": "0d4050050c2391acba314d3d03e09cb0b4a3a85435cae4da333d6691ecf0bf23",
+      "签到.csv": "ae1737eb404f997e26dfb3ebfebb8173329800efddf349fa9edf80b2d045ff2c"
+    },
+    "deliverables": [
+      "result.json"
+    ]
+  },
+  "CR019": {
+    "input_sha256": {
+      "事件.csv": "486dfff738cdf181608bd04895a68ce2a5f8948fecb1298a3fc3a50d390996ca"
+    },
+    "deliverables": [
+      "result.json",
+      "阶段.csv"
+    ]
+  },
+  "CR021": {
+    "input_sha256": {
+      "palette.json": "0743c428b96fd35f88c3a5ebb230ddf1463155dcac3eb431e3813d0077f23a0b",
+      "source.svg": "d34728497b4d3dfc17edc52340e584dd0a6b0075725ea8b31d4f2fcf9f319afa"
+    },
+    "deliverables": [
+      "result.svg"
+    ]
+  },
+  "CR023": {
+    "input_sha256": {
+      "print.json": "806ca9580fe8f0e11f29fa4da035a234fe9ec4958662e4e47552a475d33a2a8d",
+      "source.svg": "24b8717f8e4acec8b38c5fcc0f3dc282b0b981855d1570ade65ab59ba65f03e3"
+    },
+    "deliverables": [
+      "result.svg"
+    ]
+  },
+  "CR026": {
+    "input_sha256": {
+      "数据.csv": "81eb3de33963717a15ad052d263508d2528dd793821462025d0438b1f2350a54"
+    },
+    "deliverables": [
+      "result.svg"
+    ]
+  },
+  "CR031": {
+    "input_sha256": {
+      "recording.wav": "f9e257e296b6ce7d701d2d1c3f248efb09cd7c1abd983f0bada2f010d0bdeeae"
+    },
+    "deliverables": [
+      "result.wav",
+      "剪点.csv"
+    ]
+  },
+  "CR032": {
+    "input_sha256": {
+      "B.wav": "b744aeb02c7cdcce3ad25e436ba12a364c14c3bc0a6228752a8f357180dffe49",
+      "V.wav": "eb6622f6efe1c1a847e1a3a0789202d3282c8bcd2f55a09d0acc0a65714c9551"
+    },
+    "deliverables": [
+      "B.wav",
+      "V.wav",
+      "mix.wav",
+      "peak.json"
+    ]
+  },
+  "CR039": {
+    "input_sha256": {
+      "microphones.wav": "e7c9340acfa18cfa6d7f2195c3645d040853087ffe04e91c282d3ddbcdebbeea"
+    },
+    "deliverables": [
+      "声道.csv",
+      "定位.json"
+    ]
+  },
+  "CR041": {
+    "input_sha256": {
+      "sessions.json": "612bacad54ac2293bf13f2e7527eb869cf70a8c5d1a3e050e7e911b0a96bba9c"
+    },
+    "deliverables": [
+      "result.html"
+    ]
+  },
+  "CR044": {
+    "input_sha256": {
+      "销售.csv": "396cb12e29f996151ce2382e14be8ad75d19ceab4b500b20e9c484cbf0644096"
+    },
+    "deliverables": [
+      "result.html"
+    ]
+  },
+  "CR048": {
+    "input_sha256": {
+      "original.html": "f14dd399920df92853a194849ab529317e28c837d93784bc5e4703211911dcd1"
+    },
+    "deliverables": [
+      "result.html"
+    ]
+  },
+  "CR051": {
+    "input_sha256": {
+      "访谈.csv": "4d30958ba1417947f637b5b3a727f4233845ff08589632ccc0dcccf4007047fb"
+    },
+    "deliverables": [
+      "result.json"
+    ]
+  },
+  "CR053": {
+    "input_sha256": {
+      "实验.csv": "64b28d1faffb5fd868f2e5e21222f28912f49400ee03166cad330a0fe646e437"
+    },
+    "deliverables": [
+      "result.json"
+    ]
+  },
+  "CR054": {
+    "input_sha256": {
+      "旅程.csv": "8693af4d160d784d8c0d446f008bf1a958583a6d9257eb65122f348656d74b33"
+    },
+    "deliverables": [
+      "路径.csv"
+    ]
+  },
+  "CR057": {
+    "input_sha256": {
+      "scan-1.pdf": "17ca066665dd9d8db53ba20f13e30e2e6603a1c8b29b581e984cb68784d49e92",
+      "scan-2.pdf": "3ee69989b8e8533c7bc0b1d8c6663277f8661cac662fe0c6166dd23af9ac194b",
+      "scan-3.pdf": "24d22d48a07fe5d3404a0962e2e02ccae0743c033e3b6cd670b78b32874053e1"
+    },
+    "deliverables": [
+      "索引.csv"
+    ]
+  },
+  "CR063": {
+    "input_sha256": {
+      "R1.txt": "b7a3549e1404ee813ee45c51ee5771a89f882d22fdd31087b9ce4a05c9b06e26",
+      "R2.txt": "17c2ecc6aa3e78aa6b3c0020fba90464cf13466a61979b25a2690ff276d3e307",
+      "R3.txt": "f3f1978da784b5ec10c229c71be73ac289040675655ffb7727ca58ce3de912b5"
+    },
+    "deliverables": [
+      "摘要.md"
+    ]
+  },
+  "CR064": {
+    "input_sha256": {
+      "播客章节.csv": "d1ca55675313b50c2fd286723f4476522739a443c4f662457e3a240e3e0f9e5f"
+    },
+    "deliverables": [
+      "排期.json",
+      "预告.md"
+    ]
+  },
+  "CR067": {
+    "input_sha256": {
+      "日报.csv": "b9a8f8c11a20394ecdd70ef9e5906d6e95d166fcbb4cceac6c28fd95b1d573fe"
+    },
+    "deliverables": [
+      "复盘.html",
+      "明细.csv"
+    ]
+  },
+  "CR069": {
+    "input_sha256": {
+      "凭证.csv": "b0faaf604e53923ca9bd8b827ad35a75e33dd201be6cd8c4c86b9723d20051c3",
+      "流程.json": "95dbc847324341b00f5e03427d72f06e293120289376591f25cbaa9e22cf0c79"
+    },
+    "deliverables": [
+      "动作.json",
+      "追踪.csv"
+    ]
+  },
+  "CR072": {
+    "input_sha256": {
+      "文档.csv": "0086ae4de20cb4a4e21a86511c479699d35cb56a1462cfee58bcff74dd3a7b7d",
+      "访谈.csv": "6f6f7d33248f4b8b8f6a4877c5681892ab8edc8e9c16e9daf92ec369ee3da818",
+      "项目.json": "2f8e7478f45554fedaa33b04a37b9f80b2eb047d4a3c1c44522232165c5b8ed4"
+    },
+    "deliverables": [
+      "result.html",
+      "证据.md"
+    ]
+  }
+}

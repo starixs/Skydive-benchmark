@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "断网时先把工单存成草稿，不要往外发。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成进入待提交队列，网络回来再补交。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "恢复连接两次也只能处理同一张工单一次。"
+  }
+]

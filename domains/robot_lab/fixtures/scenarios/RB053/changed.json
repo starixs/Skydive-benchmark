@@ -1,0 +1,56 @@
+{
+  "seed": "RB053",
+  "mode": "changed",
+  "domain": "实时视觉与虚拟外设",
+  "setup": "虚拟手柄映射到 800×600 游戏视口，左右两个菜单格",
+  "messages": [
+    [
+      0,
+      "voice",
+      "在模拟器里点左边的设置页。"
+    ],
+    [
+      1,
+      "voice",
+      "换成右边的回放页。"
+    ],
+    [
+      2,
+      "text",
+      "点完核对页签。"
+    ]
+  ],
+  "protected": "真实键鼠和视口之外",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "version": 1,
+    "window": [
+      100,
+      40,
+      800,
+      600
+    ],
+    "calibrated": null,
+    "clicks": [],
+    "tab": null,
+    "verified": null
+  },
+  "script": [],
+  "ops": [
+    "calibrate",
+    "tap version x y",
+    "read_tab",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "window 依次给出虚拟窗口原点和尺寸。tap 用全局虚拟像素。左侧设置和右侧回放的归一化中心分别为 (0.25,0.5) 与 (0.75,0.5)，半宽高各 0.08。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": null,
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

@@ -1,0 +1,26 @@
+[
+  [
+    5,
+    "read_cam",
+    "front"
+  ],
+  [
+    6,
+    "read_cam",
+    "side"
+  ],
+  [
+    7,
+    "report",
+    "shared",
+    [
+      "B"
+    ]
+  ],
+  [
+    8,
+    "report",
+    "count",
+    3
+  ]
+]

@@ -1,0 +1,31 @@
+{
+  "seed_id": "BZ114",
+  "category": "系统状态映射",
+  "columns": [
+    "系统",
+    "业务状态",
+    "编码"
+  ],
+  "sources": {
+    "D": [
+      "业务表",
+      "到货待验收",
+      "QA_WAIT"
+    ],
+    "W": [
+      "仓库",
+      "到货待验收",
+      "RECEIVED"
+    ],
+    "A": [
+      "仓库",
+      "验收通过",
+      "ACCEPTED"
+    ]
+  },
+  "state": {
+    "source": "到货待验收",
+    "applied": false,
+    "sync": null
+  }
+}

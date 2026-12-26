@@ -1,0 +1,8 @@
+{
+  "source": "event.json",
+  "observed": [
+    1,
+    2,
+    3
+  ]
+}

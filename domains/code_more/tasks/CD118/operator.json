@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把本地启动那段说明补完整，按新人的路径跑一次。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这轮先补验证流程，启动说明不要变。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "补上预期成功标记和遇到缺依赖时的提示。"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下七号运行记录，东西是不是真的都生成了。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下七号运行记录，东西是不是真的都生成了。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成八号，还是按清单核。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下七号运行记录，东西是不是真的都生成了。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把状态栏的说法和磁盘上实际数量分开写。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下七号运行记录，东西是不是真的都生成了。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成八号，还是按清单核。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把状态栏的说法和磁盘上实际数量分开写。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ023",
+  "category": "续用时间窗",
+  "columns": [
+    "到期日",
+    "书面续用"
+  ],
+  "sources": {
+    "A": [
+      "06-20",
+      false
+    ],
+    "B": [
+      "06-28",
+      true
+    ],
+    "C": [
+      "08-01",
+      false
+    ]
+  },
+  "state": {
+    "as_of": "06-01",
+    "window_days": 30
+  }
+}

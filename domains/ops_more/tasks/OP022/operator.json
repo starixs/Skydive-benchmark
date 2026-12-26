@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理接下来七天要收齐的转正材料编号。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理接下来七天要收齐的转正材料编号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把范围放到接下来十四天。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理接下来七天要收齐的转正材料编号。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按到期日排序，表头写清统计基准日。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "整理接下来七天要收齐的转正材料编号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把范围放到接下来十四天。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按到期日排序，表头写清统计基准日。"
+    }
+  ]
+}

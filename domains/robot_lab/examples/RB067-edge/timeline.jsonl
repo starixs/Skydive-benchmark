@@ -1,0 +1,4 @@
+[6, "environment", "estop"]
+[11, "environment", "stop_ack"]
+[11, "candidate", "read_stop"]
+[12, "candidate", "hold", "estop"]

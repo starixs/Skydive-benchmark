@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修一下翻页，把三条文件都拿齐。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我只需要前两条，够了就别继续请求。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "保存本次取数实际用了多少次接口。"
+  }
+]

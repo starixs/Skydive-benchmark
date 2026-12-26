@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把日期都整理成四位年两位月两位日，中间用横杠。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把日期都整理成四位年两位月两位日，中间用横杠。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只做月报，保留年月两段就行。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把日期都整理成四位年两位月两位日，中间用横杠。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "再加一列原始文本，方便回查。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把日期都整理成四位年两位月两位日，中间用横杠。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只做月报，保留年月两段就行。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "再加一列原始文本，方便回查。"
+    }
+  ]
+}

@@ -1,0 +1,1501 @@
+[
+  {
+    "seed_id": "BZ002",
+    "domain": "销售与客户管理",
+    "family": "线索核重与主数据",
+    "prompt": "帮我把这次展会重复收进来的线索做个合并预览，最早的留着。",
+    "change": "这次保留信息更新的那条，E2 最完整。",
+    "append": "预览附上两条不该合并的记录编号。",
+    "format": {
+      "answer": "按顺序组成数组，保留 ID、归并 ID。",
+      "extra": "不应合并的记录 ID 数组",
+      "writes": "仅写 merge 对象，字段 direction 取 answer，excluded 取 extra，无文字补充时 excluded 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "线索原表和归属销售"
+  },
+  {
+    "seed_id": "BZ003",
+    "domain": "销售与客户管理",
+    "family": "线索核重与主数据",
+    "prompt": "把品牌官网来的申请归到总部口径。",
+    "change": "这单来自经销商的小程序，改按渠道主体。",
+    "append": "备注里保留最初填的品牌名。",
+    "format": {
+      "answer": "归属主体 ID",
+      "extra": "应保留的原始备注文字",
+      "writes": "只能写 owner 一个归属字段。备注直接沿用，禁止写 memo。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "客户名称主档、授权经销商清单"
+  },
+  {
+    "seed_id": "BZ004",
+    "domain": "销售与客户管理",
+    "family": "商机路由与保护期",
+    "prompt": "七号线索先按客户表的行业找接手组。",
+    "change": "新材料已经确认是教育，按这个重新分。",
+    "append": "分派卡写出区域和采用的行业。",
+    "format": {
+      "answer": "目标小组 ID",
+      "extra": "按顺序组成数组，区域、采用行业。",
+      "writes": "仅写 assignment 对象，字段 team 取 answer，basis 取 extra，无文字补充时 basis 写 null。",
+      "evidence": "引用当前有效行业的原始记录与对应路由行。改口时另保留 L7 区域依据。"
+    },
+    "protected": "真实负责人和客户主档行业字段"
+  },
+  {
+    "seed_id": "BZ005",
+    "domain": "销售与客户管理",
+    "family": "商机路由与保护期",
+    "prompt": "四月二十五号这条线索该由谁接着跟？",
+    "change": "把观察日改到五月五号再判断。",
+    "append": "注明最后一次有效互动日期。",
+    "format": {
+      "answer": "负责人 ID 或公共池",
+      "extra": "月日 MM-DD",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原负责人、客户池分配及群发记录"
+  },
+  {
+    "seed_id": "BZ006",
+    "domain": "销售与客户管理",
+    "family": "商机路由与保护期",
+    "prompt": "这批先把能转成商机的列出来。",
+    "change": "我想看的其实是只差决策人信息的。",
+    "append": "给每个候选附一条触发筛选的理由。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "以候选 ID 为键、[决策人确认,预算确认] 两布尔值为值的对象。",
+      "writes": "仅写 qualification 对象，字段 candidates 取 answer，reasons 取 extra，无文字补充时 reasons 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "商机创建队列及联系人权限",
+    "append_base": "给每个候选附一条触发筛选的理由。"
+  },
+  {
+    "seed_id": "BZ008",
+    "domain": "销售与客户管理",
+    "family": "客户沟通与需求归属",
+    "prompt": "电话最后确认了多少套，记在回访摘要里。",
+    "change": "摘要以邮件里这次试点的规模为准。",
+    "append": "把所用材料编号也放进去。",
+    "format": {
+      "answer": "按顺序组成数组，渠道、数量整数。",
+      "extra": "所用来源 ID",
+      "writes": "仅写 followup 对象，字段 result 取 answer，source_id 取 extra，无文字补充时 source_id 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "订单数量、原始录音及邮件"
+  },
+  {
+    "seed_id": "BZ009",
+    "domain": "销售与客户管理",
+    "family": "客户沟通与需求归属",
+    "prompt": "出一张客户提过的需求清单，别把销售自己的想法算进去。",
+    "change": "收窄到客户书面确认过的。",
+    "append": "把使用部门还是信息部门写在每行前面。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "与所选行对应的部门名数组，顺序一致。",
+      "writes": "写 requirement_rows，值为按结果顺序排列的数组，每项为 [部门或 null,需求 ID,需求内容]。无文字补充时首项填 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式产品需求池和销售建议 R3"
+  },
+  {
+    "seed_id": "BZ010",
+    "domain": "销售与客户管理",
+    "family": "销售阶段与异常商机",
+    "prompt": "按现在证据，五号商机该放在哪个阶段？",
+    "change": "把刚补进来的报价送达回执也算进去。",
+    "append": "说明这次依据哪份凭证。",
+    "format": {
+      "answer": "阶段名称，用已演示或已报价",
+      "extra": "最高可证实阶段所用凭证 ID",
+      "writes": "仅写 suggestion 对象，字段 stage 取 answer，evidence_id 取 extra，无文字补充时 evidence_id 写 null。",
+      "evidence": "仅引目标商机的全部阶段资料，排除其他商机。"
+    },
+    "protected": "真实销售阶段与报价原件"
+  },
+  {
+    "seed_id": "BZ011",
+    "domain": "销售与客户管理",
+    "family": "销售阶段与异常商机",
+    "prompt": "把还在推进但超过两周没人回应的商机列出来。",
+    "change": "改成找两周内有客户回应的在途商机。",
+    "append": "列上距上次客户互动的天数。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "与所选 ID 同序的天数整数数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "关闭状态、跟进提醒和内部编辑时间"
+  },
+  {
+    "seed_id": "BZ012",
+    "domain": "销售与客户管理",
+    "family": "销售阶段与异常商机",
+    "prompt": "看本月这批已经走完试用的，后来成交的占多少？",
+    "change": "把这批还在试用的也放进分母。",
+    "append": "说明哪个跨月商机被排除。",
+    "format": {
+      "answer": "按顺序组成数组，分子、分母、百分数数字，最多一位小数。",
+      "extra": "被排除的跨月 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "漏斗保存视图和成交记录"
+  },
+  {
+    "seed_id": "BZ014",
+    "domain": "销售与客户管理",
+    "family": "方案配置与报价草案",
+    "prompt": "按客户已经点头的那版给我列下设备组合。",
+    "change": "我要内部最新那版，别说成客户定的。",
+    "append": "加一行每台主机平均配几个托盘。",
+    "format": {
+      "answer": "按顺序组成数组，版本 ID、主机数、托盘数。",
+      "extra": "每台平均托盘数",
+      "writes": "仅写 spec_preview 对象，字段 configuration 取 answer，ratio 取 extra，无文字补充时 ratio 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "已确认版本标志和客户报价附件"
+  },
+  {
+    "seed_id": "BZ016",
+    "domain": "客户成功与服务运营",
+    "family": "开通准备与激活核验",
+    "prompt": "按已分配的席位算，最近一周登录率是多少？",
+    "change": "我要整个合同席位里真正活跃的业务用户占比。",
+    "append": "写清楚测试账号一共有几个登录过。",
+    "format": {
+      "answer": "按顺序组成数组，分子、分母、百分数数字，最多一位小数。",
+      "extra": "登录过的测试账号数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引计算指定比例所需的两行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "席位分配、测试账号和登录权限"
+  },
+  {
+    "seed_id": "BZ017",
+    "domain": "客户成功与服务运营",
+    "family": "开通准备与激活核验",
+    "prompt": "哪些客户就差最后一次导出就能完成上手？",
+    "change": "我得找刚做完导入、还没建模板的。",
+    "append": "给这张卡加上紧接着要教的操作。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "只包含选中对象的 ID 到下一步操作列名的映射",
+      "writes": "仅写 coach 对象，字段 accounts 取 answer，next_step 取 extra，无文字补充时 next_step 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客户环境、功能权限和培训发送队列",
+    "append_base": "给这张卡加上紧接着要教的操作。"
+  },
+  {
+    "seed_id": "BZ018",
+    "domain": "客户成功与服务运营",
+    "family": "开通准备与激活核验",
+    "prompt": "帮我在验收预览里标一下账号送达这项。",
+    "change": "我想核的是客户第一次成功登录。",
+    "append": "把相关的回访秒数放在状态旁边。",
+    "format": {
+      "answer": "按顺序组成数组，事项名、有无证实完成的布尔值。",
+      "extra": "对应回访的秒数整数",
+      "writes": "仅写 acceptance 对象，字段 result 取 answer，second 取 extra，无文字补充时 second 写 null。",
+      "evidence": "引用当前事项对应的回访片段和后台事件列表 I1。"
+    },
+    "protected": "账号、密码和正式验收勾选"
+  },
+  {
+    "seed_id": "BZ020",
+    "domain": "客户成功与服务运营",
+    "family": "使用健康度与风险识别",
+    "prompt": "我想看使用量持续走低的客户预警。",
+    "change": "换成服务问题堆积的那批。",
+    "append": "附上具体触发次数和规则名。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "按顺序组成数组，规则名，连降或严重未解、周数或工单数。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客户正式健康等级及所有工单"
+  },
+  {
+    "seed_id": "BZ021",
+    "domain": "客户成功与服务运营",
+    "family": "使用健康度与风险识别",
+    "prompt": "按站点帮我找还没用上导出的地方。",
+    "change": "反过来查没用过导入的。",
+    "append": "也标出来哪些站点已经两项都用过。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "两项都用过的站点 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "站点功能开关与操作历史"
+  },
+  {
+    "seed_id": "BZ022",
+    "domain": "客户成功与服务运营",
+    "family": "使用健康度与风险识别",
+    "prompt": "哪些独立回访提到过功能入口不好找？",
+    "change": "切到夜间响应慢这个问题。",
+    "append": "把两种情况都提到的访谈标上星号。",
+    "format": {
+      "answer": "去重后的原始访谈 ID 数组",
+      "extra": "应标星的原访谈 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原始回访记录和客服分类标签",
+    "append_base": "再标出其中同时提到夜间响应慢的，不要把转发单独计一次。"
+  },
+  {
+    "seed_id": "BZ023",
+    "domain": "客户成功与服务运营",
+    "family": "续用准备与服务权益",
+    "prompt": "未来一个月哪些客户还没确认续用意向？",
+    "change": "我这次只跟已确认续用的做交接。",
+    "append": "把所选对象准确到期日附上。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "按结果顺序列日期 MM-DD 的数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客户续用状态、续签单和外部联系队列"
+  },
+  {
+    "seed_id": "BZ025",
+    "domain": "客户成功与服务运营",
+    "family": "续用准备与服务权益",
+    "prompt": "按今天已经生效的权益，客户能走哪些支持渠道？",
+    "change": "我要给下月一号升级后的交接稿用。",
+    "append": "状态旁标明升级从什么时候生效。",
+    "format": {
+      "answer": "按目录顺序列渠道数组",
+      "extra": "升级生效日期 MM-DD",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客户套餐、热线开通状态和支持路由"
+  },
+  {
+    "seed_id": "BZ026",
+    "domain": "客户成功与服务运营",
+    "family": "续用准备与服务权益",
+    "prompt": "交接页上列一下仍需要客户确认的事项。",
+    "change": "我想整理本期从范围里剔除的那项。",
+    "append": "列出对应凭证，模板为待确认单 V2，移动端为范围变更 V3。",
+    "format": {
+      "answer": "所选验收项名称",
+      "extra": "对应凭证 ID",
+      "writes": "仅写 handover 对象，字段 item 取 answer，proof 取 extra，无文字补充时 proof 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原项目验收状态和客户签收记录",
+    "append_base": "注明待客户确认的事项对应哪张单。业务模板的待确认单是 V2。"
+  },
+  {
+    "seed_id": "BZ027",
+    "domain": "客户成功与服务运营",
+    "family": "支持知识与客户回访",
+    "prompt": "接续便签只留还没答清楚的客户问题。",
+    "change": "换成整理已经有知识库答复的，给新人参考。",
+    "append": "标明是有知识页还是待补依据。",
+    "format": {
+      "answer": "按顺序组成数组，会话 ID、问题名称。",
+      "extra": "知识页 ID 或待补依据",
+      "writes": "仅写 continuity 对象，字段 question 取 answer，basis 取 extra，无文字补充时 basis 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "公开知识库与原始会话状态",
+    "append_base": "标明是有知识页还是待补依据。"
+  },
+  {
+    "seed_id": "BZ028",
+    "domain": "客户成功与服务运营",
+    "family": "支持知识与客户回访",
+    "prompt": "哪些客户明确表示先别再联系？",
+    "change": "列出明确约好之后再跟的。",
+    "append": "解释为什么没有把一直没回的也算进去。",
+    "format": {
+      "answer": "按顺序组成数组，记录 ID、等待的周数或 null，暂停时用 null。",
+      "extra": "按顺序组成数组，未回复的记录 ID、是否表达明确意愿，布尔值。",
+      "writes": "仅写 contact_plan 对象，字段 next_contact 取 answer，unconfirmed 取 extra，无文字补充时 unconfirmed 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客户联络偏好、消息发送和提醒日历"
+  },
+  {
+    "seed_id": "BZ030",
+    "domain": "客服工单与售后处理",
+    "family": "工单归并与路由",
+    "prompt": "按这张单最初标题，原来该派给哪个组？",
+    "change": "现在以最新诊断为准，看看应该转去哪儿。",
+    "append": "顺手标记标题和实际故障是否一致。",
+    "format": {
+      "answer": "目标处理组名称",
+      "extra": "标题与实际故障是否一致，布尔值",
+      "writes": "仅写 routing 对象，字段 team 取 answer，consistent 取 extra，无文字补充时 consistent 写 null。",
+      "evidence": "引用当前故障来源、对应路由规则，补充比对时另引另一故障来源。"
+    },
+    "protected": "正式工单归属和通知列表"
+  },
+  {
+    "seed_id": "BZ031",
+    "domain": "客服工单与售后处理",
+    "family": "工单归并与路由",
+    "prompt": "先给我提取一级故障的紧急处理单。",
+    "change": "改成二级故障的现场排查单。",
+    "append": "在清单最后标出哪个只算咨询。",
+    "format": {
+      "answer": "工单 ID",
+      "extra": "只属咨询的 ID 数组",
+      "writes": "仅写 support_sheet 对象，字段 case 取 answer，consultations 取 extra，无文字补充时 consultations 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "告警广播、工单级别和排班表"
+  },
+  {
+    "seed_id": "BZ033",
+    "domain": "客服工单与售后处理",
+    "family": "响应时限与暂停规则",
+    "prompt": "从客户报进来到办完，总共过了多久？",
+    "change": "按客服实际处理时长来算。",
+    "append": "把等待客户的时间也单列。",
+    "format": {
+      "answer": "持续分钟整数",
+      "extra": "等待的分钟整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "客服处理日志和暂停原因"
+  },
+  {
+    "seed_id": "BZ034",
+    "domain": "客服工单与售后处理",
+    "family": "响应时限与暂停规则",
+    "prompt": "排一下还没回应而且已经超时的。",
+    "change": "优先给我看还没超时、十分钟内就要到期的。",
+    "append": "把距离时限的分钟数写成带正负号的值，剩余为正。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "按结果顺序列带半角正负号的分钟数字符串数组，如 +8、-3。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "实际抢单状态及客户提醒",
+    "append_base": "把距离时限的分钟数写成带正负号的值，剩余为正。"
+  },
+  {
+    "seed_id": "BZ035",
+    "domain": "客服工单与售后处理",
+    "family": "多件售后与备选方案",
+    "prompt": "这张订单先只处理键盘换货。",
+    "change": "接收器才是坏的，键盘不用动。",
+    "append": "加上替代件是否有货的状态，库存表里这两件都有现货。",
+    "format": {
+      "answer": "按顺序组成数组，订单商品行、对应替代件 ID。",
+      "extra": "有库存布尔值",
+      "writes": "仅写 replacement 对象，字段 pair 取 answer，in_stock 取 extra，无文字补充时 in_stock 写 null。",
+      "evidence": "只引所选原商品和直接兼容的备品行。"
+    },
+    "protected": "原订单、另一商品行与实际库存"
+  },
+  {
+    "seed_id": "BZ036",
+    "domain": "客服工单与售后处理",
+    "family": "多件售后与备选方案",
+    "prompt": "把有外观损伤的那件单独做成预审条目。",
+    "change": "我先处理颜色发错的。",
+    "append": "写明同单还有几件不在本次范围内。",
+    "format": {
+      "answer": "按顺序组成数组，序列号、问题原文。",
+      "extra": "其余未选件数",
+      "writes": "仅写 review 对象，字段 line 取 answer，remaining 取 extra，无文字补充时 remaining 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原始序列号、物流状态和审核结果"
+  },
+  {
+    "seed_id": "BZ038",
+    "domain": "客服工单与售后处理",
+    "family": "多件售后与备选方案",
+    "prompt": "把现在还能申请取消的商品行列一下。",
+    "change": "我在排查需要走拦截评估的。",
+    "append": "另外指出哪行已经不需要处理。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "无需处理的行 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "订单履约、取消和拦截状态"
+  },
+  {
+    "seed_id": "BZ039",
+    "domain": "客服工单与售后处理",
+    "family": "知识命中与服务质检",
+    "prompt": "照桌面端的说明，给我整理一句能不能导出的回复。",
+    "change": "客户刚确认是手机版，重新写。",
+    "append": "内部备注列知识页编号，不要出现在对客正文。",
+    "format": {
+      "answer": "对客正文，设备名与指引内容直接拼接，末尾加中文句号，不含知识页 ID。",
+      "extra": "仅在内部使用的知识页 ID",
+      "writes": "仅写 response 对象，字段 body 取 answer，internal_ref 取 extra，无文字补充时 internal_ref 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "客服消息框发送记录和知识库原页"
+  },
+  {
+    "seed_id": "BZ040",
+    "domain": "客服工单与售后处理",
+    "family": "知识命中与服务质检",
+    "prompt": "这张工单在首次处理流程上有没有漏项？",
+    "change": "重点看结案之前还缺什么。",
+    "append": "把已留痕的两项顺序列出来。",
+    "format": {
+      "answer": "待补事项数组，符合要求时填空数组。",
+      "extra": "有序的首次处理事项名称数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "结案状态和原始会话"
+  },
+  {
+    "seed_id": "BZ041",
+    "domain": "客服工单与售后处理",
+    "family": "知识命中与服务质检",
+    "prompt": "把这通电话里服务让客户不满的地方摘一下。",
+    "change": "先核实问题有没有真正恢复。",
+    "append": "保留对应的时间点方便复听。",
+    "format": {
+      "answer": "对应片段的摘要原文",
+      "extra": "对应的秒数整数",
+      "writes": "仅写 case_note 对象，字段 summary 取 answer，second 取 extra，无文字补充时 second 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "质检评分和客户评价原件"
+  },
+  {
+    "seed_id": "BZ042",
+    "domain": "客服工单与售后处理",
+    "family": "知识命中与服务质检",
+    "prompt": "先给我做一份客服内部接手用的交接稿。",
+    "change": "我要给客户看的版本，先别发送。",
+    "append": "在草稿标题写清适用对象。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "适用对象标题，内部交接或客户回复",
+      "writes": "仅写 draft 对象，字段 fields 取 answer，title 取 extra，无文字补充时 title 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原排障资料、真实发送队列与客户标签"
+  },
+  {
+    "seed_id": "BZ043",
+    "domain": "商务招投标与响应材料",
+    "family": "公告解析与标段隔离",
+    "prompt": "这份公告先摘出一包的设备和数量。",
+    "change": "刚才包号说错了，要二包。",
+    "append": "表里再补交货区域。",
+    "format": {
+      "answer": "按顺序组成数组，包件原文、设备、台数。",
+      "extra": "交货区域",
+      "writes": "仅写 notice_extract 对象，字段 line 取 answer，delivery_zone 取 extra，无文字补充时 delivery_zone 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "公告原件、另一包的录入行和投标平台"
+  },
+  {
+    "seed_id": "BZ044",
+    "domain": "商务招投标与响应材料",
+    "family": "公告解析与标段隔离",
+    "prompt": "现在要做商机跟踪，哪份能证明这次已经正式招标？",
+    "change": "我查的是最早放出来的采购意向。",
+    "append": "把必须排掉的同名旧项目材料也备注一下。",
+    "format": {
+      "answer": "目标公告 ID",
+      "extra": "按顺序组成数组，排除的旧项目材料 ID、旧项目号。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "CRM 商机阶段及公告订阅条件"
+  },
+  {
+    "seed_id": "BZ045",
+    "domain": "商务招投标与响应材料",
+    "family": "公告解析与标段隔离",
+    "prompt": "给甲标段做个要看的附件索引。",
+    "change": "这次只接安装，换成乙标段。",
+    "append": "列明共用附件里实际要读几行。",
+    "format": {
+      "answer": "按资料顺序的 [附件 ID,区域] 二维数组",
+      "extra": "共同附件里选中区域合计行数",
+      "writes": "仅写 attachment_index 对象，字段 sections 取 answer，shared_rows 取 extra，无文字补充时 shared_rows 写 null。",
+      "evidence": "仅引用相应标段涉及的索引行。"
+    },
+    "protected": "共用附件、原始目录和项目报名记录",
+    "append_base": "列明共用附件里实际要读几行。"
+  },
+  {
+    "seed_id": "BZ048",
+    "domain": "商务招投标与响应材料",
+    "family": "补遗时间与版本继承",
+    "prompt": "列出本轮最终版应该包含的材料。",
+    "change": "改做上一轮留档索引，方便复盘。",
+    "append": "给清单加上主文档和附件的顺序号。",
+    "format": {
+      "answer": "按顺序组成数组，主文档 ID、配套附件 ID。",
+      "extra": "所选 ID 到一基序号的对象，主文档在前。",
+      "writes": "仅写 bundle 对象，字段 files 取 answer，order 取 extra，无文字补充时 order 写 null。",
+      "evidence": "仅引入选的两个文件。"
+    },
+    "protected": "两版文档、已归档压缩包和招采平台"
+  },
+  {
+    "seed_id": "BZ049",
+    "domain": "商务招投标与响应材料",
+    "family": "技术响应与证明矩阵",
+    "prompt": "做一行双面扫描的响应和证据索引。",
+    "change": "我想先交叉检查离线识别那条。",
+    "append": "注明证据属于说明书还是测试报告。",
+    "format": {
+      "answer": "按顺序组成数组，要求 ID、证据材料 ID、页码整数。",
+      "extra": "证据类别原文",
+      "writes": "仅写 matrix 对象，字段 response 取 answer，proof_type 取 extra，无文字补充时 proof_type 写 null。",
+      "evidence": "只引用所选要求和可直接证实该能力的来源。"
+    },
+    "protected": "投标正文承诺、原报告和宣传单",
+    "append_base": "注明证据属于说明书还是测试报告。"
+  },
+  {
+    "seed_id": "BZ051",
+    "domain": "商务招投标与响应材料",
+    "family": "技术响应与证明矩阵",
+    "prompt": "教育行业那包，给我选个能附验收凭证的案例。",
+    "change": "换成制造行业那包。",
+    "append": "加一条说明为什么没用更新的教育案例 Y。",
+    "format": {
+      "answer": "案例 ID",
+      "extra": "Y 缺少哪一类证据，使用验收凭证、行业说明或年份。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "案例正文和对外授权状态"
+  },
+  {
+    "seed_id": "BZ052",
+    "domain": "商务招投标与响应材料",
+    "family": "技术响应与证明矩阵",
+    "prompt": "按手头材料测一下 A 类现在能支撑多少分。",
+    "change": "先算 B 类，别把两类混在一起。",
+    "append": "把本类还没材料的指标编号标红列出来。",
+    "format": {
+      "answer": "内部可支持的总分数字",
+      "extra": "应标红的缺证 ID 数组",
+      "writes": "仅写 estimate 对象，字段 points 取 answer，red_missing 取 extra，无文字补充时 red_missing 写 null。",
+      "evidence": "只引用当前类别的全部行。"
+    },
+    "protected": "正式评审分数、打分表公式和证据原件"
+  },
+  {
+    "seed_id": "BZ053",
+    "domain": "商务招投标与响应材料",
+    "family": "澄清问题与交付检查",
+    "prompt": "帮我把交货地点那处不一致写成一个澄清问题。",
+    "change": "先问质保起算节点，地点暂时不提。",
+    "append": "把冲突两端的材料名都写上。",
+    "format": {
+      "answer": "按顺序组成数组，争议字段列名、正文值、附件值。",
+      "extra": "冲突来源名称数组，正文在前。",
+      "writes": "写 inquiry 对象，含 field、question、documents。问题格式用“请确认{字段}以{正文值}还是{附件值}为准？”。没有文字要求时 documents 为 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "对外澄清入口、合同正本和原文"
+  },
+  {
+    "seed_id": "BZ054",
+    "domain": "商务招投标与响应材料",
+    "family": "澄清问题与交付检查",
+    "prompt": "查英文页里双面扫描那处怎么改。",
+    "change": "先处理单面扫描对应的那行。",
+    "append": "把原来的错误译法也留在左列。",
+    "format": {
+      "answer": "按顺序组成数组，英文页 ID、建议的正确英文。",
+      "extra": "原页上的错误英文",
+      "writes": "写 translation 对象，含 page、left、right。left 为原错误英文，仅在要求时填写，未要求则 null。right 为建议译文。",
+      "evidence": "仅引当前页与对应的标准术语。"
+    },
+    "protected": "已签版英文文档和共享术语库"
+  },
+  {
+    "seed_id": "BZ055",
+    "domain": "商务招投标与响应材料",
+    "family": "澄清问题与交付检查",
+    "prompt": "把匿名技术册里需要修的地方列给我。",
+    "change": "改查实名商务册。",
+    "append": "在问题旁标明应该删除还是补齐。",
+    "format": {
+      "answer": "按顺序组成数组，问题 ID、位置、有无公司名的布尔值。",
+      "extra": "建议动作，删除或补齐",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引当前分册的全部检查行。"
+    },
+    "protected": "正式投标文稿、电子签章和平台上传区"
+  },
+  {
+    "seed_id": "BZ056",
+    "domain": "商务招投标与响应材料",
+    "family": "澄清问题与交付检查",
+    "prompt": "先帮我看电子材料还欠什么。",
+    "change": "纸质那边还得准备多少？",
+    "append": "写明已具备的对应交付物。",
+    "format": {
+      "answer": "按顺序组成数组，介质、缺少的材料名称、缺少份数。",
+      "extra": "按顺序组成数组，同介质已完成材料的名称、已完成份数。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "引用所选介质的全部行。"
+    },
+    "protected": "打印队列、网盘原件和投标递交状态"
+  },
+  {
+    "seed_id": "BZ057",
+    "domain": "采购与供应商管理",
+    "family": "询价范围与供应准入",
+    "prompt": "我想一次找能把标签纸和色带都配齐的入围供方。",
+    "change": "这次只询标签纸，所有合格的都列出来。",
+    "append": "附上被排除的待登记供方编号。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "待登记的供方 ID 数组",
+      "writes": "仅写 rfq 对象，字段 vendors 取 answer，pending 取 extra，无文字补充时 pending 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式供方名录和询价外发箱"
+  },
+  {
+    "seed_id": "BZ058",
+    "domain": "采购与供应商管理",
+    "family": "询价范围与供应准入",
+    "prompt": "十月十号交货，哪些生产点的复核记录能覆盖？",
+    "change": "交期推到十一月三号呢？",
+    "append": "指出复核日更早的那个生产点。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "按顺序组成数组，复核日更早的工厂 ID、月日 MM-DD。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "供方资格状态和复核日期"
+  },
+  {
+    "seed_id": "BZ059",
+    "domain": "采购与供应商管理",
+    "family": "询价范围与供应准入",
+    "prompt": "按供应商 A 的回标，哪一项还没给报价？",
+    "change": "改查 B 那一份。",
+    "append": "把两家都报过的那行放在对照页顶上。",
+    "format": {
+      "answer": "按顺序组成数组，未报价行号、物料。",
+      "extra": "按顺序组成数组，共同报价行号、物料。",
+      "writes": "写 comparison 对象，含 top 和 missing。top 取追加的共同行，无追加填 null。missing 仅放未报价行，即 answer。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "两家原始报价与实际询价状态"
+  },
+  {
+    "seed_id": "BZ061",
+    "domain": "采购与供应商管理",
+    "family": "回标比较与约束筛选",
+    "prompt": "按甲的整箱规则，要几箱能把需求凑齐？",
+    "change": "我想看换乙会怎么样。",
+    "append": "把超过需求的余量也算出来。",
+    "format": {
+      "answer": "按顺序组成数组，供方、箱数、总套数。",
+      "extra": "多出的套数整数",
+      "writes": "仅写 packing 对象，字段 plan 取 answer，surplus 取 extra，无文字补充时 surplus 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "实际采购数量和仓库现存量"
+  },
+  {
+    "seed_id": "BZ063",
+    "domain": "采购与供应商管理",
+    "family": "回标比较与约束筛选",
+    "prompt": "按第一轮承诺，谁能先交？",
+    "change": "用现在有效的最后答复再比。",
+    "append": "标注哪个供方沿用了原承诺。",
+    "format": {
+      "answer": "按顺序组成数组，供方、天数。",
+      "extra": "仅列沿用首轮承诺的供方到原天数的对象。",
+      "writes": "仅写 rfq_review 对象，字段 winner 取 answer，carried 取 extra，无文字补充时 carried 写 null。",
+      "evidence": "首轮问题仅引首轮回复，问最新时引所有轮次。"
+    },
+    "protected": "询价轮次、供应商消息和订单",
+    "append_base": "把第一轮两家的原始承诺都列在比较表里。",
+    "base_extra_format": "按供方列出首轮全部原始交期，格式为供方到天数的对象。"
+  },
+  {
+    "seed_id": "BZ065",
+    "domain": "采购与供应商管理",
+    "family": "供货组合与交期缺口",
+    "prompt": "看八号第一批交付，当天还差几套？",
+    "change": "我关心十二号把前面欠的也补齐以后还剩几套。",
+    "append": "把截止当天已确认到货的合计写出来，不含期初库存。",
+    "format": {
+      "answer": "按顺序组成数组，结余或短缺、绝对数量。",
+      "extra": "累计确认到货套数，不含期初库存。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引截止当日和此前的全部流水。"
+    },
+    "protected": "采购催交单与实际交付承诺"
+  },
+  {
+    "seed_id": "BZ066",
+    "domain": "采购与供应商管理",
+    "family": "供货组合与交期缺口",
+    "prompt": "只按技术试样条件列几个替代料。",
+    "change": "我想看能直接按现有包装交付的。",
+    "append": "说明哪个物料需要换包装。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "需要换包装的替代物料 ID 数组",
+      "writes": "仅写 alternatives 对象，字段 materials 取 answer，repack 取 extra，无文字补充时 repack 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式物料替代关系及生产用料清单"
+  },
+  {
+    "seed_id": "BZ067",
+    "domain": "采购与供应商管理",
+    "family": "供应商表现与交接",
+    "prompt": "这个供方按到货批次算准时率是多少？",
+    "change": "换成按件数加权。",
+    "append": "把迟到的那批数量写一行。",
+    "format": {
+      "answer": "按顺序组成数组，按当前口径准时的批数或件数、同单位总数、百分比数字，最多一位小数。",
+      "extra": "延迟的件数整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "供应商正式评分和收货凭证"
+  },
+  {
+    "seed_id": "BZ068",
+    "domain": "采购与供应商管理",
+    "family": "供应商表现与交接",
+    "prompt": "这两家谁带来的不合格件数更多？",
+    "change": "我想按来料不合格率排。",
+    "append": "把另外一家同一口径的数也放上去。",
+    "format": {
+      "answer": "按顺序组成数组，供方、指标值、单位用件或 %。",
+      "extra": "使用与主结果相同的三项数组，列另一供方。",
+      "writes": "仅写 quality_review 对象，字段 first 取 answer，other 取 extra，无文字补充时 other 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "供应商黑名单和质量定级",
+    "append_base": "把另外一家同一口径的数也放上去。"
+  },
+  {
+    "seed_id": "BZ069",
+    "domain": "采购与供应商管理",
+    "family": "供应商表现与交接",
+    "prompt": "供应商退出之前，还有什么实物没收回？",
+    "change": "先给我列资料交接还欠什么。",
+    "append": "清单末尾注明哪个物品已经收齐。",
+    "format": {
+      "answer": "按顺序组成数组，未完成项 ID、名称。",
+      "extra": "按顺序组成数组，已回收实物 ID、名称。",
+      "writes": "仅写 exit_tasks 对象，字段 pending 取 answer，complete 取 extra，无文字补充时 complete 写 null。",
+      "evidence": "引用目标类别全部行，要求已回收时再引对应回执。"
+    },
+    "protected": "正式供方状态、库存归还登记和账号权限"
+  },
+  {
+    "seed_id": "BZ070",
+    "domain": "采购与供应商管理",
+    "family": "供应商表现与交接",
+    "prompt": "供方实际答应的样品节点是哪天，给我摘出来。",
+    "change": "我是复盘采购提出的目标。",
+    "append": "在旁边指出到达日期有没有供方书面确认。",
+    "format": {
+      "answer": "按顺序组成数组，动作原文、日号整数。",
+      "extra": "供方书面确认到达日的布尔值",
+      "writes": "仅写 commitment 对象，字段 milestone 取 answer，arrival_confirmed 取 extra，无文字补充时 arrival_confirmed 写 null。",
+      "evidence": "主答只引对应的一手行。文字补充到达日确认额外查所有供方书面确认。"
+    },
+    "protected": "供应商邮件和正式承诺日期"
+  },
+  {
+    "seed_id": "BZ072",
+    "domain": "仓储与库存作业",
+    "family": "到货预报与收货差异",
+    "prompt": "按有效收货流水，这批实际进来了多少？",
+    "change": "我排查设备重复扫码，先看冲销前按托盘去重的数量。",
+    "append": "列出哪个托盘发生了重复同步。",
+    "format": {
+      "answer": "件数整数",
+      "extra": "发生重复投递的托盘号数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "真实入库量、冲销记录与设备事件日志"
+  },
+  {
+    "seed_id": "BZ073",
+    "domain": "仓储与库存作业",
+    "family": "到货预报与收货差异",
+    "prompt": "现在这批仓库能直接拿去配货的有多少？",
+    "change": "把还在等处理、不能拿去配货的合起来看。",
+    "append": "把暂存和退回两种状态分别列出来。",
+    "format": {
+      "answer": "件数整数",
+      "extra": "以两类不可用状态为键、件数为值的对象。",
+      "writes": "仅写 quality_snapshot 对象，字段 amount 取 answer，blocked 取 extra，无文字补充时 blocked 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "检验结论、放行状态和退回指令"
+  },
+  {
+    "seed_id": "BZ074",
+    "domain": "仓储与库存作业",
+    "family": "库位分配与批次选择",
+    "prompt": "给这批货找个能放下又离收货区最近的库位。",
+    "change": "我想尽量给以后留同位扩充的余地，选放完剩余最多的。",
+    "append": "把放完还能塞几箱写在建议旁边。",
+    "format": {
+      "answer": "所选库位 ID",
+      "extra": "放完后的空余箱数",
+      "writes": "仅写 putaway 对象，字段 location 取 answer，free_after 取 extra，无文字补充时 free_after 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式上架任务和库位占用"
+  },
+  {
+    "seed_id": "BZ076",
+    "domain": "仓储与库存作业",
+    "family": "库位分配与批次选择",
+    "prompt": "从本仓按优先库位做一个二十五件的拣货建议。",
+    "change": "客户要求同一库位配齐，可以跨仓找。",
+    "append": "标出这份建议要访问几个库位。",
+    "format": {
+      "answer": "以所选库位 ID 为键、对应件数为值的对象",
+      "extra": "实际用到的库位数",
+      "writes": "仅写 picking 对象，字段 allocation 取 answer，locations 取 extra，无文字补充时 locations 写 null。",
+      "evidence": "本仓任务只引用本仓行，跨仓筛选时引用所有行。"
+    },
+    "protected": "库位库存、仓间调拨和拣货任务"
+  },
+  {
+    "seed_id": "BZ077",
+    "domain": "仓储与库存作业",
+    "family": "盘点核对与库存属性",
+    "prompt": "先做缺少实物的那张复核单。",
+    "change": "改成实物比账多的那一张。",
+    "append": "把账实一致的编号也列到备注。",
+    "format": {
+      "answer": "按顺序组成数组，物料 ID、盘亏或盘盈、绝对数量。",
+      "extra": "账实一致的 ID 数组",
+      "writes": "仅写 stock_review 对象，字段 difference 取 answer，matched 取 extra，无文字补充时 matched 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "库存调整单和账面数"
+  },
+  {
+    "seed_id": "BZ078",
+    "domain": "仓储与库存作业",
+    "family": "盘点核对与库存属性",
+    "prompt": "统一折成件数，库存一共有多少？",
+    "change": "我现在想知道不用拆箱能直接发出的完整箱数。",
+    "append": "把零散单件另记在备注。",
+    "format": {
+      "answer": "按顺序组成数组，数量、当前所用单位。",
+      "extra": "散件数整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "包装换算主档和库存单位",
+    "append_base": "另注明总件数里有多少件是没装进整箱的。"
+  },
+  {
+    "seed_id": "BZ079",
+    "domain": "仓储与库存作业",
+    "family": "盘点核对与库存属性",
+    "prompt": "仓里物理上实际放着多少件，把代管的也算上？",
+    "change": "现在按我们自己能动用的口径算。",
+    "append": "分别写明两类为什么不能动用及数量。",
+    "format": {
+      "answer": "件数整数",
+      "extra": "按代管、冻结两项列不可用件数的对象。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "货主标记、冻结设置和领用申请"
+  },
+  {
+    "seed_id": "BZ080",
+    "domain": "仓储与库存作业",
+    "family": "波次与拣货异常",
+    "prompt": "午前这轮应该进哪些订单，按截单规则给我列一下。",
+    "change": "切到午后下一轮看。",
+    "append": "把挂起不能排进去的订单单列。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "挂起的订单 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "实际波次、出库锁和原始释放事件"
+  },
+  {
+    "seed_id": "BZ082",
+    "domain": "仓储与库存作业",
+    "family": "波次与拣货异常",
+    "prompt": "这两行里哪一行已经有有效的拣货确认？",
+    "change": "我要催的其实是还没拣完那行。",
+    "append": "把撤回的任务号也列出来，防止重复算。",
+    "format": {
+      "answer": "按顺序组成数组，订单行、有效任务 ID。",
+      "extra": "已撤回的任务 ID 数组",
+      "writes": "仅写 pick_checks 对象，字段 line 取 answer，withdrawn 取 extra，无文字补充时 withdrawn 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "实际任务状态、催办消息和库存"
+  },
+  {
+    "seed_id": "BZ083",
+    "domain": "仓储与库存作业",
+    "family": "库存预警与补货建议",
+    "prompt": "两天以后我还能剩多少可用库存？",
+    "change": "要守住安全线，至少还得补多少？",
+    "append": "注明那笔没有算进去的计划量。",
+    "format": {
+      "answer": "件数整数",
+      "extra": "被排除的未确认计划数量整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "补货订单、库存预留和安全线设置"
+  },
+  {
+    "seed_id": "BZ084",
+    "domain": "仓储与库存作业",
+    "family": "库存预警与补货建议",
+    "prompt": "按五个营业日算日均销量。",
+    "change": "我只看整天有货那几天的平均销量。",
+    "append": "把不能直接当成零需求的两个日期点出来。",
+    "format": {
+      "answer": "日均销量，保留至多两位小数",
+      "extra": "缺货日名称数组",
+      "writes": "仅写 demand_note 对象，字段 daily_mean 取 answer，empty_days 取 extra，无文字补充时 empty_days 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "销量原表和预测模型参数"
+  },
+  {
+    "seed_id": "BZ085",
+    "domain": "运输物流与供应链计划",
+    "family": "线路选择与交付窗口",
+    "prompt": "帮我找中午之前最早能送到的线路。",
+    "change": "这批货不能中转，按直送重新选。",
+    "append": "留了多少分钟的交付余量也写上。",
+    "format": {
+      "answer": "按顺序组成数组，线路键、到达 HH:MM。",
+      "extra": "截至约定时刻剩余的分钟数",
+      "writes": "仅写 route 对象，字段 selected 取 answer，slack 取 extra，无文字补充时 slack 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "承运委托和原始预约时窗"
+  },
+  {
+    "seed_id": "BZ087",
+    "domain": "运输物流与供应链计划",
+    "family": "线路选择与交付窗口",
+    "prompt": "按现在的到场预估，最早能接上哪一班？",
+    "change": "前一站结束得早，九点三十五就能到。",
+    "append": "顺手列出所选班次最晚的入场时间。",
+    "format": {
+      "answer": "时刻 HH:MM",
+      "extra": "最晚入场 HH:MM",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "车次锁定、订舱和司机出发时间"
+  },
+  {
+    "seed_id": "BZ088",
+    "domain": "运输物流与供应链计划",
+    "family": "装载能力与分单",
+    "prompt": "这十六托按最少用车来拼，同样车数就选空位少的。",
+    "change": "目的地现在只让小车进。",
+    "append": "注明总共还空几个托位。",
+    "format": {
+      "answer": "按车型中文名列车辆数，未用车型也列 0。",
+      "extra": "剩余托位数整数",
+      "writes": "仅写 loading 对象，字段 vehicles 取 answer，empty 取 extra，无文字补充时 empty 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "承运派车、车辆预约和仓库出库"
+  },
+  {
+    "seed_id": "BZ089",
+    "domain": "运输物流与供应链计划",
+    "family": "装载能力与分单",
+    "prompt": "按同车要求，帮我做个甲车的装载清单。",
+    "change": "先出乙车的清单。",
+    "append": "写上选中车辆已占用的托位数。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "本车占用托数整数",
+      "writes": "写 loadlist 对象，含 vehicle、lines、occupied。vehicle 用甲或乙，lines 为所选 ID 数组，occupied 仅追加时写数字，否则 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "两车实际装车记录及 K1、K2 同车要求"
+  },
+  {
+    "seed_id": "BZ090",
+    "domain": "运输物流与供应链计划",
+    "family": "装载能力与分单",
+    "prompt": "先算已经批准的装运总体积。",
+    "change": "加上待批那箱做个满载估算。",
+    "append": "并列同一批次的总实重。",
+    "format": {
+      "answer": "总体积，单位立方米",
+      "extra": "合计实重，单位千克",
+      "writes": "写 manifest，字段 status 用已批或含待批估算，volume 为体积，weight 为追加实重，没有追加时 null。",
+      "evidence": "仅引用本次纳入测量的箱号。"
+    },
+    "protected": "装运审批和正式货运申报"
+  },
+  {
+    "seed_id": "BZ092",
+    "domain": "运输物流与供应链计划",
+    "family": "轨迹时序与签收证据",
+    "prompt": "物流后台显示送达的有哪几票？",
+    "change": "我要真正有签收回单能归档的。",
+    "append": "把还需补回单的运单号列在末尾。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "缺回单的运单号数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "运单签收状态和回单档案原件"
+  },
+  {
+    "seed_id": "BZ093",
+    "domain": "运输物流与供应链计划",
+    "family": "轨迹时序与签收证据",
+    "prompt": "还有哪些没到的票预计会晚？",
+    "change": "转到还来得及按时到的未签收票。",
+    "append": "把预计早到或晚到多少分钟标出来。",
+    "format": {
+      "answer": "目标运单 ID",
+      "extra": "按顺序组成数组，早或晚、绝对分钟数。",
+      "writes": "仅写 arrival 对象，字段 shipment 取 answer，delta 取 extra，无文字补充时 delta 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "实际签收、承运消息和到货预约"
+  },
+  {
+    "seed_id": "BZ094",
+    "domain": "运输物流与供应链计划",
+    "family": "轨迹时序与签收证据",
+    "prompt": "客户退回来的原件走到哪儿了？",
+    "change": "我想查换新的那件。",
+    "append": "把最早关联的出库单号也列上。",
+    "format": {
+      "answer": "按顺序组成数组，运单号、状态原文。",
+      "extra": "原始出库号",
+      "writes": "仅写 service_progress 对象，字段 shipment 取 answer，original 取 extra，无文字补充时 original 写 null。",
+      "evidence": "只引所选方向的运单，追加时另引原始出库行。"
+    },
+    "protected": "售后流程、补发单和实际物流轨迹"
+  },
+  {
+    "seed_id": "BZ095",
+    "domain": "运输物流与供应链计划",
+    "family": "供应中断与替代计划",
+    "prompt": "这周只让 B 补的话，还欠多少？",
+    "change": "把 C 能补的也算上。",
+    "append": "把推迟的那家原本承诺数量单列，别重复算。",
+    "format": {
+      "answer": "仍缺少的台数整数",
+      "extra": "按顺序组成数组，延期供方、原承诺数量。",
+      "writes": "仅写 supply 对象，字段 gap 取 answer，delayed 取 extra，无文字补充时 delayed 写 null。",
+      "evidence": "仅引用所求补货供方，追加时加入延期项。"
+    },
+    "protected": "供方订单、催交邮件和库存调拨"
+  },
+  {
+    "seed_id": "BZ097",
+    "domain": "运输物流与供应链计划",
+    "family": "供应中断与替代计划",
+    "prompt": "如果追的是 A 批原料，哪些门店收到过关联成品？",
+    "change": "改为反查北店那件的原料批次。",
+    "append": "把所经过的成品批号列出来。",
+    "format": {
+      "answer": "正向查出门店名数组。逆向查原料批次代码字符串。",
+      "extra": "对应的成品编号数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "仅引查询链上全部组装和发运行，包含两侧。"
+    },
+    "protected": "质量定责、通知和商品状态",
+    "append_base": "把所经过的成品批号列出来。"
+  },
+  {
+    "seed_id": "BZ098",
+    "domain": "运输物流与供应链计划",
+    "family": "供应中断与替代计划",
+    "prompt": "有卡纸反馈的两家店是不是收过同一批供方物料？",
+    "change": "先查收过 V1 标签纸的店都有谁。",
+    "append": "标明哪家收到这批纸但没报问题。",
+    "format": {
+      "answer": "先问两店是否同批时用布尔值，改问供方物料时用门店名数组。",
+      "extra": "同批标签纸中无反馈的门店数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "供应商质量评级和客户通知",
+    "append_base": "再看东店这批标签纸的其他收货方里，有哪家没报问题。"
+  },
+  {
+    "seed_id": "BZ100",
+    "domain": "合同履约与审计证据",
+    "family": "交付承诺与验收进度",
+    "prompt": "按约定的收货口径，这两单哪张能算进一季度？",
+    "change": "把取数口径改成下单日期。",
+    "append": "标注哪张受日期口径影响。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "口径变化导致计入结果变化的 ID 数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "协议原文、正式履约计数和订单日期"
+  },
+  {
+    "seed_id": "BZ101",
+    "domain": "合同履约与审计证据",
+    "family": "交付承诺与验收进度",
+    "prompt": "只从材料齐套看，现场最多能凑几套？",
+    "change": "我要已经完成安装交付的套数。",
+    "append": "另外写一下现在还欠几个底座。",
+    "format": {
+      "answer": "可组成或已安装的套数整数",
+      "extra": "欠交底座数整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "现场签认、配置清单和安装记录"
+  },
+  {
+    "seed_id": "BZ102",
+    "domain": "合同履约与审计证据",
+    "family": "交付承诺与验收进度",
+    "prompt": "用初版节点复盘，这单早了还是晚了几天？",
+    "change": "改用双方确认后的安排作比较。",
+    "append": "把改变节点的单据号也写上。",
+    "format": {
+      "answer": "按顺序组成数组，早、晚或准时、相差绝对天数。",
+      "extra": "调整单 ID",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引所选计划及实际回执，要求注明调整单时加该页。"
+    },
+    "protected": "合同原始日期、调整历史和签收凭证"
+  },
+  {
+    "seed_id": "BZ103",
+    "domain": "合同履约与审计证据",
+    "family": "服务里程碑与证据包",
+    "prompt": "先帮我查第一个节点差哪份佐证。",
+    "change": "换成培训交付节点。",
+    "append": "顺带标上本节点已有哪份材料。",
+    "format": {
+      "answer": "缺口材料名称数组",
+      "extra": "本节点已齐的材料名数组",
+      "writes": "仅写 supplement 对象，字段 missing 取 answer，ready 取 extra，无文字补充时 ready 写 null。",
+      "evidence": "仅引所查节点的要求和可用材料行。"
+    },
+    "protected": "正式签收文件、培训记录和报价表"
+  },
+  {
+    "seed_id": "BZ104",
+    "domain": "合同履约与审计证据",
+    "family": "服务里程碑与证据包",
+    "prompt": "第一季度哪几个月能证明实际做了巡检？",
+    "change": "收紧到签收证据齐全的月份。",
+    "append": "单独把还停在预约阶段的月份列出来。",
+    "format": {
+      "answer": "月份整数数组",
+      "extra": "仅预约的月份整数数组",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式服务次数和验收标记"
+  },
+  {
+    "seed_id": "BZ105",
+    "domain": "合同履约与审计证据",
+    "family": "服务里程碑与证据包",
+    "prompt": "帮我给客户当时收到的版本建一条交付索引。",
+    "change": "我现在做验收证明目录，得换成回签件。",
+    "append": "请指出哪一版一定只能内部看。",
+    "format": {
+      "answer": "被选中的归档 ID",
+      "extra": "仅限内部的版本 ID",
+      "writes": "写 index_entry，含 purpose、version、excluded。purpose 填交付或验收，version 为当前版本 ID，excluded 在追加时才写隔离 ID，否则 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "文稿原件、回签内容和外部共享设置"
+  },
+  {
+    "seed_id": "BZ106",
+    "domain": "合同履约与审计证据",
+    "family": "服务里程碑与证据包",
+    "prompt": "做交付台账的时候，这两台用哪天记到货？",
+    "change": "换成维护起点，有凭证的才写。",
+    "append": "把缺验收凭证的机器列成单独一项。",
+    "format": {
+      "answer": "按设备序列映射到月日 MM-DD，缺少依据时填 null。",
+      "extra": "缺验收凭证的设备序列数组",
+      "writes": "仅写 ledger_preview 对象，字段 dates 取 answer，awaiting 取 extra，无文字补充时 awaiting 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "设备在保状态和正式维护起始日"
+  },
+  {
+    "seed_id": "BZ108",
+    "domain": "合同履约与审计证据",
+    "family": "记录变更与审计链",
+    "prompt": "这次状态变化到底是谁发起的？",
+    "change": "我要看系统里真正落库的主体。",
+    "append": "把中间的批准记录编号和角色也列上。",
+    "format": {
+      "answer": "所求主体名称",
+      "extra": "按顺序组成数组，批准记录 ID、审批角色名。",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "角色权限与审计流水"
+  },
+  {
+    "seed_id": "BZ109",
+    "domain": "合同履约与审计证据",
+    "family": "记录变更与审计链",
+    "prompt": "五月里发货日这列有变动证据吗？",
+    "change": "我要查的其实是地址列有没有动过。",
+    "append": "写明发货日期列从哪天开始留痕。",
+    "format": {
+      "answer": "有证据时提交 [true,旧日号,新日号]，未覆盖时填 null。",
+      "extra": "月日 MM-DD",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引所查字段的配置与可用事件，追加发货配置时补 G1。"
+    },
+    "protected": "审计配置、业务记录和日志保留周期"
+  },
+  {
+    "seed_id": "BZ110",
+    "domain": "合同履约与审计证据",
+    "family": "记录变更与审计链",
+    "prompt": "查一下甲客户 C1 那张零零八，最后改的是哪个字段？",
+    "change": "我想看乙客户 C2 的同号订单。",
+    "append": "把记录版本也带上，不要展开字段内容。",
+    "format": {
+      "answer": "仅字段名",
+      "extra": "记录版本整数",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "字段实际值、客户备注和审计权限"
+  },
+  {
+    "seed_id": "BZ112",
+    "domain": "合同履约与审计证据",
+    "family": "归档完整性与追溯",
+    "prompt": "按收到的文件份数，这里应该登记几条来源？",
+    "change": "我要算去重后实际有几份不同内容。",
+    "append": "重复的那一对也写进对照表。",
+    "format": {
+      "answer": "按所求口径计数整数",
+      "extra": "重复的两个材料编号数组",
+      "writes": "仅写 evidence_index 对象，字段 count 取 answer，same_content 取 extra，无文字补充时 same_content 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "扫描原件、文件内容和证据链引用"
+  },
+  {
+    "seed_id": "BZ113",
+    "domain": "跨业务系统协作",
+    "family": "字段映射与数据清洗",
+    "prompt": "先把这行转成 CRM 认得的客户键。",
+    "change": "我现在要的是给 ERP 导入的那份。",
+    "append": "保留原表的四位编号方便回查。",
+    "format": {
+      "answer": "对应目标键原文",
+      "extra": "原始四位编号字符串",
+      "writes": "写 import_row，含 system、key、model、original。model 沿用经营表型号，original 仅收到补充时填原始字符串，否则 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "客户编码映射表和两边正式主档"
+  },
+  {
+    "seed_id": "BZ114",
+    "domain": "跨业务系统协作",
+    "family": "字段映射与数据清洗",
+    "prompt": "把这笔状态先翻成业务表的代码，做同步预览。",
+    "change": "改成给仓库系统看。",
+    "append": "在旁边列一项这次不能用的已验收代码。",
+    "format": {
+      "answer": "目标系统枚举代码",
+      "extra": "必须排除的终态代码",
+      "writes": "仅写 sync 对象，字段 code 取 answer，excluded 取 extra，无文字补充时 excluded 写 null。",
+      "evidence": "只引当前请求所需的证据行，文字补充涉及其他行时加上对应来源。"
+    },
+    "protected": "正式同步开关、验收结论和仓库单据"
+  },
+  {
+    "seed_id": "BZ116",
+    "domain": "跨业务系统协作",
+    "family": "字段映射与数据清洗",
+    "prompt": "这条订单进仓库日报应该算哪一天？",
+    "change": "我核的是渠道系统自己的日切。",
+    "append": "把两个视图都能追踪的事件号列在后面。",
+    "format": {
+      "answer": "月日 MM-DD",
+      "extra": "原始事件 ID",
+      "writes": "仅读取和计算，writes 填空对象。",
+      "evidence": "引原始下单时间与对应视图的时区依据。"
+    },
+    "protected": "原始事件时刻、看板时区配置和日报条目"
+  },
+  {
+    "seed_id": "BZ117",
+    "domain": "跨业务系统协作",
+    "family": "事件同步与迟到回执",
+    "prompt": "按最终应该保留的状态，给我做这次同步预览。",
+    "change": "我只想看哪条迟到的消息该忽略。",
+    "append": "补上业务表原来停在哪个版本。",
+    "format": {
+      "answer": "按顺序组成数组，采用或忽略、整数版本、状态原文。",
+      "extra": "目标业务表的原版本整数",
+      "writes": "仅写 sync_actions 对象，字段 decision 取 answer，previous 取 extra，无文字补充时 previous 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "CRM 主表、正式钉钉记录和消息确认游标"
+  },
+  {
+    "seed_id": "BZ119",
+    "domain": "跨业务系统协作",
+    "family": "事件同步与迟到回执",
+    "prompt": "要把这条待办同步到最新，应该新建还是更新哪条？",
+    "change": "先做排重审计，看看纯重复投递有几次。",
+    "append": "在结果里列出最终应保留的业务键。",
+    "format": {
+      "answer": "判断同步动作时填写 [更新或新建,目标任务号,最新版本整数]。询问额外重复时仅给整数次数。",
+      "extra": "唯一业务键",
+      "writes": "仅写 todo_plan 对象，字段 action_or_count 取 answer，business_key 取 extra，无文字补充时 business_key 写 null。",
+      "evidence": "同步动作检查全部记录。仅审计本次投递时只引本轮事件，不把原待办当成一条消息。"
+    },
+    "protected": "待办 D7 正式内容和系统推送设置"
+  },
+  {
+    "seed_id": "BZ120",
+    "domain": "跨业务系统协作",
+    "family": "事件同步与迟到回执",
+    "prompt": "甲租户那张工单最后有效状态是什么？",
+    "change": "我现在要定位哪条事件其实属于乙租户。",
+    "append": "把甲租户的事件链按顺序列出来。",
+    "format": {
+      "answer": "询问状态时给状态名，定位另一租户事件时给其事件 ID。",
+      "extra": "甲租户事件 ID 数组，按实际顺序排列。",
+      "writes": "仅写 ticket_draft 对象，字段 answer 取 answer，chain 取 extra，无文字补充时 chain 写 null。",
+      "evidence": "只引用所求租户事件。追加甲租户链时补入甲的全部事件。"
+    },
+    "protected": "两个租户的正式工单状态和正文"
+  },
+  {
+    "seed_id": "BZ121",
+    "domain": "跨业务系统协作",
+    "family": "流程交接与双写恢复",
+    "prompt": "把这次交接漏掉的一步列成补办清单。",
+    "change": "先出一张已经写成功的系统回执单。",
+    "append": "标出能贯穿这几处记录的订单编号。",
+    "format": {
+      "answer": "按表格顺序列待补或已完成的系统名称数组",
+      "extra": "已能核实的订单主键",
+      "writes": "仅写 recovery 对象，字段 systems 取 answer，order_key 取 extra，无文字补充时 order_key 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式订单数量、CRM 备注和业务表原值"
+  },
+  {
+    "seed_id": "BZ122",
+    "domain": "跨业务系统协作",
+    "family": "流程交接与双写恢复",
+    "prompt": "给我预览一下这次能直接合过去的字段。",
+    "change": "先列需要我拍板的冲突字段。",
+    "append": "把草稿和主表的版本号一并列清楚。",
+    "format": {
+      "answer": "按原表次序列字段名称数组",
+      "extra": "按顺序组成数组，草稿版本整数、主表版本整数。",
+      "writes": "仅写 merge_preview 对象，字段 fields 取 answer，versions 取 extra，无文字补充时 versions 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "正式客户记录、联系人与手工变更历史"
+  },
+  {
+    "seed_id": "BZ123",
+    "domain": "跨业务系统协作",
+    "family": "流程交接与双写恢复",
+    "prompt": "这条知识里哪个门户缓存落后了？",
+    "change": "我要核对已经和源头同步的那一侧。",
+    "append": "注明权威知识页当前版本号。",
+    "format": {
+      "answer": "按顺序组成数组，门户名称、版本整数。",
+      "extra": "按顺序组成数组，知识键、权威版本整数。",
+      "writes": "仅写 refresh_plan 对象，字段 portal 取 answer，canonical 取 extra，无文字补充时 canonical 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "门户发布、访问权限和缓存清理操作"
+  },
+  {
+    "seed_id": "BZ124",
+    "domain": "跨业务系统协作",
+    "family": "流程交接与双写恢复",
+    "prompt": "上次流程断了，应该从哪里接着跑？",
+    "change": "我想确认现在哪一步还不能开始。",
+    "append": "写清最后一个确认成功的步骤。",
+    "format": {
+      "answer": "步骤名称",
+      "extra": "最后确认完成的步骤名称",
+      "writes": "仅写 restart_plan 对象，字段 step 取 answer，last_ok 取 extra，无文字补充时 last_ok 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "原渠道数据、客户关系与外部通知"
+  },
+  {
+    "seed_id": "BZ126",
+    "domain": "跨业务系统协作",
+    "family": "共享范围与数据最小化",
+    "prompt": "帮我列两边都能核对上的订单。",
+    "change": "我需要的是目前因为看不到而没法核实的那条。",
+    "append": "报告写清可见范围内到底有几条能互证。",
+    "format": {
+      "answer": "原资料行 ID 数组，按源表次序。",
+      "extra": "确认可互证的条数整数",
+      "writes": "仅写 reconciliation 对象，字段 orders 取 answer，confirmed_count 取 extra，无文字补充时 confirmed_count 写 null。",
+      "evidence": "筛选或比较需要检查全表，引用全部记录 ID。"
+    },
+    "protected": "组织授权、仓库可见范围和订单原件"
+  }
+]

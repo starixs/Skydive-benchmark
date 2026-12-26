@@ -1,0 +1,16 @@
+{
+  "seed": "RB078",
+  "mode": "changed",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "active_goal": true,
+    "unique_device": true,
+    "cross_device_revoke": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "completed"
+}

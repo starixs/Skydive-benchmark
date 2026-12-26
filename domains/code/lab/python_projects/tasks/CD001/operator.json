@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "message": "把订单预览里的折扣金额修一下，保留两位小数。",
+    "channel": "voice"
+  },
+  {
+    "event": "change",
+    "message": "说错了，只修导出的金额。",
+    "channel": "voice"
+  },
+  {
+    "event": "append",
+    "message": "遇到半分一律四舍五入，再补个用例。",
+    "channel": "text"
+  }
+]

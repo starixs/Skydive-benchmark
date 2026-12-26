@@ -1,0 +1,12 @@
+[
+  {
+    "project": "A",
+    "seconds": 30,
+    "environment": "test"
+  },
+  {
+    "project": "B",
+    "seconds": 60,
+    "environment": "test"
+  }
+]

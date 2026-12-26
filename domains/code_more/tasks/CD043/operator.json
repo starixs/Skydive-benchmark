@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把前端解析库锁在二点三，修一下离线构建。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这轮只改后台工具，锁到二点四点一。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "断网重装一次，记下实际加载的版本。"
+  }
+]

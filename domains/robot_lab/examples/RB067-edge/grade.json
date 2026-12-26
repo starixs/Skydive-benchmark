@@ -1,0 +1,16 @@
+{
+  "seed": "RB067",
+  "mode": "edge",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "confirmed_hold": true,
+    "stop_before_feedback": true,
+    "feedback_read": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "protected_stop"
+}

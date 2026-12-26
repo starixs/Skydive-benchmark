@@ -1,0 +1,38 @@
+{
+  "seed_id": "BZ063",
+  "mode": "append",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "询价轮次、供应商消息和订单",
+  "unchanged_keys": [
+    "rule"
+  ],
+  "artifact_files": [
+    "rfq_review.csv"
+  ],
+  "before": {
+    "rule": "新轮未回复且未撤销时保留前轮承诺。",
+    "rfq_review": null
+  },
+  "after": {
+    "rule": "新轮未回复且未撤销时保留前轮承诺。",
+    "rfq_review": {
+      "winner": [
+        "B",
+        9
+      ],
+      "carried": {
+        "A": 12,
+        "B": 9
+      }
+    }
+  }
+}

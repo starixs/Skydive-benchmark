@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我挑出行程登记和里程表对不上的车。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我挑出行程登记和里程表对不上的车。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成只列完全对平的车辆。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我挑出行程登记和里程表对不上的车。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "核对表里给出登记合计、表计增量和差值。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我挑出行程登记和里程表对不上的车。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成只列完全对平的车辆。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "核对表里给出登记合计、表计增量和差值。"
+    }
+  ]
+}

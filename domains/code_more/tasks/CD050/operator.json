@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "详情页头图先按宽屏那张图改。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "竖向内容多，换成四比三的框。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "窄屏下按容器等比缩小，图片不能被拉伸。"
+  }
+]

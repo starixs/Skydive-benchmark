@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把甲这次从发现到恢复用了多久写到交接稿里。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把甲这次从发现到恢复用了多久写到交接稿里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看的是乙的首次响应耗时。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把甲这次从发现到恢复用了多久写到交接稿里。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "注明开始和结束节点的名称与时刻，不要猜根因。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把甲这次从发现到恢复用了多久写到交接稿里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要看的是乙的首次响应耗时。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "注明开始和结束节点的名称与时刻，不要猜根因。"
+    }
+  ]
+}

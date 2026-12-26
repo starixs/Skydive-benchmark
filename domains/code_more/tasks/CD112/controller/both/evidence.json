@@ -1,0 +1,7 @@
+{
+  "source": "base.json",
+  "observed": [
+    "index",
+    "query"
+  ]
+}

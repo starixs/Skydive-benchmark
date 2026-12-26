@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把资料接收那一节的旧页码对应到新版。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把资料接收那一节的旧页码对应到新版。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改找归档那一节。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把资料接收那一节的旧页码对应到新版。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "新旧页码旁各附一个原标题方便查。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把资料接收那一节的旧页码对应到新版。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改找归档那一节。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "新旧页码旁各附一个原标题方便查。"
+    }
+  ]
+}

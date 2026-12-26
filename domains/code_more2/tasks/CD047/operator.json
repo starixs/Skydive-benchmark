@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "只把失败的那组重跑一下。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先把模拟服务补起来，改重跑之前跳过的那组。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把原状态和重跑结果分两列保存。"
+  }
+]

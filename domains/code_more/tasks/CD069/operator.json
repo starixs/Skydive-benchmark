@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把昨天停掉的转换从第三片接着跑。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这次从头算一份新的，原来那份别动。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "每片成功后都更新进度文件，失败那片不要算进去。"
+  }
+]

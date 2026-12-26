@@ -1,0 +1,91 @@
+{
+  "frame_count": 185,
+  "crossings": [
+    [
+      10,
+      "a",
+      "blue"
+    ],
+    [
+      11,
+      "a",
+      "blue"
+    ],
+    [
+      23,
+      "b",
+      "yellow"
+    ],
+    [
+      38,
+      "c",
+      "blue"
+    ],
+    [
+      69,
+      "d",
+      "yellow"
+    ],
+    [
+      70,
+      "d",
+      "yellow"
+    ],
+    [
+      98,
+      "e",
+      "blue"
+    ],
+    [
+      126,
+      "f",
+      "yellow"
+    ],
+    [
+      171,
+      "g",
+      "yellow"
+    ]
+  ],
+  "tracked": [
+    [
+      10,
+      "a",
+      "blue"
+    ],
+    [
+      38,
+      "c",
+      "blue"
+    ],
+    [
+      69,
+      "d",
+      "yellow"
+    ],
+    [
+      126,
+      "f",
+      "yellow"
+    ],
+    [
+      171,
+      "g",
+      "yellow"
+    ]
+  ],
+  "utterances": [
+    [
+      40,
+      "blue",
+      2
+    ],
+    [
+      181,
+      "yellow",
+      3
+    ]
+  ],
+  "speech_block": false,
+  "new_gate": true
+}

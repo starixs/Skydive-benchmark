@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先只列这个月结转数差在哪里，别改。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先只列这个月结转数差在哪里，别改。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "可以在副本修正公式，把下月期初也带对。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先只列这个月结转数差在哪里，别改。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "留一份变动范围和原值记录。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先只列这个月结转数差在哪里，别改。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "可以在副本修正公式，把下月期初也带对。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "留一份变动范围和原值记录。"
+    }
+  ]
+}

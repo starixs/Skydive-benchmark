@@ -1,0 +1,18 @@
+{
+  "A": {
+    "file": "A.jpg",
+    "orientation": 1,
+    "size": [
+      400,
+      300
+    ]
+  },
+  "B": {
+    "file": "B.jpg",
+    "orientation": 6,
+    "size": [
+      640,
+      480
+    ]
+  }
+}

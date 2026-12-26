@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我看看甲版交接材料还缺什么。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "现在看乙版，甲先放一边。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "只写一份本地待办，分清没做和做了没过。"
+  }
+]

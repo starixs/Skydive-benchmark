@@ -1,0 +1,5 @@
+feature,entry,run,expected,seen
+shortcut,main,T1,save,save
+shortcut,popup,T2,save,none
+bulk,main,T3,export,export
+bulk,popup,T4,export,export

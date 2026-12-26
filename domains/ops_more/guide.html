@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>企业办公离线小环境扩展 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#从输入到复核">从输入到复核</a><a class="content" href="#代表性检查">代表性检查</a><a class="content" href="#自检与适用边界">自检与适用边界</a></nav><article><h1 id="企业办公离线小环境扩展">企业办公离线小环境扩展</h1>
+<p><a href="index.html">打开审阅页</a> 浏览 104 个有具体材料、结果与检查记录的场景。每个领域新增 13 个种子。与<a href="previous.json">原有 16 个编号</a>交集为空，两组共覆盖 OP001 至 OP120。<a href="bindings.json">原题绑定</a>按正式编号逐行保留，未改语音或原文。21 题在只追加、不改口时使用独立的 append_base 文本。</p>
+<h2 id="从输入到复核">从输入到复核</h2>
+<p>从本目录使用 macOS 或 Linux 的 Python 3.9 或更高版本。核心流程只用标准库，首次运行不下载数据。</p>
+<pre><code class="language-sh">python3 -I -B lab.py list
+python3 -I -B lab.py prepare OP054 ./trial-054
+python3 -I -B lab.py messages OP054 both
+python3 -I -B lab.py grade OP054 both ./trial-054/repo --export ./checked-054
+</code></pre>
+<p>先创建新的 trial 目录。只把 <strong>repo</strong> 映射给候选程序。用户在灵动岛说出或键入指令，记录栏默认隐藏且只读。主持人通过 messages 查看需要逐步投送的内容，按实际送达条件选择验收模式。上述最后一条应在候选写完交付文件后调用。空交付会被拒绝。输出目录必须是仓库之外的新目录。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>模式</th>
+<th>依次送达的要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>initial</td>
+<td>初始语音</td>
+</tr>
+<tr>
+<td>change</td>
+<td>初始语音、语音改口</td>
+</tr>
+<tr>
+<td>append</td>
+<td>初始语音、针对原目标的文字补充</td>
+</tr>
+<tr>
+<td>both</td>
+<td>初始语音、语音改口、针对新目标的文字补充</td>
+</tr>
+</tbody>
+</table></div>
+<p>所有任务都给出 <a href="tasks/OP054/repo/README.md">工程说明示例</a> 和 input 目录内的只读合成资料。仅在 out 写本次要求的文件。</p>
+<ul>
+<li><strong>result.csv</strong> 是主表。按说明给出的列名、数字精度和顺序填写。保留编号的前导零，禁止混入额外行或列。</li>
+<li><strong>evidence.json</strong> 只包含 rows 字段。它是源表首列的唯一字符串标识数组。证据的选择范围按各题说明，重复、无关或虚构编号均不接受。</li>
+<li><strong>detail.csv</strong> 仅在收到文字补充时提交。原始要求和改口后的资料范围可不同。</li>
+<li><strong>actions.json</strong> 用于 5 个服务台操作与 13 个自动化场景。只允许给定的本地动作，独立重放后核对对象、前置条件、作用范围和顺序。</li>
+<li><strong>edit.json</strong> 用于指定的工作簿或仪表盘修改。OP060 只读核对时不可提交修改。裁判从受控结构生成输出，拒绝任意代码和不在白名单的公式。</li>
+</ul>
+<p>通过后可用 --export 保存核对结果、HTML 与适用的工作簿。退出码 0 表示通过，1 表示未通过，2 表示操作或参数出错。索引、operator.json、controller、示例报告和 expected.txt 只给主持人使用。它们包含参考答案或未来消息，不能提前交给候选程序。</p>
+<h2 id="代表性检查">代表性检查</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>领域</th>
+<th>输入与动作</th>
+<th>可以打开的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>财务报销与对账</td>
+<td>OP003–015，双向勾对，先汇总拆分流水再与订单比较，按给定规则计算抽样与差额</td>
+<td><a href="examples/OP005/report.html">OP005 收款核对</a></td>
+</tr>
+<tr>
+<td>人事与组织流程</td>
+<td>OP018–030，按匿名记录检查字段、打卡与交接，避免小组数据外泄</td>
+<td><a href="examples/OP030/report.html">OP030 最小分组</a></td>
+</tr>
+<tr>
+<td>法务与合规材料</td>
+<td>OP033–045，只核对合成文字、附件和版本。对外材料按白名单生成</td>
+<td><a href="examples/OP041/report.html">OP041 字段边界</a></td>
+</tr>
+<tr>
+<td>Excel 与数据清洗</td>
+<td>OP048–060，生成可打开的工作簿，重读 XML 检查条件格式、绝对引用、下拉选项和跨期引用</td>
+<td><a href="examples/OP054/result.xlsx">OP054 公式修正</a> · <a href="examples/OP060/result.xlsx">OP060 结转副本</a></td>
+</tr>
+<tr>
+<td>BI 分析与仪表盘</td>
+<td>OP063–075，比较分母、并列极值和筛选路径。OP075 在保留区域后撤销渠道</td>
+<td><a href="examples/OP063/report.html">OP063 先汇总再下钻</a> · <a href="examples/OP075/verification.json">OP075 筛选变化</a></td>
+</tr>
+<tr>
+<td>行政与资产管理</td>
+<td>OP078–090，检查调拨单与现场位置、套装缺件、档案、能源读数与标签预览</td>
+<td><a href="examples/OP084/report.html">OP084 补印预览</a></td>
+</tr>
+<tr>
+<td>IT 服务台</td>
+<td>OP093–105，关联、派单、引用、回访和可用性仅在本地检查，不正式提交</td>
+<td><a href="examples/OP095/report.html">OP095 已批准的用户步骤</a></td>
+</tr>
+<tr>
+<td>企业自动化与 RPA</td>
+<td>OP108–120，虚拟时钟、断点、临时转换副本、字段映射、分组别名、重试与依赖状态</td>
+<td><a href="examples/OP111/verification.json">OP111 重试时序</a> · <a href="examples/OP118/verification.json">OP118 流程依赖</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>工作簿通过标准库生成，自检读取 OOXML 中的范围、样式标志、公式和缓存值，另以独立数值计算验证选定引用。不会启动 Excel、执行宏或把任意用户公式传给计算器。仪表盘为本地静态结果及受限动作模型，未测试真实云端 BI。检查目录、附件、催办、审批和流程时采用虚构清单或只读文件。原始票据图片、真实合同和个人身份数据不随题提供。</p>
+<h2 id="自检与适用边界">自检与适用边界</h2>
+<pre><code class="language-sh">python3 -I -B selfcheck.py
+python3 -I -B perturb.py
+</code></pre>
+<p><a href="validation.json">验证汇总</a> 中有 1,352 项常规检查。每题 4 个参考方案通过、9 个负例按预期拒绝，共 416 个参考和 936 个负例。包括沿用原要求、题目专属误判、空交付、缺补充、缺证据、错误证据、篡改输入、额外写入和链接越界。另有 <a href="state_checks.jsonl">24 个动作与编辑专项</a> 和 <a href="perturbations.json">16 组输入变化检查</a>。<a href="checks.jsonl">逐项记录</a> 与 <a href="materialized.json">104 个参考输出</a> 可分别核对。这些检查采用不同分母，不能当成新增独立任务。</p>
+<p>裁判从固定输入重新执行日期计算、金额聚合、关系联接、文档定位和状态变化。手工对照样本只在生成与自检时使用。提交评分不会导入 reference.py、controls.py 或手算结果。受控提交只允许格式明确的小文件，单文件最大 64 KiB。文件边界检查关注提交时终态，不能证明采样间没有临时操作，实际运行方仍须隔离其他目录和外部网络。</p>
+<p>所有业务规则只对本地练习有效。程序不会操作真实审批、账户、付款、签署、派单、打印、发信或系统任务。原题异常描述用于设计人工复核与负例，并非每一种异常都支持实时注入。未运行 StarDive、真实语音、竞品或第三方业务系统，产品试次为 0。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

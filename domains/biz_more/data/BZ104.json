@@ -1,0 +1,31 @@
+{
+  "seed_id": "BZ104",
+  "category": "巡检与回执",
+  "columns": [
+    "月份",
+    "已预约",
+    "已执行",
+    "有客户回执"
+  ],
+  "sources": {
+    "M1": [
+      1,
+      true,
+      true,
+      true
+    ],
+    "M2": [
+      2,
+      true,
+      true,
+      false
+    ],
+    "M3": [
+      3,
+      true,
+      false,
+      false
+    ]
+  },
+  "state": {}
+}

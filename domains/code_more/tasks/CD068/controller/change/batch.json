@@ -1,0 +1,4 @@
+{
+  "on_error": "continue",
+  "fail_exit": false
+}

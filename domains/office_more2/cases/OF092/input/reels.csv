@@ -1,0 +1,9 @@
+﻿卷号,原文件名,本地文件,起始帧,入点,出点,追踪码
+R1,take.mp4,R1-raw.mp4,0,4,12,1
+R1,take.mp4,R1-proxy.mp4,0,4,12,5
+R2,take.mp4,R2-raw.mp4,100,4,12,2
+R2,take.mp4,R2-proxy.mp4,100,4,12,6
+R3,take.mp4,R3-raw.mp4,200,4,12,3
+R3,take.mp4,R3-proxy.mp4,200,4,12,7
+R4,take.mp4,R4-raw.mp4,300,4,12,4
+R4,take.mp4,R4-proxy.mp4,300,4,12,8

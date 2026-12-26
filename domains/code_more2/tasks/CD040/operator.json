@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "只处理这份配置的冲突，超时跟当前分支。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改用对面那版的超时值。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "两边没冲突的日志和重试值都得留下，先不要提交。"
+  }
+]

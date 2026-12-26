@@ -1,0 +1,24 @@
+[
+  [
+    3,
+    "arrive"
+  ],
+  [
+    4,
+    "scan",
+    "X"
+  ],
+  [
+    5,
+    "handoff",
+    "R"
+  ],
+  [
+    7,
+    "read_owner"
+  ],
+  [
+    8,
+    "receipt"
+  ]
+]

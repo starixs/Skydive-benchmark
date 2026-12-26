@@ -1,0 +1,5 @@
+{
+  "field": "retries",
+  "method": "presence",
+  "fallback": "defaults"
+}

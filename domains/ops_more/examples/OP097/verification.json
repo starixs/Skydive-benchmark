@@ -1,0 +1,18 @@
+{
+  "seed": "OP097",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 1,
+  "state": {
+    "local_records": [
+      [
+        "B"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

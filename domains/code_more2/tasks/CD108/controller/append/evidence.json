@@ -1,0 +1,7 @@
+{
+  "source": "A.json",
+  "observed": [
+    "client-a",
+    "client-b"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我对一下第一套归还物品还少什么。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我对一下第一套归还物品还少什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查第二套。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我对一下第一套归还物品还少什么。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核对卡上列出已收、未见两栏，先别签收。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我对一下第一套归还物品还少什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查第二套。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核对卡上列出已收、未见两栏，先别签收。"
+    }
+  ]
+}

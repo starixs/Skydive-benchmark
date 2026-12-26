@@ -1,0 +1,53 @@
+search 1: ok state=done endpoint=521 feedback=872 action=2135 answer=None done=3077 turns=1 frames=5
+search 2: ok state=done endpoint=521 feedback=856 action=1995 answer=None done=2987 turns=1 frames=6
+search 3: ok state=done endpoint=521 feedback=846 action=1988 answer=None done=2832 turns=1 frames=6
+search 4: ok state=done endpoint=527 feedback=831 action=2068 answer=None done=3052 turns=1 frames=5
+search 5: ok state=done endpoint=521 feedback=867 action=2123 answer=None done=3076 turns=1 frames=5
+search 6: ok state=done endpoint=524 feedback=826 action=2154 answer=None done=3097 turns=1 frames=5
+search 7: ok state=done endpoint=521 feedback=871 action=2177 answer=None done=3075 turns=1 frames=5
+search 8: ok state=done endpoint=521 feedback=852 action=2055 answer=None done=3046 turns=1 frames=5
+answer 1: ok state=done endpoint=520 feedback=808 action=None answer=2204 done=2650 turns=1 frames=3
+answer 2: ok state=done endpoint=523 feedback=861 action=None answer=2037 done=2484 turns=1 frames=3
+answer 3: ok state=done endpoint=521 feedback=829 action=None answer=2113 done=2559 turns=1 frames=3
+answer 4: ok state=done endpoint=521 feedback=788 action=None answer=2206 done=2651 turns=1 frames=3
+answer 5: ok state=done endpoint=521 feedback=801 action=None answer=1991 done=2437 turns=1 frames=3
+answer 6: ok state=done endpoint=521 feedback=869 action=None answer=1968 done=2414 turns=1 frames=3
+answer 7: ok state=done endpoint=521 feedback=831 action=None answer=2184 done=2629 turns=1 frames=3
+answer 8: ok state=done endpoint=521 feedback=869 action=None answer=2077 done=2523 turns=1 frames=3
+scroll 1: ok state=done endpoint=540 feedback=831 action=856 answer=None done=924 turns=0 frames=0
+scroll 2: ok state=done endpoint=541 feedback=878 action=900 answer=None done=920 turns=0 frames=0
+scroll 3: ok state=done endpoint=541 feedback=848 action=869 answer=None done=927 turns=0 frames=0
+scroll 4: ok state=done endpoint=540 feedback=806 action=827 answer=None done=936 turns=0 frames=0
+scroll 5: ok state=done endpoint=540 feedback=884 action=905 answer=None done=931 turns=0 frames=0
+scroll 6: ok state=done endpoint=541 feedback=811 action=832 answer=None done=927 turns=0 frames=0
+scroll 7: ok state=done endpoint=541 feedback=842 action=866 answer=None done=927 turns=0 frames=0
+scroll 8: ok state=done endpoint=540 feedback=849 action=871 answer=None done=928 turns=0 frames=0
+find 1: ok state=done endpoint=501 feedback=793 action=1951 answer=None done=2551 turns=1 frames=4
+find 2: ok state=done endpoint=501 feedback=824 action=2155 answer=None done=2807 turns=1 frames=4
+find 3: ok state=done endpoint=501 feedback=765 action=2052 answer=None done=2551 turns=1 frames=4
+find 4: ok state=done endpoint=501 feedback=794 action=1916 answer=None done=2560 turns=1 frames=4
+find 5: ok state=done endpoint=501 feedback=814 action=2158 answer=None done=2818 turns=1 frames=4
+find 6: ok state=done endpoint=501 feedback=776 action=2090 answer=None done=2581 turns=1 frames=4
+find 7: ok state=done endpoint=501 feedback=798 action=2037 answer=None done=2558 turns=1 frames=4
+find 8: ok state=done endpoint=501 feedback=828 action=2251 answer=None done=2826 turns=1 frames=4
+click 1: ok state=done endpoint=501 feedback=787 action=2502 answer=None done=2974 turns=1 frames=5
+click 2: ok state=done endpoint=501 feedback=820 action=2400 answer=None done=2960 turns=1 frames=5
+click 3: ok state=done endpoint=501 feedback=800 action=2538 answer=None done=2978 turns=1 frames=5
+click 4: ok state=done endpoint=501 feedback=848 action=2661 answer=None done=3220 turns=1 frames=5
+click 5: ok state=done endpoint=501 feedback=784 action=2331 answer=None done=2772 turns=1 frames=5
+click 6: ok state=done endpoint=501 feedback=810 action=2292 answer=None done=2767 turns=1 frames=5
+click 7: ok state=done endpoint=501 feedback=771 action=2344 answer=None done=2774 turns=1 frames=5
+click 8: ok state=done endpoint=501 feedback=780 action=2352 answer=None done=2772 turns=1 frames=5
+
+sd-busy: 8 runs per scenario, seed 409, endpoint vad, ttft 1200 ms, stt 300 ms, decision 400 ms, busy screen every 250 ms, jitter 0.15
+machine: Apple M5, Darwin 25.6.0, Python 3.12.15
+date: 2026-12-26
+ms from the end of speech
+| scenario | endpoint p50 / p95 | feedback p50 / p95 | pointer p50 / p95 | action p50 / p95 | answer p50 / p95 | done p50 / p95 | planner calls | frames to model | success |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| search | 521 / 526 | 854 / 872 | 2074 / 2147 | 2096 / 2169 | - | 3064 / 3090 | 1.0 | 5.2 | 8/8 |
+| answer | 521 / 522 | 830 / 869 | - | - | 2095 / 2205 | 2541 / 2651 | 1.0 | 3.0 | 8/8 |
+| scroll | 540 / 541 | 845 / 882 | 845 / 882 | 868 / 903 | - | 927 / 934 | 0.0 | 0.0 | 8/8 |
+| find | 501 / 501 | 796 / 827 | - | 2071 / 2218 | - | 2570 / 2823 | 1.0 | 4.0 | 8/8 |
+| click | 501 / 501 | 794 / 838 | 1952 / 2193 | 2376 / 2618 | - | 2867 / 3135 | 1.0 | 5.0 | 8/8 |
+Click uses scripted targets. Action percentiles require at least two trials covering both placements and a clean click on every trial.

@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ054",
+  "category": "术语及英文页",
+  "columns": [
+    "类型",
+    "中文",
+    "英文"
+  ],
+  "sources": {
+    "D1": [
+      "术语",
+      "双面扫描",
+      "duplex scanning"
+    ],
+    "D2": [
+      "术语",
+      "单面扫描",
+      "simplex scanning"
+    ],
+    "P3": [
+      "英文页",
+      "双面扫描",
+      "simplex scanning"
+    ],
+    "P8": [
+      "英文页",
+      "单面扫描",
+      "duplex scanning"
+    ]
+  },
+  "state": {
+    "translation": null,
+    "final_locked": true
+  }
+}

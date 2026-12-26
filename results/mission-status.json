@@ -1,0 +1,116 @@
+{
+  "assigned": 36,
+  "measured": 0,
+  "passed": 0,
+  "unmeasured": 36,
+  "issues": {
+    "desktop-01": [
+      "unmeasured"
+    ],
+    "desktop-02": [
+      "unmeasured"
+    ],
+    "desktop-03": [
+      "unmeasured"
+    ],
+    "desktop-04": [
+      "unmeasured"
+    ],
+    "interrupt-01": [
+      "unmeasured"
+    ],
+    "interrupt-02": [
+      "unmeasured"
+    ],
+    "interrupt-03": [
+      "unmeasured"
+    ],
+    "interrupt-04": [
+      "unmeasured"
+    ],
+    "interrupt-05": [
+      "unmeasured"
+    ],
+    "interrupt-06": [
+      "unmeasured"
+    ],
+    "interrupt-07": [
+      "unmeasured"
+    ],
+    "voice-01": [
+      "unmeasured"
+    ],
+    "voice-02": [
+      "unmeasured"
+    ],
+    "voice-03": [
+      "unmeasured"
+    ],
+    "voice-04": [
+      "unmeasured"
+    ],
+    "effects-01": [
+      "unmeasured"
+    ],
+    "effects-02": [
+      "unmeasured"
+    ],
+    "effects-03": [
+      "unmeasured"
+    ],
+    "effects-04": [
+      "unmeasured"
+    ],
+    "workers-01": [
+      "unmeasured"
+    ],
+    "workers-02": [
+      "unmeasured"
+    ],
+    "workers-03": [
+      "unmeasured"
+    ],
+    "workers-04": [
+      "unmeasured"
+    ],
+    "memory-01": [
+      "unmeasured"
+    ],
+    "memory-02": [
+      "unmeasured"
+    ],
+    "memory-03": [
+      "unmeasured"
+    ],
+    "surface-01": [
+      "unmeasured"
+    ],
+    "surface-02": [
+      "unmeasured"
+    ],
+    "surface-03": [
+      "unmeasured"
+    ],
+    "robot-01": [
+      "unmeasured"
+    ],
+    "robot-02": [
+      "unmeasured"
+    ],
+    "robot-03": [
+      "unmeasured"
+    ],
+    "robot-04": [
+      "unmeasured"
+    ],
+    "robot-05": [
+      "unmeasured"
+    ],
+    "robot-06": [
+      "unmeasured"
+    ],
+    "robot-07": [
+      "unmeasured"
+    ]
+  }
+}

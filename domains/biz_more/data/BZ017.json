@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ017",
+  "category": "新客户入门",
+  "columns": [
+    "导入",
+    "建模板",
+    "首次导出"
+  ],
+  "sources": {
+    "甲": [
+      true,
+      true,
+      false
+    ],
+    "乙": [
+      true,
+      false,
+      false
+    ],
+    "丙": [
+      true,
+      true,
+      true
+    ]
+  },
+  "state": {
+    "customer_notifications": [],
+    "coach": null
+  }
+}

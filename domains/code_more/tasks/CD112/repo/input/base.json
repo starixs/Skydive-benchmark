@@ -1,0 +1,18 @@
+{
+  "revision": "r3",
+  "sample": "Q12",
+  "rows": [
+    {
+      "name": "b",
+      "active": 1
+    },
+    {
+      "name": "a",
+      "active": 0
+    },
+    {
+      "name": "c",
+      "active": 1
+    }
+  ]
+}

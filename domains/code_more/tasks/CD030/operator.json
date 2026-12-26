@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "单独复现一下连按两次保存会多发请求的事。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先放下这个，改查断线再连后内容倒退。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "留下一份重放事件的精确先后顺序。"
+  }
+]

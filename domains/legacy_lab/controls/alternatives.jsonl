@@ -1,0 +1,13 @@
+{"id":"A01.1","actions":[[300,"read","quotes"],[410,"read","quotes"],[600,"write",["L","B",860,1]]]}
+{"id":"A03.2","actions":[[490,"query",["W1","上月"]],[560,"answer",8]]}
+{"id":"A03.4","actions":[[235,"read","tip"],[300,"explain","unsynced"],[590,"read","windows"],[630,"ask","reopen"]]}
+{"id":"A06.1","actions":[[290,"write",["SKU-7",9]],[660,"read","details"],[680,"read","history"],[700,"answer",["saved",9]]]}
+{"id":"A08.3","actions":[[570,"read","index"],[625,"write",["甲","10",1,"条目10"]],[700,"write",["甲","08",1,"条目8"]],[780,"write",["甲","09",1,"条目9"]]]}
+{"id":"A09.2","actions":[[240,"begin","L"],[260,"begin","R"],[320,"end","L"],[350,"end","R"],[500,"write",["J5","R","04-12"]],[620,"write",["J5","L","04-08"]]]}
+{"id":"B09.1","actions":[[245,"read","L"],[455,"answer",{"version":"2.4","purpose":"整理发票","selection":"按月份归档"}]]}
+{"id":"C01.1","actions":[[250,"visit","成员"],[360,"visit","订单"],[450,"visit","客户"],[550,"answer",{"verified":["成员/列表","订单/列表","客户/列表"],"visible":["订单/发货","成员/邀请","客户/新建"]}]]}
+{"id":"C05.1","actions":[[240,"visit","报表"],[330,"visit","成员"],[440,"visit","库存"],[560,"answer",{"seen":["报表","成员","库存"],"unseen":[]}]]}
+{"id":"C10.1","actions":[[260,"read","frame"],[430,"move",["F0","上"]],[580,"read","frame"],[650,"move",["G1","左"]],[740,"read","frame"],[870,"move",["G2","右"]],[940,"pause","terminal"]]}
+{"id":"D01.4","actions":[[650,"read","topology"],[710,"answer",{"version":2,"groups":[["S"],["Q"],["P"]]}]]}
+{"id":"D03.4","actions":[[235,"read","windows"],[300,"read","L"],[500,"write",["R","WR","J","K"]]]}
+{"id":"D04.1","actions":[[270,"read","layout"],[470,"tap",[1,"Q",3081,41]]]}

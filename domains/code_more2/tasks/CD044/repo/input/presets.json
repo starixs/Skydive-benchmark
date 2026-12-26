@@ -1,0 +1,10 @@
+{
+  "debug": {
+    "symbols": true,
+    "optimization": 0
+  },
+  "release": {
+    "symbols": false,
+    "optimization": 2
+  }
+}

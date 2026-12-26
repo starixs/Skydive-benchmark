@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这列编码里的区域拆出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这列编码里的区域拆出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只要最后的序号部分。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这列编码里的区域拆出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留原编码列，拆出来的部分也当文本。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这列编码里的区域拆出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只要最后的序号部分。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留原编码列，拆出来的部分也当文本。"
+    }
+  ]
+}

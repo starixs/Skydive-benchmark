@@ -1,0 +1,7 @@
+{
+  "platforms": [
+    "macOS",
+    "windows"
+  ],
+  "concurrency": "none"
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做张对账差异表，先看银行有但内部没登记的。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做张对账差异表，先看银行有但内部没登记的。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "方向换一下，看内部登记了银行没出现的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做张对账差异表，先看银行有但内部没登记的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "另写明两边已经对上的金额合计。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做张对账差异表，先看银行有但内部没登记的。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "方向换一下，看内部登记了银行没出现的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "另写明两边已经对上的金额合计。"
+    }
+  ]
+}

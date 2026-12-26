@@ -1,0 +1,24 @@
+{
+  "seed_id": "BZ032",
+  "columns": [
+    "有效时段开始",
+    "有效时段结束"
+  ],
+  "sources": {
+    "AM": [
+      "09:00",
+      "12:00"
+    ],
+    "PM": [
+      "13:00",
+      "18:00"
+    ]
+  },
+  "state": {
+    "weekday": "周二",
+    "created": "11:30",
+    "first_reply_mins": 120,
+    "resolve_mins": 240,
+    "other_pauses": []
+  }
+}

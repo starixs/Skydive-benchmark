@@ -1,0 +1,25 @@
+{
+  "seed_id": "BZ027",
+  "category": "回访问题与知识库",
+  "columns": [
+    "问题",
+    "已解答",
+    "知识页"
+  ],
+  "sources": {
+    "C11": [
+      "批量导入",
+      true,
+      "K8"
+    ],
+    "C12": [
+      "离线同步",
+      false,
+      null
+    ]
+  },
+  "state": {
+    "reply_count": 0,
+    "continuity": null
+  }
+}

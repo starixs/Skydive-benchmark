@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ069",
+  "category": "供应退出交接",
+  "columns": [
+    "类别",
+    "名称",
+    "已收齐"
+  ],
+  "sources": {
+    "S1": [
+      "实物",
+      "样机",
+      false
+    ],
+    "T2": [
+      "实物",
+      "工装",
+      true
+    ],
+    "D3": [
+      "资料",
+      "交接资料",
+      false
+    ]
+  },
+  "state": {
+    "offboarded": false,
+    "exit_tasks": null
+  }
+}

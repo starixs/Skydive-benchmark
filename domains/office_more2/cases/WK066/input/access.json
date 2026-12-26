@@ -1,0 +1,12 @@
+{
+  "允许": [
+    "guide.txt",
+    "practice.csv"
+  ],
+  "版本": {
+    "guide.txt": "v1",
+    "practice.csv": "v2",
+    "answers.txt": "v3",
+    "review.txt": "v4"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "keep": "earliest",
+  "key": "order_version",
+  "write": "append"
+}

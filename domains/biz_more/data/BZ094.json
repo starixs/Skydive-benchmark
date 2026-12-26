@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ094",
+  "category": "逆向和换新轨迹",
+  "columns": [
+    "单据类型",
+    "状态",
+    "关联出库"
+  ],
+  "sources": {
+    "O8": [
+      "原始出库",
+      "已发出",
+      null
+    ],
+    "R8": [
+      "退回",
+      "已回仓签收",
+      "O8"
+    ],
+    "N8": [
+      "换新",
+      "已揽收",
+      "O8"
+    ]
+  },
+  "state": {
+    "extra_shipping": false,
+    "service_progress": null
+  }
+}

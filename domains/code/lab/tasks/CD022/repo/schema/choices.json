@@ -1,0 +1,17 @@
+{
+  "both": [
+    "pages",
+    "limit",
+    "error"
+  ],
+  "equal_ok": [
+    true,
+    false
+  ],
+  "fallback": [
+    0,
+    5,
+    10,
+    20
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ105",
+  "category": "归档用途与版本",
+  "columns": [
+    "用途",
+    "客户回签",
+    "仅内部"
+  ],
+  "sources": {
+    "V2": [
+      "交付版",
+      false,
+      false
+    ],
+    "V3": [
+      "批注版",
+      false,
+      true
+    ],
+    "V2-S": [
+      "验收件",
+      true,
+      false
+    ]
+  },
+  "state": {
+    "index_entry": null,
+    "published": false
+  }
+}

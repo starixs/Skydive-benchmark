@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把账上有、现场没扫到的设备列出来。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "反过来，找扫到了却不在账上的。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "整理成盘点差异表，带设备号和差异类型。"
+  }
+]

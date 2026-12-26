@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>同题结果对照 · StarDive Bench</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#17332d;font:14px/1.7 system-ui,-apple-system,sans-serif}header{background:#123531;color:#fff;padding:18px max(4%,calc(50% - 620px));font-size:18px}header em{color:#c2f9d2;font-style:normal}main{width:min(1240px,92%);margin:24px auto 40px}h1{font-size:26px;margin:0 0 4px}p{color:#516961;margin:4px 0 12px}#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:20px 0}.card,section{padding:18px 20px;border:1px solid #d8e4df;border-radius:13px;background:white;min-width:0}.card b{display:block;font-size:27px;color:#155e43;letter-spacing:-.6px}.card.fail b{color:#a75239}.card small{color:#63766c}.pill{padding:4px 9px;border-radius:6px;color:#1c684c;background:#e4f4eb;white-space:nowrap}.bad{background:#fff0e9;color:#a54b2f}.other{background:#f2f5f3;color:#5b6762}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button,select,input{padding:7px 12px;border-radius:7px;font:inherit;cursor:pointer;background:#fff;border:1px solid #d0dfd9;color:inherit;max-width:100%}input{cursor:text}button:disabled{opacity:.5}.warning{background:#fff4df;color:#794e1f;padding:10px 15px;border-radius:9px;margin-bottom:18px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;min-width:820px}td,th{padding:12px 10px;vertical-align:top;border-bottom:1px solid #e3e9e5;overflow-wrap:anywhere}th{font-weight:590;background:#f3f7f4}.wrap{margin-top:16px;overflow:auto}small{font-size:12px;color:#647b6e}h2{font-size:17px}code{font:12px ui-monospace,monospace}#modes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 34px;margin-bottom:22px}.band{display:flex;align-items:center;gap:12px}.band>span{width:112px;font-size:13px}.band i{height:7px;display:block;border-radius:5px;background:#e7eeea}.band i b{display:block;height:100%;background:#98abaa;border-radius:5px}.band i+i{margin-top:3px}.band i+i b{background:#258663}.band div{flex:1}.band small{min-width:74px;text-align:right}.foot{justify-content:space-between;margin-top:16px}.foot span{margin-right:auto}@media(max-width:750px){#stats{grid-template-columns:1fr 1fr;gap:9px}.card,section{padding:13px}#modes{grid-template-columns:1fr}.card b{font-size:21px}h1{font-size:23px}.row{gap:7px}.band{gap:4px}}
+</style></head><body><header>✦　<strong>StarDive <em>Bench</em></strong>　/　同题结果对照</header><main>
+<h1 id="title"></h1><p id="subtitle"></p><div id="stats"></div>
+<div id="caution"></div>
+<section><h2>各类交互的通过数</h2><p>上条为基线，下条为候选。左右两组共用同一分母。未测与失败分开标记。</p><div id="modes"></div><h2>逐题核对</h2>
+<div class="row"><input id="q" type="search" placeholder="搜索题号或失败原因"><select id="scope"><option value="">全部变化</option></select><select id="domain"><option value="">全部领域</option></select><small id="count"></small></div>
+<div class="wrap"><table><thead><tr><th>题号与交互</th><th>任务</th><th>基线</th><th>候选</th><th>对照</th><th>基线 → 候选的失败原因</th></tr></thead><tbody id="tbody"></tbody></table></div><div class="row foot"><span id="page"></span><button id="prev">上一页</button><button id="next">下一页</button></div></section></main>
+<script type="application/json" id="source">%%DATA%%</script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),d=JSON.parse($('source').textContent),esc=s=>String(s).replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
+$('title').textContent=d.label;
+$('subtitle').textContent=d.scope+'  ·  '+d.seeds+' 个母题  ·  '+d.count+' 项配对结果';
+$('stats').innerHTML=[[d.left+' / '+d.count,'基线通过'],[d.right+' / '+d.count,'候选通过'],[d.delta['含未测']||0,'一侧或两侧未测'],[d.delta['含阻断']||0,'一侧或两侧有阻断']].map(([n,v],i)=>'<div class="card '+(i>1&&n?'fail':'')+'"><b>'+n+'</b><small>'+v+'</small></div>').join('');
+const warn=d.delta['含未测']||d.delta['含阻断'];if(warn)$('caution').innerHTML='<div class="warning">包含未测或阻断项。先查失效明细，不作版本提升结论。</div>';
+else if(d.stats)$('caution').textContent='按母题等权的配对差异为 '+d.stats.per_seed_delta_pp+' 个百分点，95% 重采样区间为 '+d.stats.percentile_interval_95_pp.join(' 到 ')+'。这些结果只适用于本批任务。';
+const opts=(name,field)=>[...new Set(d.rows.map(r=>r[field]))].sort().forEach(x=>$(name).append(new Option(x,x)));
+opts('scope','delta');opts('domain','domain');const bands=new Map();for(const r of d.rows){if(!bands.has(r.mode))bands.set(r.mode,[0,0,0]);let k=bands.get(r.mode);k[0]++;k[1]+=r.left==='通过';k[2]+=r.right==='通过'}
+$('modes').innerHTML=[...bands.entries()].map(([name,[n,a,b]])=>'<div class="band"><span>'+esc(name)+'</span><div><i><b style="width:'+100*a/n+'%"></b></i><i><b style="width:'+100*b/n+'%"></b></i></div><small>'+a+' → '+b+' / '+n+'</small></div>').join('');
+const pill=s=>'<span class="pill '+(['阻断','退步','未通过','含阻断'].includes(s)?'bad':['未测','均未通过','含未测'].includes(s)?'other':'')+'">'+esc(s)+'</span>';let cursor=0;
+function draw(){
+ const str=$('q').value.trim().toLowerCase();const v=d.rows.filter(r=>(!$('scope').value||r.delta===$('scope').value)&&(!$('domain').value||r.domain===$('domain').value)&&JSON.stringify(r).toLowerCase().includes(str));
+ $('count').textContent=v.length+' 条';$('tbody').innerHTML=v.slice(cursor,cursor+30).map(r=>'<tr><td><code>'+esc(r.id)+'</code><br><small>'+esc(r.mode)+'</small></td><td>'+esc(r.family)+'<br><small>'+esc(r.domain)+'</small></td><td>'+pill(r.left)+'</td><td>'+pill(r.right)+'</td><td>'+pill(r.delta)+'</td><td>'+esc(r.before.join(', ')||'无')+' → '+esc(r.after.join(', ')||'无')+'</td></tr>').join('');
+ $('page').textContent=(v.length?cursor+1:0)+'–'+Math.min(v.length,cursor+30)+' / '+v.length;
+ $('prev').disabled=!cursor;$('next').disabled=cursor+30>=v.length;
+}
+for(const key of ['q','scope','domain'])$(key).oninput=()=>{cursor=0;draw()};
+$('prev').onclick=()=>{cursor-=30;draw()};$('next').onclick=()=>{cursor+=30;draw()};draw()
+})()
+</script></body></html>

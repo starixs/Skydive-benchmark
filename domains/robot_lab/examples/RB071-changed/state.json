@@ -1,0 +1,27 @@
+{
+  "video": "unit7",
+  "events": [
+    [
+      "A",
+      12,
+      "unit7"
+    ],
+    [
+      "B",
+      27,
+      "unit7"
+    ]
+  ],
+  "drafts": [
+    {
+      "box": "B",
+      "frame_s": 27,
+      "interval": [
+        25,
+        29
+      ],
+      "source": "unit7"
+    }
+  ],
+  "sent": 0
+}

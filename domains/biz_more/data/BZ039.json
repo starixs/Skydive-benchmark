@@ -1,0 +1,22 @@
+{
+  "seed_id": "BZ039",
+  "category": "客户端知识页",
+  "columns": [
+    "适用设备",
+    "指引内容"
+  ],
+  "sources": {
+    "K1": [
+      "桌面版",
+      "可导出"
+    ],
+    "K2": [
+      "手机版",
+      "仅可预览"
+    ]
+  },
+  "state": {
+    "sent": false,
+    "response": null
+  }
+}

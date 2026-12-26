@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列还在外面的档案。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列还在外面的档案。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成看看哪些档案从来没被借过。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列还在外面的档案。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里写上该档案历史借阅次数，不列借阅人。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我列还在外面的档案。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成看看哪些档案从来没被借过。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里写上该档案历史借阅次数，不列借阅人。"
+    }
+  ]
+}

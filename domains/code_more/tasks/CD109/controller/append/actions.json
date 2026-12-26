@@ -1,0 +1,18 @@
+[
+  [
+    "preview",
+    "app",
+    "A9",
+    "read"
+  ],
+  [
+    "create",
+    "app",
+    "A9",
+    "read",
+    [
+      "steps",
+      "files"
+    ]
+  ]
+]

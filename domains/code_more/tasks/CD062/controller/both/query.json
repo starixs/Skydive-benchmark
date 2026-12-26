@@ -1,0 +1,6 @@
+{
+  "service": "message",
+  "method": "tail",
+  "limit": 20,
+  "dedupe": true
+}

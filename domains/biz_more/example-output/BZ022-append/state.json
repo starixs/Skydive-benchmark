@@ -1,0 +1,25 @@
+{
+  "seed_id": "BZ022",
+  "mode": "append",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "原始回访记录和客服分类标签",
+  "unchanged_keys": [
+    "independent_key"
+  ],
+  "artifact_files": [],
+  "before": {
+    "independent_key": "原访谈键"
+  },
+  "after": {
+    "independent_key": "原访谈键"
+  }
+}

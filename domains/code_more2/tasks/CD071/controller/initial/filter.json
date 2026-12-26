@@ -1,0 +1,8 @@
+{
+  "levels": [
+    "warn",
+    "error"
+  ],
+  "order": "input",
+  "include_location": false
+}

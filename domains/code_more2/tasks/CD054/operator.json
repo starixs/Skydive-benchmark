@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修一下，从列表打开弹窗，关掉以后回到那颗按钮。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我刚才是从详情里开的，先按详情按钮验。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "用退出键关和点关闭按钮两条路径都测一下。"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "seed_id": "BZ011",
+  "category": "商机活跃分析",
+  "columns": [
+    "客户互动距今天数",
+    "编辑距今天数",
+    "已关闭"
+  ],
+  "sources": {
+    "X1": [
+      22,
+      2,
+      false
+    ],
+    "X2": [
+      8,
+      1,
+      false
+    ],
+    "X3": [
+      40,
+      11,
+      true
+    ]
+  },
+  "state": {
+    "threshold_days": 14
+  }
+}

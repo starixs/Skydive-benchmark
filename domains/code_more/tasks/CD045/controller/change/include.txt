@@ -1,0 +1,2 @@
+templates/zh.txt
+templates/en.txt

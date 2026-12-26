@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按附件核一下这个月周报份数差多少。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按附件核一下这个月周报份数差多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成月报，核一下同一个月。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按附件核一下这个月周报份数差多少。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "同编号的旧版只作备注，不重复计算。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按附件核一下这个月周报份数差多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成月报，核一下同一个月。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "同编号的旧版只作备注，不重复计算。"
+    }
+  ]
+}

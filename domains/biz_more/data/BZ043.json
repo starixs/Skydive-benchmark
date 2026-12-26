@@ -1,0 +1,29 @@
+{
+  "seed_id": "BZ043",
+  "category": "公告 G7 · 包件字段",
+  "columns": [
+    "包件",
+    "设备",
+    "台数",
+    "交货区"
+  ],
+  "sources": {
+    "L1": [
+      "一包",
+      "A4",
+      36,
+      "东区"
+    ],
+    "L2": [
+      "二包",
+      "A3",
+      12,
+      "西区"
+    ]
+  },
+  "state": {
+    "file": "G7",
+    "uploaded": false,
+    "notice_extract": null
+  }
+}

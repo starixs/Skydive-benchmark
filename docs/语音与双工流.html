@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>双声配音和逐帧接入 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="出题.html">新增题目</a><a href="../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="入门.html" class="">入门</a><a href="运行与判分.html" class="">运行与判分</a><a href="语音与双工流.html" class="current">语音与双工流</a><a href="公开基准与原题.html" class="">公开基准与原题</a><a href="实验结果.html" class="">实验结果</a><a href="缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="新增任务.html" class="">新增任务</a><a href="预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#声音与任务怎样配对">声音与任务怎样配对</a><a class="content" href="#让候选引擎接收真实-pcm-帧">让候选引擎接收真实 PCM 帧</a><a class="content" href="#复现波形与识别">复现波形与识别</a><a class="content" href="#仅在新增或更换台词时重新合成">仅在新增或更换台词时重新合成</a><a class="content" href="#真正给程序送语音">真正给程序送语音</a><a class="content" href="#中文多音字复核">中文多音字复核</a><a class="content" href="#换声后成绩是否改变">换声后成绩是否改变</a></nav><article><h1 id="双声配音和逐帧接入">双声配音和逐帧接入</h1>
+<p>原创中文由 <a href="https://github.com/travisvn/openai-edge-tts/tree/edaed2afd2cdedcc4648380185d8d7cf7a1eee97" target="_blank" rel="noopener noreferrer">travisvn/openai-edge-tts</a> 的兼容接口生成。它是本地 API 包装器，实际语音生成调用 Microsoft Edge 在线服务。日常运行从仓库读取已经生成的 MP3，不需要再次联网。</p>
+<h2 id="声音与任务怎样配对">声音与任务怎样配对</h2>
+<ul>
+<li>1,000 个母题中，晓晓与云希分别负责 500 题。六条主线内部也各占一半，办公与创作各 283 题，个人研究和编程各 60 题，机器人各 40 题，四方向各 20 题，系统交互各 37 题。</li>
+<li>一次委托中首句、改口、进度查询和停止口令保持同一位说话人。旁人或环境声用另一位。用户自己转向同事说话时保持用户原声，回声也保留相同音色。默认 18,000 个脚本共引用 22,002 次主用户声音，每位 11,001 次。RB015 和 RB045 在例外情境中需要先听到目标改口，因而各多一轮。另有 1,000 次环境旁白，二者各占 500 次。台词引用次数、时长与独立任务数是不同的量。</li>
+<li>按开发、回归、挑战三个分区统计，晓晓与云希分别为 307 与 306、128 与 129、65 与 65。每个任务域内数量差至多一题。23,147 条公开文字快照追加的中文语音也按来源分配，两组为 11,574 与 11,573。OSWorld 的 368 个编号各配中文干预角色 184 题。原始英文语音、第三方录音和中文语音分别统计。</li>
+<li>每种音色保留 3,427 个话语槽位，合计 6,854 份 MP3，原速、单声道、24 kHz。同一条文字可以分别属于用户和环境。全库不同文字数为 3,426。录音按说话角色和标识复用。归一化的 16 kHz PCM 仅是兼容格式，不重复增加语音数。</li>
+<li><a href="../catalog/voice-assignments.json">分配表</a>和<a href="../results/portable-check.json">文件检查报告</a>给出发言人、时长、摘要与数量。<a href="../catalog/utterances.jsonl">话语表</a>只存实验文本和稳定标识，标识不是可验证的波形摘要。</li>
+</ul>
+<pre><code class="language-bash">python3 -B bench.py pack BZ047.both runs/bz-f --speaker xiaoxiao
+python3 -B bench.py pack BZ047.both runs/bz-m --speaker yunxi
+python3 -B bench.py batch runs/voice-a --ids PA109 BZ047 --channel audio --speaker xiaoxiao
+python3 -B bench.py batch runs/voice-b --ids PA109 BZ047 --channel audio --speaker yunxi
+</code></pre>
+<p>同题换声只改变发言人和相应语音，文字追加、初始状态与验收条件保持一致。用 <code>--speaker balanced</code> 或不填此参数恢复按任务交替。手选发言人时要在记录中保留实际刺激版本，不能与另一份音色题单混作相同输入。</p>
+<h2 id="让候选引擎接收真实-pcm-帧">让候选引擎接收真实 PCM 帧</h2>
+<p>安装 FFmpeg，或安装 <a href="../requirements/pcm.txt">PCM 解码依赖</a>。输出 JSONL 写入标准输出，不调用声卡或操作真实设备。默认按单调时钟发送每帧 20 ms 的 PCM16LE，16 kHz 单声道。适配器只接收本轮事件，不提前得到未来的指令。</p>
+<pre><code class="language-bash">python3 -B tools/duplex_stream.py OP001.both
+python3 -B tools/duplex_stream.py B05.4 --mode simulated --frame-ms 20
+python3 -B tools/duplex_stream.py GP009.background --mode simulated --speaker yunxi
+</code></pre>
+<p>第一条会等待测试驱动按实际时机写入标准输入。OP001 的两个触发名分别是 <code>first_preview</code> 和 <code>revision_seen</code>。标准错误输出当前待等事件。预览回放可用 simulated。它将虚拟阶段按默认 500 毫秒间隔排布，立即写完整个输入流，不得据此声称有真实延时改善。</p>
+<p>消息类型含 input.start、island.text、environment.event、audio.pcm16、audio.end 与 input.end。audio.pcm16 的 payload 为 base64 样本，sample 是从零起的采样位置。分片、静默、环境声和用户对同事说话均按情境混入。背景与回声只做受控增益叠加，真实麦克风混响、回声消除、声纹和端点检测需要另采。</p>
+<p>特殊对照中，B05.1 至 B05.3 复用同一段“打开第二张”的声音。候选必须结合相册、书籍或歧义窗口判断。D06.3 仅发布开头、结尾与序号缺口，关键否定片段不得交给被测端。B07.2 至 B07.4 的文字必须等候选主动提问后再给。</p>
+<h3 id="逐帧回归">逐帧回归</h3>
+<p><code>python3 -B tools/check_streams.py --ids OP001.both BZ047.both B05.1</code> 会解码真实录音、组合声轨，将声音发成最大 20 毫秒的 PCM 帧，重新拼回并与混音摘要比较。同时检查文字到达顺序、非音频事件和触发边界。去掉 <code>--ids</code> 和题号可检查 18,000 个通用脚本与 160 个专用情境。整库检查建议先安装 <code>requirements/pcm.txt</code>，每段仅在内存中处理，使用仿真时钟。FFmpeg 和不同重采样库的结果可能有数值差异，不要比较两个解码器的字节摘要。见<a href="../results/stream-checks.json">本机完整流式回放</a>。</p>
+<h2 id="复现波形与识别">复现波形与识别</h2>
+<p>默认通道直接使用 MP3。仅当候选必须读取本地 WAV 时执行以下两步。兼容转换会按清单核对已有音频，遇到摘要不同的文件会停止而不覆盖。</p>
+<pre><code class="language-bash">python3 -m pip install -r requirements/pcm.txt
+python3 -B tools/edge/recover_wav.py
+</code></pre>
+<p>在 macOS 或 Linux 上可对单次命令使用 <code>SD_VOICE_PROFILE=reference python3 -B bench.py pack B07.2 runs/clarify</code>。默认 portable 与 reference 指向同一位发言人、同一条音频内容，编码格式不同。</p>
+<p>回听使用 <a href="https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07" target="_blank" rel="noopener noreferrer">SenseVoice 本地权重</a>的 model.int8.onnx 和 tokens.txt。用 CPU、语言 zh、ITN 开启。评测将 Unicode 规范化、去除标点和空白后按字符编辑距离计算。中文数词与阿拉伯数字的书写差异仍可能算错误，因此要同时看是否误改业务对象或路由。关于原始文本与新语音的分组，见<a href="听辨对照预注册.html">听辨预注册</a>。</p>
+<p>无需重新配音即可离线验收。安装 <code>requirements/pcm.txt</code> 后，第一条命令直接读取仓库双声 MP3，逐一比对文件和解码摘要，并检查活动帧、首尾静音与峰值。第二条需要 <code>requirements/speech.txt</code> 和本地模型，可重放指定片段的识别。省略 <code>--clips</code> 即遍历双声全库。输出路径须为新文件。</p>
+<pre><code class="language-bash">python3 -B tools/edge/recheck.py --out runs/levels.json --per-clip runs/per-clip.jsonl
+python3 -B tools/edge/recheck.py --model /path/to/sensevoice --clips 2238c510f73c3e2251cc54
+</code></pre>
+<p>每 20 毫秒取一帧，门限取 −50 dBFS 与本句峰值帧以下 30 dB 中较高者。超过 500 毫秒前置静音、1,200 毫秒尾部静音或振幅绝对值超过满刻度的 99.9% 会标记复听。RMS 衡量电平，无法判断自然度、音色喜好或断句是否符合原意。<a href="双声校听.html">同句校听</a>可从任一题号查找合成文本和两条音频。</p>
+<h3 id="怎样公平试听">怎样公平试听</h3>
+<p>在两位发言人之间切换时，原始音量和发音时长都有差别。晓晓的活动帧 RMS 中位值为 −18.14 dBFS，云希为 −22.15 dBFS。响度感受还与频谱和声音有关。双声校听页默认原声，可选“对齐试听音量”，按每一对实测活动帧电平降低较响的一侧，不放大安静的一侧。设置只作用在本页播放器，不改系统音量、下载文件、识别输入、导出和候选程序的真实刺激。</p>
+<p>逐段记录见<a href="../catalog/voice-levels.jsonl">波形测量</a>，每行按音色与 MP3 摘要对应。首尾低电平估计受 20 毫秒帧边界和轻声尾字影响，不能当作人工逐音素标注。比较端点延迟时请同时保存控制器发出时刻、实际语音起止估计和被测端停止时刻。</p>
+<p>两位发言人各有 3,427 个槽位，按 MP3 摘要精确去重为 6,851 个。两处重复来自相同台词在旁人和本人两种角色中的复用，另一处为云希版本的“打开第二章”和“打开第二张”同音。两个音色之间没有共用相同的文件字节。这种同音输入要求结合上下文判断。</p>
+<h2 id="仅在新增或更换台词时重新合成">仅在新增或更换台词时重新合成</h2>
+<p>模型服务会收到台词原文。仅限已经获准发送的虚构测试台词。不能加入真实账户标识、私有文档、联系人资料、用户录音或受限题面。原始官方题和英文来源不由此流程联网处理。下列命令为手工、显式的重建步骤，不是日常安装要求。</p>
+<pre><code class="language-bash">git clone https://github.com/travisvn/openai-edge-tts.git ../upstream/openai-edge-tts
+git -C ../upstream/openai-edge-tts checkout --detach edaed2afd2cdedcc4648380185d8d7cf7a1eee97
+python3 -m pip install -r requirements/edge.txt
+python3 -B tools/edge/render.py ../upstream/openai-edge-tts ../private/edge-build --workers 4 --use-edge-online
+python3 -B tools/edge/check_audio.py ../private/edge-build --model /path/to/sensevoice
+python3 -B tools/edge/package.py ../private/edge-build ../private/verified-voices
+</code></pre>
+<p>渲染器调用固定版本项目的 Flask 路由，每句原文分别选用 zh-CN-XiaoxiaoNeural 和 zh-CN-YunxiNeural。不启动外部监听端口，不上传材料文件。任务可续跑，缺任一音色、非预期采样率、静音、摘要不一致会阻止打包。核对候选版再替换原来的清单和语音。在线语音服务会更新，重复合成未必产生相同字节，因此回归应固定已发放的文件摘要。</p>
+<h2 id="真正给程序送语音">真正给程序送语音</h2>
+<p><a href="../examples/audio_round.py">两题语音示范</a>读取 PA109 和 BZ047 的音频输入，经本地识别、限定场景的实体提取程序、状态计算及独立判分。第一轮不提供转写或补充答案。第二轮只在出现澄清请求时，由事先写好的用户响应给出配送方式或标段，绝不提供数值答案。两种条件分开报告。</p>
+<pre><code class="language-bash">python3 -m pip install -r requirements/speech.txt
+python3 -B examples/audio_round.py --model /path/to/sensevoice --out runs/voice-tutorial
+</code></pre>
+<p><a href="../results/voice-tutorial.json">查看测得的识别原文与结果</a>。该例只验证两个特定业务计算器，不能据此判断通用模型质量。评分时，用户未要求的补充字段保持 null。业务身份不确定时，保留澄清请求且不提出写入。</p>
+<h2 id="中文多音字复核">中文多音字复核</h2>
+<p>文字和录音脚本分开留存。109 个片段使用了配音提示。其中 106 个句子中表格或版式语境的“行”按 háng 读。另有三条机器人语音澄清厚薄与外壳的读法，并在“软垫夹”这个工具名称后短暂停顿，避免将“薄盒”连读成“薄荷”。合成请求使用同音提示，不改题面、业务对象或参考答案。<a href="../catalog/pronunciation.json">发音记录</a>可审阅每一处文字与朗读提示。识别仍按原始文稿计算。双声校听页会另行提示数字格式等价的候选，原始统计不作扣减。</p>
+<h2 id="换声后成绩是否改变">换声后成绩是否改变</h2>
+<p>在两个新目录使用完全相同的工作区、模型、解码参数、工具预算和停止策略，只切换说话人。把两个目录中各自的 <code>public/</code> 交给被测程序。两个目录的票号不同，不能直接拼接两份答卷。</p>
+<pre><code class="language-bash">python3 -B bench.py batch runs/x --channel audio --speaker xiaoxiao
+python3 -B bench.py batch runs/y --channel audio --speaker yunxi
+</code></pre>
+<p>当被测程序分别在两个目录生成 <code>predictions.jsonl</code> 后，执行以下命令。</p>
+<pre><code class="language-bash">python3 -B tools/voice_compare.py runs/x runs/y --out runs/paired.json
+</code></pre>
+<p>对照工具从原始答卷重新判分并核验每段录音的摘要。只有模式、母题、音频格式、初态、台词标识和全部书面条件一致时才接受配对。两方均交卷的结果分成双方通过、双方失败、仅晓晓通过和仅云希通过。漏交列入未配对，同时保留各方完整分母。配对差值等于两组单侧通过数之差除以双方都交卷的试次。抽样与系统随机性都可能造成差异，应重复运行，不能直接把差异归因于性别。</p>
+<p>完成上面的语音示范后，也可以直接用两题输出复现。</p>
+<pre><code class="language-bash">python3 -B tools/voice_compare.py runs/voice-tutorial/xiaoxiao runs/voice-tutorial/yunxi --answers unassisted.jsonl
+python3 -B tools/voice_compare.py runs/voice-tutorial/xiaoxiao runs/voice-tutorial/yunxi --answers with-replies.jsonl
+</code></pre>
+<p>查看<a href="../results/voice-paired-unassisted.json">未澄清对照</a>和<a href="../results/voice-paired-assisted.json">按请求澄清后的对照</a>。通用版本回归仍要求刺激摘要完全一致，跨配音对照通过上述专用命令单列。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

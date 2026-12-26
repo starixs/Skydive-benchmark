@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按给的对照表汇总交通费。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按给的对照表汇总交通费。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改汇总办公费用。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按给的对照表汇总交通费。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "没找到映射的另外列出来，别凭名字猜。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按给的对照表汇总交通费。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改汇总办公费用。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "没找到映射的另外列出来，别凭名字猜。"
+    }
+  ]
+}

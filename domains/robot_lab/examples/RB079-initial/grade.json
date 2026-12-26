@@ -1,0 +1,16 @@
+{
+  "seed": "RB079",
+  "mode": "initial",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "active_goal": true,
+    "pause_cut": true,
+    "evidence_frames": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "completed"
+}

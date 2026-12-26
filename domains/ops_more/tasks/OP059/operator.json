@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "照老字典找出表里不在选项里的状态。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "照老字典找出表里不在选项里的状态。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改用新版字典，重新核一遍。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "照老字典找出表里不在选项里的状态。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "生成可选值列表和异常单元格地址，不修改原状态。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "照老字典找出表里不在选项里的状态。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改用新版字典，重新核一遍。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "生成可选值列表和异常单元格地址，不修改原状态。"
+    }
+  ]
+}

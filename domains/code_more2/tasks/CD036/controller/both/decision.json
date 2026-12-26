@@ -1,0 +1,10 @@
+{
+  "choice": "B",
+  "fault": "compensation",
+  "events": [
+    "enqueue",
+    "ack",
+    "worker_failed",
+    "compensation_failed"
+  ]
+}

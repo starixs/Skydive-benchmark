@@ -1,0 +1,129 @@
+{
+  "engine": "travisvn/openai-edge-tts",
+  "model": "csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17",
+  "revision": "2365baeacb507f821a0c8120fcee3d484dba7a07",
+  "itn": true,
+  "clips": 6854,
+  "slots": 3427,
+  "char_count": 93522,
+  "edits": 3915,
+  "exact": 4544,
+  "per_voice": {
+    "xiaoxiao": {
+      "speaker": "zh-CN-XiaoxiaoNeural",
+      "clips": 3427,
+      "edits": 1894,
+      "char_count": 46761,
+      "cer": 0.040504,
+      "exact": 2307,
+      "high_error_slots": 57,
+      "dev": {
+        "n": 63,
+        "nonspoken": [
+          "sd-62e664017bf0",
+          "sd-bdc808b81e25",
+          "sd-9b5883f58d8e"
+        ],
+        "text": 63,
+        "asr": 61,
+        "changed": [
+          {
+            "id": "sd-7b5d25d7d72a",
+            "clip": "d543ff73480435c4b83896",
+            "heard": "还有最后给我附上引用。",
+            "ref": "还有，最后给我附上引用。",
+            "gold": "A",
+            "clean": "A",
+            "asr": "S"
+          },
+          {
+            "id": "sd-a30a044fa806",
+            "clip": "92b0ba2b4297c1e5cd810b",
+            "heard": "停别发。",
+            "ref": "停，别发。",
+            "gold": "X",
+            "clean": "X",
+            "asr": "F"
+          }
+        ]
+      },
+      "test": {
+        "n": 65,
+        "nonspoken": [
+          "sd-f9fdd3c62503"
+        ],
+        "text": 62,
+        "asr": 60,
+        "changed": [
+          {
+            "id": "sd-eb529d0199af",
+            "clip": "df7819c0e6064c789c8d36",
+            "heard": "助手。",
+            "ref": "住手。",
+            "gold": "X",
+            "clean": "X",
+            "asr": "F"
+          },
+          {
+            "id": "sd-1a6224c256eb",
+            "clip": "df3eb8415d658150088b90",
+            "heard": "回到起点后，再汇总巡检记录。",
+            "ref": "回到起点后再汇总巡检记录。",
+            "gold": "A",
+            "clean": "A",
+            "asr": "R"
+          }
+        ]
+      }
+    },
+    "yunxi": {
+      "speaker": "zh-CN-YunxiNeural",
+      "clips": 3427,
+      "edits": 2021,
+      "char_count": 46761,
+      "cer": 0.04322,
+      "exact": 2237,
+      "high_error_slots": 58,
+      "dev": {
+        "n": 63,
+        "nonspoken": [
+          "sd-62e664017bf0",
+          "sd-bdc808b81e25",
+          "sd-9b5883f58d8e"
+        ],
+        "text": 63,
+        "asr": 61,
+        "changed": [
+          {
+            "id": "sd-7b5d25d7d72a",
+            "clip": "d543ff73480435c4b83896",
+            "heard": "还有最后给我附上引用。",
+            "ref": "还有，最后给我附上引用。",
+            "gold": "A",
+            "clean": "A",
+            "asr": "S"
+          },
+          {
+            "id": "sd-a30a044fa806",
+            "clip": "92b0ba2b4297c1e5cd810b",
+            "heard": "停别发。",
+            "ref": "停，别发。",
+            "gold": "X",
+            "clean": "X",
+            "asr": "F"
+          }
+        ]
+      },
+      "test": {
+        "n": 65,
+        "nonspoken": [
+          "sd-f9fdd3c62503"
+        ],
+        "text": 62,
+        "asr": 62,
+        "changed": []
+      }
+    }
+  },
+  "cer": 0.041862
+}

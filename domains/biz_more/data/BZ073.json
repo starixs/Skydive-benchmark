@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ073",
+  "category": "入库质检状态",
+  "columns": [
+    "状态",
+    "可配货",
+    "件数"
+  ],
+  "sources": {
+    "Z1": [
+      "放行",
+      true,
+      58
+    ],
+    "Z2": [
+      "复检",
+      false,
+      15
+    ],
+    "Z3": [
+      "退回",
+      false,
+      7
+    ]
+  },
+  "state": {
+    "received": 80,
+    "quality_snapshot": null
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "写个查询看看这七天来过，最近两天没来的用户。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "最近一天没来就算，前面七天的范围不变。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "结果里带上每个人最后一次来的日期。"
+  }
+]

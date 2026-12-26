@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "趋势图里跌得最多的是哪一周，单独标一下。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "趋势图里跌得最多的是哪一周，单独标一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看涨得最多的周，遇到并列都标。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "趋势图里跌得最多的是哪一周，单独标一下。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "标记旁边写上变化前后的原始数值。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "趋势图里跌得最多的是哪一周，单独标一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看涨得最多的周，遇到并列都标。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "标记旁边写上变化前后的原始数值。"
+    }
+  ]
+}

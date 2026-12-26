@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ006",
+  "category": "资格核查",
+  "columns": [
+    "已确认决策人",
+    "已确认预算"
+  ],
+  "sources": {
+    "A": [
+      true,
+      true
+    ],
+    "B": [
+      false,
+      true
+    ],
+    "C": [
+      true,
+      false
+    ]
+  },
+  "state": {
+    "opportunity_count": 0,
+    "qualification": null
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "renderer": "LibreOfficeDev 26.8 headless",
+  "files": 25,
+  "pages": 43,
+  "results": [
+    {
+      "path": "cases/OF019/input/original.docx",
+      "sha256": "50108ae14d5915a366cd4d1f8099c0c153fce593dc941322c50b9e6947f7cd7c",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF019/negative/result.docx",
+      "sha256": "a68835d6443b21bba23445b02c22776638e21de4c291b4f3f47dff8e0e7fe3bb",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF019/reference/result.docx",
+      "sha256": "9be9037f48cdcbb91949be10577fe4616384cac9a5b7077967356d36600046f8",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF020/input/original.docx",
+      "sha256": "29fa3a20f220c3a610b706bacff1f5906d84b1763c200b4e520a7d7c27bc1865",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF020/negative/result.docx",
+      "sha256": "146ebd00862b8352fdca2d351c2c9a509d12be9315c83ad1adee6a64f63377a7",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF020/reference/result.docx",
+      "sha256": "71d051581019c36589c2373bf8eca86a8902323ba5d537ad77a74a268837b2ae",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF037/input/original.xlsx",
+      "sha256": "183356e42113371f944a13839bcece73203277bdc092fd79c92f9ef662e5077c",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF037/negative/result.xlsx",
+      "sha256": "c6c0d423ec99aef5ee78442972d62cbc2969afa6cbba1c8d3f5d7cd37d9f6b96",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF037/reference/result.xlsx",
+      "sha256": "37452bef0a2a76a1cf7dda30c0989a7d9c8446751a5f65d358e2c587244029a9",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF042/input/original.xlsx",
+      "sha256": "ae4c9a474e826400395834ec2578ca9c2bc606539de0de366f553a17f23e7327",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF042/negative/result.xlsx",
+      "sha256": "ae46e8048d1f58e4df5ff6ae6193a90adc115600cd55c34d393e922fd6fbea65",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF042/reference/result.xlsx",
+      "sha256": "4cc4ec16575346a94e0f352e90915c581161ba28d2a6da0fcd48cc60d2d16c07",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF047/input/original.xlsx",
+      "sha256": "027877a0ceda364e906a9c5ce8f17f31c3110cae41424210e872a7d59f4ebfde",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF047/negative/result.xlsx",
+      "sha256": "7f1f3e098bea9da079b949d1891f822e6b04d11485f696b51162c9cb8aed313b",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF047/reference/result.xlsx",
+      "sha256": "a0a71f70f63525daacec176093b6514d82bb7edf2bcc775cb888e0156b95e0a4",
+      "pages": 2,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF061/input/original.pptx",
+      "sha256": "1ee901dc8d97b4caec755ac098834e1409d1766a3e1b187156f29c56ddd9d321",
+      "pages": 5,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF061/negative/result.pptx",
+      "sha256": "cbbad99b1909206bf5c72691b42ae15e99268831f374a4d6a7c0a823b9658801",
+      "pages": 5,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF061/reference/result.pptx",
+      "sha256": "9b0b02040e56de8d2b852a1a9e702d71ec1a4deefd549e07337f87e39887da6b",
+      "pages": 5,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF063/input/original.pptx",
+      "sha256": "13746ff11d6a47c3d5c20230c8751a0b9ce188c2351c4bd627646d9753636229",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF063/negative/result.pptx",
+      "sha256": "95a9b49944ed70a3db53be7c6e52cca29ebc2ee7500237ece1d6b7d85d0b7e3d",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF063/reference/result.pptx",
+      "sha256": "25752bd3c8d2f81a37f54f7779f4b77edba186b37ea0fb66a4635896b99679b7",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF073/input/original.pptx",
+      "sha256": "c2a13ec954e704bc57a2fe866fab39eb94d9e976788c066280f0160e68d7d359",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF073/input/ledger.xlsx",
+      "sha256": "5645d79d59bbaaa5f8f2de61545795daaf90a1fc928af1ac91d0f84a051c3e33",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF073/negative/result.pptx",
+      "sha256": "c611d00ca0af12035b90511d93c5540c48d7a762a223dd7521ba3e81903248ec",
+      "pages": 1,
+      "each_page_has_text": true
+    },
+    {
+      "path": "cases/OF073/reference/result.pptx",
+      "sha256": "bd9ba5228e5cc3faa9ab7e0c50913e640d4c6b97cf664898c9d0660bbb7beade",
+      "pages": 1,
+      "each_page_has_text": true
+    }
+  ]
+}

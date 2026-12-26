@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出缺少诊断包的工单。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出缺少诊断包的工单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查缺少文字说明的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出缺少诊断包的工单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给我补件清单草稿，不上传、不删除已有附件。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出缺少诊断包的工单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查缺少文字说明的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给我补件清单草稿，不上传、不删除已有附件。"
+    }
+  ]
+}

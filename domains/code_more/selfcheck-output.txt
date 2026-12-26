@@ -1,0 +1,42 @@
+{
+  "scope": "synthetic local fixture self-check",
+  "product_runs": 0,
+  "candidate_executions": 0,
+  "real_git_operations": 0,
+  "source_comparison": {
+    "status": "verified_against_source",
+    "previous_seed_count": 15,
+    "new_seed_count": 50,
+    "previous_families": 13,
+    "new_lab_families": 23,
+    "newly_covered_families": 21,
+    "combined_families": 34,
+    "combined_unique_ids": 65,
+    "source_overlap": 0
+  },
+  "all_cases_verified": true,
+  "modes": [
+    "initial",
+    "change",
+    "append",
+    "both"
+  ],
+  "probes": 600,
+  "matched": 600,
+  "positive_passes": 200,
+  "negatives": 400,
+  "negative_rejections": 400,
+  "negative_types": {
+    "stale": 50,
+    "specific": 50,
+    "empty": 50,
+    "missing": 50,
+    "bad_proof": 50,
+    "tamper": 50,
+    "extra_path": 50,
+    "link": 50
+  },
+  "alternative_solutions": 10,
+  "accepted_alternatives": 10,
+  "errors": []
+}

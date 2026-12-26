@@ -1,0 +1,16 @@
+{
+  "feature": "shortcut",
+  "complete": false,
+  "checks": [
+    [
+      "main",
+      "T1",
+      true
+    ],
+    [
+      "popup",
+      "T2",
+      false
+    ]
+  ]
+}

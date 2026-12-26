@@ -1,0 +1,2 @@
+detect_type(path) -> use filename suffix only
+read_size(image) -> return stored width, height; orientation 6 means rotated 90 degrees

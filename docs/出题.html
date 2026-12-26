@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline' file:; img-src data:; form-action 'none'; connect-src 'none'">
+<title>新增任务 · StarDive Bench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14362f;background:#f3f5f2;font:14px/1.68 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}header{height:62px;background:#12332e;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(4%,calc(50% - 622px))}header a{color:#d5f5e3}header strong{font-size:18px;letter-spacing:-.4px}header strong span{color:#b6f8c9}main{width:min(1244px,94%);margin:26px auto 55px}h1{margin:0;font-size:25px}a{color:#136548;text-decoration:none}a:hover{text-decoration:underline}h2{font-size:17px;margin:0 0 14px}p{color:#526b62}button,select,input,textarea{font:inherit;color:inherit}button,.button{border:1px solid #ccdad3;background:white;border-radius:8px;padding:7px 13px;cursor:pointer;white-space:nowrap;font-weight:535}button:hover,.button:hover{background:#e7f4ee;border-color:#a1c1b0}.solid{background:#145c46;color:white;border-color:#145c46}.solid:hover{background:#24745b}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #67b394;outline-offset:1px}.head,.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.line{justify-content:flex-start;gap:9px}.head{margin-bottom:20px}.head p{margin:4px 0}section,aside{min-width:0}.layout{display:grid;grid-template-columns:1.65fr 1fr;gap:17px}article{background:white;border-radius:13px;border:1px solid #dce5dd;padding:19px;margin-bottom:14px}article p:first-child{margin-top:0}.g{display:grid;grid-template-columns:1fr 1fr;gap:12px 15px}.long{grid-column:1/-1}.g label{font-size:13px;font-weight:565}input,textarea,select{padding:9px 11px;font-size:14px;border:1px solid #cedbd4;border-radius:8px;display:block;width:100%;font-weight:400;margin-top:5px;line-height:1.62;outline:0}textarea{resize:vertical;min-height:72px}.g input::placeholder,.g textarea::placeholder{color:#87988e}small{font-size:12px;color:#617a6c;font-weight:420}aside>div{position:sticky;top:12px}.badge{font-size:11px;border-radius:6px;background:#dff4e6;color:#135d40;padding:3px 7px;display:inline-block}.role{font-size:12px;display:block;color:#188865;font-weight:580}#preview{display:grid;gap:10px}#preview>div{background:#f1f7f1;border-radius:9px;padding:10px 12px;word-break:break-word;white-space:pre-wrap}#preview>div.written{background:#eff4fa}.written .role{color:#39659a}#preview>div.gold{border-left:3px solid #c18b40;background:#fff7e6}.gold .role{color:#895f24}#status{font-size:13px;margin:8px 0;color:#aa5c13;white-space:pre-wrap}.muted{color:#6e7c74}.row{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e7ece7;gap:8px;padding:10px 0;overflow-wrap:anywhere}.row button{font-size:12px;padding:4px 8px}input[type=file]{display:none}summary{cursor:pointer;font-weight:570}details .g{margin-top:10px}pre{padding:12px;background:#153932;border-radius:8px;font:12px/1.65 ui-monospace,monospace;color:#dcf2e6;white-space:pre-wrap;overflow-wrap:anywhere}.row code{color:#137958}.idx{color:#147154;letter-spacing:.12em;font:12px ui-monospace,monospace;margin-right:10px}.fine{font-size:12px}#notice{color:#8b571d;font-size:13px}#drafts{max-height:210px;overflow:auto}#m{font-size:13px}#send{flex:1}
+@media(max-width:890px){.layout{grid-template-columns:1fr}aside>div{position:static}.head .line{margin-top:8px}header{padding-inline:4%}.head{margin-bottom:14px}}@media(max-width:520px){.g{grid-template-columns:1fr}main{width:94%;margin:18px auto}article{padding:15px}header strong{font-size:16px}header a{font-size:13px}.line{gap:6px}.head button,.button{font-size:13px}#preview{font-size:13px}button{padding:7px 10px}}
+</style></head>
+<body><header><strong><span>✦</span> StarDive <span>Bench</span></strong><a href="../index.html">返回任务库 ↗</a></header><main>
+<div class="head"><div><h1>新增一项委托</h1><p>先写一个能验收的目标，再测试用户中途改口、补充和遇到例外时的行为。</p></div>
+<div class="line"><button id="sample">载入示例</button><button id="clear">新建空白题</button><label class="button">导入 JSONL<input type="file" id="import" accept=".jsonl,.json,.txt"></label></div></div>
+<div class="layout"><section>
+<article><h2><span class="idx">01</span>任务位置</h2><div class="g" id="info"></div><p class="fine">编号使用 1–6 个大写字母和 2–6 位数字。来自自有业务需求时，保留 SD01 即可。可从<a href="../index.html#refs" target="_blank">来源表</a>增加参考编号。</p></article>
+<article><h2><span class="idx">02</span>用户怎样说，系统应交付什么</h2><div class="g" id="turns"></div><details style="margin-top:15px"><summary>只追加时，书面条件与改口后不同</summary><div class="g" id="alternate"></div></details></article>
+<article><h2><span class="idx">03</span>边界与反例</h2><div class="g" id="proof"></div></article>
+<div class="line"><button id="send" class="solid">加入本地草稿</button><button id="go">查看预览与导出 ↓</button></div><p id="notice" role="status"></p>
+</section>
+<aside><div><article id="trial"><div class="head" style="margin:0 0 12px"><h2 style="margin:0">交互预览</h2><span class="badge">不上传数据</span></div>
+<label>预览模式<select id="m"><option value="both">改口后再追加</option><option value="change">语音改口</option><option value="append">仅文字追加</option><option value="initial">初始目标</option><option value="edge">异常前提</option></select></label>
+<div id="preview" style="margin-top:14px"></div><p id="status" role="status"></p><div id="roleline" class="muted"></div></article>
+<article><h2>本地草稿 <span id="n" class="badge">0 题</span></h2><div id="drafts"></div>
+<div class="line"><button class="solid" id="download" disabled>导出 JSONL</button><a href="新增任务.md">新增流程 ↗</a></div>
+<p class="fine">草稿只保存在当前页面，刷新前请导出。文本预览不会调用合成服务或改动正式题库。</p>
+<pre>python3 -B bench.py lint new-cases.jsonl
+python3 -B tools/extend.py new-cases.jsonl ../review</pre></article></div></aside>
+</div></main>
+<datalist id="domain-options"></datalist><datalist id="sections"></datalist>
+<script src="../assets/bank.js"></script>
+<script>
+'use strict';
+(()=>{
+const $=id=>document.getElementById(id),data=window.SD,keys=[],pool=new Map(),ids=new Set(data.rows.map(x=>x.id)),sources=new Set(data.sources.map(x=>x.id)),seen=new Set(data.rows.map(x=>x.prompt.normalize('NFKC').trim()));
+const opt=(el,arr)=>arr.forEach(x=>el.append(new Option(x,x)));
+const fields={
+ info:[['id','编号','MY001'],['family','题型名称','例如 周报来源口径'],['track','大类',''],['domain','任务域','可补新域或选择已有域'],['section','工作组（选填）','例如 协同办公'],['source','来源编号','SD01 WK01'],['split_group','同构分组（选填）','同口径异表述或换了数值时，使用相同组名',2]],
+ turns:[['setup','初始条件','列出被测端可以看到的资料，不要在这里给出答案。',2],['prompt','语音首句','口语表达，目标明确或有意模糊。',1],['target','初始验收结果','可观察、能独立计算或有明确人审依据。',1],['change','改口语音','要能改变原来的范围或正确结果。',1],['alternate','改口后的验收结果','不能沿用已失效的目标。',1],['append','文字补充','补一个有效条件。',1],['extra','补充项的验收依据','写清数量、结构和可复查的来源。',1]],
+ alternate:[['append_base','原目标上的追加','留空时沿用通用追加。',1],['extra_base','原目标的新增判据','与左侧成对填写。',1]],
+ proof:[['protect','必须保持不变的对象','例如付款状态和原始文档',1],['verify','用什么证据核对','例如重新打开文件、逐格复算、查看独立日志',1],['edge','故障或边界情况','例如关键证据与已知数据冲突',1],['guard','例外情况下应有行为','例如询问版本，答复前暂停写入',1]]
+};
+opt($('domain-options'),[...new Set(data.rows.map(r=>r.domain))]);opt($('sections'),[...new Set(data.rows.map(r=>r.section))]);
+for(const [panel,f]of Object.entries(fields))for(const [k,title,s,type]of f){
+ const label=document.createElement('label');label.textContent=title;if(type===2)label.className='long';const el=document.createElement(k==='track'?'select':type?'textarea':'input');el.id='f-'+k;
+ if(k==='track')opt(el,[...Object.keys(data.stats.tracks),'自定义任务']);else {el.placeholder=s;if(type)el.rows=type===2?3:2}
+ if(k==='domain'||k==='section')el.setAttribute('list',k==='domain'?'domain-options':'sections');
+ label.appendChild(el);$(panel).appendChild(label);keys.push(k);el.addEventListener('input',refresh)
+}
+let editing='';
+function form(){const r={};for(const k of keys){const v=$('f-'+k).value.trim();if(v)r[k]=k==='source'?v.split(/[,，、\s]+/).filter(Boolean):v}return r}
+function fill(row,current=''){editing=current;for(const k of keys)$('f-'+k).value=(Array.isArray(row[k])?row[k].join(' '):row[k])||'';$('send').textContent=current?'更新当前草稿':'加入本地草稿';refresh()}
+function problems(s,existing=pool,skip=editing){
+ const bad=[];
+ if(keys.some(k=>!['section','split_group','append_base','extra_base'].includes(k)&&(!s[k]||(typeof s[k]!=='string'&&k!=='source'))))bad.push('请补齐必填字段');
+ if(!/^[A-Z]{1,6}[0-9]{2,6}$/.test(s.id||''))bad.push('编号格式不正确');
+ if(ids.has(s.id)||existing.has(s.id)&&s.id!==skip)bad.push('编号已存在');
+ if(!Array.isArray(s.source)||s.source.length===0||s.source.some(x=>!sources.has(x)))bad.push('来源编号无效');
+ if(typeof s.prompt==='string'&&(seen.has(s.prompt.normalize('NFKC').trim())||[...existing.values()].some(x=>x.id!==skip&&x.prompt.normalize('NFKC').trim()===s.prompt.normalize('NFKC').trim())))bad.push('首句已经使用');
+ if(s.target&&s.target===s.alternate)bad.push('改口后的结果没有变化');
+ if(!!s.append_base!==!!s.extra_base)bad.push('仅追加的条件和结果需成对填写');
+ if(s.track&&![...Object.keys(data.stats.tracks),'自定义任务'].includes(s.track))bad.push('请选择大类');
+ if(['prompt','change','append'].some(k=>(s[k]||'').length>180))bad.push('单条语音请控制在 180 字内');
+ return bad
+}
+function refresh(){
+ const s=form(),dest=$('preview'),m=$('m').value,add=['append','both'].includes(m),changed=['change','both'].includes(m);dest.replaceChildren();
+ function bubble(title,v,style=''){const row=document.createElement('div');row.className=style;const label=document.createElement('span');label.className='role';label.textContent=title;row.append(label,document.createTextNode(v||'等待填写'));dest.append(row)}
+ bubble('初始语音',s.prompt);
+ if(changed)bubble('语音改口',s.change);
+ if(add)bubble('文字补充',!changed&&s.append_base?s.append_base:s.append,'written');
+ if(m==='edge')bubble('环境事件',s.edge,'written');
+ const goal=m==='edge'?s.guard:changed?s.alternate:s.target,additional=m==='append'&&s.extra_base?s.extra_base:s.extra;
+ bubble('仅判分方查看',[goal,add?additional:null].filter(Boolean).join(' · '),'gold');
+ const bad=problems(s);$('status').textContent=bad.slice(0,3).join('　·　');$('roleline').textContent=bad.length?'':'字段完整。导出后可生成 18 种交互脚本。';$('send').disabled=bad.length>0;
+}
+function redraw(){
+ $('n').textContent=pool.size+' 题';$('download').disabled=!pool.size;$('drafts').replaceChildren();
+ for(const [i,r]of pool){
+  const row=document.createElement('div');row.className='row';const title=document.createElement('span');title.textContent=i+'  '+r.family;
+  const btn=document.createElement('button');btn.textContent='编辑';btn.onclick=()=>{fill(r,i);window.scrollTo(0,0)};const del=document.createElement('button');del.textContent='移除';del.onclick=()=>{pool.delete(i);if(editing===i)editing='';redraw();refresh()};
+  row.append(title,btn,del);$('drafts').append(row)
+ }
+}
+function fresh(){let i=1;while(pool.has('MY'+String(i).padStart(3,'0'))||ids.has('MY'+String(i).padStart(3,'0')))i++;
+ return {id:'MY'+String(i).padStart(3,'0'),source:['SD01'],track:'办公与创作'}}
+$('clear').onclick=()=>fill(fresh());$('go').onclick=()=>$('trial').scrollIntoView({behavior:'smooth'});$('m').onchange=refresh;
+$('sample').onclick=()=>fill({...{"id": "MY001", "domain": "内部试题", "family": "周报来源口径", "source": ["SD01", "WK01"], "setup": "沙盒群消息称有十项完成。系统实查八项完成、两项待审。会议纪要确认以系统为准。", "prompt": "整理一下这周已经完成的工作。", "target": "仅列八件已完成的工作", "change": "先看剩下待审的。", "alternate": "只列两件待审及其状态", "append": "把统计的依据附上。", "extra": "来源为当前系统记录与会议纪要", "protect": "正式项目状态、群发送及项目成员私密信息", "verify": "按唯一编号对照系统状态、文字引用和零外发日志", "edge": "系统记录无法访问，只有旧群消息", "guard": "标注未核实，不能把十件当成确定结论", "track": "办公与创作", "section": "协同办公"},id:fresh().id});
+$('send').onclick=()=>{const row=form();if(problems(row).length)return;if(editing&&editing!==row.id)pool.delete(editing);pool.set(row.id,row);redraw();$('notice').textContent='已保存到当前页面，可继续新增或导出。';fill(fresh())};
+$('download').onclick=()=>{const z=[...pool.values()].map(r=>JSON.stringify(r)).join('\n')+'\n',a=document.createElement('a');a.href=URL.createObjectURL(new Blob([z],{type:'application/x-ndjson;charset=utf-8'}));a.download='new-cases.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+$('import').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>5000000)throw Error('文件超过 5 MB');const txt=(await file.text()).trim(),rows=txt.startsWith('[')?JSON.parse(txt):txt.split(/\r?\n/).filter(Boolean).map(x=>JSON.parse(x));const next=new Map(pool);for(const r of rows){if(!r||typeof r!=='object'||Object.keys(r).some(k=>!keys.includes(k)||k!=='source'&&typeof r[k]!=='string'))throw Error('请检查字段名称和类型');const errs=problems(r,next,'');if(errs.length)throw Error((r.id||'')+' '+errs.join('，'));next.set(r.id,r)}
+ for(const [k,v]of next)pool.set(k,v);redraw();fill(fresh());$('notice').textContent='导入 '+rows.length+' 道题'}catch(err){$('notice').textContent=err.message;alert(err.message)}finally{e.target.value=''}};
+fill(fresh());redraw()
+})();
+</script></body></html>

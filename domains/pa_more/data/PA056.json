@@ -1,0 +1,37 @@
+{
+  "seed_id": "PA056",
+  "columns": [
+    "批次",
+    "已归档"
+  ],
+  "sources": {
+    "A1": [
+      1,
+      true
+    ],
+    "A2": [
+      1,
+      true
+    ],
+    "B1": [
+      2,
+      true
+    ],
+    "B2": [
+      2,
+      false
+    ],
+    "C1": [
+      3,
+      false
+    ]
+  },
+  "state": {
+    "archive": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "interrupted_batch": 2
+  }
+}

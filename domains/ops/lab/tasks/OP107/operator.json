@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "帮我排一下这周工作日早上九点的整理任务，先让我看时间。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "改成本周每天都排，九点不变。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "每行列日期和北京时间，先别启用。"
+  }
+]

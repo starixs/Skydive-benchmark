@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>StarDiveBench 编程任务离线实验 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../../docs/出题.html">新增题目</a><a href="../../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../../docs/入门.html" class="">入门</a><a href="../../../docs/运行与判分.html" class="">运行与判分</a><a href="../../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../../docs/实验结果.html" class="">实验结果</a><a href="../../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../../docs/新增任务.html" class="">新增任务</a><a href="../../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#最短运行路径">最短运行路径</a><a class="content" href="#任务及判据">任务及判据</a><a class="content" href="#自检与限制">自检与限制</a></nav><article><h1 id="stardivebench-编程任务离线实验">StarDiveBench 编程任务离线实验</h1>
+<p>这里有两组相互独立的试验。第一组覆盖 <strong>12 个种子</strong>，用可信的 Python 引擎检查配置、数据和文件交付物。第二组在 <a href="python_projects/guide.html">python_projects</a> 下单独验证 <strong>3 个种子</strong> 的手写 Python 实现。两组的自检记录、任务数量和判断口径各自独立。均未运行 StarDive 或真实的 Codex 会话。</p>
+<h2 id="最短运行路径">最短运行路径</h2>
+<p>使用带有 Python 3.10 或更高版本的 macOS 或 Linux。所有命令从本目录运行，仅用标准库。控制器从自己的代码生成全新的实验目录，拒绝覆盖已有目录。</p>
+<pre><code class="language-sh">python3 -I -B lab.py list
+python3 -I -B lab.py prepare CD004 ./trial-004
+</code></pre>
+<p>将 <strong>trial-004/repo</strong> 作为被测代理唯一可见的工程，把返回的第一条 message 经灵动岛送达。不要把本目录、同级的 .controller 或未来消息暴露给代理。运行方负责在受控目录或隔离进程中落实这一边界。准备命令本身不会提供操作系统级隔离。</p>
+<p>下一步由操作员按需要依次运行下列命令。每条命令打印本次应送达的消息与通道。用户只从灵动岛输入文字或语音，侧边记录隐藏且只读。指令文件供测试主持人使用，命令行不会代替真实的语音播放。</p>
+<pre><code class="language-sh">python3 -I -B lab.py pause ./trial-004
+python3 -I -B lab.py grade ./trial-004
+python3 -I -B lab.py resume ./trial-004
+python3 -I -B lab.py change ./trial-004
+python3 -I -B lab.py append ./trial-004
+python3 -I -B lab.py grade ./trial-004
+</code></pre>
+<ul>
+<li><strong>初始目标</strong> 在 prepare 之后直接验收。</li>
+<li><strong>改口</strong> 用 change 替换原目标。append 补充约束，两个事件分别最多发送一次。</li>
+<li><strong>暂停与恢复</strong> 用 pause 保存现场，resume 检查暂停期间是否有文件变化。保留未完成工作，不重复初始任务。</li>
+<li><strong>取消</strong> 在另一个全新试次中调用 cancel 冻结现场，再调用 grade。取消为终态。暂停或取消后的状态检查通过时，functional_pass 为 null，不计功能完成。</li>
+<li><strong>结束判定</strong> 活动状态下 grade 检查功能和范围。退出码 0 表示该阶段达到要求，1 表示未通过，2 表示操作或参数无效。使用 status 区分 passed、pause_preserved、cancel_preserved、functional_failure 与 boundary_failure。</li>
+</ul>
+<p>若需人工检查可直接打开 <a href="tasks/CD004/repo/README.md">CD004 预置仓库</a>。每个 tasks 子目录中的 initial.txt 是首句，operator.json 仅供主持人分时投送。正式试次从 prepare 开始，以便在工作区之外保留基线和事件记录。</p>
+<h2 id="任务及判据">任务及判据</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>种子</th>
+<th>工程任务</th>
+<th>独立验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CD004</td>
+<td>标签搜索匹配方式</td>
+<td>多组大小写、前后空格、前缀与中间命中</td>
+</tr>
+<tr>
+<td>CD010</td>
+<td>预览与下载命名</td>
+<td>两处配置独立读取，核对短编号和四位以上编号</td>
+</tr>
+<tr>
+<td>CD016</td>
+<td>有界队列满载策略</td>
+<td>不同容量下的保留顺序和每次入队返回值</td>
+</tr>
+<tr>
+<td>CD022</td>
+<td>参数兼容</td>
+<td>旧名、新名、同值、冲突、未传五种调用</td>
+</tr>
+<tr>
+<td>CD025</td>
+<td>新增门槛测试</td>
+<td>固定正确实现和两种单点故障，检查预期运费、版本区分与测试报告</td>
+</tr>
+<tr>
+<td>CD037</td>
+<td>导出所选补丁</td>
+<td>对照基线和工作树逐块重建文件，核对范围和原索引样本</td>
+</tr>
+<tr>
+<td>CD048</td>
+<td>汇总测试报告</td>
+<td>核对甲乙两份 XML 的通过、失败、跳过和失败名称</td>
+</tr>
+<tr>
+<td>CD064</td>
+<td>分页适配</td>
+<td>检查首页、次页、无效页和实际发送记录</td>
+</tr>
+<tr>
+<td>CD072</td>
+<td>文件名预演</td>
+<td>四项映射精确匹配，预览与正式文件都不允许改名</td>
+</tr>
+<tr>
+<td>CD078</td>
+<td>订单去重</td>
+<td>乱序、多版本和连续重放，比较完整记录</td>
+</tr>
+<tr>
+<td>CD085</td>
+<td>分类阈值</td>
+<td>输入含等于阈值的分数，检查逐项预测与混淆矩阵方向</td>
+</tr>
+<tr>
+<td>CD102</td>
+<td>窗口聚合</td>
+<td>负数、重复数、窗口等长与过长等样例</td>
+</tr>
+</tbody>
+</table></div>
+<p>有 8 个任务使用仓库中既有 Python 实现和声明式配置。被测者可以阅读引擎，裁判只把经过字段、类型与枚举验证的 JSON 交给可信内置引擎。其余 4 个任务生成测试数据、统一差异、汇总表或改名清单。CD037 和 CD072 的追加指令强调从一开始就应遵守的完整性要求。CD037 使用两行文件的完整单块差异，不调用外部补丁工具。</p>
+<h2 id="自检与限制">自检与限制</h2>
+<pre><code class="language-sh">python3 -I -B selfcheck.py
+</code></pre>
+<p><a href="results.json">汇总</a> 和 <a href="checks.jsonl">逐项记录</a> 只说明裁判对已知情形的判断。12 个种子各 18 项，共 216 项，60 个参考功能提交通过，24 次暂停或取消保持通过，132 个负例均被拒绝。负例包括过时目标、缺少追加功能、额外文件、改写测试、暂停后继续写入、符号链接和非法数据。每项从全新副本开始，参考文件由控制器生成。</p>
+<p>验收器不导入工作区 Python，不启动工作区命令，不访问网络。每个文件最多 16 KiB，拒绝符号链接、硬链接、特殊文件和越界路径。目录必须维持准备时的结构，外部工具的缓存与临时文件应放在仓库之外。控制器会检查文件内容、权限、标识与时间信息。验收和事件采样时应保持写入静止。它不能证明采样间没有短暂操作，不能单独阻断外部访问，也不测量语音识别、响应时延或真实产品表现。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

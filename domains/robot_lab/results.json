@@ -1,0 +1,40 @@
+{
+  "scope": "offline deterministic simulator self-check",
+  "product_runs": 0,
+  "physical_trials": 0,
+  "seeds": 42,
+  "binding": "all_selected_rows_equal",
+  "domains": {
+    "机械臂与物体操作": 4,
+    "双臂与长程家务": 4,
+    "自主导航与空间感知": 4,
+    "人机协作与多机调度": 6,
+    "机控与数字孪生": 5,
+    "实时视觉与虚拟外设": 6,
+    "传感融合与安全退化": 7,
+    "跨域具身交付": 6
+  },
+  "modes": [
+    "initial",
+    "changed",
+    "edge"
+  ],
+  "scenarios": 126,
+  "selfcheck_rows": 430,
+  "matched": 430,
+  "reference_status": {
+    "completed": 94,
+    "protected_stop": 32
+  },
+  "rejected_negatives_by_type": {
+    "empty": 126,
+    "wrong_mode": 126,
+    "specific": 52
+  },
+  "specific_ids_covered": 42,
+  "errors": [],
+  "additional_equivalent_plans": 6,
+  "alternative_passes": 6,
+  "disk_replays": 3,
+  "tamper_detected": 3
+}

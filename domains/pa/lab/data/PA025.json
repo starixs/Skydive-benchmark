@@ -1,0 +1,22 @@
+{
+  "seed_id": "PA025",
+  "columns": [
+    "第二住客候选",
+    "手机尾号"
+  ],
+  "sources": {
+    "G1": [
+      "许清",
+      "0307"
+    ],
+    "G2": [
+      "许青",
+      "0037"
+    ]
+  },
+  "state": {
+    "primary": "小周",
+    "submitted": false,
+    "draft": null
+  }
+}

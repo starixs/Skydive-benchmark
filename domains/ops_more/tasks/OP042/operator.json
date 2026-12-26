@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看主表的样本数和附件加起来差几条。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看主表的样本数和附件加起来差几条。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换核覆盖部门数。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看主表的样本数和附件加起来差几条。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核查表里列出两边原值和差额，不替我改数。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看主表的样本数和附件加起来差几条。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换核覆盖部门数。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核查表里列出两边原值和差额，不替我改数。"
+    }
+  ]
+}

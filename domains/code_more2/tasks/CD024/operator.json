@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "让新异步接口查不到时给我一个空结果。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "还是跟旧接口一样，抛出找不到记录的错误。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "数据库断开要保留原错误，不能算记录不存在。"
+  }
+]

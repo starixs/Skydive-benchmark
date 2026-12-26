@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我写个查询，算所有会话的平均时长。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我要中位数，平均数先不算了。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "顺便输出参与计算的有效会话数，缺失时长别当成零。"
+  }
+]

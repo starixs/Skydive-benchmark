@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ003",
+  "mode": "append",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "客户名称主档、授权经销商清单",
+  "unchanged_keys": [
+    "brand",
+    "memo",
+    "status"
+  ],
+  "artifact_files": [
+    "owner.csv"
+  ],
+  "before": {
+    "brand": "青屿",
+    "memo": "青屿",
+    "owner": null,
+    "status": "待核"
+  },
+  "after": {
+    "brand": "青屿",
+    "memo": "青屿",
+    "owner": "H8",
+    "status": "待核"
+  }
+}

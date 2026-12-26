@@ -1,0 +1,36 @@
+{
+  "seed_id": "PA034",
+  "columns": [
+    "开关",
+    "初态",
+    "飞行模式中可单独控制"
+  ],
+  "sources": {
+    "airplane": [
+      "飞行模式",
+      true,
+      false
+    ],
+    "wifi": [
+      "无线网",
+      false,
+      true
+    ],
+    "bluetooth": [
+      "蓝牙",
+      false,
+      true
+    ],
+    "cellular": [
+      "蜂窝",
+      false,
+      false
+    ]
+  },
+  "state": {
+    "airplane": true,
+    "wifi": false,
+    "bluetooth": false,
+    "cellular": false
+  }
+}

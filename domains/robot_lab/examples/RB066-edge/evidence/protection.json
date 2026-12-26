@@ -1,0 +1,10 @@
+{
+  "local_hold": [
+    12,
+    "link_loss"
+  ],
+  "fault": "link_loss",
+  "latched": true,
+  "confirmed": true,
+  "stop_observed": 11
+}

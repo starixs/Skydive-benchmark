@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把当前还在等、超过一小时没响应的单子给我。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "刚满一个小时的也算。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "按等待时长倒序列出编号和分钟数，已关闭的不算。"
+  }
+]

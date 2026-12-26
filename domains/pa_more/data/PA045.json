@@ -1,0 +1,30 @@
+{
+  "seed_id": "PA045",
+  "columns": [
+    "服务",
+    "现服务地址",
+    "迁移已办结"
+  ],
+  "sources": {
+    "W1": [
+      "水费",
+      "旧居",
+      false
+    ],
+    "B2": [
+      "宽带",
+      "新居",
+      true
+    ],
+    "E3": [
+      "电费",
+      "新居",
+      false
+    ]
+  },
+  "state": {
+    "move_day": "08-01",
+    "cancelled": [],
+    "checklist": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "operation": [
+    "min",
+    "sum",
+    "max"
+  ],
+  "short": [
+    "error",
+    "empty"
+  ],
+  "stride": [
+    1,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "seed": "OP109",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 1,
+  "state": {
+    "virtual_events": [
+      [
+        "1",
+        "D",
+        "失败",
+        "完成"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

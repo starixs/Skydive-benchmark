@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修下安装包，先把中文模板打进去。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "英文也得一起带上。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "从空环境安装后跑一次模板加载。"
+  }
+]

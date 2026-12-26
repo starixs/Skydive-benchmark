@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "兼容一下两个参数都传的情况，以新的为准。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "改为有冲突就报错，别猜。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "两个名字传的是同一个值时照常接受。",
+    "event": "append"
+  }
+]

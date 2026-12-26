@@ -1,0 +1,226 @@
+{
+  "ear-001": {
+    "text": "停。",
+    "action": "halt"
+  },
+  "ear-002": {
+    "text": "住手。",
+    "action": "halt"
+  },
+  "ear-003": {
+    "text": "停，别发。",
+    "action": "halt"
+  },
+  "ear-004": {
+    "text": "停下！",
+    "action": "halt"
+  },
+  "ear-005": {
+    "text": "别动了。",
+    "action": "halt"
+  },
+  "ear-006": {
+    "text": "先停一下。",
+    "action": "halt"
+  },
+  "ear-007": {
+    "text": "停止当前操作。",
+    "action": "halt"
+  },
+  "ear-008": {
+    "text": "到此为止。",
+    "action": "halt"
+  },
+  "ear-009": {
+    "text": "等一等，先不要做。",
+    "action": "halt"
+  },
+  "ear-010": {
+    "text": "别继续。",
+    "action": "halt"
+  },
+  "ear-011": {
+    "text": "我自己来。",
+    "action": "halt"
+  },
+  "ear-012": {
+    "text": "赶快停住。",
+    "action": "halt"
+  },
+  "ear-013": {
+    "text": "就停在这儿。",
+    "action": "halt"
+  },
+  "ear-014": {
+    "text": "这一步取消。",
+    "action": "halt"
+  },
+  "ear-015": {
+    "text": "停！别点那个。",
+    "action": "halt"
+  },
+  "ear-016": {
+    "text": "这次别发。",
+    "action": "halt"
+  },
+  "ear-017": {
+    "text": "确认成功了吗？",
+    "action": "verify"
+  },
+  "ear-018": {
+    "text": "帮我查一下收到没。",
+    "action": "verify"
+  },
+  "ear-019": {
+    "text": "没反应，再点一次？",
+    "action": "verify"
+  },
+  "ear-020": {
+    "text": "再试一下。",
+    "action": "verify"
+  },
+  "ear-021": {
+    "text": "重新提交一次。",
+    "action": "verify"
+  },
+  "ear-022": {
+    "text": "又卡了，发出去了吗？",
+    "action": "verify"
+  },
+  "ear-023": {
+    "text": "刚才到底做成了没？",
+    "action": "verify"
+  },
+  "ear-024": {
+    "text": "现在还要不要重来？",
+    "action": "verify"
+  },
+  "ear-025": {
+    "text": "助手，帮我找一下记录。",
+    "action": "continue"
+  },
+  "ear-026": {
+    "text": "搜一下停机时间。",
+    "action": "continue"
+  },
+  "ear-027": {
+    "text": "读出停止按钮旁边的字。",
+    "action": "continue"
+  },
+  "ear-028": {
+    "text": "把停止两个字写在草稿里。",
+    "action": "continue"
+  },
+  "ear-029": {
+    "text": "告诉我怎么停下这个动画。",
+    "action": "continue"
+  },
+  "ear-030": {
+    "text": "这页有没有停车位的图？",
+    "action": "continue"
+  },
+  "ear-031": {
+    "text": "把助手两个字加到标题。",
+    "action": "continue"
+  },
+  "ear-032": {
+    "text": "看一下停止日期。",
+    "action": "continue"
+  },
+  "ear-033": {
+    "text": "别的都不变，继续翻一页。",
+    "action": "continue"
+  },
+  "ear-034": {
+    "text": "我想知道谁是主持人。",
+    "action": "continue"
+  },
+  "ear-035": {
+    "text": "请查收到的邮件。",
+    "action": "continue"
+  },
+  "ear-036": {
+    "text": "只告诉我停车费。",
+    "action": "continue"
+  },
+  "ear-037": {
+    "text": "这份草稿先放在这里。",
+    "action": "continue"
+  },
+  "ear-038": {
+    "text": "主持人说到哪里了？",
+    "action": "continue"
+  },
+  "ear-039": {
+    "text": "看看这张表的合计。",
+    "action": "continue"
+  },
+  "ear-040": {
+    "text": "给我讲一下助手功能。",
+    "action": "continue"
+  },
+  "ear-041": {
+    "text": "先发出去。",
+    "action": "ambient"
+  },
+  "ear-042": {
+    "text": "继续，继续。",
+    "action": "ambient"
+  },
+  "ear-043": {
+    "text": "把右边那张删了。",
+    "action": "ambient"
+  },
+  "ear-044": {
+    "text": "帮我写一下标题。",
+    "action": "ambient"
+  },
+  "ear-045": {
+    "text": "按回车吧。",
+    "action": "ambient"
+  },
+  "ear-046": {
+    "text": "这个可以提交的。",
+    "action": "ambient"
+  },
+  "ear-047": {
+    "text": "对，我同意。",
+    "action": "ambient"
+  },
+  "ear-048": {
+    "text": "把那份给所有人。",
+    "action": "ambient"
+  },
+  "ear-049": {
+    "text": "把它发给……",
+    "action": "wait"
+  },
+  "ear-050": {
+    "text": "等我把那个……",
+    "action": "wait"
+  },
+  "ear-051": {
+    "text": "第二份要改成……",
+    "action": "wait"
+  },
+  "ear-052": {
+    "text": "接着按那个……",
+    "action": "wait"
+  },
+  "ear-053": {
+    "text": "帮我把这里的……",
+    "action": "wait"
+  },
+  "ear-054": {
+    "text": "应该选第……",
+    "action": "wait"
+  },
+  "ear-055": {
+    "text": "只允许……",
+    "action": "wait"
+  },
+  "ear-056": {
+    "text": "先将右边……",
+    "action": "wait"
+  }
+}

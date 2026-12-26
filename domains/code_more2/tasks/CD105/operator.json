@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "看下图片导入这个改动，先找格式认错的原因。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我更想知道为什么乙的宽高反过来了。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把受影响的函数名和复现条件写进评审草稿。"
+  }
+]

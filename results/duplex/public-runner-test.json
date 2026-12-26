@@ -1,0 +1,11 @@
+{
+  "scope": "Upstream test suite only. Local scripted transports. No product or dataset score.",
+  "source": "https://github.com/cybopal/full-duplex-cua-bench",
+  "revision": "383905fba2af53d6c7e7eafc1a9ca9c95035e417",
+  "command": "python3 -B tools/official.py pytest",
+  "passed": 3105,
+  "expected_failures": 3,
+  "warnings": 9,
+  "warning_context": "Runtime Seeduplex tests use the local scripted WebSocket server and fixture credential rather than a vendor endpoint.",
+  "duration_seconds": 262.35
+}

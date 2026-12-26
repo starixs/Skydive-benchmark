@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ010",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "真实销售阶段与报价原件",
+  "unchanged_keys": [
+    "active",
+    "rule"
+  ],
+  "artifact_files": [
+    "suggestion.csv"
+  ],
+  "before": {
+    "active": "O5",
+    "rule": "演示签收后可列已演示，只有报价送达后可列已报价。",
+    "suggestion": null
+  },
+  "after": {
+    "active": "O5",
+    "rule": "演示签收后可列已演示，只有报价送达后可列已报价。",
+    "suggestion": {
+      "stage": "已报价",
+      "evidence_id": "Q2"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把美元那两笔小计放到报销汇总里。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把美元那两笔小计放到报销汇总里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看欧元那一栏。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把美元那两笔小计放到报销汇总里。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每项显示两位小数和三字母币种代码。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把美元那两笔小计放到报销汇总里。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改看欧元那一栏。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每项显示两位小数和三字母币种代码。"
+    }
+  ]
+}

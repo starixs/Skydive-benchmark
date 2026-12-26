@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做一份只给甲组的周报分发预览。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做一份只给甲组的周报分发预览。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把乙组也包含进来，重复的只留一次。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做一份只给甲组的周报分发预览。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把覆盖的组名和去重后的数量写在草稿顶部。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做一份只给甲组的周报分发预览。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "把乙组也包含进来，重复的只留一次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把覆盖的组名和去重后的数量写在草稿顶部。"
+    }
+  ]
+}

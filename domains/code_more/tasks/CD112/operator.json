@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把筛选问题交给助手，先只试改查询。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "两种都试一下，改索引的方案单开一份。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "两份要用同一批样本比，别把改动混起来。"
+  }
+]

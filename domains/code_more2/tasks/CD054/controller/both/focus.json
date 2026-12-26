@@ -1,0 +1,7 @@
+{
+  "trigger": "detail",
+  "restore": [
+    "button",
+    "escape"
+  ]
+}

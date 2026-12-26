@@ -1,0 +1,21 @@
+{
+  "seed_id": "PA030",
+  "columns": [
+    "议题",
+    "范围"
+  ],
+  "sources": {
+    "P1": [
+      "场地动线",
+      "公开"
+    ],
+    "I2": [
+      "成本调整",
+      "内部"
+    ]
+  },
+  "state": {
+    "brief": null,
+    "published": false
+  }
+}

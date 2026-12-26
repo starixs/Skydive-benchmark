@@ -1,0 +1,14 @@
+[
+  {
+    "name": "摘要",
+    "source": "builtin",
+    "version": 1,
+    "enabled": true
+  },
+  {
+    "name": "摘要",
+    "source": "user",
+    "version": 2,
+    "enabled": true
+  }
+]

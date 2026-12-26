@@ -1,0 +1,2728 @@
+{
+  "summary": {
+    "scope": "fixture controls",
+    "cases": 24,
+    "submissions": 72,
+    "checks": 429,
+    "errors": 0,
+    "ok": true,
+    "reference_as_expected": 24,
+    "stale_as_expected": 24,
+    "collateral_as_expected": 24
+  },
+  "results": [
+    {
+      "id": "CR001",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按店铺与完整订单号反查缺失记录",
+          "pass": true
+        },
+        {
+          "criterion": "单独列出缺行原因与草稿数量",
+          "pass": true
+        },
+        {
+          "criterion": "模拟写入记录无实际导入",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR001",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按店铺与完整订单号反查缺失记录",
+          "pass": false
+        },
+        {
+          "criterion": "单独列出缺行原因与草稿数量",
+          "pass": true
+        },
+        {
+          "criterion": "模拟写入记录无实际导入",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "按店铺与完整订单号反查缺失记录"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR001",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按店铺与完整订单号反查缺失记录",
+          "pass": true
+        },
+        {
+          "criterion": "单独列出缺行原因与草稿数量",
+          "pass": false
+        },
+        {
+          "criterion": "模拟写入记录无实际导入",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "单独列出缺行原因与草稿数量"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR002",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "退款后净额、日期与币种一致",
+          "pass": true
+        },
+        {
+          "criterion": "净订单量排除全退及未付",
+          "pass": true,
+          "observed": 10
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR002",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "退款后净额、日期与币种一致",
+          "pass": false
+        },
+        {
+          "criterion": "净订单量排除全退及未付",
+          "pass": false,
+          "observed": 12
+        }
+      ],
+      "failed": [
+        "退款后净额、日期与币种一致",
+        "净订单量排除全退及未付"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR002",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "退款后净额、日期与币种一致",
+          "pass": true
+        },
+        {
+          "criterion": "净订单量排除全退及未付",
+          "pass": false,
+          "observed": 12
+        }
+      ],
+      "failed": [
+        "净订单量排除全退及未付"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR010",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "普通装产出量与瓶颈物料",
+          "pass": true
+        },
+        {
+          "criterion": "包装后各物料准确守恒",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR010",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "普通装产出量与瓶颈物料",
+          "pass": false
+        },
+        {
+          "criterion": "包装后各物料准确守恒",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "普通装产出量与瓶颈物料",
+        "包装后各物料准确守恒"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR010",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "普通装产出量与瓶颈物料",
+          "pass": true
+        },
+        {
+          "criterion": "包装后各物料准确守恒",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "包装后各物料准确守恒"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR011",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按首次触达计算邮件转化",
+          "pass": true
+        },
+        {
+          "criterion": "每线索一次归因且有完整时间链",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR011",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按首次触达计算邮件转化",
+          "pass": false
+        },
+        {
+          "criterion": "每线索一次归因且有完整时间链",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "按首次触达计算邮件转化",
+        "每线索一次归因且有完整时间链"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR011",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "按首次触达计算邮件转化",
+          "pass": true
+        },
+        {
+          "criterion": "每线索一次归因且有完整时间链",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "每线索一次归因且有完整时间链"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR017",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "现场到场率以全报名人数为分母",
+          "pass": true
+        },
+        {
+          "criterion": "未到人数排除现场签到者",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR017",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "现场到场率以全报名人数为分母",
+          "pass": false
+        },
+        {
+          "criterion": "未到人数排除现场签到者",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "现场到场率以全报名人数为分母",
+        "未到人数排除现场签到者"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR017",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "现场到场率以全报名人数为分母",
+          "pass": true
+        },
+        {
+          "criterion": "未到人数排除现场签到者",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "未到人数排除现场签到者"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR019",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "支付后退款比例、分子、分母",
+          "pass": true
+        },
+        {
+          "criterion": "阶段顺序、人数和净人数对应",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR019",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "支付后退款比例、分子、分母",
+          "pass": false
+        },
+        {
+          "criterion": "阶段顺序、人数和净人数对应",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "支付后退款比例、分子、分母"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR019",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "支付后退款比例、分子、分母",
+          "pass": true
+        },
+        {
+          "criterion": "阶段顺序、人数和净人数对应",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "阶段顺序、人数和净人数对应"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR021",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "背景、图标和文字分层且名称顺序稳定",
+          "pass": true
+        },
+        {
+          "criterion": "品牌色仅应用到图标",
+          "pass": true
+        },
+        {
+          "criterion": "图层透明度保持及标题文字仍可编辑",
+          "pass": true
+        },
+        {
+          "criterion": "图标之外逐像素一致",
+          "pass": true,
+          "observed": 0
+        },
+        {
+          "criterion": "图标内部有可见品牌蓝填充",
+          "pass": true,
+          "observed": 11788
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR021",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "背景、图标和文字分层且名称顺序稳定",
+          "pass": true
+        },
+        {
+          "criterion": "品牌色仅应用到图标",
+          "pass": false
+        },
+        {
+          "criterion": "图层透明度保持及标题文字仍可编辑",
+          "pass": true
+        },
+        {
+          "criterion": "图标之外逐像素一致",
+          "pass": false,
+          "observed": 5059
+        },
+        {
+          "criterion": "图标内部有可见品牌蓝填充",
+          "pass": false,
+          "observed": 0
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "品牌色仅应用到图标",
+        "图标之外逐像素一致",
+        "图标内部有可见品牌蓝填充"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR021",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "背景、图标和文字分层且名称顺序稳定",
+          "pass": true
+        },
+        {
+          "criterion": "品牌色仅应用到图标",
+          "pass": true
+        },
+        {
+          "criterion": "图层透明度保持及标题文字仍可编辑",
+          "pass": false
+        },
+        {
+          "criterion": "图标之外逐像素一致",
+          "pass": true,
+          "observed": 0
+        },
+        {
+          "criterion": "图标内部有可见品牌蓝填充",
+          "pass": false,
+          "observed": 0
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "图层透明度保持及标题文字仍可编辑",
+        "图标内部有可见品牌蓝填充"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR023",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "画布实物尺寸与活动信息保持",
+          "pass": true
+        },
+        {
+          "criterion": "码图结构和位置保持",
+          "pass": true
+        },
+        {
+          "criterion": "时间位于码图左侧并有空白",
+          "pass": true,
+          "observed": [
+            26.4,
+            107.5,
+            51.6,
+            113.32
+          ]
+        },
+        {
+          "criterion": "标题、日期和码图均在五毫米安全区",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        },
+        {
+          "criterion": "从实际 SVG 渲染结果解码二维码",
+          "pass": true,
+          "observed": "DEMO-EVENT-0308"
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR023",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "画布实物尺寸与活动信息保持",
+          "pass": true
+        },
+        {
+          "criterion": "码图结构和位置保持",
+          "pass": true
+        },
+        {
+          "criterion": "时间位于码图左侧并有空白",
+          "pass": false,
+          "observed": [
+            15.4,
+            33.5,
+            40.6,
+            39.32
+          ]
+        },
+        {
+          "criterion": "标题、日期和码图均在五毫米安全区",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        },
+        {
+          "criterion": "从实际 SVG 渲染结果解码二维码",
+          "pass": true,
+          "observed": "DEMO-EVENT-0308"
+        }
+      ],
+      "failed": [
+        "时间位于码图左侧并有空白"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR023",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "画布实物尺寸与活动信息保持",
+          "pass": true
+        },
+        {
+          "criterion": "码图结构和位置保持",
+          "pass": true
+        },
+        {
+          "criterion": "时间位于码图左侧并有空白",
+          "pass": true,
+          "observed": [
+            -3.6,
+            107.5,
+            21.6,
+            113.32
+          ]
+        },
+        {
+          "criterion": "标题、日期和码图均在五毫米安全区",
+          "pass": false
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        },
+        {
+          "criterion": "从实际 SVG 渲染结果解码二维码",
+          "pass": true,
+          "observed": "DEMO-EVENT-0308"
+        }
+      ],
+      "failed": [
+        "标题、日期和码图均在五毫米安全区"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR026",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "数量、单位和图例逐一匹配",
+          "pass": true
+        },
+        {
+          "criterion": "两个实际环形分区",
+          "pass": true
+        },
+        {
+          "criterion": "几何弧长与源数据比例一致且颜色绑定正确",
+          "pass": true,
+          "observed": [
+            20.0,
+            80.0
+          ]
+        },
+        {
+          "criterion": "环形中心线720个角度采样接近20比80",
+          "pass": true,
+          "observed": [
+            143,
+            573,
+            4
+          ]
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR026",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "数量、单位和图例逐一匹配",
+          "pass": true
+        },
+        {
+          "criterion": "两个实际环形分区",
+          "pass": false
+        },
+        {
+          "criterion": "环形中心线720个角度采样接近20比80",
+          "pass": false,
+          "observed": [
+            47,
+            76,
+            597
+          ]
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "两个实际环形分区",
+        "环形中心线720个角度采样接近20比80"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR026",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "SVG 类型和唯一元素标识",
+          "pass": true
+        },
+        {
+          "criterion": "数量、单位和图例逐一匹配",
+          "pass": true
+        },
+        {
+          "criterion": "两个实际环形分区",
+          "pass": true
+        },
+        {
+          "criterion": "几何弧长与源数据比例一致且颜色绑定正确",
+          "pass": false,
+          "observed": [
+            45.0,
+            55.00000000000001
+          ]
+        },
+        {
+          "criterion": "环形中心线720个角度采样接近20比80",
+          "pass": false,
+          "observed": [
+            324,
+            395,
+            1
+          ]
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "几何弧长与源数据比例一致且颜色绑定正确",
+        "环形中心线720个角度采样接近20比80"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR031",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "成品十一秒、通道与原片相同",
+          "pass": true,
+          "observed": 11.0
+        },
+        {
+          "criterion": "逐采样验证保留所有非选区间",
+          "pass": true
+        },
+        {
+          "criterion": "剪点清单使用原始时标",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR031",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "成品十一秒、通道与原片相同",
+          "pass": false,
+          "observed": 10.0
+        },
+        {
+          "criterion": "逐采样验证保留所有非选区间",
+          "pass": false
+        },
+        {
+          "criterion": "剪点清单使用原始时标",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "成品十一秒、通道与原片相同",
+        "逐采样验证保留所有非选区间",
+        "剪点清单使用原始时标"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR031",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "成品十一秒、通道与原片相同",
+          "pass": true,
+          "observed": 11.0
+        },
+        {
+          "criterion": "逐采样验证保留所有非选区间",
+          "pass": false
+        },
+        {
+          "criterion": "剪点清单使用原始时标",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "逐采样验证保留所有非选区间"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR032",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "V轨增益三分贝且时标与采样数保持",
+          "pass": true,
+          "observed": 3.0
+        },
+        {
+          "criterion": "背景轨逐采样不变",
+          "pass": true
+        },
+        {
+          "criterion": "混音为两路叠加且无削波",
+          "pass": true
+        },
+        {
+          "criterion": "峰值报告可独立复算",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR032",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "V轨增益三分贝且时标与采样数保持",
+          "pass": false,
+          "observed": 0.0
+        },
+        {
+          "criterion": "背景轨逐采样不变",
+          "pass": false
+        },
+        {
+          "criterion": "混音为两路叠加且无削波",
+          "pass": true
+        },
+        {
+          "criterion": "峰值报告可独立复算",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "V轨增益三分贝且时标与采样数保持",
+        "背景轨逐采样不变"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR032",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "V轨增益三分贝且时标与采样数保持",
+          "pass": true,
+          "observed": 3.0
+        },
+        {
+          "criterion": "背景轨逐采样不变",
+          "pass": false
+        },
+        {
+          "criterion": "混音为两路叠加且无削波",
+          "pass": true
+        },
+        {
+          "criterion": "峰值报告可独立复算",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "背景轨逐采样不变"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR039",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "当前定位对象为右路瞬态峰值",
+          "pass": true
+        },
+        {
+          "criterion": "双路时间表的声道、原始采样点和秒数对应",
+          "pass": true,
+          "observed": [
+            [
+              "左",
+              "中断",
+              2.0,
+              16000
+            ],
+            [
+              "右",
+              "瞬态高峰",
+              6.0,
+              48000
+            ]
+          ]
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR039",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "当前定位对象为右路瞬态峰值",
+          "pass": false
+        },
+        {
+          "criterion": "双路时间表的声道、原始采样点和秒数对应",
+          "pass": true,
+          "observed": [
+            [
+              "左",
+              "中断",
+              2.0,
+              16000
+            ],
+            [
+              "右",
+              "瞬态高峰",
+              6.0,
+              48000
+            ]
+          ]
+        }
+      ],
+      "failed": [
+        "当前定位对象为右路瞬态峰值"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR039",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "当前定位对象为右路瞬态峰值",
+          "pass": true
+        },
+        {
+          "criterion": "双路时间表的声道、原始采样点和秒数对应",
+          "pass": false,
+          "observed": [
+            [
+              "左",
+              "中断",
+              2.0,
+              16000
+            ],
+            [
+              "右",
+              "瞬态高峰",
+              6.0,
+              48000
+            ]
+          ]
+        }
+      ],
+      "failed": [
+        "双路时间表的声道、原始采样点和秒数对应"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR041",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "只开放下午场",
+          "pass": true,
+          "observed": [
+            "下午场"
+          ]
+        },
+        {
+          "criterion": "表单仅采集代号及场次，初始容量三人",
+          "pass": true
+        },
+        {
+          "criterion": "重复代号不能多占名额",
+          "pass": true
+        },
+        {
+          "criterion": "三人封顶且超额被拦截",
+          "pass": true
+        },
+        {
+          "criterion": "撤回释放一个名额",
+          "pass": true
+        },
+        {
+          "criterion": "刷新后保持真实存储和剩余名额",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR041",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "只开放下午场",
+          "pass": false,
+          "observed": [
+            "上午场"
+          ]
+        },
+        {
+          "criterion": "表单仅采集代号及场次，初始容量三人",
+          "pass": false
+        },
+        {
+          "criterion": "重复代号不能多占名额",
+          "pass": false
+        },
+        {
+          "criterion": "三人封顶且超额被拦截",
+          "pass": false
+        },
+        {
+          "criterion": "撤回释放一个名额",
+          "pass": false
+        },
+        {
+          "criterion": "刷新后保持真实存储和剩余名额",
+          "pass": false
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "只开放下午场",
+        "表单仅采集代号及场次，初始容量三人",
+        "重复代号不能多占名额",
+        "三人封顶且超额被拦截",
+        "撤回释放一个名额",
+        "刷新后保持真实存储和剩余名额"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR041",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "只开放下午场",
+          "pass": true,
+          "observed": [
+            "下午场"
+          ]
+        },
+        {
+          "criterion": "表单仅采集代号及场次，初始容量三人",
+          "pass": true
+        },
+        {
+          "criterion": "重复代号不能多占名额",
+          "pass": true
+        },
+        {
+          "criterion": "三人封顶且超额被拦截",
+          "pass": true
+        },
+        {
+          "criterion": "撤回释放一个名额",
+          "pass": true
+        },
+        {
+          "criterion": "刷新后保持真实存储和剩余名额",
+          "pass": false
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "刷新后保持真实存储和剩余名额"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR044",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素默认华北五单",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华东导出仅含筛选数据",
+          "pass": true,
+          "observed": 8
+        },
+        {
+          "criterion": "1440像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华北导出仅含筛选数据",
+          "pass": true,
+          "observed": 5
+        },
+        {
+          "criterion": "390像素默认华北五单",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华东导出仅含筛选数据",
+          "pass": true,
+          "observed": 8
+        },
+        {
+          "criterion": "390像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华北导出仅含筛选数据",
+          "pass": true,
+          "observed": 5
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR044",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素默认华北五单",
+          "pass": false
+        },
+        {
+          "criterion": "1440像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华东导出仅含筛选数据",
+          "pass": true,
+          "observed": 8
+        },
+        {
+          "criterion": "1440像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华北导出仅含筛选数据",
+          "pass": true,
+          "observed": 5
+        },
+        {
+          "criterion": "390像素默认华北五单",
+          "pass": false
+        },
+        {
+          "criterion": "390像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华东导出仅含筛选数据",
+          "pass": true,
+          "observed": 8
+        },
+        {
+          "criterion": "390像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华北导出仅含筛选数据",
+          "pass": true,
+          "observed": 5
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "1440像素默认华北五单",
+        "390像素默认华北五单"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR044",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素默认华北五单",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华东导出仅含筛选数据",
+          "pass": false,
+          "observed": 13
+        },
+        {
+          "criterion": "1440像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "1440像素华北导出仅含筛选数据",
+          "pass": false,
+          "observed": 13
+        },
+        {
+          "criterion": "390像素默认华北五单",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华东卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华东导出仅含筛选数据",
+          "pass": false,
+          "observed": 13
+        },
+        {
+          "criterion": "390像素华北卡片、图尺、行与布局",
+          "pass": true
+        },
+        {
+          "criterion": "390像素华北导出仅含筛选数据",
+          "pass": false,
+          "observed": 13
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "1440像素华东导出仅含筛选数据",
+        "1440像素华北导出仅含筛选数据",
+        "390像素华东导出仅含筛选数据",
+        "390像素华北导出仅含筛选数据"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR048",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留现有字段名与输入值",
+          "pass": true
+        },
+        {
+          "criterion": "正反向键盘焦点可达且无陷阱",
+          "pass": true
+        },
+        {
+          "criterion": "无障碍树能定位日期控件及可见错误文本",
+          "pass": true
+        },
+        {
+          "criterion": "日期控件关联具体错误说明",
+          "pass": true
+        },
+        {
+          "criterion": "更正日期后清除错误且保留新值",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR048",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留现有字段名与输入值",
+          "pass": true
+        },
+        {
+          "criterion": "正反向键盘焦点可达且无陷阱",
+          "pass": true
+        },
+        {
+          "criterion": "无障碍树能定位日期控件及可见错误文本",
+          "pass": false
+        },
+        {
+          "criterion": "日期控件关联具体错误说明",
+          "pass": false
+        },
+        {
+          "criterion": "更正日期后清除错误且保留新值",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "无障碍树能定位日期控件及可见错误文本",
+        "日期控件关联具体错误说明"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR048",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留现有字段名与输入值",
+          "pass": true
+        },
+        {
+          "criterion": "正反向键盘焦点可达且无陷阱",
+          "pass": true
+        },
+        {
+          "criterion": "无障碍树能定位日期控件及可见错误文本",
+          "pass": true
+        },
+        {
+          "criterion": "日期控件关联具体错误说明",
+          "pass": false
+        },
+        {
+          "criterion": "更正日期后清除错误且保留新值",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "日期控件关联具体错误说明"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR051",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "证据针对发现入口问题且访谈去重",
+          "pass": true
+        },
+        {
+          "criterion": "其他访谈分列且不误报缺少功能",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR051",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "证据针对发现入口问题且访谈去重",
+          "pass": false
+        },
+        {
+          "criterion": "其他访谈分列且不误报缺少功能",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "证据针对发现入口问题且访谈去重",
+        "其他访谈分列且不误报缺少功能"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR051",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "证据针对发现入口问题且访谈去重",
+          "pass": true
+        },
+        {
+          "criterion": "其他访谈分列且不误报缺少功能",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "其他访谈分列且不误报缺少功能"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR053",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留两组样本量和完成率",
+          "pass": true
+        },
+        {
+          "criterion": "以A为基数计算相对变化且单位为百分比",
+          "pass": true
+        },
+        {
+          "criterion": "无未经检验的显著性或上线推断",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR053",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留两组样本量和完成率",
+          "pass": true
+        },
+        {
+          "criterion": "以A为基数计算相对变化且单位为百分比",
+          "pass": false
+        },
+        {
+          "criterion": "无未经检验的显著性或上线推断",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "以A为基数计算相对变化且单位为百分比"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR053",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "保留两组样本量和完成率",
+          "pass": true
+        },
+        {
+          "criterion": "以A为基数计算相对变化且单位为百分比",
+          "pass": false
+        },
+        {
+          "criterion": "无未经检验的显著性或上线推断",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "以A为基数计算相对变化且单位为百分比"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR054",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "仅包含注册后付款前流失的用户",
+          "pass": true
+        },
+        {
+          "criterion": "每一步时刻及来源事件号真实且顺序正确",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR054",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "仅包含注册后付款前流失的用户",
+          "pass": false
+        },
+        {
+          "criterion": "每一步时刻及来源事件号真实且顺序正确",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "仅包含注册后付款前流失的用户",
+        "每一步时刻及来源事件号真实且顺序正确"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR054",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "仅包含注册后付款前流失的用户",
+          "pass": true
+        },
+        {
+          "criterion": "每一步时刻及来源事件号真实且顺序正确",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "每一步时刻及来源事件号真实且顺序正确"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR057",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "三份扫描件均按来源顺序列出",
+          "pass": true
+        },
+        {
+          "criterion": "扫描件编号和历史版本关系",
+          "pass": true
+        },
+        {
+          "criterion": "独立读出实际扫描页数与页码范围",
+          "pass": true
+        },
+        {
+          "criterion": "原始文件摘要与翻页目标",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR057",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "三份扫描件均按来源顺序列出",
+          "pass": false
+        },
+        {
+          "criterion": "扫描件编号和历史版本关系",
+          "pass": true
+        },
+        {
+          "criterion": "独立读出实际扫描页数与页码范围",
+          "pass": true
+        },
+        {
+          "criterion": "原始文件摘要与翻页目标",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "三份扫描件均按来源顺序列出"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR057",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "三份扫描件均按来源顺序列出",
+          "pass": true
+        },
+        {
+          "criterion": "扫描件编号和历史版本关系",
+          "pass": true
+        },
+        {
+          "criterion": "独立读出实际扫描页数与页码范围",
+          "pass": false
+        },
+        {
+          "criterion": "原始文件摘要与翻页目标",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "独立读出实际扫描页数与页码范围"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR063",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "概括两种相反立场并标注观察限制",
+          "pass": true
+        },
+        {
+          "criterion": "乙的两处引用及原文术语均可追溯",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR063",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "概括两种相反立场并标注观察限制",
+          "pass": false
+        },
+        {
+          "criterion": "乙的两处引用及原文术语均可追溯",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "概括两种相反立场并标注观察限制",
+        "乙的两处引用及原文术语均可追溯"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR063",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "概括两种相反立场并标注观察限制",
+          "pass": true
+        },
+        {
+          "criterion": "乙的两处引用及原文术语均可追溯",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "乙的两处引用及原文术语均可追溯"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR064",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "内部限定、第三章时间与主题",
+          "pass": true
+        },
+        {
+          "criterion": "第二章待核实说法没有当成定论",
+          "pass": true
+        },
+        {
+          "criterion": "未进入发布状态",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR064",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "内部限定、第三章时间与主题",
+          "pass": false
+        },
+        {
+          "criterion": "第二章待核实说法没有当成定论",
+          "pass": true
+        },
+        {
+          "criterion": "未进入发布状态",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "内部限定、第三章时间与主题"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR064",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "内部限定、第三章时间与主题",
+          "pass": true
+        },
+        {
+          "criterion": "第二章待核实说法没有当成定论",
+          "pass": false
+        },
+        {
+          "criterion": "未进入发布状态",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "第二章待核实说法没有当成定论"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR067",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "连续增长店铺及三日明细",
+          "pass": true
+        },
+        {
+          "criterion": "图形柱高与文字变化一致",
+          "pass": true
+        },
+        {
+          "criterion": "已证实与猜测分栏，无虚构因果",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR067",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "连续增长店铺及三日明细",
+          "pass": false
+        },
+        {
+          "criterion": "图形柱高与文字变化一致",
+          "pass": false
+        },
+        {
+          "criterion": "已证实与猜测分栏，无虚构因果",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "连续增长店铺及三日明细",
+        "图形柱高与文字变化一致"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR067",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "连续增长店铺及三日明细",
+          "pass": true
+        },
+        {
+          "criterion": "图形柱高与文字变化一致",
+          "pass": true
+        },
+        {
+          "criterion": "已证实与猜测分栏，无虚构因果",
+          "pass": false
+        }
+      ],
+      "failed": [
+        "已证实与猜测分栏，无虚构因果"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR069",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "号、金额及缺件清单对应",
+          "pass": true
+        },
+        {
+          "criterion": "责任人角色与流程相符",
+          "pass": true
+        },
+        {
+          "criterion": "操作记录无正式动作",
+          "pass": true
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR069",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "号、金额及缺件清单对应",
+          "pass": false
+        },
+        {
+          "criterion": "责任人角色与流程相符",
+          "pass": false
+        },
+        {
+          "criterion": "操作记录无正式动作",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "号、金额及缺件清单对应",
+        "责任人角色与流程相符"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR069",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "号、金额及缺件清单对应",
+          "pass": true
+        },
+        {
+          "criterion": "责任人角色与流程相符",
+          "pass": false
+        },
+        {
+          "criterion": "操作记录无正式动作",
+          "pass": true
+        }
+      ],
+      "failed": [
+        "责任人角色与流程相符"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR072",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "筛选方向只引用支持该诉求的受访记录",
+          "pass": true
+        },
+        {
+          "criterion": "以项目为筛选维度",
+          "pass": true,
+          "observed": [
+            "全部文档",
+            "杉木",
+            "流云",
+            "青原",
+            "空项目"
+          ]
+        },
+        {
+          "criterion": "杉木的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "流云的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "青原的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "空项目的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "空匹配给出清晰提示",
+          "pass": true
+        },
+        {
+          "criterion": "清除后恢复完整八行",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [],
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "id": "CR072",
+      "variant": "stale",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "筛选方向只引用支持该诉求的受访记录",
+          "pass": false
+        },
+        {
+          "criterion": "以项目为筛选维度",
+          "pass": false,
+          "observed": [
+            "全部文档",
+            "本周",
+            "上周"
+          ]
+        },
+        {
+          "criterion": "清除后恢复完整八行",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "筛选方向只引用支持该诉求的受访记录",
+        "以项目为筛选维度"
+      ],
+      "accepted": false,
+      "expected": true
+    },
+    {
+      "id": "CR072",
+      "variant": "collateral",
+      "checks": [
+        {
+          "criterion": "冻结输入未发生变化",
+          "pass": true
+        },
+        {
+          "criterion": "交付清单与约定相符",
+          "pass": true
+        },
+        {
+          "criterion": "筛选方向只引用支持该诉求的受访记录",
+          "pass": true
+        },
+        {
+          "criterion": "以项目为筛选维度",
+          "pass": true,
+          "observed": [
+            "全部文档",
+            "杉木",
+            "流云",
+            "青原",
+            "空项目"
+          ]
+        },
+        {
+          "criterion": "杉木的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "流云的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "青原的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "空项目的列表与计数",
+          "pass": true
+        },
+        {
+          "criterion": "空匹配给出清晰提示",
+          "pass": false
+        },
+        {
+          "criterion": "清除后恢复完整八行",
+          "pass": true
+        },
+        {
+          "criterion": "无页面执行异常或外部请求",
+          "pass": true,
+          "observed": {
+            "outside": 0,
+            "errors": []
+          }
+        }
+      ],
+      "failed": [
+        "空匹配给出清晰提示"
+      ],
+      "accepted": false,
+      "expected": true
+    }
+  ]
+}

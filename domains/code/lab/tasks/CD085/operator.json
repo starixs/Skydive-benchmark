@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "把分类阈值调到零点五，帮我重算一次预测。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "误报有点多，先改成零点八。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "再输出混淆矩阵，标出正例那一行。",
+    "event": "append"
+  }
+]

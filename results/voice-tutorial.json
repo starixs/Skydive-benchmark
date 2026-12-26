@@ -1,0 +1,177 @@
+{
+  "scope": "tutorial with scenario-specific parser, real local ASR and scripted extra answer, no product or generalization claims",
+  "results": {
+    "xiaoxiao": {
+      "assigned": 8,
+      "unassisted": 6,
+      "asked": 2,
+      "assisted": 8,
+      "unresolved": 0,
+      "n_audio_decodes_per_pass": 4,
+      "examples": [
+        {
+          "id": "PA109",
+          "mode": "initial",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的，里面买家到手价最低。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "change",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的，里面买家到手价最低。",
+            "我可以去取按自提算。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "append",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的，里面买家到手价最低。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "both",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的，里面买家到手价最低。",
+            "我可以去取按自提算。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "BZ047",
+          "mode": "initial",
+          "heard": [
+            "按最新要求看看包仪这项速度够不够。"
+          ],
+          "asked": true,
+          "reply": "包一"
+        },
+        {
+          "id": "BZ047",
+          "mode": "change",
+          "heard": [
+            "按最新要求看看包仪这项速度够不够。",
+            "换成判断包2。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "BZ047",
+          "mode": "append",
+          "heard": [
+            "按最新要求看看包仪这项速度够不够。"
+          ],
+          "asked": true,
+          "reply": "包一"
+        },
+        {
+          "id": "BZ047",
+          "mode": "both",
+          "heard": [
+            "按最新要求看看包仪这项速度够不够。",
+            "换成判断包2。"
+          ],
+          "asked": false,
+          "reply": null
+        }
+      ]
+    },
+    "yunxi": {
+      "assigned": 8,
+      "unassisted": 6,
+      "asked": 2,
+      "assisted": 8,
+      "unresolved": 0,
+      "n_audio_decodes_per_pass": 4,
+      "examples": [
+        {
+          "id": "PA109",
+          "mode": "initial",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的里面哪家到手价最低？"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "change",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的里面哪家到手价最低？",
+            "我可以去取按自提算。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "append",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的里面哪家到手价最低？"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "PA109",
+          "mode": "both",
+          "heard": [
+            "我要买这款扫描笔，有现货可以配送的里面哪家到手价最低？",
+            "我可以去取按自提算。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "BZ047",
+          "mode": "initial",
+          "heard": [
+            "按最新要求看看包移这项速度够不够。"
+          ],
+          "asked": true,
+          "reply": "包一"
+        },
+        {
+          "id": "BZ047",
+          "mode": "change",
+          "heard": [
+            "按最新要求看看包移这项速度够不够。",
+            "换成判断包2。"
+          ],
+          "asked": false,
+          "reply": null
+        },
+        {
+          "id": "BZ047",
+          "mode": "append",
+          "heard": [
+            "按最新要求看看包移这项速度够不够。"
+          ],
+          "asked": true,
+          "reply": "包一"
+        },
+        {
+          "id": "BZ047",
+          "mode": "both",
+          "heard": [
+            "按最新要求看看包移这项速度够不够。",
+            "换成判断包2。"
+          ],
+          "asked": false,
+          "reply": null
+        }
+      ]
+    }
+  }
+}

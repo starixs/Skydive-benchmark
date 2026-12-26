@@ -1,0 +1,15 @@
+{
+  "mode": [
+    "exact",
+    "prefix",
+    "contains"
+  ],
+  "trim": [
+    true,
+    false
+  ],
+  "fold_case": [
+    true,
+    false
+  ]
+}

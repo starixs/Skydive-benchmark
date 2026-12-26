@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "替我列下甲行程还差的附件。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "替我列下甲行程还差的附件。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成乙的材料。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "替我列下甲行程还差的附件。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附一份已齐材料目录，用现有文件名。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "替我列下甲行程还差的附件。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成乙的材料。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附一份已齐材料目录，用现有文件名。"
+    }
+  ]
+}

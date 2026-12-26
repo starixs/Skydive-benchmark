@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列接下来该回访的工单号。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列接下来该回访的工单号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这次我要复核已经回访过的已解决单。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列接下来该回访的工单号。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里带解决日期和回访状态，不要真的联系用户。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我列接下来该回访的工单号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这次我要复核已经回访过的已解决单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "表里带解决日期和回访状态，不要真的联系用户。"
+    }
+  ]
+}

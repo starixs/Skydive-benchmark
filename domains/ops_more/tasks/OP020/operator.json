@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我标出面试官时间撞车的场次。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我标出面试官时间撞车的场次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这次只查房间冲突。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我标出面试官时间撞车的场次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "写明重叠了多少分钟，不要动日历。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我标出面试官时间撞车的场次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "这次只查房间冲突。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "写明重叠了多少分钟，不要动日历。"
+    }
+  ]
+}

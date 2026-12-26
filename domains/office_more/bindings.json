@@ -1,0 +1,758 @@
+{
+  "WK002": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK002",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK002/reference/index.csv"
+  },
+  "WK003": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK003",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK003/reference/result.csv"
+  },
+  "WK004": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK004",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK004/reference/result.csv"
+  },
+  "WK006": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK006",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK006/reference/board.sqlite"
+  },
+  "WK008": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK008",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK008/reference/cards.csv"
+  },
+  "WK012": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK012",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK012/reference/next.csv"
+  },
+  "WK013": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK013",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK013/reference/open.csv"
+  },
+  "WK015": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK015",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK015/reference/chapters.vtt"
+  },
+  "WK017": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK017",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK017/reference/timeline.csv"
+  },
+  "WK018": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK018",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK018/reference/result.json"
+  },
+  "WK023": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK023",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK023/reference/backlog.csv"
+  },
+  "WK024": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK024",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK024/reference/risk.json"
+  },
+  "WK025": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK025",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK025/reference/board.sqlite"
+  },
+  "WK029": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK029",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK029/reference/result.csv"
+  },
+  "WK030": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK030",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK030/reference/result.csv"
+  },
+  "WK031": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK031",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK031/reference/result.csv"
+  },
+  "OF001": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF001",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF001/reference/draft.eml"
+  },
+  "OF003": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF003",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF003/reference/slot.ics"
+  },
+  "OF004": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF004",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF004/reference/invite.ics"
+  },
+  "OF006": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF006",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF006/reference/index.csv"
+  },
+  "WK069": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK069",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK069/reference/D69.eml"
+  },
+  "WK071": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK071",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK071/reference/scope.csv"
+  },
+  "WK073": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK073",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK073/reference/schedule.csv"
+  },
+  "WK074": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK074",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK074/reference/reply.eml"
+  },
+  "WK075": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK075",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK075/reference/M1.pdf"
+  },
+  "WK076": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK076",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK076/reference/inbox.sqlite"
+  },
+  "WK077": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK077",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK077/reference/proposal.csv"
+  },
+  "WK078": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK078",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK078/reference/todo.sqlite"
+  },
+  "WK079": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK079",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK079/reference/result.csv"
+  },
+  "WK081": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK081",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK081/reference/B.eml"
+  },
+  "WK082": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK082",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK082/reference/shift.ics"
+  },
+  "WK036": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK036",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK036/reference/result.docx"
+  },
+  "WK041": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK041",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK041/reference/result.docx"
+  },
+  "WK042": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK042",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK042/reference/navigation.csv"
+  },
+  "WK046": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK046",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK046/reference/result.csv"
+  },
+  "WK049": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK049",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK049/reference/internal.csv"
+  },
+  "WK050": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#WK050",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/WK050/reference/result.docx"
+  },
+  "OF021": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF021",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF021/reference/result.docx"
+  },
+  "OF023": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF023",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF023/reference/result.docx"
+  },
+  "OF033": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF033",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF033/reference/result.docx"
+  },
+  "OF008": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF008",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF008/reference/result.csv"
+  },
+  "OF012": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF012",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF012/reference/result.csv"
+  },
+  "OF013": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF013",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF013/reference/result.csv"
+  },
+  "OF015": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF015",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF015/reference/result.csv"
+  },
+  "OF016": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF016",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF016/reference/result.csv"
+  },
+  "OF017": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF017",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF017/reference/result.json"
+  },
+  "OF018": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF018",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF018/reference/result.csv"
+  },
+  "OF028": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF028",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF028/reference/result.csv"
+  },
+  "OF029": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF029",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF029/reference/result.csv"
+  },
+  "OF030": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF030",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF030/reference/caption.json"
+  },
+  "OF035": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF035",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF035/reference/result.csv"
+  },
+  "OF038": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF038",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF038/reference/removed.csv"
+  },
+  "OF040": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF040",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF040/reference/result.xlsx"
+  },
+  "OF043": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF043",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF043/reference/result.xlsx"
+  },
+  "OF049": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF049",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF049/reference/result.xlsx"
+  },
+  "OF050": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF050",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF050/reference/result.xlsx"
+  },
+  "OF051": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF051",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF051/reference/result.csv"
+  },
+  "OF107": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF107",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF107/reference/result.svg"
+  },
+  "OF108": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF108",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF108/reference/result.svg"
+  },
+  "OF112": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF112",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF112/reference/result.svg"
+  },
+  "OF113": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF113",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF113/reference/result.svg"
+  },
+  "OF114": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF114",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF114/reference/result.svg"
+  },
+  "OF115": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#OF115",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/OF115/reference/01.png"
+  },
+  "CR027": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR027",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR027/reference/G1-A.svg"
+  },
+  "CR029": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR029",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR029/reference/front.svg"
+  },
+  "CR003": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR003",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR003/reference/children.csv"
+  },
+  "CR004": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR004",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR004/reference/result.csv"
+  },
+  "CR005": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR005",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR005/reference/preview.html"
+  },
+  "CR007": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR007",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR007/reference/result.json"
+  },
+  "CR008": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR008",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR008/reference/result.csv"
+  },
+  "CR009": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR009",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR009/reference/result.csv"
+  },
+  "CR012": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR012",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR012/reference/plan.ics"
+  },
+  "CR013": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR013",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR013/reference/result.csv"
+  },
+  "CR015": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR015",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR015/reference/aggregate.json"
+  },
+  "CR050": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR050",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR050/reference/result.csv"
+  },
+  "CR052": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR052",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR052/reference/result.csv"
+  },
+  "CR056": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR056",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR056/reference/result.csv"
+  },
+  "CR060": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR060",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR060/reference/result.json"
+  },
+  "CR062": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR062",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR062/reference/U2.eml"
+  },
+  "CR065": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR065",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR065/reference/internal.csv"
+  },
+  "CR066": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR066",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR066/reference/missing.csv"
+  },
+  "CR068": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR068",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR068/reference/case.json"
+  },
+  "CR070": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR070",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR070/reference/handover.csv"
+  },
+  "CR071": {
+    "module": "办公实操扩展",
+    "root": "domains/office_more",
+    "entry": "domains/office_more/index.html#CR071",
+    "readme": "domains/office_more/README.md",
+    "scope": "初始、改口、文字追加、组合",
+    "note": "分轮交付转写或复用既有音频，按真实文件、模拟记录和输入保护条件检查。",
+    "example": "domains/office_more/cases/CR071/reference/followup.csv"
+  }
+}

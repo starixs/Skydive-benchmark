@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按小组汇总两个月的数量。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按小组汇总两个月的数量。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "行标签改成月份，我要看每个月的总量。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按小组汇总两个月的数量。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "最后再加总计，别把原来的合计行算进去。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按小组汇总两个月的数量。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "行标签改成月份，我要看每个月的总量。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "最后再加总计，别把原来的合计行算进去。"
+    }
+  ]
+}

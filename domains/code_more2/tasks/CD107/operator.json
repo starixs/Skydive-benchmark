@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "这份测试改动里，帮我找会假通过的那一条。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改查谁会因为上一个测试的状态而误失败。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "给一个能区分这两种问题的对照运行方法。"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "requests_accepted": 20,
+    "requests_total": 20,
+    "fragments_accepted": 0,
+    "fragments_total": 12
+  },
+  "requests": [
+    {
+      "text": "点击保存",
+      "accepted": true
+    },
+    {
+      "text": "点保存",
+      "accepted": true
+    },
+    {
+      "text": "点一下保存",
+      "accepted": true
+    },
+    {
+      "text": "点一下发送按钮",
+      "accepted": true
+    },
+    {
+      "text": "点开设置",
+      "accepted": true
+    },
+    {
+      "text": "轻点保存",
+      "accepted": true
+    },
+    {
+      "text": "点发送",
+      "accepted": true
+    },
+    {
+      "text": "点蓝色保存按钮",
+      "accepted": true
+    },
+    {
+      "text": "帮我点保存按钮",
+      "accepted": true
+    },
+    {
+      "text": "帮我点一下发送",
+      "accepted": true
+    },
+    {
+      "text": "请点保存",
+      "accepted": true
+    },
+    {
+      "text": "再点一下保存",
+      "accepted": true
+    },
+    {
+      "text": "然后点保存",
+      "accepted": true
+    },
+    {
+      "text": "在对话框点一下保存",
+      "accepted": true
+    },
+    {
+      "text": "在搜索框里点搜索",
+      "accepted": true
+    },
+    {
+      "text": "单击保存",
+      "accepted": true
+    },
+    {
+      "text": "双击保存",
+      "accepted": true
+    },
+    {
+      "text": "按下回车",
+      "accepted": true
+    },
+    {
+      "text": "按保存",
+      "accepted": true
+    },
+    {
+      "text": "选择保存",
+      "accepted": true
+    }
+  ],
+  "fragments": [
+    {
+      "text": "点",
+      "accepted": false
+    },
+    {
+      "text": "点一下",
+      "accepted": false
+    },
+    {
+      "text": "点哪个？",
+      "accepted": false
+    },
+    {
+      "text": "在列表里点它",
+      "accepted": false
+    },
+    {
+      "text": "在对话框不要点保存",
+      "accepted": false
+    },
+    {
+      "text": "刚才点了保存吗",
+      "accepted": false
+    },
+    {
+      "text": "继续点保存",
+      "accepted": false
+    },
+    {
+      "text": "我点了一个外卖",
+      "accepted": false
+    },
+    {
+      "text": "这个按钮点了没反应",
+      "accepted": false
+    },
+    {
+      "text": "有没有点过保存",
+      "accepted": false
+    },
+    {
+      "text": "打开",
+      "accepted": false
+    },
+    {
+      "text": "从菜单打开",
+      "accepted": false
+    }
+  ]
+}

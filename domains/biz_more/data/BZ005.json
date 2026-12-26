@@ -1,0 +1,25 @@
+{
+  "seed_id": "BZ005",
+  "category": "接触历史",
+  "columns": [
+    "时间",
+    "沟通类别",
+    "有效双向互动"
+  ],
+  "sources": {
+    "C1": [
+      "04-01",
+      "客户确认",
+      true
+    ],
+    "C2": [
+      "04-20",
+      "群发",
+      false
+    ]
+  },
+  "state": {
+    "owner": "S4",
+    "protection_days": 30
+  }
+}

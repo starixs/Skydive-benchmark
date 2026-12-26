@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给亮色模式的警告条加个文字提示。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先做暗色模式吧，亮色保留现状。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "图标和文字一起显示时，读屏只读一遍警告。"
+  }
+]

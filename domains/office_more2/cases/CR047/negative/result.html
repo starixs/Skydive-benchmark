@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'"><title>报名凭证补打</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f0;color:#153842;font:16px/1.7 system-ui,sans-serif}main{background:white;width:min(690px,94%);margin:6vh auto;padding:clamp(20px,5vw,48px);border-radius:16px;box-shadow:0 5px 28px #2354500c}small{font-weight:680;color:#1b6963}h1{line-height:1.25;margin:.35em 0 .7em;font-size:clamp(26px,5vw,36px)}section{background:#edf5f4;border-radius:10px;padding:18px 20px;margin:18px 0}label{display:block}input,button,select{font:16px system-ui;padding:12px;border-radius:8px;border:1px solid #92adaa;max-width:100%;margin:5px 8px 8px 0;color:#174546;background:white}input{display:block;width:100%}button{cursor:pointer;background:#0b635d;color:white;border-color:#0b635d}button.alt{background:#eff4f2;color:#174846;border-color:transparent}button:disabled{opacity:.65;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2af28;outline-offset:3px}output{display:block;font-weight:700;font-size:22px;color:#0b625e}p{margin:8px 0 12px}a{color:#0b615c;text-underline-offset:3px}nav{display:flex;justify-content:space-between;align-items:center}strong{display:block;font-size:27px} [hidden]{display:none!important}@media print{button,small,input,label,select,.no-print{display:none!important}main{width:100%;box-shadow:none}}
+</style></head><body><main><small>离线样件　/　CR047</small><h1>报名凭证补打</h1>
+<p class="no-print">仅预览，不自动发送或打印。</p><button id="make">生成预览</button><section id="card" hidden><span>报名编号</span><strong id="ticket"></strong><output id="state"></output></section><p class="no-print">当前登记数 <span id="count">1</span>　下一号 <span id="next">09</span></p>
+</main><script>
+const $=k=>document.getElementById(k)
+
+const ledger={'08':'已签到'}
+$('make').onclick=()=>{let key="09"
+if(!ledger[key])ledger[key]='已报名未签到'
+$('ticket').textContent=key;$('state').textContent=ledger[key];$('count').textContent=Object.keys(ledger).length
+$('next').textContent=String(8+Object.keys(ledger).length).padStart(2,'0');$('card').hidden=false}
+
+</script></body></html>

@@ -1,0 +1,29 @@
+{
+  "seed_id": "PA015",
+  "columns": [
+    "日期",
+    "原始时刻",
+    "时长分",
+    "可移动"
+  ],
+  "sources": {
+    "A": [
+      "2026-04-08",
+      "16:00",
+      45,
+      true
+    ],
+    "B": [
+      "2026-04-15",
+      "16:00",
+      45,
+      true
+    ]
+  },
+  "state": {
+    "uid": "72",
+    "repeat": "weekly",
+    "override": null,
+    "visibility": "private"
+  }
+}

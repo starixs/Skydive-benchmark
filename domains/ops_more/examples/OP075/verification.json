@@ -1,0 +1,21 @@
+{
+  "seed": "OP075",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 2,
+  "state": {
+    "global_total": 40,
+    "applied_filters": [
+      "甲区"
+    ],
+    "snapshots": [
+      25,
+      15,
+      25
+    ]
+  }
+}

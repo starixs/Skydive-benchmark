@@ -1,0 +1,19 @@
+{
+  "seed_id": "BZ092",
+  "category": "承运轨迹与回单索引",
+  "columns": [
+    "已妥投",
+    "有有效回单"
+  ],
+  "sources": {
+    "U1": [
+      true,
+      true
+    ],
+    "U2": [
+      true,
+      false
+    ]
+  },
+  "state": {}
+}

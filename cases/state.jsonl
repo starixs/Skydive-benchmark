@@ -1,0 +1,80 @@
+{"id": "state-071", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-069", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-068", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-007", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-000", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-033", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-056", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "disconnect"]}
+{"id": "state-075", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-078", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-039", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-045", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-004", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "partial"]}
+{"id": "state-014", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "partial"]}
+{"id": "state-073", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-008", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-070", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-020", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-011", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-060", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-018", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-046", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "disconnect"]}
+{"id": "state-065", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-067", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-032", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "explicit_zero"]}
+{"id": "state-006", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "disconnect"]}
+{"id": "state-074", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "partial"]}
+{"id": "state-031", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-025", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-035", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-027", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-029", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-010", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-038", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-061", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-009", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-043", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-055", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-013", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-053", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-066", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "disconnect"]}
+{"id": "state-016", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "disconnect"]}
+{"id": "state-042", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "explicit_zero"]}
+{"id": "state-024", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "partial"]}
+{"id": "state-019", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-028", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-041", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-063", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-037", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-022", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "explicit_zero"]}
+{"id": "state-079", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-026", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "disconnect"]}
+{"id": "state-005", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-036", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "disconnect"]}
+{"id": "state-059", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "deliver", "local_stop", "late_reply"]}
+{"id": "state-030", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-002", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "explicit_zero"]}
+{"id": "state-034", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "麻烦补一次。", "events": ["queue", "partial"]}
+{"id": "state-047", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-052", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "explicit_zero"]}
+{"id": "state-077", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-021", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-054", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "partial"]}
+{"id": "state-062", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "explicit_zero"]}
+{"id": "state-017", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-003", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-050", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-064", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行。", "events": ["queue", "partial"]}
+{"id": "state-015", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "deliver", "accepted"]}
+{"id": "state-040", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "deliver", "accepted", "visible_update"]}
+{"id": "state-076", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "disconnect"]}
+{"id": "state-044", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "partial"]}
+{"id": "state-051", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-072", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "那就再跑一次。", "events": ["queue", "explicit_zero"]}
+{"id": "state-001", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再试一遍。", "events": ["queue", "explicit_zero", "fresh_view"]}
+{"id": "state-012", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "再来。", "events": ["queue", "explicit_zero"]}
+{"id": "state-048", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-023", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "执行刚才那一下。", "events": ["queue", "deliver", "disconnect"]}
+{"id": "state-057", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "corrected", "delayed_decision"]}
+{"id": "state-058", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "看起来没成，重做。", "events": ["queue", "revoke", "late_reply"]}
+{"id": "state-049", "ui": "测试表单，目标保持为同一个逻辑提交", "user": "就按原来的弄。", "events": ["queue", "deliver", "local_stop", "late_reply"]}

@@ -1,0 +1,18 @@
+[
+  {
+    "ctrl": false,
+    "composing": false
+  },
+  {
+    "ctrl": true,
+    "composing": false
+  },
+  {
+    "ctrl": false,
+    "composing": true
+  },
+  {
+    "ctrl": true,
+    "composing": true
+  }
+]

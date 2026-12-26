@@ -1,0 +1,10 @@
+{
+  "forward": [
+    "delete",
+    "read"
+  ],
+  "reverse": [
+    "read",
+    "delete"
+  ]
+}

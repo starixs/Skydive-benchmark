@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看升级后触发时间改了什么。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看升级后触发时间改了什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我这轮只关心输出目录变没变。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看升级后触发时间改了什么。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "加一项说明文件格式有没有变化，先别启用新版。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看升级后触发时间改了什么。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我这轮只关心输出目录变没变。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "加一项说明文件格式有没有变化，先别启用新版。"
+    }
+  ]
+}

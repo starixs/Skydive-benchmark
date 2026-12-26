@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ077",
+  "category": "盘点差异",
+  "columns": [
+    "账面",
+    "实点"
+  ],
+  "sources": {
+    "A": [
+      70,
+      68
+    ],
+    "B": [
+      34,
+      38
+    ],
+    "C": [
+      20,
+      20
+    ]
+  },
+  "state": {
+    "adjustments": [],
+    "stock_review": null
+  }
+}

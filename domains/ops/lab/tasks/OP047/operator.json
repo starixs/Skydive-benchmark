@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "帮我把能匹配到部门名的设备整理成一张表。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "只要对不上的那几条，方便去补字典。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "资产编号按原来的三位文本保留，再加原部门号。"
+  }
+]

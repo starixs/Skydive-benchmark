@@ -1,0 +1,13 @@
+{
+  "source": "spans.json",
+  "observed": [
+    [
+      1,
+      5
+    ],
+    [
+      8,
+      9
+    ]
+  ]
+}

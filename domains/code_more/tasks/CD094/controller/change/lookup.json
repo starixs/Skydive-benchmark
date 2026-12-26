@@ -1,0 +1,4 @@
+{
+  "strategy": "batch",
+  "lifetime": "process"
+}

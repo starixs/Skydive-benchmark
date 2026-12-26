@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我做个漏斗，最后一步相对最开始有多高。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我做个漏斗，最后一步相对最开始有多高。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "最后一步改成只跟上一步比。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我做个漏斗，最后一步相对最开始有多高。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "三步人数都要显示，旁边注明分母是哪个阶段。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我做个漏斗，最后一步相对最开始有多高。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "最后一步改成只跟上一步比。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "三步人数都要显示，旁边注明分母是哪个阶段。"
+    }
+  ]
+}

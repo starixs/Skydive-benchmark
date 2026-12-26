@@ -1,0 +1,25 @@
+{
+  "seed_id": "BZ118",
+  "columns": [
+    "返回结果",
+    "目标同键已存在"
+  ],
+  "sources": {
+    "E11": [
+      "成功",
+      true
+    ],
+    "E12": [
+      "超时",
+      true
+    ],
+    "E13": [
+      "超时",
+      false
+    ]
+  },
+  "state": {
+    "replayed": [],
+    "recovery": null
+  }
+}

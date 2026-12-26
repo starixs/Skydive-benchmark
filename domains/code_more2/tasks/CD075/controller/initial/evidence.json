@@ -1,0 +1,7 @@
+{
+  "source": "sales.csv",
+  "observed": [
+    "A",
+    50
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ080",
+  "category": "订单释放日志",
+  "columns": [
+    "释放时间",
+    "已挂起"
+  ],
+  "sources": {
+    "O1": [
+      "11:58",
+      false
+    ],
+    "O2": [
+      "12:00",
+      false
+    ],
+    "O3": [
+      "12:02",
+      false
+    ],
+    "O4": [
+      "11:40",
+      true
+    ]
+  },
+  "state": {
+    "cutoff": "12:00",
+    "inclusive": true
+  }
+}

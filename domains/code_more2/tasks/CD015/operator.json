@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "补一下日志导出，只把启用的交给按行写出器。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我只想预览，改交给内存收集器。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "还要返回被跳过的那条记录编号。"
+  }
+]

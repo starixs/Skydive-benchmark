@@ -1,0 +1,5 @@
+--- a/stats.txt
++++ b/stats.txt
+@@ -1 +1 @@
+-median
++mean

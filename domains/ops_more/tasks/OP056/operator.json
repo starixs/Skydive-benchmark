@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "项目数从多到少给我排前三组。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "项目数从多到少给我排前三组。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只要所有并列第一的组。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "项目数从多到少给我排前三组。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "加一列排名，用并列后跳号的办法。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "项目数从多到少给我排前三组。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我只要所有并列第一的组。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "加一列排名，用并列后跳号的办法。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "看一下图片处理服务最近十分钟的错误日志。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改查消息派发，取最后二十条错误。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把重复的请求编号合并，保留第一次出现的那一行。"
+  }
+]

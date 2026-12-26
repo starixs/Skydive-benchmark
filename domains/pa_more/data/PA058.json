@@ -1,0 +1,25 @@
+{
+  "seed_id": "PA058",
+  "columns": [
+    "作用层",
+    "当前语言",
+    "结束时清除"
+  ],
+  "sources": {
+    "session": [
+      "本次",
+      null,
+      true
+    ],
+    "long": [
+      "长期",
+      "中文",
+      false
+    ]
+  },
+  "state": {
+    "session": null,
+    "long": "中文",
+    "work_group": "中文"
+  }
+}

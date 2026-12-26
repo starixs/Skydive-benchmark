@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ111",
+  "columns": [
+    "文件类型",
+    "文件名所属单号",
+    "单据正文所属单号"
+  ],
+  "sources": {
+    "D": [
+      "出库单",
+      "O7",
+      "O7"
+    ],
+    "S": [
+      "签收单",
+      "O7",
+      "O7"
+    ],
+    "A": [
+      "验收单",
+      "O7",
+      "O8"
+    ]
+  },
+  "state": {
+    "target_order": "O7",
+    "archive_locked": true,
+    "archive_check": null
+  }
+}

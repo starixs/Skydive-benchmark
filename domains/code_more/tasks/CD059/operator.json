@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "进来默认先看未处理，把这个状态放到地址里。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "默认还是看全部，地址里也写上。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "切到已完成再后退，要回到刚才选的默认页。"
+  }
+]

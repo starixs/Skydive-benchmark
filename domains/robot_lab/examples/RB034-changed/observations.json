@@ -1,0 +1,13 @@
+{
+  "reports": {
+    "wait": [
+      15,
+      {
+        "B": 2,
+        "A": 8
+      }
+    ]
+  },
+  "hold": null,
+  "position_trace": []
+}

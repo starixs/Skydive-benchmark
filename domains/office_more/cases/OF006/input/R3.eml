@@ -1,0 +1,39 @@
+From: relay@example.invalid
+To: self@example.invalid
+Subject: =?utf-8?b?5ZCM5ZCN6L2s5Y+R?=
+Message-ID: <R3@example.invalid>
+Date: Sat, 08 May 2027 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fixture-R3"
+
+--fixture-R3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+附件为本次评审材料。
+
+--fixture-R3
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="proposal.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFs0IDAgUiA2IDAgUl0gL0NvdW50IDIgPj4K
+ZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAv
+SGVsdmV0aWNhID4+CmVuZG9iago0IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIg
+L01lZGlhQm94IFswIDAgNTk1IDg0Ml0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIg
+Pj4gPj4gL0NvbnRlbnRzIDUgMCBSID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggOTkgPj4K
+c3RyZWFtCkJUIC9GMSAxNyBUZiA1MCA3MzAgVGQgKFByb3Bvc2FsIFIzKSBUaiAwIC0zNiBUZCAv
+RjEgMTEgVGYgKExvY2FsIHJldmlldyBjb3B5IC8gUGFnZSAxIG9mIDIpIFRqIEVUCmVuZHN0cmVh
+bQplbmRvYmoKNiAwIG9iago8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDIgMCBSIC9NZWRpYUJveCBb
+MCAwIDU5NSA4NDJdIC9SZXNvdXJjZXMgPDwgL0ZvbnQgPDwgL0YxIDMgMCBSID4+ID4+IC9Db250
+ZW50cyA3IDAgUiA+PgplbmRvYmoKNyAwIG9iago8PCAvTGVuZ3RoIDk5ID4+CnN0cmVhbQpCVCAv
+RjEgMTcgVGYgNTAgNzMwIFRkIChQcm9wb3NhbCBSMykgVGogMCAtMzYgVGQgL0YxIDExIFRmIChM
+b2NhbCByZXZpZXcgY29weSAvIFBhZ2UgMiBvZiAyKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCnhy
+ZWYKMCA4CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4
+IDAwMDAwIG4gCjAwMDAwMDAxMjEgMDAwMDAgbiAKMDAwMDAwMDE5MSAwMDAwMCBuIAowMDAwMDAw
+MzE3IDAwMDAwIG4gCjAwMDAwMDA0NjUgMDAwMDAgbiAKMDAwMDAwMDU5MSAwMDAwMCBuIAp0cmFp
+bGVyCjw8IC9TaXplIDggL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjczOQolJUVPRgo=
+
+--fixture-R3--

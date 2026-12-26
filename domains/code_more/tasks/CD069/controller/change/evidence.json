@@ -1,0 +1,10 @@
+{
+  "source": "manifest.json",
+  "observed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

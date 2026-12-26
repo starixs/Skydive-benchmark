@@ -1,0 +1,32 @@
+{
+  "seed_id": "BZ119",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "待办 D7 正式内容和系统推送设置",
+  "unchanged_keys": [
+    "sent"
+  ],
+  "artifact_files": [
+    "todo_plan.csv"
+  ],
+  "before": {
+    "sent": false,
+    "todo_plan": null
+  },
+  "after": {
+    "sent": false,
+    "todo_plan": {
+      "action_or_count": 1,
+      "business_key": "K2"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "seed_id": "BZ059",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "两家原始报价与实际询价状态",
+  "unchanged_keys": [
+    "quote_rule"
+  ],
+  "artifact_files": [
+    "comparison.csv"
+  ],
+  "before": {
+    "comparison": null,
+    "quote_rule": "空白代表未报。数值零是有效回应。"
+  },
+  "after": {
+    "comparison": {
+      "top": [
+        "P1",
+        "标签纸"
+      ],
+      "missing": [
+        "P3",
+        "备用滚轮"
+      ]
+    },
+    "quote_rule": "空白代表未报。数值零是有效回应。"
+  }
+}

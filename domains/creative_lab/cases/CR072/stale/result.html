@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'">
+<title>文档检索原型</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f2;color:#1a3437;font:16px/1.65 system-ui,"PingFang SC",sans-serif}main{width:min(94%,810px);margin:5vh auto;border-radius:16px;background:white;padding:clamp(20px,4vw,48px);box-shadow:0 4px 25px #1738270a}small{color:#17615d;font-size:13px;font-weight:650}h1{font-size:clamp(26px,5vw,36px);margin:6px 0 0}p{margin:4px 0 16px;color:#466463}form,section.controls{display:flex;align-items:end;flex-wrap:wrap;gap:15px;margin:24px 0}label,.field{display:block;font-size:14px;font-weight:650}input,select,button{background:white;color:#143c3c;border:1px solid #81a39f;border-radius:8px;padding:10px 13px;font:16px system-ui;min-height:46px;max-width:100%}input,select{display:block;margin-top:5px}button{cursor:pointer;background:#085953;color:white;border:1px solid #085953;font-weight:550}button.light{color:#085953;background:#edf6f1;border-color:transparent}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #eeb53c;outline-offset:3px}button:disabled{opacity:.55;cursor:not-allowed}output{color:#07665e;font-size:21px;font-weight:700}ul{list-style:none;padding:0;margin:12px 0 0}li{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #dae7e2}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #dce8e3;font-size:15px}th{color:#45605b;background:#f4f8f6}#error{color:#a22123}#bar{min-height:12px;margin:13px 0 22px;background:#e5f1ec;border-radius:8px}#filled{height:12px;background:#168072;border-radius:8px}#empty{padding:18px 0;font-weight:600} [aria-invalid=true]{border:2px solid #97211f} @media(max-width:510px){main{margin:12px auto}form,.controls{flex-direction:column;align-items:stretch!important}form>*,label,select,input,button{width:100%}li button{width:auto}td,th{padding:8px 4px;font-size:13px}.field{width:100%}}
+</style></head><body><main><small>线下实验室　·　CR072</small><h1>文档检索原型</h1><p>在八份本地样本文档中按时间定位文件。</p>
+<section class="controls"><label for="project">时间<select id="project"><option value="">全部文档</option><option>本周</option><option>上周</option></select></label><button id="reset" class="light">清除筛选</button></section>
+<output id="count"></output><p id="empty" hidden>该项目下暂无文档。请清除筛选或切换项目。</p><table><thead><tr><th>编号</th><th>项目</th><th>创建时间</th></tr></thead><tbody id="rows"></tbody></table></main><script>
+const $=id=>document.getElementById(id)
+const all=[["F01", "杉木", "本周"], ["F02", "流云", "上周"], ["F03", "杉木", "本周"], ["F04", "青原", "上周"], ["F05", "流云", "本周"], ["F06", "杉木", "上周"], ["F07", "青原", "本周"], ["F08", "流云", "上周"]]
+function draw(){
+ const filter=$('project').value;const list=all.filter(x=>!filter||x[2]===filter)
+ $('count').textContent='共 '+list.length+' 份';$('empty').hidden=list.length!==0
+ $('rows').replaceChildren()
+ list.forEach(item=>{const row=document.createElement('tr');item.forEach(x=>{const td=document.createElement('td');td.textContent=x;row.append(td)});$('rows').append(row)})
+}
+$('reset').onclick=()=>{$('project').value='';draw()};$('project').onchange=draw;draw()
+</script></body></html>

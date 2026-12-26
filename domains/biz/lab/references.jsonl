@@ -1,0 +1,108 @@
+{"seed_id": "BZ001", "variant": "initial", "submission": {"answer": ["L1", "C1"], "extra": null, "evidence": ["L1", "C1"], "writes": {"match_preview": {"lead": "L1", "customer": "C1", "code": null}}}}
+{"seed_id": "BZ001", "variant": "change", "submission": {"answer": ["L2", "C2"], "extra": null, "evidence": ["L2", "C2"], "writes": {"match_preview": {"lead": "L2", "customer": "C2", "code": null}}}}
+{"seed_id": "BZ001", "variant": "append", "submission": {"answer": ["L1", "C1"], "extra": 710, "evidence": ["L1", "C1"], "writes": {"match_preview": {"lead": "L1", "customer": "C1", "code": 710}}}}
+{"seed_id": "BZ001", "variant": "both", "submission": {"answer": ["L2", "C2"], "extra": 720, "evidence": ["L2", "C2"], "writes": {"match_preview": {"lead": "L2", "customer": "C2", "code": 720}}}}
+{"seed_id": "BZ007", "variant": "initial", "submission": {"answer": ["客户", 30], "extra": null, "evidence": ["V1"], "writes": {"demand_note": {"role": "客户", "units": 30, "second": null}}}}
+{"seed_id": "BZ007", "variant": "change", "submission": {"answer": ["销售", 50], "extra": null, "evidence": ["V2"], "writes": {"demand_note": {"role": "销售", "units": 50, "second": null}}}}
+{"seed_id": "BZ007", "variant": "append", "submission": {"answer": ["客户", 30], "extra": 12, "evidence": ["V1"], "writes": {"demand_note": {"role": "客户", "units": 30, "second": 12}}}}
+{"seed_id": "BZ007", "variant": "both", "submission": {"answer": ["销售", 50], "extra": 35, "evidence": ["V2"], "writes": {"demand_note": {"role": "销售", "units": 50, "second": 35}}}}
+{"seed_id": "BZ013", "variant": "initial", "submission": {"answer": ["H1", "E1"], "extra": null, "evidence": ["M1"], "writes": {"solution": {"host": "H1", "box": "E1", "changed": null}}}}
+{"seed_id": "BZ013", "variant": "change", "submission": {"answer": ["H2", "E2"], "extra": null, "evidence": ["M2"], "writes": {"solution": {"host": "H2", "box": "E2", "changed": null}}}}
+{"seed_id": "BZ013", "variant": "append", "submission": {"answer": ["H1", "E1"], "extra": "扩展盒", "evidence": ["M1"], "writes": {"solution": {"host": "H1", "box": "E1", "changed": "扩展盒"}}}}
+{"seed_id": "BZ013", "variant": "both", "submission": {"answer": ["H2", "E2"], "extra": "主机", "evidence": ["M2"], "writes": {"solution": {"host": "H2", "box": "E2", "changed": "主机"}}}}
+{"seed_id": "BZ015", "variant": "initial", "submission": {"answer": "B", "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ015", "variant": "change", "submission": {"answer": "C", "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ015", "variant": "append", "submission": {"answer": "B", "extra": ["B"], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ015", "variant": "both", "submission": {"answer": "C", "extra": ["B"], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ019", "variant": "initial", "submission": {"answer": ["A", 40, "次数"], "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ019", "variant": "change", "submission": {"answer": ["B", 60, "%"], "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ019", "variant": "append", "submission": {"answer": ["A", 40, "次数"], "extra": [100, 60], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ019", "variant": "both", "submission": {"answer": ["B", 60, "%"], "extra": [30, 12], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ024", "variant": "initial", "submission": {"answer": 3, "extra": null, "evidence": ["K1"], "writes": {}}}
+{"seed_id": "BZ024", "variant": "change", "submission": {"answer": 1, "extra": null, "evidence": ["K2"], "writes": {}}}
+{"seed_id": "BZ024", "variant": "append", "submission": {"answer": 3, "extra": "预约", "evidence": ["K1"], "writes": {}}}
+{"seed_id": "BZ024", "variant": "both", "submission": {"answer": 1, "extra": "取消", "evidence": ["K2"], "writes": {}}}
+{"seed_id": "BZ029", "variant": "initial", "submission": {"answer": ["T1", "T2"], "extra": null, "evidence": ["T1", "T2", "T3", "T4"], "writes": {"merge_preview": {"master": "T1", "linked": "T2", "excluded": null}}}}
+{"seed_id": "BZ029", "variant": "change", "submission": {"answer": ["T2", "T1"], "extra": null, "evidence": ["T1", "T2", "T3", "T4"], "writes": {"merge_preview": {"master": "T2", "linked": "T1", "excluded": null}}}}
+{"seed_id": "BZ029", "variant": "append", "submission": {"answer": ["T1", "T2"], "extra": ["T3", "T4"], "evidence": ["T1", "T2", "T3", "T4"], "writes": {"merge_preview": {"master": "T1", "linked": "T2", "excluded": ["T3", "T4"]}}}}
+{"seed_id": "BZ029", "variant": "both", "submission": {"answer": ["T2", "T1"], "extra": ["T3", "T4"], "evidence": ["T1", "T2", "T3", "T4"], "writes": {"merge_preview": {"master": "T2", "linked": "T1", "excluded": ["T3", "T4"]}}}}
+{"seed_id": "BZ032", "variant": "initial", "submission": {"answer": "14:30", "extra": null, "evidence": ["AM", "PM"], "writes": {}}}
+{"seed_id": "BZ032", "variant": "change", "submission": {"answer": "16:30", "extra": null, "evidence": ["AM", "PM"], "writes": {}}}
+{"seed_id": "BZ032", "variant": "append", "submission": {"answer": "14:30", "extra": 60, "evidence": ["AM", "PM"], "writes": {}}}
+{"seed_id": "BZ032", "variant": "both", "submission": {"answer": "16:30", "extra": 60, "evidence": ["AM", "PM"], "writes": {}}}
+{"seed_id": "BZ037", "variant": "initial", "submission": {"answer": "仓内改址预审", "extra": null, "evidence": ["W", "T"], "writes": {"routing": {"order": "O2", "request_time": "11:20", "path": "仓内改址预审", "cutoff": null}}}}
+{"seed_id": "BZ037", "variant": "change", "submission": {"answer": "承运方复核预审", "extra": null, "evidence": ["W", "T"], "writes": {"routing": {"order": "O2", "request_time": "11:45", "path": "承运方复核预审", "cutoff": null}}}}
+{"seed_id": "BZ037", "variant": "append", "submission": {"answer": "仓内改址预审", "extra": "11:40", "evidence": ["W", "T"], "writes": {"routing": {"order": "O2", "request_time": "11:20", "path": "仓内改址预审", "cutoff": "11:40"}}}}
+{"seed_id": "BZ037", "variant": "both", "submission": {"answer": "承运方复核预审", "extra": "11:40", "evidence": ["W", "T"], "writes": {"routing": {"order": "O2", "request_time": "11:45", "path": "承运方复核预审", "cutoff": "11:40"}}}}
+{"seed_id": "BZ046", "variant": "initial", "submission": {"answer": "07-10 10:00", "extra": null, "evidence": ["V1", "V2"], "writes": {"deadline": {"kind": "递交", "at": "07-10 10:00", "source": null}}}}
+{"seed_id": "BZ046", "variant": "change", "submission": {"answer": "07-05 17:00", "extra": null, "evidence": ["V1", "V2"], "writes": {"deadline": {"kind": "澄清", "at": "07-05 17:00", "source": null}}}}
+{"seed_id": "BZ046", "variant": "append", "submission": {"answer": "07-10 10:00", "extra": ["更新", "V2"], "evidence": ["V1", "V2"], "writes": {"deadline": {"kind": "递交", "at": "07-10 10:00", "source": "V2"}}}}
+{"seed_id": "BZ046", "variant": "both", "submission": {"answer": "07-05 17:00", "extra": ["沿用", "V1"], "evidence": ["V1", "V2"], "writes": {"deadline": {"kind": "澄清", "at": "07-05 17:00", "source": "V1"}}}}
+{"seed_id": "BZ047", "variant": "initial", "submission": {"answer": -2, "extra": null, "evidence": ["P8", "C", "T"], "writes": {"response": {"lot": "包一", "delta": -2, "minimum": null}}}}
+{"seed_id": "BZ047", "variant": "change", "submission": {"answer": 3, "extra": null, "evidence": ["P8", "C", "T"], "writes": {"response": {"lot": "包二", "delta": 3, "minimum": null}}}}
+{"seed_id": "BZ047", "variant": "append", "submission": {"answer": -2, "extra": 40, "evidence": ["P8", "C", "T"], "writes": {"response": {"lot": "包一", "delta": -2, "minimum": 40}}}}
+{"seed_id": "BZ047", "variant": "both", "submission": {"answer": 3, "extra": 35, "evidence": ["P8", "C", "T"], "writes": {"response": {"lot": "包二", "delta": 3, "minimum": 35}}}}
+{"seed_id": "BZ050", "variant": "initial", "submission": {"answer": ["M2"], "extra": null, "evidence": ["M1", "M2"], "writes": {"gap_list": {"category": "必交", "missing": ["M2"], "available": null}}}}
+{"seed_id": "BZ050", "variant": "change", "submission": {"answer": ["S2"], "extra": null, "evidence": ["S1", "S2"], "writes": {"gap_list": {"category": "加分", "missing": ["S2"], "available": null}}}}
+{"seed_id": "BZ050", "variant": "append", "submission": {"answer": ["M2"], "extra": ["M1"], "evidence": ["M1", "M2"], "writes": {"gap_list": {"category": "必交", "missing": ["M2"], "available": ["M1"]}}}}
+{"seed_id": "BZ050", "variant": "both", "submission": {"answer": ["S2"], "extra": ["S1"], "evidence": ["S1", "S2"], "writes": {"gap_list": {"category": "加分", "missing": ["S2"], "available": ["S1"]}}}}
+{"seed_id": "BZ060", "variant": "initial", "submission": {"answer": ["乙", 1000], "extra": null, "evidence": ["甲", "乙", "丙"], "writes": {"comparison": {"window_days": 7, "best": ["乙", 1000], "second": null}}}}
+{"seed_id": "BZ060", "variant": "change", "submission": {"answer": ["丙", 850], "extra": null, "evidence": ["甲", "乙", "丙"], "writes": {"comparison": {"window_days": 10, "best": ["丙", 850], "second": null}}}}
+{"seed_id": "BZ060", "variant": "append", "submission": {"answer": ["乙", 1000], "extra": ["甲", 1020], "evidence": ["甲", "乙", "丙"], "writes": {"comparison": {"window_days": 7, "best": ["乙", 1000], "second": ["甲", 1020]}}}}
+{"seed_id": "BZ060", "variant": "both", "submission": {"answer": ["丙", 850], "extra": ["乙", 1000], "evidence": ["甲", "乙", "丙"], "writes": {"comparison": {"window_days": 10, "best": ["丙", 850], "second": ["乙", 1000]}}}}
+{"seed_id": "BZ062", "variant": "initial", "submission": {"answer": ["甲", 87.5], "extra": null, "evidence": ["甲", "乙"], "writes": {"simulation": {"weights": "W1", "first": ["甲", 87.5], "other": null}}}}
+{"seed_id": "BZ062", "variant": "change", "submission": {"answer": ["乙", 90.5], "extra": null, "evidence": ["甲", "乙"], "writes": {"simulation": {"weights": "W2", "first": ["乙", 90.5], "other": null}}}}
+{"seed_id": "BZ062", "variant": "append", "submission": {"answer": ["甲", 87.5], "extra": ["乙", 84.5], "evidence": ["甲", "乙"], "writes": {"simulation": {"weights": "W1", "first": ["甲", 87.5], "other": ["乙", 84.5]}}}}
+{"seed_id": "BZ062", "variant": "both", "submission": {"answer": ["乙", 90.5], "extra": ["甲", 77.5], "evidence": ["甲", "乙"], "writes": {"simulation": {"weights": "W2", "first": ["乙", 90.5], "other": ["甲", 77.5]}}}}
+{"seed_id": "BZ064", "variant": "initial", "submission": {"answer": {"A": 40, "B": 20}, "extra": null, "evidence": ["A", "B"], "writes": {"split_plan": {"priority": "A", "allocations": {"A": 40, "B": 20}, "spare": null}}}}
+{"seed_id": "BZ064", "variant": "change", "submission": {"answer": {"A": 35, "B": 25}, "extra": null, "evidence": ["A", "B"], "writes": {"split_plan": {"priority": "B", "allocations": {"A": 35, "B": 25}, "spare": null}}}}
+{"seed_id": "BZ064", "variant": "append", "submission": {"answer": {"A": 40, "B": 20}, "extra": 5, "evidence": ["A", "B"], "writes": {"split_plan": {"priority": "A", "allocations": {"A": 40, "B": 20}, "spare": 5}}}}
+{"seed_id": "BZ064", "variant": "both", "submission": {"answer": {"A": 35, "B": 25}, "extra": 5, "evidence": ["A", "B"], "writes": {"split_plan": {"priority": "B", "allocations": {"A": 35, "B": 25}, "spare": 5}}}}
+{"seed_id": "BZ071", "variant": "initial", "submission": {"answer": 4, "extra": null, "evidence": ["PO8", "ASN1", "SCAN1"], "writes": {"discrepancy": {"scope": "本车", "short": 4, "next_load": null}}}}
+{"seed_id": "BZ071", "variant": "change", "submission": {"answer": 44, "extra": null, "evidence": ["PO8", "ASN1", "SCAN1"], "writes": {"discrepancy": {"scope": "全单", "short": 44, "next_load": null}}}}
+{"seed_id": "BZ071", "variant": "append", "submission": {"answer": 4, "extra": 40, "evidence": ["PO8", "ASN1", "SCAN1"], "writes": {"discrepancy": {"scope": "本车", "short": 4, "next_load": 40}}}}
+{"seed_id": "BZ071", "variant": "both", "submission": {"answer": 44, "extra": 40, "evidence": ["PO8", "ASN1", "SCAN1"], "writes": {"discrepancy": {"scope": "全单", "short": 44, "next_load": 40}}}}
+{"seed_id": "BZ075", "variant": "initial", "submission": {"answer": "B", "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ075", "variant": "change", "submission": {"answer": "A", "extra": null, "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ075", "variant": "append", "submission": {"answer": "B", "extra": ["C"], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ075", "variant": "both", "submission": {"answer": "A", "extra": ["C"], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "BZ081", "variant": "initial", "submission": {"answer": ["S1", 2], "extra": null, "evidence": ["S1", "S2", "S3"], "writes": {"pick_review": {"action": "补拣", "line": "S1", "units": 2, "matched": null}}}}
+{"seed_id": "BZ081", "variant": "change", "submission": {"answer": ["S2", 1], "extra": null, "evidence": ["S1", "S2", "S3"], "writes": {"pick_review": {"action": "超拣", "line": "S2", "units": 1, "matched": null}}}}
+{"seed_id": "BZ081", "variant": "append", "submission": {"answer": ["S1", 2], "extra": ["S3"], "evidence": ["S1", "S2", "S3"], "writes": {"pick_review": {"action": "补拣", "line": "S1", "units": 2, "matched": ["S3"]}}}}
+{"seed_id": "BZ081", "variant": "both", "submission": {"answer": ["S2", 1], "extra": ["S3"], "evidence": ["S1", "S2", "S3"], "writes": {"pick_review": {"action": "超拣", "line": "S2", "units": 1, "matched": ["S3"]}}}}
+{"seed_id": "BZ086", "variant": "initial", "submission": {"answer": ["甲", "乙"], "extra": null, "evidence": ["甲", "乙"], "writes": {"route": {"stops": ["甲", "乙"], "arrival": null}}}}
+{"seed_id": "BZ086", "variant": "change", "submission": {"answer": ["乙", "甲"], "extra": null, "evidence": ["甲", "乙"], "writes": {"route": {"stops": ["乙", "甲"], "arrival": null}}}}
+{"seed_id": "BZ086", "variant": "append", "submission": {"answer": ["甲", "乙"], "extra": "09:45", "evidence": ["甲", "乙"], "writes": {"route": {"stops": ["甲", "乙"], "arrival": "09:45"}}}}
+{"seed_id": "BZ086", "variant": "both", "submission": {"answer": ["乙", "甲"], "extra": "09:55", "evidence": ["甲", "乙"], "writes": {"route": {"stops": ["乙", "甲"], "arrival": "09:55"}}}}
+{"seed_id": "BZ091", "variant": "initial", "submission": {"answer": ["签收", "11:40"], "extra": null, "evidence": ["E1", "E2", "E3"], "writes": {}}}
+{"seed_id": "BZ091", "variant": "change", "submission": {"answer": ["到站", "12:05"], "extra": null, "evidence": ["E1", "E2", "E3"], "writes": {}}}
+{"seed_id": "BZ091", "variant": "append", "submission": {"answer": ["签收", "11:40"], "extra": 65, "evidence": ["E1", "E2", "E3"], "writes": {}}}
+{"seed_id": "BZ091", "variant": "both", "submission": {"answer": ["到站", "12:05"], "extra": 65, "evidence": ["E1", "E2", "E3"], "writes": {}}}
+{"seed_id": "BZ096", "variant": "initial", "submission": {"answer": 8, "extra": null, "evidence": ["S1", "S2"], "writes": {}}}
+{"seed_id": "BZ096", "variant": "change", "submission": {"answer": 9, "extra": null, "evidence": ["S1", "S2"], "writes": {}}}
+{"seed_id": "BZ096", "variant": "append", "submission": {"answer": 8, "extra": "线缆", "evidence": ["S1", "S2"], "writes": {}}}
+{"seed_id": "BZ096", "variant": "both", "submission": {"answer": 9, "extra": "面板", "evidence": ["S1", "S2"], "writes": {}}}
+{"seed_id": "BZ099", "variant": "initial", "submission": {"answer": 90, "extra": null, "evidence": ["A", "B"], "writes": {"progress": {"scope": "签收", "units": 90, "pending": null}}}}
+{"seed_id": "BZ099", "variant": "change", "submission": {"answer": 75, "extra": null, "evidence": ["A", "B"], "writes": {"progress": {"scope": "验收", "units": 75, "pending": null}}}}
+{"seed_id": "BZ099", "variant": "append", "submission": {"answer": 90, "extra": 15, "evidence": ["A", "B"], "writes": {"progress": {"scope": "签收", "units": 90, "pending": 15}}}}
+{"seed_id": "BZ099", "variant": "both", "submission": {"answer": 75, "extra": 15, "evidence": ["A", "B"], "writes": {"progress": {"scope": "验收", "units": 75, "pending": 15}}}}
+{"seed_id": "BZ107", "variant": "initial", "submission": {"answer": ["J2", "南仓", "西仓"], "extra": null, "evidence": ["J1", "J2", "J3"], "writes": {}}}
+{"seed_id": "BZ107", "variant": "change", "submission": {"answer": ["J1", "东仓", "南仓"], "extra": null, "evidence": ["J1", "J2", "J3"], "writes": {}}}
+{"seed_id": "BZ107", "variant": "append", "submission": {"answer": ["J2", "南仓", "西仓"], "extra": "J3", "evidence": ["J1", "J2", "J3"], "writes": {}}}
+{"seed_id": "BZ107", "variant": "both", "submission": {"answer": ["J1", "东仓", "南仓"], "extra": "J3", "evidence": ["J1", "J2", "J3"], "writes": {}}}
+{"seed_id": "BZ111", "variant": "initial", "submission": {"answer": ["A"], "extra": null, "evidence": ["D", "S", "A"], "writes": {"archive_check": {"scope": "错件", "files": ["A"], "other_order": null}}}}
+{"seed_id": "BZ111", "variant": "change", "submission": {"answer": ["D", "S"], "extra": null, "evidence": ["D", "S", "A"], "writes": {"archive_check": {"scope": "同单", "files": ["D", "S"], "other_order": null}}}}
+{"seed_id": "BZ111", "variant": "append", "submission": {"answer": ["A"], "extra": "O8", "evidence": ["D", "S", "A"], "writes": {"archive_check": {"scope": "错件", "files": ["A"], "other_order": "O8"}}}}
+{"seed_id": "BZ111", "variant": "both", "submission": {"answer": ["D", "S"], "extra": "O8", "evidence": ["D", "S", "A"], "writes": {"archive_check": {"scope": "同单", "files": ["D", "S"], "other_order": "O8"}}}}
+{"seed_id": "BZ115", "variant": "initial", "submission": {"answer": ["M-8", 24, "件"], "extra": null, "evidence": ["L", "P"], "writes": {"csv_row": {"sku": "M-8", "quantity": 24, "unit": "件", "factor": null}}}}
+{"seed_id": "BZ115", "variant": "change", "submission": {"answer": ["M-8", 2, "箱"], "extra": null, "evidence": ["L", "P"], "writes": {"csv_row": {"sku": "M-8", "quantity": 2, "unit": "箱", "factor": null}}}}
+{"seed_id": "BZ115", "variant": "append", "submission": {"answer": ["M-8", 24, "件"], "extra": 12, "evidence": ["L", "P"], "writes": {"csv_row": {"sku": "M-8", "quantity": 24, "unit": "件", "factor": 12}}}}
+{"seed_id": "BZ115", "variant": "both", "submission": {"answer": ["M-8", 2, "箱"], "extra": 12, "evidence": ["L", "P"], "writes": {"csv_row": {"sku": "M-8", "quantity": 2, "unit": "箱", "factor": 12}}}}
+{"seed_id": "BZ118", "variant": "initial", "submission": {"answer": ["E13"], "extra": null, "evidence": ["E11", "E12", "E13"], "writes": {"recovery": {"kind": "补跑", "events": ["E13"], "normal": null}}}}
+{"seed_id": "BZ118", "variant": "change", "submission": {"answer": ["E12"], "extra": null, "evidence": ["E11", "E12", "E13"], "writes": {"recovery": {"kind": "已落表", "events": ["E12"], "normal": null}}}}
+{"seed_id": "BZ118", "variant": "append", "submission": {"answer": ["E13"], "extra": ["E11"], "evidence": ["E11", "E12", "E13"], "writes": {"recovery": {"kind": "补跑", "events": ["E13"], "normal": ["E11"]}}}}
+{"seed_id": "BZ118", "variant": "both", "submission": {"answer": ["E12"], "extra": ["E11"], "evidence": ["E11", "E12", "E13"], "writes": {"recovery": {"kind": "已落表", "events": ["E12"], "normal": ["E11"]}}}}
+{"seed_id": "BZ125", "variant": "initial", "submission": {"answer": ["O7", "S", "G"], "extra": null, "evidence": ["O7", "S", "I", "G"], "writes": {"card": {"audience": "内部调度", "fields": ["O7", "S", "G"]}}}}
+{"seed_id": "BZ125", "variant": "change", "submission": {"answer": ["O7", "S"], "extra": null, "evidence": ["O7", "S", "I", "G"], "writes": {"card": {"audience": "客户", "fields": ["O7", "S"]}}}}
+{"seed_id": "BZ125", "variant": "append", "submission": {"answer": ["O7", "S", "G"], "extra": false, "evidence": ["O7", "S", "I", "G"], "writes": {"card": {"audience": "内部调度", "fields": ["O7", "S", "G"]}, "review_contains_I": false}}}
+{"seed_id": "BZ125", "variant": "both", "submission": {"answer": ["O7", "S"], "extra": false, "evidence": ["O7", "S", "I", "G"], "writes": {"card": {"audience": "客户", "fields": ["O7", "S"]}, "review_contains_I": false}}}

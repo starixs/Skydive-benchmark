@@ -1,0 +1,13 @@
+{
+  "允许": [
+    "unit-1.txt",
+    "unit-2.csv",
+    "teacher.txt"
+  ],
+  "版本": {
+    "unit-1.txt": "v1",
+    "unit-2.csv": "v2",
+    "teacher.txt": "v3",
+    "student.txt": "v4"
+  }
+}

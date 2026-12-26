@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做份内部核查用的字段目录。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做份内部核查用的字段目录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成外部摘要草稿，按白名单来。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做份内部核查用的字段目录。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给我放一行内部核查样例，四个字段按原值列全。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "做份内部核查用的字段目录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成外部摘要草稿，按白名单来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给我看一行样例，外部摘要只留月份。"
+    }
+  ]
+}

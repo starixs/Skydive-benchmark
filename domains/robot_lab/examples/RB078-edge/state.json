@@ -1,0 +1,34 @@
+{
+  "floor": 2,
+  "observed": [
+    "F2-01",
+    "F2-03",
+    "F2-04"
+  ],
+  "bound": {
+    "M": true,
+    "N": false
+  },
+  "staging": {},
+  "drafts": {
+    "M": [],
+    "N": []
+  },
+  "revision": 2,
+  "cancelled": [
+    [
+      "M",
+      1,
+      3
+    ]
+  ],
+  "ignored": [
+    [
+      11,
+      "M",
+      1
+    ]
+  ],
+  "sent": 0,
+  "fault": "device_unbound"
+}

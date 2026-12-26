@@ -1,0 +1,9 @@
+{
+  "version": "B",
+  "pending": [
+    "windows"
+  ],
+  "status": {
+    "windows": "unverified"
+  }
+}

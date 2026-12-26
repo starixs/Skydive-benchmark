@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出同一台打印设备、同一错误的重复单。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出同一台打印设备、同一错误的重复单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "设备不限，只按错误编号归组。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出同一台打印设备、同一错误的重复单。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只输出建议关联清单，别合并或关闭工单。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "找出同一台打印设备、同一错误的重复单。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "设备不限，只按错误编号归组。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只输出建议关联清单，别合并或关闭工单。"
+    }
+  ]
+}

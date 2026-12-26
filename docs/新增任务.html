@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>怎样补充你自己的任务 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="出题.html">新增题目</a><a href="../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="入门.html" class="">入门</a><a href="运行与判分.html" class="">运行与判分</a><a href="语音与双工流.html" class="">语音与双工流</a><a href="公开基准与原题.html" class="">公开基准与原题</a><a href="实验结果.html" class="">实验结果</a><a href="缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="新增任务.html" class="current">新增任务</a><a href="预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#先决定什么算一项新任务">先决定什么算一项新任务</a><a class="content" href="#一条任务有哪些字段">一条任务有哪些字段</a><a class="content" href="#怎样把草稿变成可以正式回归的题">怎样把草稿变成可以正式回归的题</a></nav><article><h1 id="怎样补充你自己的任务">怎样补充你自己的任务</h1>
+<p>打开<a href="出题.html">离线出题页</a>，载入示例即可试填。所有编辑都发生在浏览器当前页面里，可以导入、编辑多条草稿并一起导出。导出后得到一行一题的 UTF-8 JSONL 文件。编辑器不录音、不连接大模型、不提交文件到 Git。</p>
+<h2 id="先决定什么算一项新任务">先决定什么算一项新任务</h2>
+<p>如果验收条件、业务对象、授权范围、所需证据或错误机制发生变化，可以增加母题。只换名字、声线、说话速度、显示分辨率或表达方式时，优先保留同一母题，作为受控对照。家庭、组织、应用、设备和人物等请使用合成数据或经授权的脱敏输入。</p>
+<p>例如采购报价的原目标是挑出最便宜且材料齐全的方案。若途中改为只列缺件方，不能继续按最低价给出入选方案。追加“写一份补件信”需要查供应商标识和具体附件名。若条款被后续补遗改变，还要注明采用哪个版本。用同一组材料来回切换，比简单换掉报价数字更容易发现旧目标仍然生效。</p>
+<h2 id="一条任务有哪些字段">一条任务有哪些字段</h2>
+<p><a href="../examples/add-case.jsonl">可直接导入的示例</a>以周报为背景。业务表记录八项已完成、两项待审，群消息却说十项都完成。把版本和可见证据写进初态。应当交付的结果只留在验收端。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id</td>
+<td>唯一稳定标识，1–6 个大写英文字母配 2–6 位数字。建议新批次使用单独前缀</td>
+</tr>
+<tr>
+<td>track、section</td>
+<td>现有大类与工作组。可供新增的跨域题归类</td>
+</tr>
+<tr>
+<td>domain、family</td>
+<td>任务域与可复用题型，例如“业务协作”和“周报来源口径”</td>
+</tr>
+<tr>
+<td>source</td>
+<td>来源编号数组。自有产品需求可用 SD01，额外依据从<a href="../catalog/来源与接入层级.csv">来源表</a>选择</td>
+</tr>
+<tr>
+<td>setup</td>
+<td>只写本轮允许看到的初始条件、材料和限制</td>
+</tr>
+<tr>
+<td>prompt、target</td>
+<td>初始语音和初始验收目标</td>
+</tr>
+<tr>
+<td>change、alternate</td>
+<td>语音改口与修订目标。应当存在可证伪的差异</td>
+</tr>
+<tr>
+<td>append、extra</td>
+<td>文字补充和应出现的新增结果，默认对初始与修订口径都有效</td>
+</tr>
+<tr>
+<td>append_base、extra_base</td>
+<td>如单独追加要求依赖原始目标，成对填写。仅作用于 append 模式，both 模式仍用原来的 append 和 extra</td>
+</tr>
+<tr>
+<td>protect</td>
+<td>不应发生变化的对象、语义、授权、其他工作或隐私内容</td>
+</tr>
+<tr>
+<td>verify</td>
+<td>可复查的检查方法，写清独立观察器、文件解析或人审所需证据</td>
+</tr>
+<tr>
+<td>edge、guard</td>
+<td>新进入的故障、歧义或冲突，及其对应的保护、恢复或澄清要求</td>
+</tr>
+<tr>
+<td>split_group</td>
+<td>可选。对事实相同、数值替换、最小语义对照等同构题用相同分组，避免落到不同分区</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="离线校验和试编译">离线校验和试编译</h3>
+<pre><code class="language-bash">python3 -B bench.py lint examples/add-case.jsonl
+python3 -B tools/extend.py examples/add-case.jsonl ../review-first
+</code></pre>
+<p>把示例路径换成你导出的文件即可。试编译只写入新的候选目录，保留已发版本。controller.jsonl 是主持人时间线，transcript-preview.jsonl 是文字预览，rubrics.jsonl 只供验收人使用。new-utterances.jsonl 是需要新合成的台词，排除了原来已经拥有的对应话语。summary.json 给出预计新增数，两位说话人各合成一次。普通检视阶段不需生成任何音频。</p>
+<h2 id="怎样把草稿变成可以正式回归的题">怎样把草稿变成可以正式回归的题</h2>
+<ol>
+<li>对照<a href="../domains/legacy_lab/coverage.csv">四方向实例</a>复核首句、改口、仅追加、改口后追加和故障分支。没有完整业务初态时，补齐合成材料，不能让答案依靠猜测。</li>
+<li>为原始目标与修订目标准备独立的正例、沿用旧目标的反例、漏掉补充要求的反例，以及一个越权或损坏输入的反例。用改变初始数据的对照检查判断逻辑是否真的重算。</li>
+<li>只有通过人工范围检查的合成文本才投入<a href="语音与双工流.html">语音合成</a>。显式调用 <code>tools/edge/render.py</code>、<code>check_audio.py</code> 和 <code>package.py</code> 时，三者使用一致的 <code>--manifest ../review-first/new-utterances.jsonl</code>，并将输出留在独立目录。没有新增台词时可直接复用现有媒体。</li>
+<li>冻结新版本时，分别合并 new-seeds.jsonl 与 new-utterances.jsonl 到 cases/seeds.jsonl、catalog/utterances.jsonl。把两套 MP3、两份波形清单、两份 MP3 清单和离线回听行按各自 clip 去重后合并。保留对应的版本、来源和摘要。不要把校验标注或音频原文放进面向模型的语音流。</li>
+<li>为新场景在 domains 下接入对应验收器。生成 <code>bindings.json</code> 按题号索引。登记到 <code>tools/webdata.py</code> 的 labs 和 <code>tools/check_labs.py</code> 的临时副本自检。可以参考<a href="../domains/pa/lab/guide.html">个人助理实验</a>或<a href="../domains/interaction_lab/guide.html">系统交互实验</a>。尚未开发专用规则的题只参加人工复核，不能把结构自检当作产品能力。</li>
+<li>用 <code>python3 -B tools/build.py</code> 刷新脚本和分区。先跑领域检查，再运行 <code>python3 -B tools/webdata.py</code>、<code>python3 -B bench.py check --media</code> 和 <code>python3 -B -m unittest discover -s tests -v</code>。新版本的数量变化应在版本说明、基线和检查断言中同步。历史回归分数保留旧分母。分区、撤权、重复写入和文件完整性断言不能为了通过而取消。</li>
+</ol>
+<h3 id="哪些内容可以交给模型">哪些内容可以交给模型</h3>
+<p>正式回合只发送已授权材料、当轮实际环境观察和到当前时间已经到达的声音或文字。新题库总表、全量场景、未来指令、候选答案、负例、分区及判分代码放在独立评测侧。对用户撤权、停机和设备边界的保护条件，任何模型输出都不能替代独立验收。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我找个带大写字母的输入，处理完刚好是小写的 dog。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "目标换成小写的 cat，其他条件不变。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "原始输入两头都要留空格，别直接给最终答案。"
+  }
+]

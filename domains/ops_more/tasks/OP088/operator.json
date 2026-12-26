@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找周转次数最多的临时卡。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找周转次数最多的临时卡。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我关心还有哪张没归还。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找周转次数最多的临时卡。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按卡号补上发出次数和归还次数。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找周转次数最多的临时卡。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我关心还有哪张没归还。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "按卡号补上发出次数和归还次数。"
+    }
+  ]
+}

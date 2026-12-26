@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看一下显示器那张申请还缺什么字段。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看一下显示器那张申请还缺什么字段。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成软件申请，核对材料就行。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看一下显示器那张申请还缺什么字段。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把目录要求和已提供字段分开列，别替我提交。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看一下显示器那张申请还缺什么字段。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成软件申请，核对材料就行。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把目录要求和已提供字段分开列，别替我提交。"
+    }
+  ]
+}

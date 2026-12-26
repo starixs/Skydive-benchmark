@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把桌面版的可分发文件压成一包。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成命令行版，桌面版不用。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "包里加一份清单，按相对路径排序，日志和缓存都排除。"
+  }
+]

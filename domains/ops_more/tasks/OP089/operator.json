@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲批到底净领走了多少。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲批到底净领走了多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改算两个批次现在一共剩多少。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲批到底净领走了多少。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核对表里保留发出和退回两列。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲批到底净领走了多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改算两个批次现在一共剩多少。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在核对表里保留发出和退回两列。"
+    }
+  ]
+}

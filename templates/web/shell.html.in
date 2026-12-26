@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StarDive Bench · 个人智能体评测库</title>
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline' file:; media-src 'self' blob: file: data:; img-src 'self' file: data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><style><!--CSS--></style>
+</head>
+<body>
+<header class="bar">
+  <button class="wordmark" data-home aria-label="回到原创任务库"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#baffcb"/><path fill="#123937" d="M20 3c1.6 12 3.3 14 16.8 17-13.6 2-15 4.7-16.8 17-2.1-11.4-4-15-16.8-17C16.4 17.2 18 14.2 20 3Z"/><circle cx="30" cy="10" r="2.2" fill="#123937"/></svg><span>StarDive <i>Bench</i></span><small>1.0</small></button>
+  <nav id="tabs" aria-label="主导航"></nav>
+  <a class="how" href="docs/入门.html" target="_blank" rel="noopener">运行说明 <span>↗</span></a>
+</header>
+<main id="root"></main>
+<div id="message" role="status" hidden></div>
+<dialog id="details"><div id="dialogBody"></div></dialog>
+<noscript>请开启浏览器 JavaScript 以使用离线任务库。全部任务也保存在 catalog 目录下的中文任务总表中。</noscript>
+<script src="assets/peaks.js"></script><script src="assets/bank.js"></script><script><!--JS--></script>
+</body></html>

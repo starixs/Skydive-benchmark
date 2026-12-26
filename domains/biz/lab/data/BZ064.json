@@ -1,0 +1,20 @@
+{
+  "seed_id": "BZ064",
+  "columns": [
+    "本期供货上限"
+  ],
+  "sources": {
+    "A": [
+      40
+    ],
+    "B": [
+      25
+    ]
+  },
+  "state": {
+    "demand": 95,
+    "available": 35,
+    "purchase_requests": [],
+    "split_plan": null
+  }
+}

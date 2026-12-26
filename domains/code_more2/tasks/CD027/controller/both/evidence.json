@@ -1,0 +1,7 @@
+{
+  "source": "seed/item.txt",
+  "observed": [
+    "item-2.txt",
+    "item.txt"
+  ]
+}

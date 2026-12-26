@@ -1,0 +1,193 @@
+{
+  "tool": "LibreOfficeDev 26.8 headless",
+  "scope": "one-time local rendering of shipped DOCX/XLSX fixtures",
+  "files": 37,
+  "pages": 94,
+  "rendered": [
+    {
+      "file": "OF021-input-original",
+      "pages": 13,
+      "text_layers": 13
+    },
+    {
+      "file": "OF021-negative-result",
+      "pages": 13,
+      "text_layers": 13
+    },
+    {
+      "file": "OF021-reference-result",
+      "pages": 13,
+      "text_layers": 13
+    },
+    {
+      "file": "OF023-input-original",
+      "pages": 3,
+      "text_layers": 3
+    },
+    {
+      "file": "OF023-negative-result",
+      "pages": 3,
+      "text_layers": 3
+    },
+    {
+      "file": "OF023-reference-result",
+      "pages": 3,
+      "text_layers": 3
+    },
+    {
+      "file": "OF033-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF033-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF033-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF040-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF040-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF040-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF043-input-original",
+      "pages": 2,
+      "text_layers": 2
+    },
+    {
+      "file": "OF043-negative-result",
+      "pages": 2,
+      "text_layers": 2
+    },
+    {
+      "file": "OF043-reference-result",
+      "pages": 2,
+      "text_layers": 2
+    },
+    {
+      "file": "OF049-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF049-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF050-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF050-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "OF050-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK036-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK036-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK036-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK041-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK041-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK041-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK042-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK042-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK042-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK046-input-v1",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK046-input-v2",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK049-input-original",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK049-negative-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK049-reference-result",
+      "pages": 1,
+      "text_layers": 1
+    },
+    {
+      "file": "WK050-input-original",
+      "pages": 5,
+      "text_layers": 5
+    },
+    {
+      "file": "WK050-negative-result",
+      "pages": 5,
+      "text_layers": 5
+    },
+    {
+      "file": "WK050-reference-result",
+      "pages": 5,
+      "text_layers": 5
+    }
+  ]
+}

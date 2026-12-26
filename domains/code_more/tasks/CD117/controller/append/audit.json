@@ -1,0 +1,9 @@
+{
+  "package": "desktop",
+  "complete": false,
+  "present": 2,
+  "missing": [
+    "help.txt"
+  ],
+  "extra": []
+}

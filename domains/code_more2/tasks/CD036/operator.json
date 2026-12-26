@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "这次要求整批失败就原样退回，帮我评一下选哪个。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换个条件，可以稍后补偿，但得一百毫秒内响应。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "再附一个能推翻推荐的边界场景。"
+  }
+]

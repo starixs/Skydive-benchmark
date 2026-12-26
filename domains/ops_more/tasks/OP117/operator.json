@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这十一条拆成每批最多五条的计划。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这十一条拆成每批最多五条的计划。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "接口限制改成每批三条。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这十一条拆成每批最多五条的计划。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每批写明起止序号，不能漏掉最后一批。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这十一条拆成每批最多五条的计划。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "接口限制改成每批三条。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每批写明起止序号，不能漏掉最后一批。"
+    }
+  ]
+}

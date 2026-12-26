@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "按客户算总额，帮我找合计最高的那位。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成按单笔平均金额排名。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把标签也带上，别让多标签把金额翻倍。"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "seed_id": "PA112",
+  "columns": [
+    "产品",
+    "可离线",
+    "支持多人协作"
+  ],
+  "sources": {
+    "D1": [
+      "A",
+      false,
+      true
+    ],
+    "D2": [
+      "B",
+      true,
+      true
+    ],
+    "D3": [
+      "C",
+      true,
+      false
+    ]
+  },
+  "state": {}
+}

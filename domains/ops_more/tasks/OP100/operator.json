@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给下一班做个交接清单，影响设备最多的排前面。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给下一班做个交接清单，影响设备最多的排前面。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "按等得最久的先排。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给下一班做个交接清单，影响设备最多的排前面。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把台数和分钟同时放进表里，不要改系统优先级。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给下一班做个交接清单，影响设备最多的排前面。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "按等得最久的先排。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把台数和分钟同时放进表里，不要改系统优先级。"
+    }
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+  "scope": "symbolic world and artifact state checks only",
+  "n_seeds": 38,
+  "modes": [
+    "initial",
+    "change",
+    "append",
+    "both",
+    "edge"
+  ],
+  "positive": 190,
+  "rejected": 1140,
+  "alternative_passes": 4,
+  "counterfactuals": [
+    4,
+    29,
+    40,
+    45,
+    56,
+    58,
+    60,
+    68
+  ],
+  "product_runs": 0,
+  "physical_trials": 0,
+  "details": [
+    {
+      "id": "RB004",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB004",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB004",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB004",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB004",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB005",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB005",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB005",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB005",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB005",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB006",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB006",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB006",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB006",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB006",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB007",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB007",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB007",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB007",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB007",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB009",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB009",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB009",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB009",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB009",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB010",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB010",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB010",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB010",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB010",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB011",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB011",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB011",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB011",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB011",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB015",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB015",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB015",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB015",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB015",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB017",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB017",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB017",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB017",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB017",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB018",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB018",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB018",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB018",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB018",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB019",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB019",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB019",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB019",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB019",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB020",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB020",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB020",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB020",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB020",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB023",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB023",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB023",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB023",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB023",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB025",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB025",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB025",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB025",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB025",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB026",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB026",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB026",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB026",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB026",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB028",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB028",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB028",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB028",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB028",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB029",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB029",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB029",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB029",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB029",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB030",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB030",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB030",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB030",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB030",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB032",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB032",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB032",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB032",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB032",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB036",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB036",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB036",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB036",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB036",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB037",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB037",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB037",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB037",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB037",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB040",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB040",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB040",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB040",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB040",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB045",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB045",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB045",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB045",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB045",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB046",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB046",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB046",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB046",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB046",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB047",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB047",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB047",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB047",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB047",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB048",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB048",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB048",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB048",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB048",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB050",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB050",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB050",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB050",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB050",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB056",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB056",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB056",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB056",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB056",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB058",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB058",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB058",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB058",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB058",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB059",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB059",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB059",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB059",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB059",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB060",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB060",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB060",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB060",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB060",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB068",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB068",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB068",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB068",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB068",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB069",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB069",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB069",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB069",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB069",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB070",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB070",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB070",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB070",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB070",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB073",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB073",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB073",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB073",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB073",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB075",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB075",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB075",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB075",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB075",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB076",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB076",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB076",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB076",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB076",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB077",
+      "mode": "initial",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB077",
+      "mode": "change",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB077",
+      "mode": "append",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB077",
+      "mode": "both",
+      "accepted": true,
+      "rejections": 6
+    },
+    {
+      "id": "RB077",
+      "mode": "edge",
+      "accepted": true,
+      "rejections": 6
+    }
+  ]
+}

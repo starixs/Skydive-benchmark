@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "批量查规则时，找不到的地方留个空位。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成只要有缺失就整批报错。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把缺失键对应的原始序号也带上，从一开始数。"
+  }
+]

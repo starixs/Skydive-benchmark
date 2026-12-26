@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把这张表按排序字段从小到大排，原索引跟着走。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "顺序反过来，最大的先放。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "同样大小的两行按原先出现顺序保留。"
+  }
+]

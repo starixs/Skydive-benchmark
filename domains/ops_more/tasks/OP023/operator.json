@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出在册但培训系统里没有的工号。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出在册但培训系统里没有的工号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，找培训表里多出来的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出在册但培训系统里没有的工号。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在对照表里注明每条来自哪份清单。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出在册但培训系统里没有的工号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "反过来，找培训表里多出来的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在对照表里注明每条来自哪份清单。"
+    }
+  ]
+}

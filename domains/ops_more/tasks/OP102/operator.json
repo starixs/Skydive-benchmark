@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看看便携显示器现在有几台能借。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看看便携显示器现在有几台能借。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查扩展坞。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看看便携显示器现在有几台能借。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给设备编号和所在柜号，先别预订。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看看便携显示器现在有几台能借。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查扩展坞。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "给设备编号和所在柜号，先别预订。"
+    }
+  ]
+}

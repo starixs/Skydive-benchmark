@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "补上时段合并，首尾正好接着的也并起来。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先改成只有真正重叠才合。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "输入不一定排好序，结果要按开始时间排列。"
+  }
+]

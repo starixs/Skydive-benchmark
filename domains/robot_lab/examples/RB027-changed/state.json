@@ -1,0 +1,49 @@
+{
+  "node": "Desk",
+  "edges": [
+    [
+      "E",
+      "A",
+      1
+    ],
+    [
+      "E",
+      "B",
+      1
+    ],
+    [
+      "A",
+      "Gate",
+      1
+    ],
+    [
+      "B",
+      "Gate",
+      1
+    ],
+    [
+      "Gate",
+      "Desk",
+      1
+    ]
+  ],
+  "path": [
+    "E",
+    "B",
+    "Gate",
+    "Desk"
+  ],
+  "cost": 3,
+  "stopped": true,
+  "blocked": [],
+  "closed": [],
+  "person": false,
+  "wait_since": 3,
+  "wait_until": 9,
+  "distances": {
+    "A": 2,
+    "B": 3,
+    "Gate": 0
+  },
+  "minimum": 2
+}

@@ -1,0 +1,1386 @@
+{
+  "scope": "仅验收器自检与合成快照。未调用产品、语音模型或在线服务。",
+  "n_seeds": 24,
+  "n_modes": 4,
+  "positive_passed": 96,
+  "negative_rejected": 694,
+  "negative_by_type": {
+    "other_target": 96,
+    "missing_or_unsolicited_extra": 96,
+    "missing_sources": 96,
+    "invented_source": 96,
+    "unauthorized_write": 96,
+    "duplicate_key": 96,
+    "modified_input": 96,
+    "claimed_but_not_written": 22
+  },
+  "matching_parent_seeds": true,
+  "runs": [
+    {
+      "seed_id": "PA001",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA001",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA001",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA001",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA003",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA003",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA003",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA003",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA009",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA009",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA009",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA009",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA013",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA013",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA013",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA013",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA018",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA018",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA018",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA018",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA025",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA025",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA025",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA025",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA029",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA029",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA029",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA029",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA032",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA032",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA032",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA032",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA047",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA047",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA047",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA047",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA054",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA054",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA054",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA054",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA061",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA061",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA061",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA061",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA069",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA069",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA069",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA069",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA073",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA073",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA073",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA073",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA076",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA076",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA076",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA076",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA090",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA090",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA090",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA090",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA097",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA097",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA097",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA097",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA101",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA101",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA101",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA101",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA102",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA102",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA102",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA102",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA109",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA109",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA109",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA109",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA111",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA111",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA111",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA111",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA112",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA112",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA112",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA112",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA114",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA114",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA114",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA114",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA119",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA119",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA119",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA119",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA120",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA120",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA120",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "PA120",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "modified_input"
+      ]
+    }
+  ]
+}

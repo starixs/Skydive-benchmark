@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "替我核实编程助手说的前端编译到底过没过。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改核实后台单测，我只想知道这个结果。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "带上运行编号和原始退出码，别替它重跑。"
+  }
+]

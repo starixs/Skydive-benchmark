@@ -1,0 +1,8 @@
+{
+  "source": "readings.json",
+  "observed": [
+    1.5,
+    3.5,
+    5.5
+  ]
+}

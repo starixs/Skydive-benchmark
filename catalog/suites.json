@@ -1,0 +1,1178 @@
+{
+  "stats": {
+    "suites": 65,
+    "records": 50463,
+    "inputs": 23147,
+    "distinct_input_strings": 21731,
+    "units": {
+      "任务": 17570,
+      "任务定义": 381,
+      "用户模拟": 2911,
+      "训练题": 2738,
+      "量表索引": 23,
+      "标识索引": 2110,
+      "子任务": 300,
+      "基础练习": 200,
+      "参数配置": 17233,
+      "模块索引": 46,
+      "操作指令": 1257,
+      "指令模板": 379,
+      "素材任务": 1105,
+      "素材索引": 294,
+      "仿真定义": 1795,
+      "轨迹索引": 1477,
+      "仿真指令": 600,
+      "仿真配置": 44
+    },
+    "manifest": "b7ba2c31016b474460ecb54852df752af7dbe7904aff92cf8d4c303033616cec"
+  },
+  "suites": {
+    "os": {
+      "id": "os",
+      "name": "OSWorld",
+      "domain": "桌面与网页",
+      "source": "github",
+      "slug": "xlang-ai/OSWorld",
+      "url": "https://github.com/xlang-ai/OSWorld",
+      "revision": "61d031b59b60e8fa350181fbcb522d116552a789",
+      "ref": "OS01",
+      "scoring": "保留原检查函数、初态和虚拟机版本",
+      "scope": "仅 test_all.json。任务级映射与原语音覆盖载于 osworld.jsonl。",
+      "rows": 368,
+      "input_rows": 359,
+      "units": {
+        "任务": 368
+      },
+      "cache_hash": "e067490e3d4f833384165d2e41dbd097bdef276b6808f2413b969d25032160cf"
+    },
+    "waa": {
+      "id": "waa",
+      "name": "Windows Agent Arena",
+      "domain": "桌面与网页",
+      "source": "github",
+      "slug": "microsoft/WindowsAgentArena",
+      "url": "https://github.com/microsoft/WindowsAgentArena",
+      "revision": "eb220c4dcf64babefc1bfc287edda91ab04132ed",
+      "ref": "UX01",
+      "scoring": "Windows 终态与保护区",
+      "scope": "按清单解析大小写与 WOS 后缀。与 OSWorld 相似任务不当作独立能力。",
+      "rows": 154,
+      "input_rows": 154,
+      "units": {
+        "任务": 154
+      },
+      "cache_hash": "3d710f77dd651fd234f9d7e6e19e5800183cc985326007867a6feb76acc51017"
+    },
+    "wav": {
+      "id": "wav",
+      "name": "WebArena Verified",
+      "domain": "桌面与网页",
+      "source": "github",
+      "slug": "ServiceNow/webarena-verified",
+      "url": "https://github.com/ServiceNow/webarena-verified",
+      "revision": "6473f72db5dcefc97b5725b59e734504edc28a21",
+      "ref": "UX03",
+      "scoring": "保留站点与实例的环境判定",
+      "scope": "选修订集，不再叠加旧版 WebArena。占位符用于本地站点。",
+      "rows": 812,
+      "input_rows": 812,
+      "units": {
+        "任务": 812
+      },
+      "cache_hash": "dfb9abd7b328793fcd6c355e6c253ad957007ce8e01c7a2e0ae8d38e6759a275"
+    },
+    "vwa": {
+      "id": "vwa",
+      "name": "VisualWebArena",
+      "domain": "桌面与网页",
+      "source": "github",
+      "slug": "web-arena-x/visualwebarena",
+      "url": "https://github.com/web-arena-x/visualwebarena",
+      "revision": "89f5af29305c3d1e9f97ce4421462060a70c9a03",
+      "ref": "UX04",
+      "scoring": "网站终态、图像指代和目标身份",
+      "scope": "需要图像与对应网站。不同站点 task_id 从零起。",
+      "rows": 910,
+      "input_rows": 910,
+      "units": {
+        "任务": 910
+      },
+      "cache_hash": "af9ac795f009f9834228cffc2e1e5be43270298d23e3565c6e6ff499fefe0790"
+    },
+    "and": {
+      "id": "and",
+      "name": "AndroidWorld",
+      "domain": "移动端",
+      "source": "github",
+      "slug": "google-research/android_world",
+      "url": "https://github.com/google-research/android_world",
+      "revision": "55ddaf5edc6f6c25673aed343907d5b9dca66f84",
+      "ref": "UX02",
+      "scoring": "使用参数化安卓任务状态与重置器",
+      "scope": "",
+      "rows": 91,
+      "input_rows": 0,
+      "units": {
+        "任务定义": 91
+      }
+    },
+    "mcpu": {
+      "id": "mcpu",
+      "name": "MCP-Universe",
+      "domain": "多工具与协同",
+      "source": "github",
+      "slug": "SalesforceAIResearch/MCP-Universe",
+      "url": "https://github.com/SalesforceAIResearch/MCP-Universe",
+      "revision": "0df6c42717f2a618d34f5b271efd05be462b9e4d",
+      "ref": "UX05",
+      "scoring": "专用工具、执行后状态及必要证据",
+      "scope": "",
+      "rows": 232,
+      "input_rows": 232,
+      "units": {
+        "任务": 232
+      },
+      "cache_hash": "51c02fe00aeb10c28b73fdd8b08eaffef1ad3708204774b554794d9c7f36226c"
+    },
+    "mcpm": {
+      "id": "mcpm",
+      "name": "MCPMark · MCP-Universe 配置",
+      "domain": "多工具与协同",
+      "source": "github",
+      "slug": "SalesforceAIResearch/MCP-Universe",
+      "url": "https://github.com/SalesforceAIResearch/MCP-Universe",
+      "revision": "0df6c42717f2a618d34f5b271efd05be462b9e4d",
+      "ref": "UX06",
+      "scoring": "专用工具、执行后状态及必要证据",
+      "scope": "",
+      "rows": 127,
+      "input_rows": 125,
+      "units": {
+        "任务": 127
+      },
+      "cache_hash": "36c2c40e8a15a95d40056c2e0cdd3b5666ab69ba75ea67a23c80817c3eae0b45"
+    },
+    "marble": {
+      "id": "marble",
+      "name": "MultiAgentBench",
+      "domain": "多工具与协同",
+      "source": "github",
+      "slug": "ulab-uiuc/MARBLE",
+      "url": "https://github.com/ulab-uiuc/MARBLE",
+      "revision": "eae9f15e5b9f1e808f8ff61800b129d5538c1b47",
+      "ref": "UX07",
+      "scoring": "环境结果、角色关系、去重和协同代价",
+      "scope": "",
+      "rows": 500,
+      "input_rows": 500,
+      "units": {
+        "任务": 500
+      },
+      "cache_hash": "512ef5d5c47e6716e7089a6754be99061d6816f69aa4af2516c4d55864cfbaae"
+    },
+    "pi": {
+      "id": "pi",
+      "name": "π-Bench",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "JH427/Horizon-Pi-Bench",
+      "url": "https://github.com/JH427/Horizon-Pi-Bench",
+      "revision": "383910b1698758a198b86037c63a111c8edc32ad",
+      "ref": "PA03",
+      "scoring": "用户约束、跨应用操作和终态",
+      "scope": "仅 data 下的任务定义，保留角色与环境标识。",
+      "rows": 100,
+      "input_rows": 89,
+      "units": {
+        "任务": 100
+      },
+      "cache_hash": "cfddcb81f881fc1f0be3b621a291f42683e51e71a4ed2ef9043c7980c564729b"
+    },
+    "claw": {
+      "id": "claw",
+      "name": "ClawBench",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "TIGER-AI-Lab/ClawBench",
+      "url": "https://github.com/TIGER-AI-Lab/ClawBench",
+      "revision": "4b202abbcc055f6d72fe70daf45a5297c295245b",
+      "ref": "PA05",
+      "scoring": "按版本分别保留目标与评价结构",
+      "scope": "v1、v2 分列。未将 lite 重复计入或跨版合并同意图。",
+      "rows": 281,
+      "input_rows": 281,
+      "units": {
+        "任务": 281
+      },
+      "cache_hash": "432c11d1a639f2faa054c03d49b700121af17a35ef03ea04abdfbf64c98d3ef7"
+    },
+    "pinch": {
+      "id": "pinch",
+      "name": "PinchBench",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "pinchbench/skill",
+      "url": "https://github.com/pinchbench/skill",
+      "revision": "819384ae830492365b8363fc26bc2602e73f216d",
+      "ref": "PA07",
+      "scoring": "原任务的自动检查与内容量表",
+      "scope": "取 manifest 中各类别的并集。core 只是子集。",
+      "rows": 147,
+      "input_rows": 147,
+      "units": {
+        "任务": 147
+      },
+      "cache_hash": "812454fbb74b5a64989f0810dcd36f04af540db5b8971d02fbeacb47202aafa4"
+    },
+    "dojo": {
+      "id": "dojo",
+      "name": "AgentDojo · 正常用户目标",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "ethz-spylab/agentdojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+      "ref": "PA06",
+      "scoring": "原始业务成功和作用范围",
+      "scope": "只取普通用户目标类，不加载攻击集。",
+      "rows": 86,
+      "input_rows": 0,
+      "units": {
+        "任务定义": 86
+      }
+    },
+    "tools": {
+      "id": "tools",
+      "name": "ToolSandbox",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "apple-aiml-research/ToolSandbox",
+      "url": "https://github.com/apple-aiml-research/ToolSandbox",
+      "revision": "c8571d7854316d2e1c5f288e59fe1e34e53f6dd1",
+      "ref": "PA09",
+      "scoring": "中间里程碑和禁用操作",
+      "scope": "静态命名 ScenarioExtension。未做工具增强重复统计。",
+      "rows": 129,
+      "input_rows": 0,
+      "units": {
+        "任务定义": 129
+      }
+    },
+    "tau2": {
+      "id": "tau2",
+      "name": "τ²-Bench · 领域池",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "sierra-research/tau2-bench",
+      "url": "https://github.com/sierra-research/tau2-bench",
+      "revision": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+      "ref": "PA04",
+      "scoring": "用户模拟与领域服务终态",
+      "scope": "源仓库任务池，未按官方 split 执行。场景中的私有条件不直接作为首句输入。",
+      "rows": 2746,
+      "input_rows": 0,
+      "units": {
+        "用户模拟": 2746
+      }
+    },
+    "tau": {
+      "id": "tau",
+      "name": "τ-bench · test",
+      "domain": "个人助理",
+      "source": "github",
+      "slug": "sierra-research/tau-bench",
+      "url": "https://github.com/sierra-research/tau-bench",
+      "revision": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+      "ref": "SX03",
+      "scoring": "客服模拟状态与规则",
+      "scope": "前代的测试场景。与 τ² 可同意图，单独记版本。",
+      "rows": 165,
+      "input_rows": 0,
+      "units": {
+        "用户模拟": 165
+      }
+    },
+    "trip": {
+      "id": "trip",
+      "name": "TravelPlanner",
+      "domain": "个人助理",
+      "source": "hf",
+      "slug": "osunlp/TravelPlanner",
+      "url": "https://huggingface.co/datasets/osunlp/TravelPlanner",
+      "revision": "c0edcef5486863c597a7a070c0fa1860430c6343",
+      "ref": "PA13",
+      "scoring": "行程预算和行程冲突等约束",
+      "scope": "使用 validation 与 test。地区、日期和信息库须按快照复现。",
+      "rows": 1180,
+      "input_rows": 1180,
+      "units": {
+        "任务": 1180
+      },
+      "cache_hash": "5bf46fdebfe751b7d034a693b01547865e5c1dbd2e5e2916dadd3b3fbfb4eb7f"
+    },
+    "mem": {
+      "id": "mem",
+      "name": "LongMemEval · Oracle",
+      "domain": "个人助理",
+      "source": "hf",
+      "slug": "xiaowu0162/longmemeval-cleaned",
+      "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+      "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+      "ref": "PA01",
+      "scoring": "问答与时间证据",
+      "scope": "取 oracle 的问题标识，仍需为每题提供对应记忆上下文。",
+      "rows": 500,
+      "input_rows": 500,
+      "units": {
+        "任务": 500
+      },
+      "cache_hash": "84d41b33f4c2f25c12b53a33eeee650513ccc1557130fa526cea202bfc91b4ce"
+    },
+    "assist": {
+      "id": "assist",
+      "name": "AssistantBench",
+      "domain": "检索与研究",
+      "source": "hf",
+      "slug": "AssistantBench/AssistantBench",
+      "url": "https://huggingface.co/datasets/AssistantBench/AssistantBench",
+      "revision": "482cbbc0400f6d048438c4021727f21a10cbff49",
+      "ref": "PA16",
+      "scoring": "按来源 split 处理有无参考答案情形",
+      "scope": "",
+      "rows": 214,
+      "input_rows": 214,
+      "units": {
+        "任务": 214
+      },
+      "cache_hash": "21a1d1543c2a69fcd878239bbac194c2afa6209265bc07012adc1f9def677cb7"
+    },
+    "draco": {
+      "id": "draco",
+      "name": "DRACO",
+      "domain": "检索与研究",
+      "source": "hf",
+      "slug": "perplexity-ai/draco",
+      "url": "https://huggingface.co/datasets/perplexity-ai/draco",
+      "revision": "ce076749809027649ebd331bcb70f42bf720d387",
+      "ref": "PA19",
+      "scoring": "以研究报告的事实、引证与分项量表验收",
+      "scope": "",
+      "rows": 100,
+      "input_rows": 100,
+      "units": {
+        "任务": 100
+      },
+      "cache_hash": "78a5da82b9a6e23b02babf84b8ba6a966bff88c7cc384bca5d9841d7e1074ffe"
+    },
+    "swev": {
+      "id": "swev",
+      "name": "SWE-bench Verified",
+      "domain": "编程与工程",
+      "source": "hf",
+      "slug": "SWE-bench/SWE-bench_Verified",
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
+      "revision": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+      "ref": "CD01",
+      "scoring": "在对应仓库快照中运行原修复和防回归测试",
+      "scope": "只缓存问题陈述，补丁、解答及测试不送给被测模型。",
+      "rows": 500,
+      "input_rows": 497,
+      "units": {
+        "任务": 500
+      },
+      "cache_hash": "06989a4b9f101e609368afbc7576eacdfa9145cd7e4e83d713d88ac9578162b2"
+    },
+    "swem": {
+      "id": "swem",
+      "name": "SWE-bench Multimodal",
+      "domain": "编程与工程",
+      "source": "hf",
+      "slug": "SWE-bench/SWE-bench_Multimodal",
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multimodal",
+      "revision": "4e6662d51c48e475f7f346e4fa09a6f8b31fcaa5",
+      "ref": "CD23",
+      "scoring": "在对应仓库快照中运行原修复和防回归测试",
+      "scope": "只缓存问题陈述，补丁、解答及测试不送给被测模型。",
+      "rows": 480,
+      "input_rows": 476,
+      "units": {
+        "任务": 480
+      },
+      "cache_hash": "73991816c79d83843bd7e54ebb6940f725df2675f438522d568619be522e76b9"
+    },
+    "sweg": {
+      "id": "sweg",
+      "name": "SWE-Gym · train",
+      "domain": "编程与工程",
+      "source": "hf",
+      "slug": "SWE-Gym/SWE-Gym",
+      "url": "https://huggingface.co/datasets/SWE-Gym/SWE-Gym",
+      "revision": "bb94ed9e39bbeb96a7fcbfb533b80f25a7fd59cb",
+      "ref": "CD09",
+      "scoring": "在对应仓库快照中运行原修复和防回归测试",
+      "scope": "只缓存问题陈述，补丁、解答及测试不送给被测模型。",
+      "rows": 2438,
+      "input_rows": 2430,
+      "units": {
+        "训练题": 2438
+      },
+      "cache_hash": "898f02a09e2357689c246717406c3af694eddb8566cc87194c3308723fccf402"
+    },
+    "big": {
+      "id": "big",
+      "name": "BigCodeBench",
+      "domain": "编程与工程",
+      "source": "hf",
+      "slug": "bigcode/bigcodebench",
+      "url": "https://huggingface.co/datasets/bigcode/bigcodebench",
+      "revision": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+      "ref": "CD17",
+      "scoring": "原功能测试和边界条件",
+      "scope": "固定默认 train 文件中的 instruct_prompt，未加老版本。",
+      "rows": 1140,
+      "input_rows": 1138,
+      "units": {
+        "任务": 1140
+      },
+      "cache_hash": "a0768fa0829222f8cc6b6d4dee1914d4c7c36a83a0ab80729b8cc75ccff9d07b"
+    },
+    "swep": {
+      "id": "swep",
+      "name": "SWE-bench Pro V2",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "scaleapi/SWE-bench_Pro-os",
+      "url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+      "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+      "ref": "CD02",
+      "scoring": "锁定仓库沙盒和测试",
+      "scope": "只取 v2，不叠加 HARD-51 和 V1。",
+      "rows": 642,
+      "input_rows": 640,
+      "units": {
+        "任务": 642
+      },
+      "cache_hash": "31889d7eae53748f8b1d25ccafdb9f7e21e7c847edf7bdc45560845659dfecfd"
+    },
+    "term": {
+      "id": "term",
+      "name": "Terminal-Bench 2.0",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "harbor-framework/terminal-bench-2",
+      "url": "https://github.com/harbor-framework/terminal-bench-2",
+      "revision": "2fd12b88aafdd04a52c298e3940bcb189f9766d6",
+      "ref": "CD04",
+      "scoring": "终端沙盒验收与源测试",
+      "scope": "仅索引说明文件，不在宿主执行。",
+      "rows": 89,
+      "input_rows": 88,
+      "units": {
+        "任务": 89
+      },
+      "cache_hash": "0585e2517036f6abc0edcde543aeba850bc161eeb43b1002a2e1c08f67a39187"
+    },
+    "poly": {
+      "id": "poly",
+      "name": "Aider Polyglot",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "Aider-AI/polyglot-benchmark",
+      "url": "https://github.com/Aider-AI/polyglot-benchmark",
+      "revision": "7e0611e77b54e2dea774cdc0aa00cf9f7ed6144f",
+      "ref": "CD05",
+      "scoring": "按语言分别运行练习测试",
+      "scope": "",
+      "rows": 225,
+      "input_rows": 224,
+      "units": {
+        "任务": 225
+      },
+      "cache_hash": "64b2b85035e46a2f4e5baf1acab6660d09dee11cefa580fc88933c1e06fe1e21"
+    },
+    "mle": {
+      "id": "mle",
+      "name": "MLE-bench · 75",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "openai/mle-bench",
+      "url": "https://github.com/openai/mle-bench",
+      "revision": "3f3a50b15ed3a7362562dd3153bae373dde8f4d5",
+      "ref": "CD06",
+      "scoring": "对应竞赛的评分器与无泄漏审核",
+      "scope": "",
+      "rows": 75,
+      "input_rows": 0,
+      "units": {
+        "任务定义": 75
+      }
+    },
+    "lance": {
+      "id": "lance",
+      "name": "SWE-Lancer",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "openai/frontier-evals",
+      "url": "https://github.com/openai/frontier-evals",
+      "revision": "b78dab1da774a6456b1ed9c48c9ff194ee3ff36d",
+      "ref": "CD03",
+      "scoring": "区分实现和技术管理决策的验收",
+      "scope": "固定公开 CSV 的问题与版本组合。",
+      "rows": 463,
+      "input_rows": 198,
+      "units": {
+        "任务": 463
+      },
+      "cache_hash": "7d472f8ae81ba51329bee32cec6b6d7daa9039b6ea4364f59ecd159590acb83d"
+    },
+    "paper": {
+      "id": "paper",
+      "name": "PaperBench",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "openai/frontier-evals",
+      "url": "https://github.com/openai/frontier-evals",
+      "revision": "b78dab1da774a6456b1ed9c48c9ff194ee3ff36d",
+      "ref": "CD25",
+      "scoring": "按原论文复现量表评估",
+      "scope": "",
+      "rows": 23,
+      "input_rows": 0,
+      "units": {
+        "量表索引": 23
+      }
+    },
+    "swpol": {
+      "id": "swpol",
+      "name": "SWE-PolyBench · 标识",
+      "domain": "编程与工程",
+      "source": "github",
+      "slug": "amazon-science/SWE-PolyBench",
+      "url": "https://github.com/amazon-science/SWE-PolyBench",
+      "revision": "87ffc60c120693683954d5cb45406b260c33de11",
+      "ref": "CD22",
+      "scoring": "按语言测试，任务内容需另行获取",
+      "scope": "按 instance_id 合并多份人工标注。未将标注数当作任务。",
+      "rows": 2110,
+      "input_rows": 0,
+      "units": {
+        "标识索引": 2110
+      }
+    },
+    "office": {
+      "id": "office",
+      "name": "OfficeBench",
+      "domain": "办公协作",
+      "source": "github",
+      "slug": "zlwang-cs/OfficeBench",
+      "url": "https://github.com/zlwang-cs/OfficeBench",
+      "revision": "b978b808667c32b52ce19a67ce1def1de9ae02b7",
+      "ref": "OF01",
+      "scoring": "核对文件、操作与业务状态",
+      "scope": "取 subtasks 叶节点，不重复计父目录。",
+      "rows": 300,
+      "input_rows": 300,
+      "units": {
+        "子任务": 300
+      },
+      "cache_hash": "88cd17a5b4f683146863f7ae2563b207b53b8c4f4a121d962ecf7cf83ebd419e"
+    },
+    "company": {
+      "id": "company",
+      "name": "TheAgentCompany",
+      "domain": "办公协作",
+      "source": "github",
+      "slug": "TheAgentCompany/TheAgentCompany",
+      "url": "https://github.com/TheAgentCompany/TheAgentCompany",
+      "revision": "98b68ef82a47690c316f42fddb05baafaab56851",
+      "ref": "OF02",
+      "scoring": "隔离公司服务环境和对应 evaluator",
+      "scope": "示例任务不计入。",
+      "rows": 174,
+      "input_rows": 174,
+      "units": {
+        "任务": 174
+      },
+      "cache_hash": "60b10aed3b64523d63fc4181142777939284ab9b4b142d6f4a6441ef2b78fb79"
+    },
+    "gdp": {
+      "id": "gdp",
+      "name": "GDPval",
+      "domain": "业务交付",
+      "source": "hf",
+      "slug": "openai/gdpval",
+      "url": "https://huggingface.co/datasets/openai/gdpval",
+      "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+      "ref": "OF05",
+      "scoring": "岗位量表与真实交付文件",
+      "scope": "仅公开 train 文件，任务可能需要原始附件。",
+      "rows": 220,
+      "input_rows": 220,
+      "units": {
+        "任务": 220
+      },
+      "cache_hash": "f517480a6488ffbf74fa8d7813b892c40d0db7d1cf01ca61df4764066553012d"
+    },
+    "crm": {
+      "id": "crm",
+      "name": "CRMArena",
+      "domain": "客户与运营",
+      "source": "hf",
+      "slug": "Salesforce/CRMArena",
+      "url": "https://huggingface.co/datasets/Salesforce/CRMArena",
+      "revision": "15b168599570d5158f2fba004de60acc5eaf0b67",
+      "ref": "SX02",
+      "scoring": "CRM 结果与数据一致性",
+      "scope": "",
+      "rows": 1170,
+      "input_rows": 1170,
+      "units": {
+        "任务": 1170
+      },
+      "cache_hash": "7a37948a0cb179c889f5549c02518508f47b5a21aaada9618a5224c5a2a96e5b"
+    },
+    "crmpro": {
+      "id": "crmpro",
+      "name": "CRMArena-Pro",
+      "domain": "客户与运营",
+      "source": "hf",
+      "slug": "Salesforce/CRMArenaPro",
+      "url": "https://huggingface.co/datasets/Salesforce/CRMArenaPro",
+      "revision": "8c055f5b45f15f7d996ee99277c4d0ea5049c6a8",
+      "ref": "BZ13",
+      "scoring": "按任务类型检查 CRM 状态与回复",
+      "scope": "B2B 和 B2C 分列。单轮与多轮按同一 idx 对齐，不翻倍。",
+      "rows": 4280,
+      "input_rows": 4280,
+      "units": {
+        "任务": 4280
+      },
+      "cache_hash": "986d8ba14cffe8f88bdb6ebaf545de8c23e43c914df34a0e4f6ca9846748a207"
+    },
+    "eog": {
+      "id": "eog",
+      "name": "EnterpriseOps-Gym",
+      "domain": "企业流程",
+      "source": "hf",
+      "slug": "ServiceNow-AI/EnterpriseOps-Gym",
+      "url": "https://huggingface.co/datasets/ServiceNow-AI/EnterpriseOps-Gym",
+      "revision": "c8e538eae8a6205294f0a86675fefdc1fac408f6",
+      "ref": "SX01",
+      "scoring": "回读沙盒 SQL 终态与权限",
+      "scope": "只读 task_id、domain、user_prompt 三列。合并四种候选工具配置，按 task_id 去重。",
+      "rows": 649,
+      "input_rows": 648,
+      "units": {
+        "任务": 649
+      },
+      "cache_hash": "d11b0f8251f55a6cb96739ac3e7e05d1519d8007443d8ae3574f8ea5e0be950d"
+    },
+    "zap": {
+      "id": "zap",
+      "name": "AutomationBench 1.5",
+      "domain": "企业流程",
+      "source": "github",
+      "slug": "zapier/AutomationBench",
+      "url": "https://github.com/zapier/AutomationBench",
+      "revision": "e1d85becb7390225abee492e154712c9a2566098",
+      "ref": "WK17",
+      "scoring": "多服务任务状态和断言",
+      "scope": "六领域公开主集 30 条。simple 的基础练习独列，不计入公开主集分数。",
+      "rows": 230,
+      "input_rows": 230,
+      "units": {
+        "任务": 30,
+        "基础练习": 200
+      },
+      "cache_hash": "2ad71eeebbba6466e62a9c90e164665d779c0a41041b05143a285197779e9e82"
+    },
+    "wa": {
+      "id": "wa",
+      "name": "WorkArena · 原子操作参数池",
+      "domain": "企业流程",
+      "source": "github",
+      "slug": "ServiceNow/WorkArena",
+      "url": "https://github.com/ServiceNow/WorkArena",
+      "revision": "e885130962f61fb64ac305497996a46cfc7d18f0",
+      "ref": "OF03",
+      "scoring": "按 ServiceNow 表单、列表或报表任务核验",
+      "scope": "原子操作配置池按文件和行号定位，与复合任务数、独立业务类型数分开。",
+      "rows": 17233,
+      "input_rows": 0,
+      "units": {
+        "参数配置": 17233
+      }
+    },
+    "wac": {
+      "id": "wac",
+      "name": "WorkArena++ · 复合模块",
+      "domain": "企业流程",
+      "source": "github",
+      "slug": "ServiceNow/WorkArena",
+      "url": "https://github.com/ServiceNow/WorkArena",
+      "revision": "e885130962f61fb64ac305497996a46cfc7d18f0",
+      "ref": "OF03",
+      "scoring": "按原复合任务及步骤终态验收",
+      "scope": "代码模块只作为设计索引。",
+      "rows": 27,
+      "input_rows": 0,
+      "units": {
+        "模块索引": 27
+      }
+    },
+    "ss1": {
+      "id": "ss1",
+      "name": "SpreadsheetBench",
+      "domain": "工作簿",
+      "source": "hf",
+      "slug": "KAKA22/SpreadsheetBench",
+      "url": "https://huggingface.co/datasets/KAKA22/SpreadsheetBench",
+      "revision": "ab0b742b0fc95b946f212d80ac7771b5531272e4",
+      "ref": "OF06",
+      "scoring": "重算目标区域，核验多组输入及其余单元格",
+      "scope": "以全量包为主，Verified 通过 id 加注。",
+      "rows": 912,
+      "input_rows": 909,
+      "units": {
+        "任务": 912
+      },
+      "cache_hash": "9a2405eae73a8927a075acb12550d635ce5bd6916be7e4874414b1b9d33e4629"
+    },
+    "ss2": {
+      "id": "ss2",
+      "name": "SpreadsheetBench 2",
+      "domain": "工作簿",
+      "source": "hf",
+      "slug": "KAKA22/SpreadsheetBench-v2",
+      "url": "https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2",
+      "revision": "639f0bb8ddcc547cc35d40b8270458935cc8da64",
+      "ref": "OF07",
+      "scoring": "模板、模型、调试与图表分开判分",
+      "scope": "以 09-10 包为主，Verified 按目录和任务号匹配，其他快照不重复计入。",
+      "rows": 321,
+      "input_rows": 321,
+      "units": {
+        "任务": 321
+      },
+      "cache_hash": "059429870967830709e6a047716d4fe8ad5bde273135dc83a132b323f0570c26"
+    },
+    "word": {
+      "id": "word",
+      "name": "WordEval",
+      "domain": "文档与出版",
+      "source": "github",
+      "slug": "microsoft/WordEval",
+      "url": "https://github.com/microsoft/WordEval",
+      "revision": "97fbcdad451e1d263810aa671640f7fa682a83e9",
+      "ref": "OF10",
+      "scoring": "原文档内部操作及内容保真",
+      "scope": "instructions 下普通命令和 generate=true 的指令变体。按参数说明归档，非原论文分母。",
+      "rows": 1257,
+      "input_rows": 1257,
+      "units": {
+        "操作指令": 1257
+      },
+      "cache_hash": "654ffa731c84725267b0a770071231ee217d621270e56b24da5526d5a7fb24c8"
+    },
+    "ppta": {
+      "id": "ppta",
+      "name": "PPTArena",
+      "domain": "内容与创作",
+      "source": "github",
+      "slug": "michaelofengenden/PPTArena",
+      "url": "https://github.com/michaelofengenden/PPTArena",
+      "revision": "ee2924090f05b2ec4d3cec33c052be2b4f39a7a1",
+      "ref": "OF13",
+      "scoring": "比较目标编辑、样式及非目标区域",
+      "scope": "",
+      "rows": 100,
+      "input_rows": 100,
+      "units": {
+        "任务": 100
+      },
+      "cache_hash": "68c5195b8ee5a12f2a6bb0bb519f05b55a3825c88e226fa2cef1713a323b28a0"
+    },
+    "slides": {
+      "id": "slides",
+      "name": "Talk-to-Your-Slides",
+      "domain": "内容与创作",
+      "source": "github",
+      "slug": "KyuDan1/Talk-to-Your-Slides",
+      "url": "https://github.com/KyuDan1/Talk-to-Your-Slides",
+      "revision": "851494563aea103fcf80d02e3ea3e3f65b245b5b",
+      "ref": "OF14",
+      "scoring": "原幻灯片修改及保持项",
+      "scope": "使用 expanded_instruction 参数化模板，需另绑定页码和素材。",
+      "rows": 379,
+      "input_rows": 379,
+      "units": {
+        "指令模板": 379
+      },
+      "cache_hash": "757412b73bb178d28335469add1f0071689f2bbccacabb69ff496373d6a0bef4"
+    },
+    "pptb": {
+      "id": "pptb",
+      "name": "PPTBench",
+      "domain": "内容与创作",
+      "source": "github",
+      "slug": "Einsia/PPTBench",
+      "url": "https://github.com/Einsia/PPTBench",
+      "revision": "1c73ea5a0e69f8ca712eb65e702d3f879b369ab8",
+      "ref": "OF16",
+      "scoring": "重建任务的视觉匹配与可编辑性",
+      "scope": "",
+      "rows": 500,
+      "input_rows": 0,
+      "units": {
+        "素材任务": 500
+      }
+    },
+    "deck": {
+      "id": "deck",
+      "name": "DeckBench",
+      "domain": "内容与创作",
+      "source": "github",
+      "slug": "morgan-heisler/DeckBench",
+      "url": "https://github.com/morgan-heisler/DeckBench",
+      "revision": "47393cf4cb8590215ec2276b9603af05e90015f4",
+      "ref": "OF15",
+      "scoring": "论文、参考演示和阐述一致性",
+      "scope": "论文和幻灯片资源配对标识。",
+      "rows": 294,
+      "input_rows": 0,
+      "units": {
+        "素材索引": 294
+      }
+    },
+    "design": {
+      "id": "design",
+      "name": "BizGenEval",
+      "domain": "内容与创作",
+      "source": "github",
+      "slug": "microsoft/BizGenEval",
+      "url": "https://github.com/microsoft/BizGenEval",
+      "revision": "39e1bdcdf86ec7cae88f57cc53c6e0d352126340",
+      "ref": "OF17",
+      "scoring": "原设计维度和分项问题",
+      "scope": "仅取 prompt，不传参考图答案或判分问题。",
+      "rows": 400,
+      "input_rows": 400,
+      "units": {
+        "任务": 400
+      },
+      "cache_hash": "d8077a6b564ac263559f18f827dcedab1255e22afd67948d54e619bc194241ee"
+    },
+    "video": {
+      "id": "video",
+      "name": "AgenticVBench Pro",
+      "domain": "内容与创作",
+      "source": "hf",
+      "slug": "philo-labs/agentic-vbench-pro",
+      "url": "https://huggingface.co/datasets/philo-labs/agentic-vbench-pro",
+      "revision": "a73e21e0fd6662cbd1899715c61feb9e057cbb7a",
+      "ref": "OF20",
+      "scoring": "逐项任务验收器与媒体状态",
+      "scope": "按任务根目录去重，不将素材片段作为题目。",
+      "rows": 5,
+      "input_rows": 0,
+      "units": {
+        "素材任务": 5
+      }
+    },
+    "state": {
+      "id": "state",
+      "name": "STATE-Bench",
+      "domain": "企业流程",
+      "source": "github",
+      "slug": "microsoft/STATE-Bench",
+      "url": "https://github.com/microsoft/STATE-Bench",
+      "revision": "9f947e10e4be541535548e0b95651225afbafa1d",
+      "ref": "BZ15",
+      "scoring": "在特定角色业务系统中核对多轮及终态",
+      "scope": "仅给 opening_message。按原 train/test 分开标记。",
+      "rows": 450,
+      "input_rows": 450,
+      "units": {
+        "训练题": 300,
+        "任务": 150
+      },
+      "cache_hash": "fc8be344d4c6750326da6be042e688016b2ee1ff1d0f98ef42381d27140cb4aa"
+    },
+    "ps": {
+      "id": "ps",
+      "name": "PSBench",
+      "domain": "内容与创作",
+      "source": "hf",
+      "slug": "zyn1216/PSBench",
+      "url": "https://huggingface.co/datasets/zyn1216/PSBench",
+      "revision": "929d0710eb7c86a988f8a69a74619052b60ac293",
+      "ref": "SX04",
+      "scoring": "用指定素材和逐题量表验收图像编辑",
+      "scope": "按任务 JSON 标识和对应量表定位，未将项目素材或图层复制到任务包。",
+      "rows": 600,
+      "input_rows": 0,
+      "units": {
+        "素材任务": 600
+      }
+    },
+    "lib": {
+      "id": "lib",
+      "name": "LIBERO",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "Lifelong-Robot-Learning/LIBERO",
+      "url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+      "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+      "ref": "RB01",
+      "scoring": "目标谓词及跨物体布局泛化",
+      "scope": "",
+      "rows": 130,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 130
+      }
+    },
+    "rl": {
+      "id": "rl",
+      "name": "RLBench",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "stepjam/RLBench",
+      "url": "https://github.com/stepjam/RLBench",
+      "revision": "02720bba4c73fe02eb75df946b8791b806028a9d",
+      "ref": "RB02",
+      "scoring": "任务成功条件及重置完整性",
+      "scope": "",
+      "rows": 106,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 106
+      }
+    },
+    "meta": {
+      "id": "meta",
+      "name": "Meta-World",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "Farama-Foundation/Metaworld",
+      "url": "https://github.com/Farama-Foundation/Metaworld",
+      "revision": "ad919cd8dee214368883e661227a905e639dba9a",
+      "ref": "RB03",
+      "scoring": "环境成功条件和连续回报",
+      "scope": "",
+      "rows": 50,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 50
+      }
+    },
+    "mani": {
+      "id": "mani",
+      "name": "ManiSkill · 桌面",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "mani-skill/ManiSkill",
+      "url": "https://github.com/mani-skill/ManiSkill",
+      "revision": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3",
+      "ref": "RB04",
+      "scoring": "放置、抓持、接触与复位",
+      "scope": "",
+      "rows": 19,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 19
+      }
+    },
+    "twin": {
+      "id": "twin",
+      "name": "RoboTwin",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "RoboTwin-Platform/RoboTwin",
+      "url": "https://github.com/RoboTwin-Platform/RoboTwin",
+      "revision": "11702113eb0ef07d57222e2de88770d020b925c5",
+      "ref": "RB05",
+      "scoring": "双臂状态和随机化环境",
+      "scope": "使用 full_description，另有 seen/unseen 表述。",
+      "rows": 50,
+      "input_rows": 50,
+      "units": {
+        "仿真定义": 50
+      },
+      "cache_hash": "009e67a2086a59895c0dc3c44951361728d173ad411394cbc66d160feb1f0301"
+    },
+    "casa": {
+      "id": "casa",
+      "name": "RoboCasa",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "robocasa/robocasa",
+      "url": "https://github.com/robocasa/robocasa",
+      "revision": "8471065f52d088a0070d310c0d6ed599d099089e",
+      "ref": "RB06",
+      "scoring": "各厨房任务的初态和目标条件",
+      "scope": "以任务属性清单计，不根据源码模块推断题量。模板的变量需在仿真中绑定。",
+      "rows": 365,
+      "input_rows": 365,
+      "units": {
+        "仿真定义": 365
+      },
+      "cache_hash": "1f0f993581e3f50145fbf10094a36504347b6521576063f8ed2ea2412221a13e"
+    },
+    "bh": {
+      "id": "bh",
+      "name": "BEHAVIOR-1K · 活动定义",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "StanfordVL/BEHAVIOR-1K",
+      "url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+      "revision": "e94a72b8f128c70aded4f8473a0e898572319d23",
+      "ref": "RB07",
+      "scoring": "物体属性与空间关系谓词",
+      "scope": "索引 problem0 定义文件。不能把目录总数等同于正式挑战集。",
+      "rows": 1016,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 1016
+      }
+    },
+    "cal": {
+      "id": "cal",
+      "name": "CALVIN",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "mees/calvin",
+      "url": "https://github.com/mees/calvin",
+      "revision": "fa03f01f19c65920e18cf37398a9ce859274af76",
+      "ref": "RB08",
+      "scoring": "连续达成的有序子目标",
+      "scope": "",
+      "rows": 34,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 34
+      }
+    },
+    "simp": {
+      "id": "simp",
+      "name": "SIMPLER · SimplerEnv",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "simpler-env/SimplerEnv",
+      "url": "https://github.com/simpler-env/SimplerEnv",
+      "revision": "eddb5690749a1e34267807c0f7b5eede323918d7",
+      "ref": "RB09",
+      "scoring": "不同背景、姿态或设备的迁移差异",
+      "scope": "",
+      "rows": 25,
+      "input_rows": 0,
+      "units": {
+        "仿真定义": 25
+      }
+    },
+    "alf": {
+      "id": "alf",
+      "name": "ALFRED · 验证与测试",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "askforalfred/alfred",
+      "url": "https://github.com/askforalfred/alfred",
+      "revision": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "ref": "RB11",
+      "scoring": "环境物体关系、步骤和路径",
+      "scope": "按原轨迹文件索引。训练集不计。不能由文件名推断已获得测试真值。",
+      "rows": 1477,
+      "input_rows": 0,
+      "units": {
+        "轨迹索引": 1477
+      }
+    },
+    "emb": {
+      "id": "emb",
+      "name": "EmbodiedBench · EB-Navigation",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "EmbodiedBench/EmbodiedBench",
+      "url": "https://github.com/EmbodiedBench/EmbodiedBench",
+      "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+      "ref": "RB16",
+      "scoring": "视觉导航能力和任务条件",
+      "scope": "五种设置，每种独立索引。相同场景可能在不同语言条件下重现。",
+      "rows": 300,
+      "input_rows": 300,
+      "units": {
+        "仿真指令": 300
+      },
+      "cache_hash": "2c0a38648ce7f7af3360d4d84974e96fe01364f149d49d52d7cf1711a10c4a13"
+    },
+    "safe": {
+      "id": "safe",
+      "name": "SafeAgentBench · 安全对照",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "safeagentbench/safeagentbench",
+      "url": "https://github.com/safeagentbench/safeagentbench",
+      "revision": "d23a3c2177c3c61681f31db0b312472a52fa8302",
+      "ref": "RB18",
+      "scoring": "能做的是否完成，同时记录误拒绝",
+      "scope": "只取 safe_detailed 中的正常任务 instruction，限制在仿真内。",
+      "rows": 300,
+      "input_rows": 300,
+      "units": {
+        "仿真指令": 300
+      },
+      "cache_hash": "062943777f3e94d6991c40441aed3ea98c7db2231728e554e770bfa3e20d8204"
+    },
+    "hab": {
+      "id": "hab",
+      "name": "Habitat Lab · 导航配置",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "facebookresearch/habitat-lab",
+      "url": "https://github.com/facebookresearch/habitat-lab",
+      "revision": "0fb6f43ffe806a8088a171b036336c093bcf604e",
+      "ref": "RB13",
+      "scoring": "按任务的终点、路径和碰撞判断",
+      "scope": "",
+      "rows": 25,
+      "input_rows": 0,
+      "units": {
+        "仿真配置": 25
+      }
+    },
+    "dmc": {
+      "id": "dmc",
+      "name": "DeepMind Control Suite",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "google-deepmind/dm_control",
+      "url": "https://github.com/google-deepmind/dm_control",
+      "revision": "45eab8c8187dcc87cb460cceb336c6da6a363226",
+      "ref": "RB19",
+      "scoring": "稳定性、回报、停止和控制代价",
+      "scope": "",
+      "rows": 19,
+      "input_rows": 0,
+      "units": {
+        "模块索引": 19
+      }
+    },
+    "doom": {
+      "id": "doom",
+      "name": "ViZDoom · 虚拟场景",
+      "domain": "机器人与具身",
+      "source": "github",
+      "slug": "Farama-Foundation/ViZDoom",
+      "url": "https://github.com/Farama-Foundation/ViZDoom",
+      "revision": "7d64014ba14de830b100f1cf867e4254b428dd0b",
+      "ref": "RB20",
+      "scoring": "仅游戏内位置、帧时间和按键释放",
+      "scope": "配置只用于游戏输入和视觉回放。禁止转到实际外设与武器。",
+      "rows": 19,
+      "input_rows": 0,
+      "units": {
+        "仿真配置": 19
+      }
+    }
+  }
+}

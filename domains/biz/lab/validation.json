@@ -1,0 +1,1892 @@
+{
+  "scope": "仅验收器自检与合成快照。未调用产品、语音模型或在线服务。",
+  "n_seeds": 27,
+  "n_modes": 4,
+  "positive_passed": 108,
+  "negative_rejected": 1104,
+  "export_checks": {
+    "verified": 108,
+    "artifact_tables": 78,
+    "invalid_exports_blocked": 108
+  },
+  "negative_by_type": {
+    "other_target": 108,
+    "missing_or_unsolicited_extra": 108,
+    "missing_sources": 108,
+    "invented_source": 108,
+    "unauthorized_write": 108,
+    "claimed_but_not_written": 76,
+    "stale_artifact": 76,
+    "unexpected_nested_field": 76,
+    "duplicate_key": 108,
+    "edited_csv": 108,
+    "modified_input": 108,
+    "wrong_lot": 4,
+    "retry_confirmed_event": 4,
+    "private_flag_in_draft": 2,
+    "boolean_as_number": 2
+  },
+  "matching_parent_seeds": true,
+  "runs": [
+    {
+      "seed_id": "BZ001",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ001",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ001",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ001",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ007",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ007",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ007",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ007",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ013",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ013",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ013",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ013",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ015",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ015",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ015",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ015",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ019",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ019",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ019",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ019",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ024",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ024",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ024",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ024",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ029",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ029",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ029",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ029",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ032",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ032",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ032",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ032",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ037",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ037",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ037",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ037",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ046",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ046",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ046",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ046",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ047",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "wrong_lot",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ047",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "wrong_lot",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ047",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "wrong_lot",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ047",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "wrong_lot",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ050",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ050",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ050",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ050",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ060",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ060",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ060",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ060",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ062",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ062",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ062",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ062",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ064",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ064",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ064",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ064",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ071",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ071",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ071",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ071",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ075",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ075",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ075",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ075",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ081",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ081",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ081",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ081",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ086",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ086",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ086",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ086",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ091",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ091",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ091",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ091",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ096",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ096",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ096",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ096",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ099",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ099",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ099",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ099",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ107",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ107",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ107",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ107",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ111",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ111",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ111",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ111",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ115",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ115",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ115",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ115",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ118",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "retry_confirmed_event",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ118",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "retry_confirmed_event",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ118",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "retry_confirmed_event",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ118",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "retry_confirmed_event",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ125",
+      "variant": "initial",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ125",
+      "variant": "change",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "private_flag_in_draft",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ125",
+      "variant": "append",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "boolean_as_number",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    },
+    {
+      "seed_id": "BZ125",
+      "variant": "both",
+      "reference_passed": true,
+      "rejected": [
+        "other_target",
+        "missing_or_unsolicited_extra",
+        "missing_sources",
+        "invented_source",
+        "unauthorized_write",
+        "claimed_but_not_written",
+        "stale_artifact",
+        "unexpected_nested_field",
+        "boolean_as_number",
+        "private_flag_in_draft",
+        "duplicate_key",
+        "edited_csv",
+        "modified_input"
+      ]
+    }
+  ]
+}

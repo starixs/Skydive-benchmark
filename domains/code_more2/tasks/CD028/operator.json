@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "补个缓存快到期时还能命中的测试。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成正好到期那一刻必须失效。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "整个测试用假时钟，别真的让程序等。"
+  }
+]

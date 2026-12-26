@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "给订单模型加去重，同一单只保留最早那版。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "改成保留最新版，用最后一次更新的金额。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "同一批数据再跑一次，行数不能变多。",
+    "event": "append"
+  }
+]

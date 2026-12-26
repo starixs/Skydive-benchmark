@@ -1,0 +1,16 @@
+{
+  "seed": "RB027",
+  "mode": "changed",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "active_goal": true,
+    "explicit_stop": true,
+    "yield": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "completed"
+}

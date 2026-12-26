@@ -1,0 +1,5 @@
+{
+  "endpoint": "file",
+  "value": "logs/48",
+  "destination": "report.txt"
+}

@@ -1,0 +1,7 @@
+{
+  "source": "triggers.json",
+  "observed": [
+    "macOS",
+    "windows"
+  ]
+}

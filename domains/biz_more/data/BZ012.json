@@ -1,0 +1,32 @@
+{
+  "seed_id": "BZ012",
+  "category": "CRM 入组台账",
+  "columns": [
+    "入组",
+    "已完成试用",
+    "已成交"
+  ],
+  "sources": {
+    "A": [
+      "本月",
+      true,
+      true
+    ],
+    "B": [
+      "本月",
+      true,
+      false
+    ],
+    "C": [
+      "本月",
+      false,
+      false
+    ],
+    "D": [
+      "上月",
+      true,
+      true
+    ]
+  },
+  "state": {}
+}

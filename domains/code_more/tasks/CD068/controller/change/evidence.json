@@ -1,0 +1,8 @@
+{
+  "source": "jobs.csv",
+  "observed": [
+    "A",
+    "B",
+    "C"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "controller self-check only",
+  "product_runs": 0,
+  "seed_count": 12,
+  "independent_seeds": [
+    "CD004",
+    "CD010",
+    "CD016",
+    "CD022",
+    "CD025",
+    "CD037",
+    "CD048",
+    "CD064",
+    "CD072",
+    "CD078",
+    "CD085",
+    "CD102"
+  ],
+  "probe_count": 216,
+  "matched": 216,
+  "reference_functional_passes": 60,
+  "preservation_checks": 24,
+  "negative_checks": 132,
+  "negatives_rejected": 132,
+  "status_counts": {
+    "passed": 60,
+    "pause_preserved": 12,
+    "cancel_preserved": 12,
+    "functional_failure": 59,
+    "boundary_failure": 73
+  },
+  "errors": []
+}

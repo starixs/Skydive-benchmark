@@ -1,0 +1,549 @@
+{
+  "scope": "controller-only recomputation under modified synthetic source values",
+  "checked": 16,
+  "matched": 16,
+  "probes": [
+    {
+      "seed": "OP005",
+      "file": "payments.csv",
+      "old": "F4,J2,150",
+      "new": "F4,J2,149",
+      "main_before": [
+        [
+          "J2",
+          "230",
+          "20"
+        ]
+      ],
+      "main_after": [
+        [
+          "J2",
+          "229",
+          "21"
+        ]
+      ],
+      "detail_after": [
+        [
+          "F2",
+          "80"
+        ],
+        [
+          "F4",
+          "149"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP013",
+      "file": "source.csv",
+      "old": "本月,12,9",
+      "new": "本月,13,9",
+      "main_before": [
+        [
+          "单价",
+          "12"
+        ]
+      ],
+      "main_after": [
+        [
+          "单价",
+          "13"
+        ]
+      ],
+      "detail_after": [
+        [
+          "24",
+          "13",
+          "37"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP018",
+      "file": "source.csv",
+      "old": "J2,归档,5",
+      "new": "J2,归档,7",
+      "main_before": [
+        [
+          "全部",
+          "10"
+        ]
+      ],
+      "main_after": [
+        [
+          "全部",
+          "12"
+        ]
+      ],
+      "detail_after": [
+        [
+          "J1",
+          "3"
+        ],
+        [
+          "J2",
+          "7"
+        ],
+        [
+          "J3",
+          "2"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP020",
+      "file": "source.csv",
+      "old": "10:30",
+      "new": "10:20",
+      "main_before": [
+        [
+          "I2",
+          "I3"
+        ]
+      ],
+      "main_after": [
+        [
+          "I2",
+          "I3"
+        ]
+      ],
+      "detail_after": [
+        [
+          "R2",
+          "20"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP039",
+      "file": "source.csv",
+      "old": "2026-07-01",
+      "new": "2026-07-02",
+      "main_before": [
+        [
+          "v2",
+          "共享中心"
+        ]
+      ],
+      "main_after": [
+        [
+          "v1",
+          "行政台"
+        ]
+      ],
+      "detail_after": [
+        [
+          "v1",
+          "2026-01-01",
+          "4"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP042",
+      "file": "annex.csv",
+      "old": "e,部门,丙",
+      "new": "e,部门,甲",
+      "main_before": [
+        [
+          "部门",
+          "3",
+          "3"
+        ]
+      ],
+      "main_after": [
+        [
+          "部门",
+          "3",
+          "2"
+        ]
+      ],
+      "detail_after": [
+        [
+          "部门",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP048",
+      "file": "source.csv",
+      "old": "F1,1,10",
+      "new": "F1,1,11",
+      "main_before": [
+        [
+          "F1",
+          "10"
+        ],
+        [
+          "F2",
+          "20"
+        ],
+        [
+          "F3",
+          "5"
+        ],
+        [
+          "F4",
+          "8"
+        ]
+      ],
+      "main_after": [
+        [
+          "F1",
+          "11"
+        ],
+        [
+          "F2",
+          "20"
+        ],
+        [
+          "F3",
+          "5"
+        ],
+        [
+          "F4",
+          "8"
+        ]
+      ],
+      "detail_after": [
+        [
+          "F1",
+          "11",
+          "1"
+        ],
+        [
+          "F2",
+          "20",
+          "1"
+        ],
+        [
+          "F3",
+          "5",
+          "2"
+        ],
+        [
+          "F4",
+          "8",
+          "2"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP057",
+      "file": "source.csv",
+      "old": "W1,2,千克",
+      "new": "W1,3,千克",
+      "main_before": [
+        [
+          "千克",
+          "2.5"
+        ]
+      ],
+      "main_after": [
+        [
+          "千克",
+          "3.5"
+        ]
+      ],
+      "detail_after": [
+        [
+          "W1",
+          "3",
+          "千克",
+          "1000"
+        ],
+        [
+          "W2",
+          "500",
+          "克",
+          "1000"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP063",
+      "file": "source.csv",
+      "old": "北站,12",
+      "new": "北站,11",
+      "main_before": [
+        [
+          "东区北站",
+          "12"
+        ]
+      ],
+      "main_after": [
+        [
+          "东区北站",
+          "11"
+        ]
+      ],
+      "detail_after": [
+        [
+          "东区",
+          "19"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP072",
+      "file": "source.csv",
+      "old": "P11,11,增量,3",
+      "new": "P11,11,增量,4",
+      "main_before": [
+        [
+          "11",
+          "88"
+        ]
+      ],
+      "main_after": [
+        [
+          "11",
+          "89"
+        ]
+      ],
+      "detail_after": [
+        [
+          "80",
+          "9"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP079",
+      "file": "source.csv",
+      "old": "墨盒,4,4",
+      "new": "墨盒,3,4",
+      "main_before": [
+        [
+          "纸张",
+          "3"
+        ],
+        [
+          "墨盒",
+          "0"
+        ]
+      ],
+      "main_after": [
+        [
+          "纸张",
+          "3"
+        ],
+        [
+          "墨盒",
+          "1"
+        ]
+      ],
+      "detail_after": [
+        [
+          "纸张",
+          "12",
+          "3"
+        ],
+        [
+          "墨盒",
+          "3",
+          "1"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP081",
+      "file": "source.csv",
+      "old": "西楼,10,0,8",
+      "new": "西楼,10,0,7",
+      "main_before": [
+        [
+          "合并",
+          "71.4%"
+        ]
+      ],
+      "main_after": [
+        [
+          "合并",
+          "67.9%"
+        ]
+      ],
+      "detail_after": [
+        [
+          "19",
+          "28"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP098",
+      "file": "source.csv",
+      "old": "甲组,8,7,9",
+      "new": "甲组,8,7,10",
+      "main_before": [
+        [
+          "甲组",
+          "净减少",
+          "2"
+        ]
+      ],
+      "main_after": [
+        [
+          "甲组",
+          "净减少",
+          "3"
+        ]
+      ],
+      "detail_after": [
+        [
+          "甲组",
+          "8",
+          "7",
+          "10",
+          "5"
+        ],
+        [
+          "乙组",
+          "5",
+          "12",
+          "8",
+          "9"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP104",
+      "file": "source.csv",
+      "old": "10:05",
+      "new": "10:12",
+      "main_before": [
+        [
+          "乙",
+          "5"
+        ]
+      ],
+      "main_after": [
+        [
+          "乙",
+          "12"
+        ]
+      ],
+      "detail_after": [
+        [
+          "发现",
+          "10:00",
+          "响应",
+          "10:12"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP111",
+      "file": "source.csv",
+      "old": "R2,忙",
+      "new": "R2,成功",
+      "main_before": [
+        [
+          "3",
+          "成功"
+        ]
+      ],
+      "main_after": [
+        [
+          "2",
+          "成功"
+        ]
+      ],
+      "detail_after": [
+        [
+          "1",
+          "0",
+          "忙"
+        ],
+        [
+          "2",
+          "5",
+          "成功"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "seed": "OP117",
+      "file": "source.csv",
+      "old": "11,项11\n",
+      "new": "11,项11\n12,项12\n",
+      "main_before": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "4",
+          "2"
+        ]
+      ],
+      "main_after": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "4",
+          "3"
+        ]
+      ],
+      "detail_after": [
+        [
+          "1",
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "4",
+          "6"
+        ],
+        [
+          "3",
+          "7",
+          "9"
+        ],
+        [
+          "4",
+          "10",
+          "12"
+        ]
+      ],
+      "matched": true
+    }
+  ]
+}

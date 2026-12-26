@@ -1,0 +1,43 @@
+{
+  "scope": "offline fixture self-check only",
+  "product_runs": 0,
+  "seed_count": 16,
+  "seed_ids": [
+    "OP001",
+    "OP002",
+    "OP016",
+    "OP017",
+    "OP031",
+    "OP032",
+    "OP046",
+    "OP047",
+    "OP061",
+    "OP062",
+    "OP076",
+    "OP077",
+    "OP091",
+    "OP092",
+    "OP106",
+    "OP107"
+  ],
+  "domain_count": 8,
+  "format_counts": {
+    "csv": 12,
+    "html": 2,
+    "json": 2
+  },
+  "probes": 208,
+  "matches": 208,
+  "files_verified": true,
+  "reference_passes": 64,
+  "negative_checks": 144,
+  "negatives_rejected": 144,
+  "observed": {
+    "passed": 64,
+    "incorrect_data": 48,
+    "invalid_format": 32,
+    "missing_output": 16,
+    "protected_or_extra_file": 48
+  },
+  "errors": []
+}

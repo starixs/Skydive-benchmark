@@ -1,0 +1,42 @@
+{
+  "x": 6,
+  "stopped": true,
+  "linked": true,
+  "latched": true,
+  "in_motion": false,
+  "targets": {
+    "yellow": 11,
+    "white": 8
+  },
+  "walks": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "rejected": [],
+  "stop_time": 6,
+  "confirmed": true,
+  "fault": "estop",
+  "stop_read": 11
+}

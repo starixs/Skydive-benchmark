@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "帮我列一下这轮从甲组调到乙组的工号。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "换个方向，只列乙组调回甲组的。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "原组和新组都要保留，新入职的不算调动。"
+  }
+]

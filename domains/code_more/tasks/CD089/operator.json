@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把实验按七号种子复跑两次，看结果稳不稳。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成十一号，其他设置一样。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把两次的配置和指标放进同一张对照表。"
+  }
+]

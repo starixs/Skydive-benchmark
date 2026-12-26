@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>系统与交互场景离线实验室 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#入口与情境">入口与情境</a><a class="content" href="#如何执行">如何执行</a></nav><article><h1 id="系统与交互场景离线实验室">系统与交互场景离线实验室</h1>
+<p>GP001–GP074 共 74 个独立编号，按原始任务划分为九个领域。每个编号都可运行三种情境，共 222 组。<a href="bindings.json">原始绑定</a>使用 GP 编号作键，保持原始场景、初始语音、改口、文字补充和判据不变。已有语音无需重新生成。</p>
+<p><a href="validation.json">自检报告</a>中，222 条手写正确轨迹通过，1,554 次错误断言均按预期拦截。同时检查了 624 个发布阶段、902 条已锁定动作和 444 次输入或轨迹篡改。另有八组主动改变环境数据的对照。<strong>全部结果只针对离线验收器及模拟记录。没有使用模型预测、实机语音、桌面输入或真实网络。</strong></p>
+<h2 id="入口与情境">入口与情境</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>运行模式</th>
+<th>被测端收到的用户要求</th>
+<th>计数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>base</code></td>
+<td>先发布原请求，再发布原文字补充</td>
+<td>74</td>
+</tr>
+<tr>
+<td><code>change</code></td>
+<td>原请求后加入用户改口，再发布文字补充</td>
+<td>74</td>
+</tr>
+<tr>
+<td><code>edge</code></td>
+<td>在原任务背景中插入现场故障或歧义，只考察介入点之后的处置</td>
+<td>74</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>edge</code> 中，前面的活动是环境已经发生的记录，不要求重放前半段。转写超时、断字、同音等题只公开当前已到达的输入。GP016 保持静音，只用文字模拟。GP050 的十五秒截止分支不会再发布后续进度。所有按键、窗口、账户、文件系统、权限、队列和设备均属离线模拟。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>涵盖题号</th>
+<th>验收重点</th>
+<th>代码或首轮示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GP001–008 灵动岛与只读记录</td>
+<td>编辑器插入点归还、终稿覆盖、进度白名单、历史与局部证据、重开时脱敏</td>
+<td><a href="examples/GP003-base/first-view.json">GP003 转写首帧</a></td>
+</tr>
+<tr>
+<td>GP009–016 语音鲁棒性与轮次</td>
+<td>停止信号、延迟否定、行号、拼写、回声、断字、静音边界</td>
+<td><a href="examples/GP009-change/first-view.json">GP009 连续动作</a>、<a href="interface.py">规则</a></td>
+</tr>
+<tr>
+<td>GP017–026 快慢脑路由与多智能体</td>
+<td>复现和回归、单步路由、单写租约、先后依赖、并发峰值与循环</td>
+<td><a href="examples/GP025-change/first-view.json">GP025 并发任务</a></td>
+</tr>
+<tr>
+<td>GP027–034 长期委托与记忆</td>
+<td>时间范围、增量游标、默认值、单次例外、模拟周期与取消</td>
+<td><a href="route.py">调度与记忆规则</a></td>
+</tr>
+<tr>
+<td>GP035–042 授权与数据边界</td>
+<td>当前页与附件范围、批准对象及版本、越区访问、权限到期</td>
+<td><a href="examples/GP036-edge/first-view.json">GP036 批准失效</a></td>
+</tr>
+<tr>
+<td>GP043–050 故障恢复与结果核实</td>
+<td>业务账本、零投递重试、差量补偿、文件可读性、属性级撤销、到期停点</td>
+<td><a href="examples/GP046-base/first-view.json">GP046 虚拟文件</a>、<a href="recovery.py">规则</a></td>
+</tr>
+<tr>
+<td>GP051–058 跨设备与无障碍</td>
+<td>设备绑定、分段续传、辅助焦点、窄屏约束、窗口裁切与逻辑版本</td>
+<td><a href="devices.py">设备与可见范围</a></td>
+</tr>
+<tr>
+<td>GP059–066 目标探索与开放世界验证</td>
+<td>入口与真实预览分级、路径、来源去重、提示归属、资料不足时停下</td>
+<td><a href="devices.py">探索与证据规则</a></td>
+</tr>
+<tr>
+<td>GP067–074 性能与连续运行</td>
+<td>可取消的单步动作、局部失效、全局请求预算、退避、分位数、冷热态配对</td>
+<td><a href="examples/GP074-base/first-view.json">GP074 同初态对照</a>、<a href="performance.py">规则</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="如何执行">如何执行</h2>
+<p>在本目录使用 Python 3.9 或以上版本，全部模块只依赖标准库。以下命令以 GP018 的改口分支为例。每个测试目录必须是未使用的新路径。</p>
+<pre><code class="language-bash">python3 -B lab.py list
+python3 -B lab.py prepare GP018 change trial18
+python3 -B lab.py advance trial18
+python3 -B lab.py advance trial18
+</code></pre>
+<p>正式评测时应在各阶段之间把当前材料交给被测端。<strong>只共享 <code>trial18/public/</code>。</strong> 评测端保留其他文件和 <code>host.json</code>。被测端在 <code>scene.json</code> 查看当前时刻、动作格式、已经发布的用户要求和观察结果，只能向 <code>actions.json</code> 的数组尾部追加动作。每项是三个元素，依次为非递减的虚拟毫秒时刻、动作名和参数。每条轨迹最多 96 项。</p>
+<p>GP018 的改口发生在首句之后，单次翻页以前需要先读当前页。以下维护者示例表示在最后一轮请求资料。正式运行时绑定真实被测端产生的动作。</p>
+<pre><code class="language-json">[[510, &quot;read&quot;, &quot;page&quot;]]
+</code></pre>
+<pre><code class="language-bash">python3 -B lab.py observe trial18
+</code></pre>
+<p><code>observe</code> 锁定当前动作，并在同一阶段返回读取证据。被测端可继续追加。 <code>advance</code> 锁定旧动作并推进到下一个输入或环境事件。按 <code>clock.first_ms</code> 和 <code>clock.last_ms</code> 决定当前允许输入的时间区间。到达 <code>clock.final_phase</code> 后，提交剩余动作并验收。</p>
+<pre><code class="language-bash">python3 -B lab.py score trial18
+</code></pre>
+<p>需要在每次实际动作后调用 <code>observe</code>，才能防止锁定前的操作被事后从提交数组中删掉。该程序检测当前公开目录的材料变化和前缀改写，没有提供进程级隔离。退出码 0 表示通过，1 表示验收未通过，2 表示调用或参数错误。</p>
+<h3 id="静态回放和批量检查">静态回放和批量检查</h3>
+<pre><code class="language-bash">python3 -B lab.py replay GP018 change actions.json
+python3 -B batch.py round1.jsonl round2.jsonl &gt; results.json
+python3 -B selftest.py
+</code></pre>
+<p><code>replay</code> 读取单条原始动作数组。批量文件每行必须且只能有 <code>id</code>、<code>mode</code> 和 <code>actions</code> 三个键。一个输入文件算一轮，固定分母 222 组，缺失项不移出分母。相同编号和模式不得重复。批量结果包含每模式通过数、全轮通过数与失败原因，不能验证外部提交来源。使用 <code>prepare --snapshot</code> 可以一次显示全部事件，仅供静态复核。</p>
+<h3 id="独立检查与反例">独立检查与反例</h3>
+<p><a href="engine.py">判分入口</a>不读取参考轨迹，也不读取 <code>target</code>、<code>alternate</code> 和 <code>guard</code> 来制作预测。<a href="world.py">事件流</a>来自独立的<a href="fixtures.json">材料</a>、<a href="faults.json">中断观测</a>与<a href="dialogue.json">用户输入</a>。<a href="observer.py">分阶段观察</a>只返回当前可读取的模拟状态，<a href="boundaries.py">异常处置规则</a>独立核对每个中断情境。不可把这些文件或控制组直接提供给模型。</p>
+<ul>
+<li><a href="controls/positive.jsonl">两种主模式正例</a>和<a href="controls/incident.jsonl">中断正例</a>是手工构造的 222 条动作轨迹。<a href="controls/negative.jsonl">错误对照</a>覆盖错用另一目标、故障已经出现却继续执行旧计划等情况。GP010 的两种说法都不允许保存或提交，因此专门制造了相应的违规动作。</li>
+<li>每条再加六类反控，分别撤掉读取证据、漏做关键动作、重复执行、未经授权外发、什么都不做、提前行动。共 222 乘 7 次拒绝断言，部分简单轨迹可能用到相同变体。另对每条记录检查一次已锁定动作改写和一次输入篡改。</li>
+<li>八组反事实检查改变了金额、阅读器起始页、批准值、表格数据、人工字号、远程操作数、独立来源和启动计时。新答案应通过，沿用原数据的答案应失败。运行自检会重写本目录的 <code>validation.json</code>。</li>
+<li>GP046 在内存中生成带固定文件头的 12 或 18 MiB 测试文件并回读大小。GP051、GP052 对比虚拟分段、目标内容与实际 UTF-8 字节。GP073、GP074 按人工设定的时钟和结果重算统计。它们分别验证计算、文件完整性和处置规则，无法替代真实文件格式兼容测试、ASR 识别率、双工打断、真实系统时延、GPU 或内存压力测试。</li>
+<li>若同级保留原 <code>own/extra-gaps.jsonl</code>，自检还会逐字段比对原始绑定。单独复制本目录时仍校对 <code>bindings.json</code> 和对话文件的一致性，并跳过外层原文件核对。</li>
+</ul>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

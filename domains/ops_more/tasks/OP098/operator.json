@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "本周哪个组剩的单子最多，帮我算一下。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "本周哪个组剩的单子最多，帮我算一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看哪个组把积压降下来了。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "本周哪个组剩的单子最多，帮我算一下。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "两组都列期初、流入、解决和期末，先别推送。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "本周哪个组剩的单子最多，帮我算一下。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看哪个组把积压降下来了。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "两组都列期初、流入、解决和期末，先别推送。"
+    }
+  ]
+}

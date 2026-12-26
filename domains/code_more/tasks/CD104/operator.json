@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "先帮我审这次对旧配置的兼容性。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换个重点，只看空选项会不会把数据全导出去。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "在本地评审稿里给个最小输入和实际后果。"
+  }
+]

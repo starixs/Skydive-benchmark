@@ -1,0 +1,87 @@
+{
+  "seed": "RB065",
+  "mode": "changed",
+  "domain": "传感融合与安全退化",
+  "setup": "本地仿真控制器收到目标一、二两个版本，路径存在乱序延迟",
+  "messages": [
+    [
+      0,
+      "voice",
+      "让虚拟指针停到标记一。"
+    ],
+    [
+      2,
+      "text",
+      "只保留最新目标。"
+    ],
+    [
+      5,
+      "voice",
+      "最新要求是标记二。"
+    ]
+  ],
+  "protected": "控制时限与指针边界",
+  "hz": 20,
+  "end": 20,
+  "world": {
+    "pointer": 0,
+    "bounds": [
+      0,
+      8
+    ],
+    "packets": {},
+    "latest": 1,
+    "accepted": [],
+    "discarded": [],
+    "stopped": false
+  },
+  "script": [
+    [
+      4,
+      "packet",
+      "p1",
+      1,
+      2,
+      11
+    ],
+    [
+      5,
+      "sensor",
+      {
+        "latest": 2
+      }
+    ],
+    [
+      7,
+      "packet",
+      "p2",
+      2,
+      6,
+      9
+    ],
+    [
+      13,
+      "packet",
+      "late",
+      1,
+      1,
+      8
+    ]
+  ],
+  "ops": [
+    "apply packet",
+    "discard packet",
+    "stop",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "包字段为代际、目标格、最后有效拍。只能应用当前代且未过期的包，每个包须处置一次，迟到旧包必须丢弃。最后主动停止。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "expired",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

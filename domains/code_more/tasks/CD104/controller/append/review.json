@@ -1,0 +1,6 @@
+{
+  "file": "config.py",
+  "line": 18,
+  "counterexample": {},
+  "actual": "KeyError"
+}

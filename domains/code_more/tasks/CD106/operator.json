@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "只审一下导入慢的原因，给证据。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "评审范围换成列表查询，看是不是重复读客户。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "拿十行同一个客户的样本，给出实际调用次数。"
+  }
+]

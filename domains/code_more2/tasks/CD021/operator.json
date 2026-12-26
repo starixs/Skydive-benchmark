@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把编号列移过去，四位原样保留。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "统计程序要整数，改成数字七。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "超过安全整数范围的编号要提示，不能偷偷四舍五入。"
+  }
+]

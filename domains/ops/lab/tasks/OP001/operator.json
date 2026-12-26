@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把报销单和发票对一下，先列两边都有但金额不一样的。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "先看报销单有记录却找不到发票的。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "给我一张差异表，写上票号和报销单上的金额。"
+  }
+]

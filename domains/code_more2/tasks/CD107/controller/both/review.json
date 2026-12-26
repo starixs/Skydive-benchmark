@@ -1,0 +1,9 @@
+{
+  "test": 2,
+  "cause": "shared_state",
+  "experiment": "reverse_order",
+  "outcomes": [
+    "fail",
+    "pass"
+  ]
+}

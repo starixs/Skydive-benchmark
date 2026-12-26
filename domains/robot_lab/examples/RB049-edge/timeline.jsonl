@@ -1,0 +1,4 @@
+[3, "environment", "reboot", 18]
+[10, "environment", "controller", 7, 17, "done"]
+[12, "environment", "sensor", {"fault": "unconfirmed"}]
+[13, "candidate", "hold", "unconfirmed"]

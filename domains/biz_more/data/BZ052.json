@@ -1,0 +1,40 @@
+{
+  "seed_id": "BZ052",
+  "category": "指标证据与估算",
+  "columns": [
+    "类别",
+    "分值",
+    "材料齐全"
+  ],
+  "sources": {
+    "A1": [
+      "A",
+      2,
+      true
+    ],
+    "A2": [
+      "A",
+      2,
+      false
+    ],
+    "A3": [
+      "A",
+      2,
+      true
+    ],
+    "B1": [
+      "B",
+      3,
+      false
+    ],
+    "B2": [
+      "B",
+      3,
+      true
+    ]
+  },
+  "state": {
+    "official": false,
+    "estimate": null
+  }
+}

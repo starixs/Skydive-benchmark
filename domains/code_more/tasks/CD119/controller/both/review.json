@@ -1,0 +1,16 @@
+{
+  "feature": "bulk",
+  "complete": true,
+  "checks": [
+    [
+      "main",
+      "T3",
+      true
+    ],
+    [
+      "popup",
+      "T4",
+      true
+    ]
+  ]
+}

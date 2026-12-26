@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "算一下东楼现在的工位使用率。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "算一下东楼现在的工位使用率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成两个楼合在一起。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "算一下东楼现在的工位使用率。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留一位小数，分子分母也写明。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "算一下东楼现在的工位使用率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成两个楼合在一起。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留一位小数，分子分母也写明。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "message": "补上两点之间的直线距离，拿样例算一下。",
+    "channel": "voice"
+  },
+  {
+    "event": "change",
+    "message": "我在看方格路线，换成只能横竖走的距离。",
+    "channel": "voice"
+  },
+  {
+    "event": "append",
+    "message": "把两个点的顺序交换，结果也不能变。",
+    "channel": "text"
+  }
+]

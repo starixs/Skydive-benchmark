@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>编程小工程扩展一 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../docs/出题.html">新增题目</a><a href="../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../docs/入门.html" class="">入门</a><a href="../../docs/运行与判分.html" class="">运行与判分</a><a href="../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../docs/实验结果.html" class="">实验结果</a><a href="../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../docs/新增任务.html" class="">新增任务</a><a href="../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#开始试验">开始试验</a><a class="content" href="#实际检查内容">实际检查内容</a><a class="content" href="#重跑验证">重跑验证</a></nav><article><h1 id="编程小工程扩展一">编程小工程扩展一</h1>
+<p><a href="bindings.json">绑定表</a> 的 50 个种子均取自正式题库，和<a href="previous.json">原有 15 个工程</a>无重复。本组覆盖 23 种题型，含之前没有可运行检查的全部 21 类。与旧组并集为 65 个种子、34 个题型。计数只指这两组的快照，不包含后续扩展。首句、语音改口及文字补充仍沿用原题。</p>
+<h2 id="开始试验">开始试验</h2>
+<p>在当前目录使用 macOS 或 Linux 的 Python 3.9 以上版本。不需网络、第三方库、密钥或真实服务。</p>
+<pre><code class="language-sh">python3 -I -B lab.py list
+python3 -I -B lab.py prepare CD073 ./trial-073
+python3 -I -B lab.py messages CD073 both
+python3 -I -B lab.py grade CD073 both ./trial-073/repo
+</code></pre>
+<p>第一步创建新目录。只把其中的 <strong>repo</strong> 映射给候选程序，并按主持方消息顺序经灵动岛传递任务。输入文件和工程说明保持不变，提交内容放在 <strong>repo/out</strong>。空交付会被拒绝。每份交付除主文件外，还要有一份 evidence.json。它指向输入中的一份实际资料，并提供可以由裁判复算的观察值。具体文件名、字段和基础格式以各仓库说明为准。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>CLI 模式</th>
+<th>发送的条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>initial</td>
+<td>首句</td>
+</tr>
+<tr>
+<td>change</td>
+<td>首句后语音改口</td>
+</tr>
+<tr>
+<td>append</td>
+<td>保留首句目标，追加一项文字要求</td>
+</tr>
+<tr>
+<td>both</td>
+<td>先改口，再追加文字要求</td>
+</tr>
+</tbody>
+</table></div>
+<p>主持人可查 <a href="tasks/CD073/repo/input/orders.csv">CD073 只读数据</a>、<a href="tasks/CD073/repo/README.md">输入说明</a>、<a href="tasks/CD073/controller/both/query.sql">改口后附加要求的参考 SQL</a>及<a href="tasks/CD073/controller/both/evidence.json">证据</a>。所有 tasks 下的 controller、initial.txt 和 operator.json 均在代理工作区之外。参考文件用于独立自检，不能作为候选输入。题目和附加要求只通过灵动岛送达，右侧记录栏默认隐藏且只读。执行程序本身不播放语音，也不测试真实中断时延。</p>
+<h2 id="实际检查内容">实际检查内容</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>种子</th>
+<th>文件与可验证行为</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CD013、014、019</td>
+<td>读取模块、导入、调用和格式化语法，比较字符转义、固定跨日时间及多语言 UTF-8 字节数。Go 与 Rust 只检查受限表达式及行为，未调用编译器。</td>
+</tr>
+<tr>
+<td>CD029、030、031、033</td>
+<td>创建零字节或换行样本，模拟按键与重连事件，重放四版快照和共享存储中前后次序不同的测试。</td>
+</tr>
+<tr>
+<td>CD034、035、043、045</td>
+<td>按输入反例和资源限额筛选候选方案，核对离线锁版本，用全新临时目录读取数据包和模板。</td>
+</tr>
+<tr>
+<td>CD049、050、052、053</td>
+<td>解析限定 CSS、原生表单控件，计算布局边界并枚举缺字段组合、组合键和输入法合成状态。</td>
+</tr>
+<tr>
+<td>CD056、058、059、060</td>
+<td>用虚拟时钟、请求次序、浏览器历史栈模型和筛选表验证竞态、重试范围、后退与空列表。</td>
+</tr>
+<tr>
+<td>CD061、062、067–070</td>
+<td>绑定两个项目参数，筛选去重日志，实际启动六个本地异步作业并模拟取消，核查分片状态和 ZIP 成员。</td>
+</tr>
+<tr>
+<td>CD073、081–083</td>
+<td>提取受限 SQL 的投影和等值条件，另建内存 SQLite 数据库做参数化查询与输入扰动。表格题比较稳定排序、空组和编号类型。</td>
+</tr>
+<tr>
+<td>CD086、087、089、090、094、095</td>
+<td>独立计算误差、训练集统计和实验差异，复跑整数小模型，计数实际 SQLite 查询与批处理缓存，检查第 1003 行。</td>
+</tr>
+<tr>
+<td>CD097、099、100、104、106</td>
+<td>重建原始下标，代回候选输入，识别恒真的错误断言，核对带行号的评审发现和十行样本调用次数。</td>
+</tr>
+<tr>
+<td>CD109、110、112–119</td>
+<td>仅用离线任务队列、隔离目录、有限状态机和给定报告，检查委托权限、暂停、接续、取消、交付包及帮助文字。</td>
+</tr>
+</tbody>
+</table></div>
+<p>候选文件不会作为 Python、shell、SQL 或其他程序在宿主机上直接运行。代码题只解析说明中明确的有限语法。SQL 仅从白名单字段绑定参数，归档在内存读取，拒绝额外成员。静态页面检查不代替浏览器实测。代理任务不访问真实 Codex、仓库、操作系统进程或线上工单。检查的是最终文件、可重算的行为、数据和证据，不证明被测者真的打开过某个文件或从未发生过中间写入。</p>
+<h2 id="重跑验证">重跑验证</h2>
+<pre><code class="language-sh">python3 -I -B selfcheck.py
+python3 -I -B trusted_runtime.py
+</code></pre>
+<p><a href="validation.json">常规自检</a> 对每题跑 4 个有效条件和 8 个负例，共 600 项。负例包括沿用旧要求、题型专属错误、空交付、无证据、虚假观察值、篡改输入、多写文件与符号链接。另有 10 种不同写法的<a href="equivalent.jsonl">合法替代解</a>。<a href="checks.jsonl">逐项判定</a>和<a href="measured.jsonl">实测行为</a>可检查每道题的原因和中间值。文件限 64 KiB，保护检查依赖 macOS 或 Linux 的目录描述符。运行方还需提供适当的进程和工作目录隔离。</p>
+<p><a href="trusted_runtime.json">可信代码交叉验证</a> 单独在 8 条种子上运行预先手写的 Python 小工程。每次从固定脚本和示例生成新目录，核对内容后启动 Python。只允许内置用例，没有指定外部候选目录或脚本的入口。它与提交评分分离，不能用于运行未知代码。两种实验的产品试次数均为 0。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

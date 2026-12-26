@@ -1,0 +1,4 @@
+{
+  "on_error": "stop",
+  "fail_exit": true
+}

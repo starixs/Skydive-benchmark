@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我停掉六十一号那个编译。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我念反了，停掉六十二，编译保留。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把停止成功还是已经结束写清楚，别重复取消。"
+  }
+]

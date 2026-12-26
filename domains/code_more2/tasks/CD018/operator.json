@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "写个配置读取器，重复项用第一次的值。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "后面的配置才是覆盖项，改用最后一次。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把每次冲突的行号一起返回。"
+  }
+]

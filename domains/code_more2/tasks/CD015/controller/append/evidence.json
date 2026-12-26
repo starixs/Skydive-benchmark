@@ -1,0 +1,7 @@
+{
+  "source": "events.csv",
+  "observed": [
+    "L1",
+    "L3"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "token": null,
+  "inside": null,
+  "queue": {
+    "A": 2,
+    "B": 2
+  },
+  "entrances": {
+    "B": 4,
+    "A": 10
+  },
+  "exits": {
+    "B": 7,
+    "A": 13
+  },
+  "intervals": [
+    [
+      "B",
+      4,
+      7
+    ],
+    [
+      "A",
+      10,
+      13
+    ]
+  ],
+  "token_service": true
+}

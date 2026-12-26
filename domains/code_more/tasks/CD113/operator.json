@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把十七号编程任务接着往下做，从测试开始。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "说错了，接着做十九号，核对刚才导出的文件。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "之前已经成功的步骤别重新跑，给我新做的那一步结果。"
+  }
+]

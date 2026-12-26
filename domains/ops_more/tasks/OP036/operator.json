@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把具体数字发生变化的条款挑出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把具体数字发生变化的条款挑出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "现在先看整句被删掉的位置。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把具体数字发生变化的条款挑出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只改标点的别混进结果，单独统计数量。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我把具体数字发生变化的条款挑出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "现在先看整句被删掉的位置。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只改标点的别混进结果，单独统计数量。"
+    }
+  ]
+}

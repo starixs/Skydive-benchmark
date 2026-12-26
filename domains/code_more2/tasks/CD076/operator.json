@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "写条查询，给我现在还处于完成状态的任务。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成曾经完成过的都算。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "每项加上第一次完成的那条事件编号。"
+  }
+]

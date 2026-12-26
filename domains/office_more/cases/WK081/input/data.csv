@@ -1,0 +1,4 @@
+﻿代号,回执,签到,地址
+A,参加,1,a@example.invalid
+B,请假,0,b@example.invalid
+C,未响应,0,c@example.invalid

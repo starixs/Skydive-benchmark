@@ -1,0 +1,59 @@
+{
+  "engine": "travisvn/openai-edge-tts",
+  "revision": "edaed2afd2cdedcc4648380185d8d7cf7a1eee97",
+  "edge_tts": "7.4.2",
+  "language": "zh-CN",
+  "speed": 1.0,
+  "native_sample_rate": 24000,
+  "pcm_sample_rate": 16000,
+  "original_slots": 3427,
+  "pronunciation_slots": 109,
+  "unique_strings": 3426,
+  "mp3_files": 6854,
+  "pcm_derivatives": 6854,
+  "voice_hours": {
+    "zh-CN-XiaoxiaoNeural": 3.3752,
+    "zh-CN-YunxiNeural": 3.5064
+  },
+  "paired_clips": 3427,
+  "unique_audio_hashes": 6851,
+  "by_voice": {
+    "zh-CN-XiaoxiaoNeural": 3427,
+    "zh-CN-YunxiNeural": 3427
+  },
+  "non_silent": 6854,
+  "decoded": 6854,
+  "sha256_matches": 6854,
+  "min_pcm_peak": 5488,
+  "total_hours": 6.8817,
+  "primary_count": {
+    "xiaoxiao": 500,
+    "yunxi": 500
+  },
+  "by_track": {
+    "四方向原题": {
+      "xiaoxiao": 20,
+      "yunxi": 20
+    },
+    "办公与创作": {
+      "yunxi": 283,
+      "xiaoxiao": 283
+    },
+    "编程与工程": {
+      "xiaoxiao": 60,
+      "yunxi": 60
+    },
+    "系统与交互": {
+      "xiaoxiao": 37,
+      "yunxi": 37
+    },
+    "个人与研究": {
+      "yunxi": 60,
+      "xiaoxiao": 60
+    },
+    "机器人与具身": {
+      "xiaoxiao": 40,
+      "yunxi": 40
+    }
+  }
+}

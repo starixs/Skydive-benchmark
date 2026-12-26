@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ123",
+  "category": "门户缓存与知识源",
+  "columns": [
+    "名称",
+    "知识键",
+    "版本"
+  ],
+  "sources": {
+    "K": [
+      "权威源",
+      "K3",
+      7
+    ],
+    "I": [
+      "内部门户",
+      "K3",
+      7
+    ],
+    "C": [
+      "客户门户",
+      "K3",
+      6
+    ]
+  },
+  "state": {
+    "published": false,
+    "refresh_plan": null
+  }
+}

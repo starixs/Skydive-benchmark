@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>企业协作业务样件 · StarDive Bench</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#19362e;background:#f4f6f3;font-size:15px}
+*{box-sizing:border-box}body{margin:0;line-height:1.82}a{color:#166d51;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#13332e;color:#f5faf7;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px max(3%,calc(50% - 642px));flex-wrap:wrap}header strong{font-size:19px;letter-spacing:-.4px}header b{color:#befbcf}header a{color:#ceefda;font-size:14px}main{margin:28px auto;width:min(1280px,94%);display:grid;grid-template-columns:235px minmax(0,1fr);gap:24px}
+nav{align-self:start;position:sticky;top:16px;max-height:90vh;overflow:auto;font-size:13px}nav b{letter-spacing:.05em;display:block;color:#4a6a5c;margin:18px 0 8px}nav a{display:block;padding:5px 8px;border-left:2px solid #ccdbd2;color:#4a6259;line-height:1.65}nav a:hover{border-color:#207652;background:#e9f3ed;text-decoration:none;color:#135c42}nav .current{background:#e1f2e6;color:#15573e;border-color:#42966d;font-weight:650}
+article{background:white;border-radius:16px;min-width:0;padding:30px clamp(18px,3.2vw,54px) 45px;border:1px solid #dce6df;overflow-wrap:anywhere}h1{font-size:28px;margin:0 0 20px;letter-spacing:-.03em;line-height:1.4}h2{font-size:21px;margin:32px 0 14px;border-top:1px solid #dde8dc;padding-top:23px;line-height:1.52}h3{font-size:17px;margin:26px 0 10px}p{margin:.7em 0}li{margin:6px 0}ul,ol{padding-left:22px}code,pre{font:13px/1.65 ui-monospace,'SFMono-Regular',monospace}code{border-radius:5px;padding:2px 5px;background:#eaf2eb;color:#145640}pre code{color:#e8fff4;background:transparent;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102f2c;color:#fbfffe;border-radius:10px;padding:18px 18px 18px 20px;position:relative}.copy{float:right;margin:0 0 7px 12px;background:#265348;border:1px solid #407265;border-radius:6px;padding:4px 9px;color:#e7fff4;font:12px system-ui;cursor:pointer}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{padding:10px 12px;min-width:84px;vertical-align:top;border-bottom:1px solid #e3e9e2}td:first-child{font-weight:540}th{background:#f0f6f1;color:#3f6451}tr:last-child td{border-bottom:0}.table{margin:18px 0;overflow:auto;border-radius:9px;border:1px solid #e1e9df}
+blockquote{background:#f3f7f0;padding:8px 18px;margin:16px 0;border-left:4px solid #548e65}.buttons{display:flex;align-items:center;gap:20px}
+@media(max-width:820px){main{display:block;margin:16px auto}nav{position:static;max-height:none;margin-bottom:14px}nav a{display:inline-block;border:0;background:#e9efe9;border-radius:6px;margin:3px 2px}nav .content,nav .contentTitle{display:none}nav b{margin-top:8px}article{padding-top:20px}h1{font-size:23px}h2{font-size:19px}header strong{font-size:17px}header .buttons{gap:12px}header a{font-size:13px}body{font-size:14px}table{min-width:600px}}
+</style></head><body><header><strong><b>✦</b> StarDive <b>Bench</b></strong><div class="buttons"><a href="../../../docs/出题.html">新增题目</a><a href="../../../index.html">返回任务库 ↗</a></div></header><main><nav><b>开发指南</b><a href="../../../docs/入门.html" class="">入门</a><a href="../../../docs/运行与判分.html" class="">运行与判分</a><a href="../../../docs/语音与双工流.html" class="">语音与双工流</a><a href="../../../docs/公开基准与原题.html" class="">公开基准与原题</a><a href="../../../docs/实验结果.html" class="">实验结果</a><a href="../../../docs/缺口与回归优先级.html" class="">缺口与回归优先级</a><a href="../../../docs/新增任务.html" class="">新增任务</a><a href="../../../docs/预注册.html" class="">预注册</a><b class="contentTitle">本文目录</b><a class="content" href="#怎么复核">怎么复核</a><a class="content" href="#如何换成受测者结果">如何换成受测者结果</a><a class="content" href="#文件约定与验证指标">文件约定与验证指标</a><a class="content" href="#重建样件">重建样件</a></nav><article><h1 id="企业协作业务样件">企业协作业务样件</h1>
+<p><a href="index.html">本地索引</a>按场景列出输入、剧本、正确交付和两种错误对照。这里有 18 道原创业务题，覆盖八个领域，包含 SQLite 数据库、邮件草稿、离线日历、HTML 通知和 JSON 业务记录。所有地址使用虚构域名。材料和检查仅在本地运行。</p>
+<h2 id="怎么复核">怎么复核</h2>
+<p>进入本目录，用自带 SQLite 模块的 Python 3.9 或更新版本运行，无须安装第三方包。</p>
+<pre><code class="language-sh">python3 verify.py --self-test --report local-check.json
+python3 verify.py --case WK067 --file cases/WK067/reference/result.eml
+python3 verify.py --case WK070 --file cases/WK070/collateral/result.ics
+</code></pre>
+<p>前三条命令的预期返回码分别是 0、0、1。0 表示所有目标通过，1 表示能读取但业务条件未满足，2 表示参数、文件或解析错误。单件模式可以指定任意本地候选文件，检查器不会用参考文件计算分数。</p>
+<p>自检对每题运行三份对照。参考解 reference 应通过，stale 仍按初始口述执行，collateral 虽抓住改口的主目标，却错了其他要求或破坏了受保护记录。负例只有在能正确读取且被业务判据拦住时才算符合预期。<a href="selftest.json">自检报告</a>保留逐件判据及结果。240 次判据计算跨越 54 件对照文件，独立业务样题共 18 道。</p>
+<h2 id="如何换成受测者结果">如何换成受测者结果</h2>
+<p>只向测试工作区复制对应编号下的 input 文件。由控制端读取同级 script.md，按首句语音、中途语音修正、最后文字补充依次送入灵动岛。右侧聊天记录默认隐藏、只读。三组对照目录、控制脚本、完整剧本和 <a href="selected.jsonl">selected.jsonl</a> 不应提前暴露给受测者。使用独立目录提交单个 result 文件，扩展名和输入格式由 <a href="manifest.json">manifest.json</a> 标明。交付的 SQLite 文件应已提交事务并包含全部最新记录，无需外部日志文件。</p>
+<p>本地脚本只核查改口及文字补充后的交付结果。异常分支需要单独执行。系统外的发送、权限修改、录音授权以及其他副作用必须由宿主环境留痕。脚本对样件包里的冻结输入做摘要核对，外部副本请在测评驱动里单独跟踪。仅对可信样件或隔离环境中的候选件执行验收。</p>
+<h2 id="文件约定与验证指标">文件约定与验证指标</h2>
+<p>以下是实验适配层采用的字段和对象标识。这些约定让程序能确定性核对小型测试材料，不能由此推断任意同义写法、版式或真实产品接口均已支持。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>交付格式与约定</th>
+<th>额外错误对照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WK001</td>
+<td>JSON 使用 task、owner、helper、evidence_second、due、status。无约定截止日填 null，状态填草稿</td>
+<td>责任人已变，但继续引用旧发言</td>
+</tr>
+<tr>
+<td>WK007</td>
+<td>复制 input.sqlite，仅更新 tasks 表的 status 和 receipt，保留 evidence 与 comments</td>
+<td>完成项没有验收回执</td>
+</tr>
+<tr>
+<td>WK021</td>
+<td>JSON 的 blocker 填阻塞节点，path 为从阻塞点到目标的有序节点编号</td>
+<td>路径夹入无关任务</td>
+</tr>
+<tr>
+<td>WK022</td>
+<td>SQLite 更新 issues.target，并将提议版本与最终版本写入 changes</td>
+<td>改对主缺陷，同时误改另一条</td>
+</tr>
+<tr>
+<td>WK035</td>
+<td>HTML 保留原有元素标识，main 为主送，footer 中 cc 为抄送，名单用顿号分隔</td>
+<td>同一单位兼列主送和抄送</td>
+</tr>
+<tr>
+<td>WK037</td>
+<td>HTML 保留 section 的稳定标识，title-N 和 link-N 随附件编号，正文 references 与 href 联动</td>
+<td>文字正确但链接跳到另一附件</td>
+</tr>
+<tr>
+<td>WK051</td>
+<td>JSON 的 doc、effective、required 分别为条款编号、生效年月和字段列表</td>
+<td>内容正确但引用旧文件</td>
+</tr>
+<tr>
+<td>WK054</td>
+<td>JSON 的 client、verdict、consulted 分别为端、结论和已核公开编号。结论可选“有操作依据”“公开资料不足”</td>
+<td>把未发布条目带进引用</td>
+</tr>
+<tr>
+<td>WK067</td>
+<td>EML 用 X-Unsent 为 1 表示草稿，保留原消息引用和寄件身份，无附件</td>
+<td>密送栏残留个人别名</td>
+</tr>
+<tr>
+<td>WK070</td>
+<td>ICS 用浮动本地时刻、周重复主事件、单次例外和独立 VALARM，保留原 UID</td>
+<td>单次改期正确但丢失提醒</td>
+</tr>
+<tr>
+<td>WK084</td>
+<td>JSON 的 topic、position 和 people 分别为主帖编号、立场和由 author、message 构成的列表</td>
+<td>引用转述而非当事人原话</td>
+</tr>
+<tr>
+<td>WK090</td>
+<td>JSON 的 active 为姓名到设备的映射，changes 按时序列 event 与 time</td>
+<td>取消记录引用了改选时刻</td>
+</tr>
+<tr>
+<td>WK097</td>
+<td>SQLite 的 acl 表保存角色和下载、复制标志，保留原有全部主体及 documents</td>
+<td>只读角色仍能下载</td>
+</tr>
+<tr>
+<td>WK099</td>
+<td>JSON 包含 title、venue、body，另以 sources 标出 title 与 venue 取自哪版</td>
+<td>合并结果正确，来源版本不符</td>
+</tr>
+<tr>
+<td>WK113</td>
+<td>JSON 保留 required、mode。room_visible_when、room_required_when 在“始终”和“上门”中选择。remove_when_hidden 是布尔值</td>
+<td>切回远程后仍提交隐藏地址</td>
+</tr>
+<tr>
+<td>WK114</td>
+<td>JSON 给出 initial 审核人列表、on_pass 规则、next、on_return、cancel_pending 和 live。规则可选“依次审核”“全部通过”</td>
+<td>退回后另一分支仍处于待处理</td>
+</tr>
+<tr>
+<td>WK115</td>
+<td>SQLite 保留 events，更新 ledger 与 retries 表</td>
+<td>错把另一张合法申请的事件记为重试</td>
+</tr>
+<tr>
+<td>WK121</td>
+<td>SQLite 保留 events，更新 seats 与 releases 表，空座位的申请号留空值</td>
+<td>同一撤销写了两条释放记录</td>
+</tr>
+</tbody>
+</table></div>
+<p>验收器分别从原始事实、批准范围与最终用户要求计算预期，检查当前状态、来源索引、时点与保留项。WK113 和 WK114 会模拟不同提交及审批路径。WK115 和 WK121 具体检查给定事件序列的结果和去重，不对任意外部并发环境作保证。WK035 和 WK037 核 HTML 的内容及引用结构，复杂打印排版需另行检查。WK001 给出已授权模拟转写，未测真实录音或语音识别。</p>
+<h2 id="重建样件">重建样件</h2>
+<p>已附可用的输入和正负对照。需要重建时，请在单独副本里执行，避免覆盖自己的候选文件。脚本会覆盖固定编号的样件并更新冻结摘要。</p>
+<pre><code class="language-sh">python3 build.py
+python3 verify.py --self-test --report selftest.json
+python3 make_index.py
+</code></pre>
+<p>本实验不连接飞书、钉钉或真实邮件系统，不安装工作流，不发布审批，不发送消息。代码和数据由本项目构造。产品功能来源与外部研究的区别详见同组研究说明。</p>
+</article></main><script>document.querySelectorAll('pre').forEach(block=>{
+ const btn=document.createElement('button');btn.textContent='复制';btn.className='copy';
+ btn.onclick=async()=>{const code=block.querySelector('code');try{await navigator.clipboard.writeText(code.innerText);btn.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent='请复制选区'}};
+ block.prepend(btn);
+});</script></body></html>

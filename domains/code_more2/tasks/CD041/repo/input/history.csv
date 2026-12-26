@@ -1,0 +1,4 @@
+revision,file,old,new
+u11,ui.txt,small,large
+d35,manual.txt,v1,v2
+s72,stats.txt,mean,median

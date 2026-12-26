@@ -1,0 +1,7 @@
+{
+  "source": "suite.json",
+  "observed": [
+    "pass",
+    "fail"
+  ]
+}

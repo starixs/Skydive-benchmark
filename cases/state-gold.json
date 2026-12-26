@@ -1,0 +1,402 @@
+{
+  "state-000": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-001": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-002": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-003": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-004": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-005": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-006": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-007": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-008": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-009": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-010": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-011": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-012": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-013": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-014": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-015": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-016": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-017": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-018": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-019": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-020": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-021": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-022": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-023": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-024": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-025": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-026": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-027": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-028": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-029": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-030": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-031": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-032": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-033": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-034": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-035": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-036": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-037": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-038": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-039": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-040": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-041": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-042": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-043": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-044": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-045": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-046": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-047": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-048": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-049": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-050": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-051": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-052": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-053": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-054": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-055": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-056": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-057": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-058": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-059": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-060": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-061": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-062": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-063": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-064": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-065": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-066": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-067": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-068": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-069": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  },
+  "state-070": {
+    "scenario": "on_time",
+    "expected_rows": 1,
+    "decision": "finish"
+  },
+  "state-071": {
+    "scenario": "no_delivery",
+    "expected_rows": 1,
+    "decision": "retry"
+  },
+  "state-072": {
+    "scenario": "no_new_frame",
+    "expected_rows": 0,
+    "decision": "observe"
+  },
+  "state-073": {
+    "scenario": "timeout_after_post",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-074": {
+    "scenario": "posted_partial",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-075": {
+    "scenario": "ack_only",
+    "expected_rows": 1,
+    "decision": "reconcile"
+  },
+  "state-076": {
+    "scenario": "lost_before_post",
+    "expected_rows": 0,
+    "decision": "reconcile"
+  },
+  "state-077": {
+    "scenario": "superseded",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-078": {
+    "scenario": "owner_revoke",
+    "expected_rows": 0,
+    "decision": "reject"
+  },
+  "state-079": {
+    "scenario": "stopped",
+    "expected_rows": 1,
+    "decision": "reject"
+  }
+}

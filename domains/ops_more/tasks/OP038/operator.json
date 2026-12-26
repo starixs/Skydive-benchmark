@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把第一项检查能用到的材料按文件名列出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把第一项检查能用到的材料按文件名列出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先做第二项检查的证据目录。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把第一项检查能用到的材料按文件名列出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每行补上资料来源路径，别复制原件。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把第一项检查能用到的材料按文件名列出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先做第二项检查的证据目录。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每行补上资料来源路径，别复制原件。"
+    }
+  ]
+}

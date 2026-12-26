@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "列表滚动时，把表头钉在导航下面。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我说的是里面那个可滚动表格，表头跟它的顶边对齐。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "滚到末尾时，最后一条也得能完整看到。"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把东楼这次受影响的设备数算出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把东楼这次受影响的设备数算出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只看东楼三层，别把四层算进来。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把东楼这次受影响的设备数算出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在报告里列明纳入的楼层范围，不要列设备使用人。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "先把东楼这次受影响的设备数算出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "只看东楼三层，别把四层算进来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在报告里列明纳入的楼层范围，不要列设备使用人。"
+    }
+  ]
+}

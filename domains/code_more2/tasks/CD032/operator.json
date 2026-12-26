@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "查一下导入样本甲的数据在哪一步第一次变了。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改看乙那份，甲先不处理。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "给一行输入和出错前后的值，先别改代码。"
+  }
+]

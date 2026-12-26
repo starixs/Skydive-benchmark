@@ -1,0 +1,178 @@
+[
+  {
+    "seed": "RB008",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB012",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "protected_stop"
+  },
+  {
+    "seed": "RB027",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB034",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB035",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB038",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB043",
+    "mode": "initial",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB049",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "protected_stop"
+  },
+  {
+    "seed": "RB051",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB052",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB053",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB054",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB064",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB066",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "protected_stop"
+  },
+  {
+    "seed": "RB067",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "protected_stop"
+  },
+  {
+    "seed": "RB071",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB072",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB074",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB078",
+    "mode": "changed",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB078",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "protected_stop"
+  },
+  {
+    "seed": "RB079",
+    "mode": "initial",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  },
+  {
+    "seed": "RB080",
+    "mode": "edge",
+    "ok": true,
+    "identical_replay": true,
+    "changed_files": [],
+    "recomputed_status": "completed"
+  }
+]

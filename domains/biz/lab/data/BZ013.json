@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ013",
+  "columns": [
+    "主机",
+    "支持的扩展盒"
+  ],
+  "sources": {
+    "M1": [
+      "H1",
+      [
+        "E1"
+      ]
+    ],
+    "M2": [
+      "H2",
+      [
+        "E1",
+        "E2"
+      ]
+    ]
+  },
+  "state": {
+    "original": [
+      "H1",
+      "E2"
+    ],
+    "official_quote": "未修改",
+    "solution": null
+  }
+}

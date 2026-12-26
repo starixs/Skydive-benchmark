@@ -1,0 +1,6 @@
+{
+  "range": "B2:B5",
+  "operator": "le",
+  "threshold": 5,
+  "color": "orange"
+}

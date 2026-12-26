@@ -1,0 +1,21 @@
+{
+  "devices": {
+    "M": [],
+    "N": []
+  },
+  "revoked": [
+    [
+      "M",
+      1,
+      3
+    ]
+  ],
+  "delayed": [
+    [
+      11,
+      "M",
+      1
+    ]
+  ],
+  "external_sends": 0
+}

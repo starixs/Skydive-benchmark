@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "在临时目录试一下分页那次改动能不能单独带过来，不要提交。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成日期那次，分页不要带。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "跑完测试，把试应用的结果导出成差异文件。"
+  }
+]

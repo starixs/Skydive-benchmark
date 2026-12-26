@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一项标签拆一行，同样的标签出现两次就留两次。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一项标签拆一行，同样的标签出现两次就留两次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "同一台设备上重名标签只留一次。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一项标签拆一行，同样的标签出现两次就留两次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "没有标签的资产另外放进待补表。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一项标签拆一行，同样的标签出现两次就留两次。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "同一台设备上重名标签只留一次。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "没有标签的资产另外放进待补表。"
+    }
+  ]
+}

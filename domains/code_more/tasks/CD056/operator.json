@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给搜索框加个停顿，停两百毫秒再查。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "再快一点，一百毫秒就查。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "早发出去的旧请求就算晚回来也不能盖掉新结果。"
+  }
+]

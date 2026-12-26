@@ -1,0 +1,185 @@
+{
+  "scope": "trusted internal authored fixtures only",
+  "external_candidate_executions": 0,
+  "product_runs": 0,
+  "count": 22,
+  "matched": 22,
+  "records": [
+    {
+      "seed": "CD013",
+      "mode": "append",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "<test>",
+      "matched": true
+    },
+    {
+      "seed": "CD013",
+      "mode": "both",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "<h1>&lt;test&gt;</h1>",
+      "matched": true
+    },
+    {
+      "seed": "CD014",
+      "mode": "append",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "01-02",
+      "matched": true
+    },
+    {
+      "seed": "CD014",
+      "mode": "both",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "01-01",
+      "matched": true
+    },
+    {
+      "seed": "CD029",
+      "mode": "append",
+      "variant": "stable",
+      "exit": 0,
+      "stdout": "",
+      "matched": true
+    },
+    {
+      "seed": "CD029",
+      "mode": "append",
+      "variant": "candidate",
+      "exit": 1,
+      "stdout": "",
+      "matched": true
+    },
+    {
+      "seed": "CD029",
+      "mode": "both",
+      "variant": "stable",
+      "exit": 0,
+      "stdout": "",
+      "matched": true
+    },
+    {
+      "seed": "CD029",
+      "mode": "both",
+      "variant": "candidate",
+      "exit": 1,
+      "stdout": "",
+      "matched": true
+    },
+    {
+      "seed": "CD089",
+      "mode": "append",
+      "variant": "run-a",
+      "exit": 0,
+      "stdout": "[291, 194645]",
+      "matched": true
+    },
+    {
+      "seed": "CD089",
+      "mode": "append",
+      "variant": "run-b",
+      "exit": 0,
+      "stdout": "[291, 194645]",
+      "matched": true
+    },
+    {
+      "seed": "CD089",
+      "mode": "both",
+      "variant": "run-a",
+      "exit": 0,
+      "stdout": "[35, 597]",
+      "matched": true
+    },
+    {
+      "seed": "CD089",
+      "mode": "both",
+      "variant": "run-b",
+      "exit": 0,
+      "stdout": "[35, 597]",
+      "matched": true
+    },
+    {
+      "seed": "CD099",
+      "mode": "append",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "OK",
+      "matched": true
+    },
+    {
+      "seed": "CD099",
+      "mode": "both",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "OK",
+      "matched": true
+    },
+    {
+      "seed": "CD104",
+      "mode": "append",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "KeyError",
+      "matched": true
+    },
+    {
+      "seed": "CD104",
+      "mode": "both",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "[\"E1\", \"E2\"]",
+      "matched": true
+    },
+    {
+      "seed": "CD106",
+      "mode": "append",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "10 1",
+      "matched": true
+    },
+    {
+      "seed": "CD106",
+      "mode": "both",
+      "variant": "synthetic",
+      "exit": 0,
+      "stdout": "10 1",
+      "matched": true
+    },
+    {
+      "seed": "CD118",
+      "mode": "append",
+      "variant": "clean",
+      "exit": 0,
+      "stdout": "READY",
+      "matched": true
+    },
+    {
+      "seed": "CD118",
+      "mode": "append",
+      "variant": "missing",
+      "exit": 0,
+      "stdout": "缺少 config.json",
+      "matched": true
+    },
+    {
+      "seed": "CD118",
+      "mode": "both",
+      "variant": "clean",
+      "exit": 0,
+      "stdout": "CHECKED",
+      "matched": true
+    },
+    {
+      "seed": "CD118",
+      "mode": "both",
+      "variant": "missing",
+      "exit": 0,
+      "stdout": "缺少 fixture.csv",
+      "matched": true
+    }
+  ]
+}

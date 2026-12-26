@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "编辑框按回车就保存这条草稿。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成按住控制键再回车保存，单回车给我换行。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "中文输入法选词时的回车绝对不能提交。"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "seed_id": "BZ068",
+  "category": "供应商质量回顾",
+  "columns": [
+    "来料件数",
+    "不合格件数"
+  ],
+  "sources": {
+    "A": [
+      300,
+      9
+    ],
+    "B": [
+      100,
+      6
+    ]
+  },
+  "state": {
+    "supplier_ratings": "未改",
+    "quality_review": null
+  }
+}

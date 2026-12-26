@@ -1,0 +1,7 @@
+{
+  "source": "v4.json",
+  "observed": [
+    "id",
+    "name"
+  ]
+}

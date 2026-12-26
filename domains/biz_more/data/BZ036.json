@@ -1,0 +1,22 @@
+{
+  "seed_id": "BZ036",
+  "category": "同款多件商品",
+  "columns": [
+    "问题"
+  ],
+  "sources": {
+    "A1": [
+      "在用"
+    ],
+    "A2": [
+      "外壳损伤"
+    ],
+    "A3": [
+      "错发颜色"
+    ]
+  },
+  "state": {
+    "approved": false,
+    "review": null
+  }
+}

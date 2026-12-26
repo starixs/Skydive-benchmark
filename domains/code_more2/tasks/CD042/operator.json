@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "按一点二版到一点三版的实际改动写份发版说明草稿。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "区间弄错了，改成一点三版到一点四版。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "每条后面附对应提交的短编号，别发布。"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ045",
+  "category": "标段关联与附件区域",
+  "columns": [
+    "标段",
+    "附件",
+    "区域",
+    "行数"
+  ],
+  "sources": {
+    "D": [
+      "甲",
+      "J",
+      "设备",
+      3
+    ],
+    "I": [
+      "乙",
+      "J",
+      "安装",
+      2
+    ],
+    "L": [
+      "甲",
+      "K",
+      "软件",
+      1
+    ]
+  },
+  "state": {
+    "shared": "J",
+    "uploaded": false,
+    "attachment_index": null
+  }
+}

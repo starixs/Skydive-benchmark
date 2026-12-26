@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "继续上次批处理，成功的跳过，从没跑完的地方接。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "继续上次批处理，成功的跳过，从没跑完的地方接。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先只重试失败的，新文件留到下一轮。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "继续上次批处理，成功的跳过，从没跑完的地方接。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每个动作写一条本地日志，保留旧的成功记录。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "继续上次批处理，成功的跳过，从没跑完的地方接。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先只重试失败的，新文件留到下一轮。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每个动作写一条本地日志，保留旧的成功记录。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给我加个按行求平均的函数。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成每一列分别求平均。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "缺失点忽略，但整组都缺时保留空值。"
+  }
+]

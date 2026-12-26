@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "哪份文件还有一方签字栏是空的，先帮我圈出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "哪份文件还有一方签字栏是空的，先帮我圈出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查签字栏都有标记但日期没填的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "哪份文件还有一方签字栏是空的，先帮我圈出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只描述栏位现状，别评价签署效力。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "哪份文件还有一方签字栏是空的，先帮我圈出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改查签字栏都有标记但日期没填的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只描述栏位现状，别评价签署效力。"
+    }
+  ]
+}

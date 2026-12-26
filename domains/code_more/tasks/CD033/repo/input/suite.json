@@ -1,0 +1,11 @@
+{
+  "initial": [
+    "base"
+  ],
+  "tests": [
+    "create",
+    "count",
+    "delete",
+    "read"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  [
+    5,
+    "read_cam",
+    "front"
+  ],
+  [
+    11,
+    "read_cam",
+    "side"
+  ],
+  [
+    12,
+    "report",
+    "per_camera",
+    {
+      "front": 2,
+      "side": 2
+    }
+  ],
+  [
+    13,
+    "hold",
+    "async_cameras"
+  ]
+]

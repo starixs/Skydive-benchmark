@@ -1,0 +1,247 @@
+{
+  "scope": "non-scoring alternate and near-miss controls only",
+  "count": 24,
+  "accepted_alternatives": 3,
+  "rejected_near_misses": 21,
+  "ok": true,
+  "cases": [
+    {
+      "id": "OF002",
+      "probe": "房间名称重排仍可行",
+      "expect_accept": true,
+      "actual": true,
+      "matched": true,
+      "failed_conditions": []
+    },
+    {
+      "id": "OF002",
+      "probe": "房间数相同却出现重复占用",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "同一房间无重叠"
+      ]
+    },
+    {
+      "id": "WK009",
+      "probe": "等价三句话允许不同措辞",
+      "expect_accept": true,
+      "actual": true,
+      "matched": true,
+      "failed_conditions": []
+    },
+    {
+      "id": "WK009",
+      "probe": "保留受限代号时阻止外发",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "禁泄漏"
+      ]
+    },
+    {
+      "id": "WK102",
+      "probe": "缩短一分钟导致到期前访问异常",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "逐位读写模拟",
+        "只读且当日截止"
+      ]
+    },
+    {
+      "id": "WK103",
+      "probe": "仅允许当前学生修改本人反馈，遗漏分组",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "学员交叉写入测试"
+      ]
+    },
+    {
+      "id": "WK104",
+      "probe": "伪造当下正确的静态最新稿链接",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "最新入口跟随"
+      ]
+    },
+    {
+      "id": "WK117",
+      "probe": "整数边界的另一等价比较式",
+      "expect_accept": true,
+      "actual": true,
+      "matched": true,
+      "failed_conditions": []
+    },
+    {
+      "id": "WK124",
+      "probe": "同一请求重放导致多分配一次",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "重试不另占号"
+      ]
+    },
+    {
+      "id": "WK125",
+      "probe": "只写正确演示表而未抑制后续催办",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "十五时通过",
+        "同刻先看终态"
+      ]
+    },
+    {
+      "id": "WK126",
+      "probe": "退回后错误进入可发布",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "真实转移次数",
+        "提交与引擎一致"
+      ]
+    },
+    {
+      "id": "WK127",
+      "probe": "隐藏层把身份写回存储",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "存储与导出"
+      ]
+    },
+    {
+      "id": "WK106",
+      "probe": "一位作者泄露原始邮箱",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "字段归属与行内容"
+      ]
+    },
+    {
+      "id": "WK093",
+      "probe": "状态归属被写到错误的班次",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "字段归属与行内容"
+      ]
+    },
+    {
+      "id": "WK095",
+      "probe": "保留命令内容却破坏原缩进",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "单一原样示例"
+      ]
+    },
+    {
+      "id": "WK059",
+      "probe": "知识点正确却关联错误章节",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "字段归属与行内容"
+      ]
+    },
+    {
+      "id": "CR038",
+      "probe": "同样的译文但字幕整体错位",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "起止及不重叠"
+      ]
+    },
+    {
+      "id": "OF007",
+      "probe": "压缩包内清单保留但替换文件正文",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "原始材料未改"
+      ]
+    },
+    {
+      "id": "OF093",
+      "probe": "媒体均在包内但路径写成无效绝对路径",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "项目仅相对路径且无断链",
+        "重定位后可读取时间线片段"
+      ]
+    },
+    {
+      "id": "OF117",
+      "probe": "时长与章节正确但中间被静音",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "原声片段"
+      ]
+    },
+    {
+      "id": "CR035",
+      "probe": "音轨正确但文本对错对象遮罩",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "文本同步"
+      ]
+    },
+    {
+      "id": "OF054",
+      "probe": "幻灯片文字正确但图表缓存仍是旧数",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "图页与源表同步"
+      ]
+    },
+    {
+      "id": "OF026",
+      "probe": "显示链接未变但尾注指向错误来源",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "每个锚点指向指定链接"
+      ]
+    },
+    {
+      "id": "OF036",
+      "probe": "保留表格缓存数字却移除全部公式",
+      "expect_accept": false,
+      "actual": false,
+      "matched": true,
+      "failed_conditions": [
+        "精确查找、未知商品与动态合计"
+      ]
+    }
+  ]
+}

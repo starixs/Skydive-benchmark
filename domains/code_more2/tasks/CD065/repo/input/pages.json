@@ -1,0 +1,15 @@
+{
+  "first": {
+    "data": [
+      "F1",
+      "F2"
+    ],
+    "next": "page2"
+  },
+  "page2": {
+    "data": [
+      "F3"
+    ],
+    "next": null
+  }
+}

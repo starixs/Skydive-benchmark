@@ -1,0 +1,8 @@
+{
+  "source": "rules.json",
+  "observed": [
+    "甲",
+    null,
+    "乙"
+  ]
+}

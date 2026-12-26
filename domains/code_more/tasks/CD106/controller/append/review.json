@@ -1,0 +1,6 @@
+{
+  "function": "import_rows",
+  "issue": "open_per_row",
+  "calls": 10,
+  "distinct": 1
+}

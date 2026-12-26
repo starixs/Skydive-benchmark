@@ -1,0 +1,35 @@
+{
+  "seed_id": "BZ125",
+  "columns": [
+    "字段名称",
+    "内部调度可用",
+    "客户可用"
+  ],
+  "sources": {
+    "O7": [
+      "订单键",
+      true,
+      true
+    ],
+    "S": [
+      "问题摘要",
+      true,
+      true
+    ],
+    "I": [
+      "内部质检标志",
+      false,
+      false
+    ],
+    "G": [
+      "调度组",
+      true,
+      false
+    ]
+  },
+  "state": {
+    "sent": false,
+    "shared": false,
+    "card": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "local_hold": [
+    7,
+    "device_unbound"
+  ],
+  "fault": "device_unbound",
+  "latched": null,
+  "confirmed": null,
+  "stop_observed": null
+}

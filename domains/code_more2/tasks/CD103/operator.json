@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给文件名加个自然排序，数字按大小排。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改成普通字典序，跟老系统保持一致。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "重复的文件名也保留，别拿集合去重。"
+  }
+]

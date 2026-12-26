@@ -1,0 +1,260 @@
+{
+  "scope": "disposable copies replayed; local controls only",
+  "passed": 19,
+  "n": 19,
+  "details": {
+    "pa": {
+      "module": "pa/lab",
+      "summary": {
+        "n_seeds": 24,
+        "n_modes": 4,
+        "positive_passed": 96,
+        "negative_rejected": 694,
+        "matching_parent_seeds": false
+      },
+      "ok": true
+    },
+    "biz": {
+      "module": "biz/lab",
+      "summary": {
+        "n_seeds": 27,
+        "n_modes": 4,
+        "positive_passed": 108,
+        "negative_rejected": 1104,
+        "matching_parent_seeds": false
+      },
+      "ok": true
+    },
+    "code": {
+      "module": "code/lab",
+      "summary": {
+        "product_runs": 0,
+        "seed_count": 12,
+        "probe_count": 216,
+        "matched": 216,
+        "reference_functional_passes": 60,
+        "preservation_checks": 24,
+        "negative_checks": 132,
+        "negatives_rejected": 132
+      },
+      "ok": true
+    },
+    "python": {
+      "module": "code/lab/python_projects",
+      "summary": {
+        "product_runs": 0,
+        "external_submissions": 0,
+        "probe_count": 21,
+        "matched": 21,
+        "python_processes": 18,
+        "unit_test_calls": 72
+      },
+      "ok": true
+    },
+    "ops": {
+      "module": "ops/lab",
+      "summary": {
+        "product_runs": 0,
+        "seed_count": 16,
+        "domain_count": 8,
+        "probes": 208,
+        "matches": 208,
+        "files_verified": true,
+        "reference_passes": 64,
+        "negative_checks": 144,
+        "negatives_rejected": 144
+      },
+      "ok": true
+    },
+    "work": {
+      "module": "work/lab",
+      "summary": {
+        "cases": 18,
+        "checks": 240,
+        "errors": 0,
+        "reference_as_expected": 18,
+        "stale_as_expected": 18,
+        "collateral_as_expected": 18,
+        "ok": true
+      },
+      "ok": true
+    },
+    "office": {
+      "module": "office/lab",
+      "summary": {
+        "cases": 11,
+        "references_accepted": 11,
+        "negatives_rejected": 11,
+        "errors": 0,
+        "ok": true
+      },
+      "ok": true
+    },
+    "creative": {
+      "module": "creative_lab",
+      "summary": {
+        "cases": 24,
+        "submissions": 72,
+        "checks": 429,
+        "errors": 0,
+        "ok": true,
+        "reference_as_expected": 24,
+        "stale_as_expected": 24,
+        "collateral_as_expected": 24
+      },
+      "ok": true
+    },
+    "legacy": {
+      "module": "legacy_lab",
+      "summary": {
+        "scenarios": 160,
+        "problems": 40,
+        "reference_passes": 160,
+        "alternative_passes": 13,
+        "negative_controls_rejected": 1280,
+        "original_ids_matched": false
+      },
+      "ok": true
+    },
+    "robot": {
+      "module": "robot_lab",
+      "summary": {
+        "product_runs": 0,
+        "physical_trials": 0,
+        "seeds": 42,
+        "scenarios": 126,
+        "selfcheck_rows": 430,
+        "matched": 430,
+        "specific_ids_covered": 42,
+        "additional_equivalent_plans": 6,
+        "alternative_passes": 6,
+        "disk_replays": 3,
+        "tamper_detected": 3
+      },
+      "ok": true
+    },
+    "robot_more": {
+      "module": "robot_more",
+      "summary": {
+        "n_seeds": 38,
+        "positive": 190,
+        "rejected": 1140,
+        "alternative_passes": 4,
+        "product_runs": 0,
+        "physical_trials": 0
+      },
+      "ok": true
+    },
+    "ops_more": {
+      "module": "ops_more",
+      "summary": {
+        "product_runs": 0,
+        "external_effects": 0,
+        "seeds": 104,
+        "source_specific_append": 21,
+        "prepared_inputs_verified": true,
+        "checks": 1352,
+        "matched": 1352,
+        "reference_passed": 416,
+        "negative_count": 936,
+        "negative_rejected": 936,
+        "extra_operation_checks": 24,
+        "extra_operation_rejected": 24
+      },
+      "ok": true
+    },
+    "code_more2": {
+      "module": "code_more2",
+      "summary": {
+        "product_runs": 0,
+        "candidate_executions": 0,
+        "real_git_operations": 0,
+        "all_cases_verified": true,
+        "probes": 660,
+        "matched": 660,
+        "positive_passes": 220,
+        "negatives": 440,
+        "negative_rejections": 440,
+        "alternative_solutions": 10,
+        "accepted_alternatives": 10
+      },
+      "ok": true
+    },
+    "code_more": {
+      "module": "code_more",
+      "summary": {
+        "product_runs": 0,
+        "candidate_executions": 0,
+        "real_git_operations": 0,
+        "all_cases_verified": true,
+        "probes": 600,
+        "matched": 600,
+        "positive_passes": 200,
+        "negatives": 400,
+        "negative_rejections": 400,
+        "alternative_solutions": 10,
+        "accepted_alternatives": 10
+      },
+      "ok": true
+    },
+    "biz_more": {
+      "module": "biz_more",
+      "summary": {
+        "n_seeds": 99,
+        "n_modes": 4,
+        "positive_passed": 396,
+        "negative_rejected": 3450,
+        "archive_records": 314,
+        "released_turns": 792
+      },
+      "ok": true
+    },
+    "pa_more": {
+      "module": "pa_more",
+      "summary": {
+        "n_seeds": 96,
+        "n_modes": 4,
+        "positive_passed": 384,
+        "negative_rejected": 3144,
+        "archive_records": 281
+      },
+      "ok": true
+    },
+    "office_more2": {
+      "module": "office_more2",
+      "summary": {
+        "cases": 183,
+        "errors": 0,
+        "ok": true
+      },
+      "ok": true
+    },
+    "office_more": {
+      "module": "office_more",
+      "summary": {
+        "cases": 84,
+        "completed": 84,
+        "positive": 336,
+        "negative": 1428,
+        "errors": 0,
+        "ok": true
+      },
+      "ok": true
+    },
+    "interaction": {
+      "module": "interaction_lab",
+      "summary": {
+        "n_seeds": 74,
+        "n_modes": 3,
+        "original_dialogue_matched": false,
+        "positive_passed": 222,
+        "negative_rejected": 1554,
+        "staged_runs": 222,
+        "released_phases": 624,
+        "sealed_actions": 902,
+        "tamper_checks": 444
+      },
+      "ok": true
+    }
+  }
+}

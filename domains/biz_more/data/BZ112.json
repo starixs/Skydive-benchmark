@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ112",
+  "category": "证据来源与归档摘要",
+  "columns": [
+    "源系统",
+    "内容标记"
+  ],
+  "sources": {
+    "A": [
+      "仓库",
+      "D7"
+    ],
+    "B": [
+      "客服",
+      "D7"
+    ],
+    "C": [
+      "签收",
+      "S1"
+    ]
+  },
+  "state": {
+    "deleted": [],
+    "evidence_index": null
+  }
+}

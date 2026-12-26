@@ -1,0 +1,28 @@
+{
+  "seed_id": "PA088",
+  "columns": [
+    "本月离线",
+    "本月导出",
+    "下月新增离线"
+  ],
+  "sources": {
+    "A": [
+      true,
+      true,
+      false
+    ],
+    "B": [
+      false,
+      true,
+      true
+    ],
+    "C": [
+      true,
+      false,
+      false
+    ]
+  },
+  "state": {
+    "source": "P0 目录与 P1 下月计划，后者按计划实施口径。"
+  }
+}

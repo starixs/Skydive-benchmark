@@ -1,0 +1,26 @@
+{
+  "seed_id": "BZ071",
+  "columns": [
+    "单据",
+    "件数"
+  ],
+  "sources": {
+    "PO8": [
+      "原始采购单",
+      100
+    ],
+    "ASN1": [
+      "本车预报",
+      60
+    ],
+    "SCAN1": [
+      "首车有效扫描",
+      56
+    ]
+  },
+  "state": {
+    "total_loads": 2,
+    "arrived": 1,
+    "discrepancy": null
+  }
+}

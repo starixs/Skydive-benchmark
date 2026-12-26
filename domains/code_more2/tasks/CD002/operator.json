@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修下排期表的跨月问题，头尾两天都算。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "等下，结束那天给下一期，只算开头。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "反向区间返回明确的日期顺序错误。"
+  }
+]

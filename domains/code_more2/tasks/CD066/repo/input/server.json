@@ -1,0 +1,7 @@
+{
+  "initial_items": [
+    "S1",
+    "S2"
+  ],
+  "on_first": "timeout_after_write"
+}

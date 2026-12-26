@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "这个分支的检查先只跑苹果系统那一组。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "范围改成苹果和微软两个系统。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "同一提交重复触发时只保留一个待执行实例。"
+  }
+]

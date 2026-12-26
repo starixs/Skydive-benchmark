@@ -1,0 +1,4 @@
+run,variant,score,split
+R0,base,0.80,v1
+R1,A,0.76,v1
+R2,B,0.81,v1

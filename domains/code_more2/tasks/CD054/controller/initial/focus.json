@@ -1,0 +1,6 @@
+{
+  "trigger": "list",
+  "restore": [
+    "button"
+  ]
+}

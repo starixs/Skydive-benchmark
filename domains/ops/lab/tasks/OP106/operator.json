@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "做个表单入库预演，只处理北区有效提交，同一编号别重复。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "范围换成南区。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "按事件原顺序输出提交号和目标分区，不实际入库。"
+  }
+]

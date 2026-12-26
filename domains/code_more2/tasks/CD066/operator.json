@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "改下超时重试，最多再试一次，别生成两张工单。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "现在先关掉自动重试，超时就告诉我状态没确认。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把这次请求编号记在本地，方便后面核对。"
+  }
+]

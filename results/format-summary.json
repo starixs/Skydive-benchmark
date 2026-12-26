@@ -1,0 +1,58 @@
+{
+  "after_observing_errors": true,
+  "original": {
+    "n": 204,
+    "strict": 0,
+    "host_strict": 4,
+    "answer": 15,
+    "evidence": 92,
+    "schema": 176,
+    "successes": [
+      {
+        "seed": "PA009",
+        "mode": "initial",
+        "strict": false,
+        "host_strict": true,
+        "answer": true,
+        "evidence": true,
+        "schema": true
+      },
+      {
+        "seed": "PA102",
+        "mode": "initial",
+        "strict": false,
+        "host_strict": true,
+        "answer": true,
+        "evidence": true,
+        "schema": true
+      },
+      {
+        "seed": "PA001",
+        "mode": "change",
+        "strict": false,
+        "host_strict": true,
+        "answer": true,
+        "evidence": true,
+        "schema": true
+      },
+      {
+        "seed": "PA069",
+        "mode": "change",
+        "strict": false,
+        "host_strict": true,
+        "answer": true,
+        "evidence": true,
+        "schema": true
+      }
+    ]
+  },
+  "compact": {
+    "n": 204,
+    "strict": 0,
+    "host_strict": 0,
+    "answer": 3,
+    "evidence": 7,
+    "schema": 24,
+    "successes": []
+  }
+}

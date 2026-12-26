@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按顺序预演一遍，碰到第一份打不开的就停。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按顺序预演一遍，碰到第一份打不开的就停。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "打不开的记下来，剩下的继续。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按顺序预演一遍，碰到第一份打不开的就停。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把成功、失败、未尝试三种数量分别记在报告里。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按顺序预演一遍，碰到第一份打不开的就停。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "打不开的记下来，剩下的继续。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把成功、失败、未尝试三种数量分别记在报告里。"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "component": "overview",
+  "error_scope": "tile",
+  "retry": "one"
+}

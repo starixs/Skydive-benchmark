@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "检查周一的上报完整率。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "检查周一的上报完整率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "切到周二。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "检查周一的上报完整率。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把缺报的区域列在指标旁边，不要发催办。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "检查周一的上报完整率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "切到周二。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把缺报的区域列在指标旁边，不要发催办。"
+    }
+  ]
+}

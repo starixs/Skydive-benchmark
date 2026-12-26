@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给排行榜补个测试，先抓同分的人顺序乱了的问题。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "把测试重点换成高分排最前面。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "再给空榜单加个不会报错的断言。"
+  }
+]

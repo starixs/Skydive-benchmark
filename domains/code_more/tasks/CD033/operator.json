@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我确认计数测试跟谁一起跑才会挂。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成读记录那条，查它前面受谁影响。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "加一组颠倒顺序的对照结果。"
+  }
+]

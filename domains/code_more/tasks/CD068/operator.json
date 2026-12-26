@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把批处理改成碰到第一处失败就停。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "还是接着做，最后一次把失败的列出来。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "整个批次有失败时，最终退出码不能是零。"
+  }
+]

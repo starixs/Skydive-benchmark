@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出还没完成产品培训的工号。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出还没完成产品培训的工号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看制度课那一列。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出还没完成产品培训的工号。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "另外把两门都没完成的标一个星号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "列出还没完成产品培训的工号。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看制度课那一列。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "另外把两门都没完成的标一个星号。"
+    }
+  ]
+}

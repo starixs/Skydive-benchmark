@@ -1,0 +1,16 @@
+
+speed: end-of-speech replay, 30 runs per audio, seed 1
+machine: Apple M5, Darwin 25.6.0, Python 3.12.15
+date: 2026-12-26
+ms from the last voiced 20 ms of the speech
+| audio | endpoint p50 / p95 | cut off early | no end within 3 s |
+|---|---:|---:|---:|
+| answer | 520 / 520 | 0/30 | 0/30 |
+| click | 540 / 540 | 0/30 | 0/30 |
+| find | 540 / 540 | 0/30 | 0/30 |
+| pause | 520 / 520 | 0/30 | 0/30 |
+| scroll | 540 / 540 | 0/30 | 0/30 |
+| search | 520 / 520 | 0/30 | 0/30 |
+| trailing | 540 / 540 | 0/30 | 0/30 |
+| scroll+cough | 1780 / 1780 | 0/30 | 0/30 |
+| scroll+fan | 820 / 820 | 0/30 | 0/30 |

@@ -1,0 +1,29 @@
+{
+  "seed_id": "PA037",
+  "columns": [
+    "可接待时刻",
+    "支持折叠车",
+    "可上门"
+  ],
+  "sources": {
+    "甲店": [
+      "10:00",
+      false,
+      false
+    ],
+    "乙店": [
+      "11:00",
+      true,
+      false
+    ],
+    "丙店": [
+      "14:00",
+      true,
+      true
+    ]
+  },
+  "state": {
+    "order_count": 0,
+    "appointment": null
+  }
+}

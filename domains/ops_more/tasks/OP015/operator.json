@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "对比四月份的保洁结算，列出服务频次和约定的差别。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "对比四月份的保洁结算，列出服务频次和约定的差别。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成五月那笔耗材，看看和条款哪里对不上。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "对比四月份的保洁结算，列出服务频次和约定的差别。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只写核对表，标注对应条号和结算月份。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "对比四月份的保洁结算，列出服务频次和约定的差别。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成五月那笔耗材，看看和条款哪里对不上。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只写核对表，标注对应条号和结算月份。"
+    }
+  ]
+}

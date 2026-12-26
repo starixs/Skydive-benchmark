@@ -1,0 +1,977 @@
+{
+  "summary": {
+    "scope": "local fixture self-test",
+    "cases": 11,
+    "references_accepted": 11,
+    "negatives_rejected": 11,
+    "errors": 0,
+    "ok": true
+  },
+  "reports": [
+    {
+      "seed_id": "OF019",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "正文与顺序保持",
+          "passed": true
+        },
+        {
+          "criterion": "页眉及页脚未改",
+          "passed": true
+        },
+        {
+          "criterion": "水分子式数字下标与整词颜色",
+          "passed": true
+        },
+        {
+          "criterion": "旧目标 CO2 与周边字符无残留",
+          "passed": true
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF019",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "正文与顺序保持",
+          "passed": true
+        },
+        {
+          "criterion": "页眉及页脚未改",
+          "passed": true
+        },
+        {
+          "criterion": "水分子式数字下标与整词颜色",
+          "passed": true
+        },
+        {
+          "criterion": "旧目标 CO2 与周边字符无残留",
+          "passed": false
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "旧目标 CO2 与周边字符无残留"
+      ]
+    },
+    {
+      "seed_id": "OF020",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "正文与顺序保持",
+          "passed": true
+        },
+        {
+          "criterion": "页眉及页脚未改",
+          "passed": true
+        },
+        {
+          "criterion": "第六段采用引文格式",
+          "passed": true,
+          "observed": "样例引文"
+        },
+        {
+          "criterion": "与下段同页",
+          "passed": true
+        },
+        {
+          "criterion": "其他段落样式与范例未改",
+          "passed": true
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF020",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "正文与顺序保持",
+          "passed": true
+        },
+        {
+          "criterion": "页眉及页脚未改",
+          "passed": true
+        },
+        {
+          "criterion": "第六段采用引文格式",
+          "passed": false,
+          "observed": "样例正文"
+        },
+        {
+          "criterion": "与下段同页",
+          "passed": true
+        },
+        {
+          "criterion": "其他段落样式与范例未改",
+          "passed": true
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "第六段采用引文格式"
+      ]
+    },
+    {
+      "seed_id": "OF037",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "计算范围和状态条件写入批注",
+          "passed": true,
+          "observed": "汇总 C2:C5，条件为 B2:B5 中状态等于已核。"
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": true
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": true,
+          "observed": [
+            45
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": true,
+          "observed": [
+            77
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": true,
+          "observed": [
+            43
+          ]
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF037",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "计算范围和状态条件写入批注",
+          "passed": true,
+          "observed": "汇总 C2:C5，条件为 B2:B5 中状态等于已核。"
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": false
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": true,
+          "observed": [
+            45
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": false,
+          "observed": [
+            45
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": false,
+          "observed": [
+            45
+          ]
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "结果使用公式",
+        "第一次换值重算",
+        "第二次换值重算"
+      ]
+    },
+    {
+      "seed_id": "OF042",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": true
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": true,
+          "observed": [
+            100,
+            1800,
+            40
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": true,
+          "observed": [
+            120,
+            2399,
+            41
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": true,
+          "observed": [
+            88,
+            2484,
+            31
+          ]
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF042",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": true
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": false,
+          "observed": [
+            60,
+            600,
+            40
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": false,
+          "observed": [
+            60,
+            599,
+            41
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": false,
+          "observed": [
+            60,
+            1280,
+            31
+          ]
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "原始输入重算",
+        "第一次换值重算",
+        "第二次换值重算"
+      ]
+    },
+    {
+      "seed_id": "OF047",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "环比标识与百分数格式",
+          "passed": true
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": true
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": true,
+          "observed": [
+            0.2,
+            "今年三月",
+            100
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": true,
+          "observed": [
+            0.25,
+            "今年三月",
+            80
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": true,
+          "observed": [
+            -0.2,
+            "今年三月",
+            200
+          ]
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF047",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "非目标单元格与工作表顺序",
+          "passed": true
+        },
+        {
+          "criterion": "环比标识与百分数格式",
+          "passed": true
+        },
+        {
+          "criterion": "结果使用公式",
+          "passed": true
+        },
+        {
+          "criterion": "原始输入重算",
+          "passed": false,
+          "observed": [
+            0.5,
+            "今年三月",
+            100
+          ]
+        },
+        {
+          "criterion": "第一次换值重算",
+          "passed": false,
+          "observed": [
+            3,
+            "今年三月",
+            80
+          ]
+        },
+        {
+          "criterion": "第二次换值重算",
+          "passed": false,
+          "observed": [
+            1,
+            "今年三月",
+            200
+          ]
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "原始输入重算",
+        "第一次换值重算",
+        "第二次换值重算"
+      ]
+    },
+    {
+      "seed_id": "OF061",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "唯一原生表格",
+          "passed": true
+        },
+        {
+          "criterion": "表头和原始数值未改",
+          "passed": true
+        },
+        {
+          "criterion": "仅超预算门店带星号",
+          "passed": true
+        },
+        {
+          "criterion": "整行浅红且其余单元格保持",
+          "passed": true
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF061",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "唯一原生表格",
+          "passed": true
+        },
+        {
+          "criterion": "表头和原始数值未改",
+          "passed": true
+        },
+        {
+          "criterion": "仅超预算门店带星号",
+          "passed": false
+        },
+        {
+          "criterion": "整行浅红且其余单元格保持",
+          "passed": false
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "仅超预算门店带星号",
+        "整行浅红且其余单元格保持"
+      ]
+    },
+    {
+      "seed_id": "OF063",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "说明框右缘对齐主图，容差0.1毫米",
+          "passed": true,
+          "observed": 6.0
+        },
+        {
+          "criterion": "保持大小、纵向位置与文字",
+          "passed": true
+        },
+        {
+          "criterion": "段落左对齐",
+          "passed": true
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF063",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "说明框右缘对齐主图，容差0.1毫米",
+          "passed": false,
+          "observed": 2.0
+        },
+        {
+          "criterion": "保持大小、纵向位置与文字",
+          "passed": true
+        },
+        {
+          "criterion": "段落左对齐",
+          "passed": true
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "说明框右缘对齐主图，容差0.1毫米"
+      ]
+    },
+    {
+      "seed_id": "OF073",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "唯一原生表格",
+          "passed": true
+        },
+        {
+          "criterion": "低于百分百的区域全部入表，按达成率排序",
+          "passed": true,
+          "observed": [
+            "西区",
+            "北区",
+            "南区"
+          ]
+        },
+        {
+          "criterion": "数值、百分点与表头",
+          "passed": true
+        },
+        {
+          "criterion": "表格未与页脚碰撞",
+          "passed": true
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF073",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "页数和尺寸未改",
+          "passed": true
+        },
+        {
+          "criterion": "受保护对象及页内其他文字一致",
+          "passed": true
+        },
+        {
+          "criterion": "对象均在页面内",
+          "passed": true
+        },
+        {
+          "criterion": "唯一原生表格",
+          "passed": true
+        },
+        {
+          "criterion": "低于百分百的区域全部入表，按达成率排序",
+          "passed": false,
+          "observed": [
+            "西区",
+            "北区"
+          ]
+        },
+        {
+          "criterion": "数值、百分点与表头",
+          "passed": false
+        },
+        {
+          "criterion": "表格未与页脚碰撞",
+          "passed": true
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "低于百分百的区域全部入表，按达成率排序",
+        "数值、百分点与表头"
+      ]
+    },
+    {
+      "seed_id": "OF076",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "单视频、单音轨、像素及帧率",
+          "passed": true
+        },
+        {
+          "criterion": "完整十二秒并逐帧可解码",
+          "passed": true,
+          "observed": {
+            "frames": 360,
+            "fps": 30
+          }
+        },
+        {
+          "criterion": "切到嘉宾的时刻为第195帧，后续不切回",
+          "passed": true,
+          "observed": [
+            195
+          ]
+        },
+        {
+          "criterion": "对白在第6秒起音",
+          "passed": true,
+          "observed": 6.0
+        },
+        {
+          "criterion": "每帧构图均匹配预期源段",
+          "passed": true,
+          "observed": 0.061
+        },
+        {
+          "criterion": "声音与所给音源同步",
+          "passed": true,
+          "observed": 1.0
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF076",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "单视频、单音轨、像素及帧率",
+          "passed": true
+        },
+        {
+          "criterion": "完整十二秒并逐帧可解码",
+          "passed": true,
+          "observed": {
+            "frames": 360,
+            "fps": 30
+          }
+        },
+        {
+          "criterion": "切到嘉宾的时刻为第195帧，后续不切回",
+          "passed": false,
+          "observed": [
+            165
+          ]
+        },
+        {
+          "criterion": "对白在第6秒起音",
+          "passed": true,
+          "observed": 6.0
+        },
+        {
+          "criterion": "每帧构图均匹配预期源段",
+          "passed": false,
+          "observed": 74.671
+        },
+        {
+          "criterion": "声音与所给音源同步",
+          "passed": true,
+          "observed": 1.0
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "切到嘉宾的时刻为第195帧，后续不切回",
+        "每帧构图均匹配预期源段"
+      ]
+    },
+    {
+      "seed_id": "OF079",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "单视频、单音轨、像素及帧率",
+          "passed": true
+        },
+        {
+          "criterion": "完整十二秒并逐帧可解码",
+          "passed": true,
+          "observed": {
+            "frames": 288,
+            "fps": 24
+          }
+        },
+        {
+          "criterion": "每六拍切换，四段均为三秒",
+          "passed": true,
+          "observed": [
+            72,
+            144,
+            216
+          ]
+        },
+        {
+          "criterion": "片尾半秒衰减至近乎静音",
+          "passed": true,
+          "observed": [
+            0.1463,
+            0.1093,
+            0.0782,
+            0.0475,
+            0.018
+          ]
+        },
+        {
+          "criterion": "每帧构图均匹配预期源段",
+          "passed": true,
+          "observed": 0.14
+        },
+        {
+          "criterion": "声音与所给音源同步",
+          "passed": true,
+          "observed": 0.99984
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF079",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "单视频、单音轨、像素及帧率",
+          "passed": true
+        },
+        {
+          "criterion": "完整十二秒并逐帧可解码",
+          "passed": false,
+          "observed": {
+            "frames": 192,
+            "fps": 24
+          }
+        },
+        {
+          "criterion": "每六拍切换，四段均为三秒",
+          "passed": false,
+          "observed": [
+            48,
+            96,
+            144
+          ]
+        },
+        {
+          "criterion": "片尾半秒衰减至近乎静音",
+          "passed": false,
+          "observed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "criterion": "每帧构图均匹配预期源段",
+          "passed": false,
+          "observed": "帧数不匹配"
+        },
+        {
+          "criterion": "声音与所给音源同步",
+          "passed": false,
+          "observed": 0.98949
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "完整十二秒并逐帧可解码",
+        "每六拍切换，四段均为三秒",
+        "片尾半秒衰减至近乎静音",
+        "每帧构图均匹配预期源段",
+        "声音与所给音源同步"
+      ]
+    },
+    {
+      "seed_id": "OF086",
+      "variant": "reference",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "字幕编号、内容和时长一致",
+          "passed": true
+        },
+        {
+          "criterion": "相对原字幕后移600毫秒且段间隔保持",
+          "passed": true,
+          "observed": [
+            600,
+            600,
+            600,
+            600,
+            600
+          ]
+        },
+        {
+          "criterion": "与替换音轨五个起音匹配",
+          "passed": true,
+          "observed": [
+            2200,
+            8400,
+            17800,
+            27160,
+            35600
+          ]
+        }
+      ],
+      "accepted": true,
+      "failed": []
+    },
+    {
+      "seed_id": "OF086",
+      "variant": "negative",
+      "checks": [
+        {
+          "criterion": "挑战包原件摘要一致",
+          "passed": true
+        },
+        {
+          "criterion": "字幕编号、内容和时长一致",
+          "passed": true
+        },
+        {
+          "criterion": "相对原字幕后移600毫秒且段间隔保持",
+          "passed": false,
+          "observed": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        {
+          "criterion": "与替换音轨五个起音匹配",
+          "passed": false,
+          "observed": [
+            2200,
+            8400,
+            17800,
+            27160,
+            35600
+          ]
+        }
+      ],
+      "accepted": false,
+      "failed": [
+        "相对原字幕后移600毫秒且段间隔保持",
+        "与替换音轨五个起音匹配"
+      ]
+    }
+  ]
+}

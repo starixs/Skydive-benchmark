@@ -1,0 +1,11 @@
+{
+  "initial": [
+    "内容",
+    "技术"
+  ],
+  "on_pass": "全部通过",
+  "next": "发布员",
+  "on_return": "拟稿人",
+  "cancel_pending": true,
+  "live": false
+}

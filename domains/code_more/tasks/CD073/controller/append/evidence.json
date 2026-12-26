@@ -1,0 +1,7 @@
+{
+  "source": "orders.csv",
+  "observed": [
+    100,
+    2
+  ]
+}

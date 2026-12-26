@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "把今天这批工单里的故障单先拎出来。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "改看新增服务请求。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "分流表里放工单编号和分类，每张一行。"
+  }
+]

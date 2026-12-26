@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "按紧凑版那张图把卡片列表排好。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换阅读版，首行只要三张。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "小屏宽度 375 时只能有一列，也不要横向滚动。"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我看一下保留第一次出现时，这段程序会吐出什么。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "切到保留最后一次，结果重新算。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "把被移除的下标也写出来，从零开始。"
+  }
+]

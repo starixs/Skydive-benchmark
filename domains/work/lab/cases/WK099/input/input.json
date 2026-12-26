@@ -1,0 +1,20 @@
+[
+  {
+    "version": "base",
+    "title": "甲",
+    "venue": "东厅",
+    "body": "下午两点开始。"
+  },
+  {
+    "version": "mine",
+    "title": "乙",
+    "venue": "东厅",
+    "body": "下午两点开始。"
+  },
+  {
+    "version": "peer",
+    "title": "甲",
+    "venue": "西厅",
+    "body": "下午两点开始。"
+  }
+]

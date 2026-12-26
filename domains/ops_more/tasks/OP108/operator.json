@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批报表按月份分目录，先给我一份移动预览。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批报表按月份分目录，先给我一份移动预览。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "目录先按文件类型分。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批报表按月份分目录，先给我一份移动预览。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "无日期草稿统一放待确认清单，源文件一份都别动。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批报表按月份分目录，先给我一份移动预览。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "目录先按文件类型分。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "无日期草稿统一放待确认清单，源文件一份都别动。"
+    }
+  ]
+}

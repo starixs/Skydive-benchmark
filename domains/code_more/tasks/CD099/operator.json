@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "找个输入，除以四商是三，余数是一。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "余数改成三，商还是三。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "加一条断言，把你找的输入代回原函数。"
+  }
+]

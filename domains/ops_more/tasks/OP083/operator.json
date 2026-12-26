@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我做份当前有效的行政说明目录。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我做份当前有效的行政说明目录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想先看哪些旧版该从常用目录里移开。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我做份当前有效的行政说明目录。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "对列出的现行文件，写上原路径和是否还要移动，别动原件。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "给我做份当前有效的行政说明目录。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我想先看哪些旧版该从常用目录里移开。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只做移动预演，列源路径和建议目录。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "任务表里零优先级也得显示出来，修下。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "先放一放，我要的是完成率那列显示百分之零。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "空值仍用长破折号，别把空值转成零。"
+  }
+]

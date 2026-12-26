@@ -1,0 +1,10 @@
+{
+  "ui/title.css": [
+    "white-space",
+    "normal"
+  ],
+  "ui/list.css": [
+    "align-items",
+    "center"
+  ]
+}

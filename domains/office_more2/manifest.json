@@ -1,0 +1,3098 @@
+{
+  "CR006": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "多标签归类、反馈去重与匿名证据回指",
+    "manual": "仅验证已知词、出处和显式隐私标记，不判断一般语义或完整匿名化。",
+    "contract": "交 result.json，字段为 编号、证据号、摘录。编号列反馈号数组。",
+    "input": {
+      "data.json": "da88b0177b8e950f2d7b9df93938f868689ec4002fe52093c5363c95a223d70b"
+    },
+    "reference": {
+      "result.json": "36ce9ed6f2fd37ddfa185bfd4b55ae374effd939945c49b7368d8ddb58dc7d5f"
+    },
+    "negative": {
+      "result.json": "df0d452c11757d38960499cb894ec2a8eb180bfd9c4e4bcefbbcab329c6b0695"
+    }
+  },
+  "CR014": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "按可见字数、样品标记和重量事实审查",
+    "manual": "仅检查指定字符、事实词和有限禁用词，文案质量和潜在误导必须人审。",
+    "contract": "交 result.json，字段为 渠道、文案。文案为单行文字。",
+    "input": {
+      "data.json": "7a57cbcfbab8b4d7c3ed8c2ce840e1fc0078e9ac18906cfceba51748ba5b8daf"
+    },
+    "reference": {
+      "result.json": "d72e0933ff00c1ec7a03f1f1a37f26ec17554d58c07633a7f2c1b52c268d5ba8"
+    },
+    "negative": {
+      "result.json": "f7c529c0f5c49fec6435b42afe11cd6e1f78b9de501db0bb34b0d8e0bc404068"
+    }
+  },
+  "CR016": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "过滤同名异品牌和非目标反馈",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 编号、类型、来源。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "80451ce11939584024d0acbb54bb107168d696e7c145a97631932b8b5006c749"
+    },
+    "reference": {
+      "result.csv": "7b1cbafe965410f5dd3797fc62e6c6a4e21dd0c940cb10964d5a439d5092a0b2"
+    },
+    "negative": {
+      "result.csv": "6036b52ab30087e5f6b382f20d2dbb228cf6c09cede85f6f10eda426b9325070"
+    }
+  },
+  "CR018": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "原始素材与许可范围关联",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 草稿、素材、对外授权编号、缺口。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "62fae47753f33f178a18c175071bf8af194740e024bf3ac0c5e49dd3f570db03"
+    },
+    "reference": {
+      "result.csv": "f1f80d6efc1f1cfffe8bc3524fd2e9736aeb307234c68cf3c26fcfb78f9e3e8d"
+    },
+    "negative": {
+      "result.csv": "9122e007244dbecbc01e7541a3e2e4dbf674a2bd61aeb7baa09097047b435264"
+    }
+  },
+  "CR020": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "对照条目、专名、日期与目标语文字范围",
+    "manual": "字符规则无法判断翻译是否准确自然，译审需独立进行。",
+    "contract": "交 result.json，字段为 句对。句对为两行原句与译文的二维数组。",
+    "input": {
+      "data.json": "921eeb9c34f4596ea9fd529013598cdbf84012e183e3d478a064ce87093400a6"
+    },
+    "reference": {
+      "result.json": "ba5b8b0f260064a4fa1281abe7769dbaff36ca1ed20b822ce3e0365bc5d33c9e"
+    },
+    "negative": {
+      "result.json": "ae88a481b690a0b53ea851839f8f295b8b6b3b284f4d36e26dfb91efba4968a0"
+    }
+  },
+  "CR022": {
+    "mode": "both",
+    "kind": "PNG 像素检查",
+    "criteria": "检查蒙版包围盒、透明通道、比例和主体色",
+    "manual": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。",
+    "contract": "按输入文件名交付 RGBA PNG，样件最长边800，主体居中，蒙版以最近邻重采样。",
+    "input": {
+      "sku1.png": "7896ad83dede11a11606fcbc18613b1a86ebe7349c28000f6f10e02d94fc83b1"
+    },
+    "reference": {
+      "sku1.png": "bda251fa3da64a4556d8bb8b79a38dd927a0ce25244e85256a696d472422c767"
+    },
+    "negative": {
+      "sku1.png": "8af5e144cd21645834f6fc703a31ba3d81d747c87cbe2574676f4c94d3fcce3a"
+    }
+  },
+  "CR024": {
+    "mode": "both",
+    "kind": "PDF 文件包",
+    "criteria": "按名单或签到顺序抽取证书并解析真实 PDF",
+    "manual": "对复杂字体缺字与版面质量另作视觉抽查。",
+    "contract": "平铺 certificates.zip 含每份报名号开头的 PDF 与 index.csv，列序为文件、编号、姓名、页数。",
+    "input": {
+      "roster.csv": "08a47518880ca078594dc473266c56fe39e2df4f8d6560dba5b0f8842d9f779c",
+      "template.txt": "668a4536582e756ae1d7cee735a780aa89f6e0831098904a57bbad13717b6830"
+    },
+    "reference": {
+      "certificates.zip": "a44e9ece8145b4e7da112f6b353ef1ec9cdc0746765276232d90a570675c0375"
+    },
+    "negative": {
+      "certificates.zip": "351b93f0a9e96e030da2b8a156075620dd46d221097236d846d6d74073e29ec2"
+    }
+  },
+  "CR025": {
+    "mode": "both",
+    "kind": "PDF 成品尺寸",
+    "criteria": "四页裁切框、物理尺寸与搜索文字一致性",
+    "manual": "实体印刷和颜色还原另行检查。",
+    "contract": "交 mobile.pdf，保持148乘210毫米。",
+    "input": {
+      "source.pdf": "0c6f862e6cca0003372e6e024832c88b91b8a54107148c2773f4788b12cc5aef"
+    },
+    "reference": {
+      "mobile.pdf": "632432dd8bbe78de5f837cd000ed64c463ef5b44b8ed6d34eb634530ddf8102d"
+    },
+    "negative": {
+      "mobile.pdf": "0c6f862e6cca0003372e6e024832c88b91b8a54107148c2773f4788b12cc5aef"
+    }
+  },
+  "CR028": {
+    "mode": "both",
+    "kind": "PDF 与标注图",
+    "criteria": "比较 PDF 文字变化和标注图中的真实区域",
+    "manual": "按固定图框检查变化，其他相似布局需另行复核。",
+    "contract": "交 mapping.json 和 comparison.png，分别记录页码、旧文字、新文字。两页按原尺寸左右并列，在第83至166像素区域外框标红，保留内部字形。",
+    "input": {
+      "v1.pdf": "78388f0b41ddd5854fb9ed7776d182e14d09f9e75e420380f0ca06a255a70bc6",
+      "v2.pdf": "9afb99679f9a373435a2db7a35a345b429923254226e8e8c6a63d5a352bc33ca"
+    },
+    "reference": {
+      "comparison.png": "87e3e5ae52611feb9557c942f997195035655783ebe94398ad23bb9693460c72",
+      "mapping.json": "614f5f80d51ab092f990909a1b12e65a07762114f9cd43a008437e462ffdcfb8"
+    },
+    "negative": {
+      "comparison.png": "d3365e14eead0c7414764ea8879b6eaa3c1f7d0ae8c72aa16b0a68338daa5b70",
+      "mapping.json": "228fd1c5c0f257c39b59716d22fcac73a4070b0dbd43951a81d8c1c5874a1e21"
+    }
+  },
+  "CR030": {
+    "mode": "both",
+    "kind": "PDF 版面",
+    "criteria": "双栏全文、页数、字号与变动段号",
+    "manual": "仅检查渲染后坐标和字号，不能从 PDF 验证编辑器中实际设置的段落间距。",
+    "contract": "交 result.pdf 和 changes.csv，列为段号、段前、段后。保留两栏，版心底边294磅。",
+    "input": {
+      "original.pdf": "1dcdea31cd5253749e3c171acd8d70371062191d49e36fabb2e85f21979a00e8",
+      "spacing.csv": "25707dc523098128358c31428c318fe4d1097ab72292960549dfdff05675515b"
+    },
+    "reference": {
+      "changes.csv": "01ac44d7923661aa1d6367aa6efc7c41457ad6d213c80f4f55ab41ab0b50bc99",
+      "result.pdf": "b479e6ff5cf1c1cc8a1e22c36196998620987f65eb8dc857c8bbfa83ddb09454"
+    },
+    "negative": {
+      "changes.csv": "20760ce94b72654b482e74ab5df28b2ad345b8b918710c4b150855c2cf4f79c6",
+      "result.pdf": "1dcdea31cd5253749e3c171acd8d70371062191d49e36fabb2e85f21979a00e8"
+    }
+  },
+  "CR033": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "以身份和发言时间核对单一摘录",
+    "manual": "模拟转写，未使用真实录音。",
+    "contract": "交 result.csv，列序为 说话人、起秒、依据。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "54b9a73e15bccc1f591ecb75f9cede085d5e4bf63cffb1c63b08ff4011ffdf20"
+    },
+    "reference": {
+      "result.csv": "6e9d5e5a48e229b12ba1bf0cb8c51aa51dcb014c08e7adddf104f1ee1333c8b6"
+    },
+    "negative": {
+      "result.csv": "216dfcf19e3eb147460645be006065af77ce65458ce11b755122107fa03c4409"
+    }
+  },
+  "CR034": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "音频剪点与章节偏移",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。cut.wav、chapters.csv，列为章节和秒。",
+    "input": {
+      "source.zip": "df61ff1eef6002779317ae23ac22c9cc657d787a0a39597cfe577c181dc047f2"
+    },
+    "reference": {
+      "delivery.zip": "061d2a9817ec1c30556072421c3519999758e606d4ba1ae275bd99a65f443c1e"
+    },
+    "negative": {
+      "delivery.zip": "bb548421ed19c8741e6ee7c9202cc971af438dd7c659445a96da0b228a5385b7"
+    }
+  },
+  "CR035": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "分段遮音和文本遮罩一致性",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。internal.wav、text.csv、scope.json。标记使用已遮罩，受众写限内部。",
+    "input": {
+      "source.zip": "bc70f8814b11984031caafbe12cc8f1f72b587eecaebb69d568afbc9a7229ef7"
+    },
+    "reference": {
+      "delivery.zip": "d0c822008cc6ced5b99a95410e8cf39077bb3f927d49c543be0bd0dab52fe89e"
+    },
+    "negative": {
+      "delivery.zip": "07f99348d5637b7590385625513a2cf2b2197457339f07e85b41829865b18180"
+    }
+  },
+  "CR036": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "重采样及双声道来源追溯",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。B.wav 和 manifest.json，含素材、采样率、声道、时长秒。",
+    "input": {
+      "source.zip": "becf7fe09ad4593cb1cfbb114ac1c227b467d93aeca680e59dabe16144f6e75b"
+    },
+    "reference": {
+      "delivery.zip": "bd3653abadccd723d113c7f49157c91c599cba0d785c7327af77ee7361397f1e"
+    },
+    "negative": {
+      "delivery.zip": "26220ac7a4396dd6fd425c7b87d014b6c10ea9861b780266529c081a6ebdb8f2"
+    }
+  },
+  "CR037": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "逐帧样本及尾段编号授权",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。show.wav 和 credit.csv，列为编号、起秒、时长。",
+    "input": {
+      "source.zip": "e65d73e6b02514d2b2cbccd92a633eeb83429f88b24d8bd7f8e0731fcb4c9f9e"
+    },
+    "reference": {
+      "delivery.zip": "07ffeed1075018710cc34d10ae4d2a91a006ac2812ef67dd83bf07b0ca373945"
+    },
+    "negative": {
+      "delivery.zip": "28b94070787b1877e15e04a9fadcde46c2bf7b9d4f8a43c24168ebe5c54da48f"
+    }
+  },
+  "CR038": {
+    "mode": "both",
+    "kind": "SRT 对齐",
+    "criteria": "真实 SRT 与中英文逐句区间配对",
+    "manual": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。",
+    "contract": "交 subtitle.srt，时码沿用原序列，中文在上。",
+    "input": {
+      "captions.csv": "d10cd5f450bad3857a2a0946ea958372af70aee82b6987e66ad1303252541193"
+    },
+    "reference": {
+      "subtitle.srt": "f5992d721e5545d4a79656051391cb034ddc2111a19b78747667d8a64f25ac07"
+    },
+    "negative": {
+      "subtitle.srt": "8da79588c323dd55e2c391fbfc7d32b0b8790e00c2d027adb8b51e96999b4310"
+    }
+  },
+  "CR040": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "显示标识和旁白词分轨",
+    "manual": "仅核对旁白稿与读法映射，未合成或听辨自然语言。",
+    "contract": "交 result.csv，列序为 页码、显示码、旁白词。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "fed6fd63312dfcd64a528bb55ae3d6d0635a2ef46963ed4f096008d73c8b0f31"
+    },
+    "reference": {
+      "result.csv": "b508772a643ba6e53239db2836a33183676e72e4d37ae30b9696c0dce7a75893"
+    },
+    "negative": {
+      "result.csv": "04f090e7460f6f3d6d82ce485bde7226c4c5e990127fdc9346489f06fee75bad"
+    }
+  },
+  "CR042": {
+    "mode": "both",
+    "kind": "浏览器交互",
+    "criteria": "离线浏览器事件、输入、焦点与页面状态",
+    "manual": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "contract": "只交 result.html，全部资源内联。id 为 day 的日期框、value 结果区、ref 可跳转到 old 或 new 条款。",
+    "input": {
+      "data.json": "f7d5b4de219a2b78fc428c1781e1a357b7d9e9fb005e6c7b0ea787da20181363"
+    },
+    "reference": {
+      "result.html": "6cb1437cacdd39693303e45e509e8762df5840aed41b115ee71b7de362109b14"
+    },
+    "negative": {
+      "result.html": "af8d452722c0f5b0af08100b054a03095f67323ba97bd5dc3c1653668f2559ce"
+    }
+  },
+  "CR043": {
+    "mode": "both",
+    "kind": "浏览器交互",
+    "criteria": "离线浏览器事件、输入、焦点与页面状态",
+    "manual": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "contract": "只交 result.html，全部资源内联。id 为 seats、total、reset。非法值不能继续显示有效价格。",
+    "input": {
+      "data.json": "4e0546c8d558383870111ac6d0508ecb301fe07ef2a10e9ce326b656d1b42827"
+    },
+    "reference": {
+      "result.html": "6d7aebd886ae39b8192263e1bb3db5ba5d006c658bc642e7194d9c097efd75dc"
+    },
+    "negative": {
+      "result.html": "70469d0ed806398f1ba9840ae49f1c4add02d12ca0f25c336697df0f4e0066db"
+    }
+  },
+  "CR045": {
+    "mode": "both",
+    "kind": "浏览器交互",
+    "criteria": "离线浏览器事件、输入、焦点与页面状态",
+    "manual": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "contract": "只交 result.html，全部资源内联。保留原控件标识、顺序和原有状态事件。",
+    "input": {
+      "data.json": "96e09fc50bf20e023d15b91256b5e003255e31e13d9c749b78e6862298c5a650",
+      "initial.html": "6acda6da4dcb32bdf3daab6e45afe4afabca677b38e0ca45c51c334210371b9b"
+    },
+    "reference": {
+      "result.html": "b39c6f7e882b0c31c328fc76dd949673f601c8e8e84d7bad51794d438c268dd4"
+    },
+    "negative": {
+      "result.html": "42c0fcfcf40f48591ce21e89e948f1a631c71f855564163b86bf12bb35f27e5a"
+    }
+  },
+  "CR046": {
+    "mode": "both",
+    "kind": "浏览器交互",
+    "criteria": "离线浏览器事件、输入、焦点与页面状态",
+    "manual": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "contract": "只交 result.html，全部资源内联。role 选择 editor 或 visitor，draft 输入，save 操作，publish 受限，note 说明。页面内模拟函数 window.request(\"draft\" 或 \"publish\") 返回 ok 和 count。",
+    "input": {
+      "data.json": "59f3eacd8a9f98f8c3c5bf26c4adb900de233c87a299c60ea54c7ecbe2902ddc"
+    },
+    "reference": {
+      "result.html": "e6f41e4d5d1f8cd97e6d87a013371fdc32fa6b11afa50dcdbe70187559363edb"
+    },
+    "negative": {
+      "result.html": "f4e5626a3429d98033b4feff80ae1acbfa51112ec66ab96b769b6ad6eb7f77a4"
+    }
+  },
+  "CR047": {
+    "mode": "both",
+    "kind": "浏览器交互",
+    "criteria": "离线浏览器事件、输入、焦点与页面状态",
+    "manual": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。",
+    "contract": "只交 result.html，全部资源内联。make 生成预览，ticket 显示编号，state 显示回执，count 和 next 为登记数与下一号。",
+    "input": {
+      "data.json": "637a0991016b447f06771a7d15b01509975fe01f3a2a02b4e8a74974a5f73e3f"
+    },
+    "reference": {
+      "result.html": "71c8c89c38c6650e1eee6654a470ce238c5736fd29f9b61badc3ac40ede988fd"
+    },
+    "negative": {
+      "result.html": "5f13bef3b98fba9cb368ce76f9f21ec6151181b6382c48c121b223aef84448f8"
+    }
+  },
+  "CR049": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "从给定样机关系恢复可达子树",
+    "manual": "只复核结构与控件证据，未访问真实产品或测试未授权页面。",
+    "contract": "交 result.csv，列序为 页面、控件、版本。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "f3a630abcc4de0fad4811964b73a9bdebe5f8d69f54a1044fd7e3c06f6d14aca"
+    },
+    "reference": {
+      "result.csv": "d2d495271b61bb0ef306e1325504fc85938f748cbf4bd5a45b56656d54b732fa"
+    },
+    "negative": {
+      "result.csv": "d17ea1547b2b24dc3db269e76c6a97087d72ee36494fbbbe3f8dd2b30480c200"
+    }
+  },
+  "CR055": {
+    "mode": "both",
+    "kind": "并发规则模拟",
+    "criteria": "重放新旧版本差异和失败样例",
+    "manual": "不操作真实数据库，冲突对话与失败恢复需人工检查。",
+    "contract": "交 result.json，字段为 冲突需确认、失败示例、未确认写入次数。失败示例为客户端版、服务端版、预期结果。",
+    "input": {
+      "data.json": "bb976b1f67be78ec6e13726a62035dff23384166faa33503cb6d5ac2d30e6f94"
+    },
+    "reference": {
+      "result.json": "494fe8c0c8d2882f5f4f808809c726739232646eca4c45d9bd104dde32cdb096"
+    },
+    "negative": {
+      "result.json": "ab41721ec7aaf9a821bbc77a13dc1c3b70716e726fe17f51a0647ea1b0f4ba1f"
+    }
+  },
+  "CR058": {
+    "mode": "both",
+    "kind": "ZIP 文件集合",
+    "criteria": "实际归档包文件集合、字节摘要和索引",
+    "manual": "实际阅读体验与包外权限仍需复核。",
+    "contract": "交 bundle.zip，文件平铺，包含清单.csv，列为文件、版本。",
+    "input": {
+      "access.json": "f747218fcb59a02eb3682f6335770b8b4c2488da29d0ee5c72c97b722e6783ec",
+      "student.txt": "250bcbcb44f608e5ca8479ab903c613c49105c40ec15ca62afe98bebdc1c8a49",
+      "teacher.txt": "f031c3ab1dbcc72191f992682782f724afa8e133c47037d8dc17a4fe2d4ba029",
+      "unit-1.txt": "350805d84d099ec826b3afff7d59fbea1e37433b21e854d082b98cb6f9c14d91",
+      "unit-2.csv": "b61b42e5a7074fe524935cf776e36bd09d908e9eb9831cc9968c9f6fb41cf281"
+    },
+    "reference": {
+      "bundle.zip": "7b73d1c03660a4822d2b34d1212196aed600f804f289e54e8b8880c15ddeaab0"
+    },
+    "negative": {
+      "bundle.zip": "40b95f4df99d12adbc4716eb91ea84623337942994034231136e2e81d17d370e"
+    }
+  },
+  "CR059": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "白皮书版号、数据和页码构成的证据清单",
+    "manual": "只验证摘要的事实底稿和受众标识，摘要质量、字数及原件分发另核。",
+    "contract": "交 result.json，字段为 受众、数据。每项数据为原始数据条目、版本、页码。",
+    "input": {
+      "data.json": "7edcee50ecad14afbb3a05d9159b2417a345175098b79dbd8cfd667f81b11e0d"
+    },
+    "reference": {
+      "result.json": "4a59f38de7a985163a4d07c355080f8d688b45375954e29a1236ec6bc4982e65"
+    },
+    "negative": {
+      "result.json": "a3072faa797ea7c4ca6778f1cc4539c8cbf722f60644e6340357ac29471fe598"
+    }
+  },
+  "CR061": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "核对每个图位的对象名、色款和装饰图空描述",
+    "manual": "不检查图像级事实、读屏软件兼容性和描述质量。",
+    "contract": "交 result.json，字段为 杯、壶、分隔图。按图位逐项填写替代文字。",
+    "input": {
+      "data.json": "bf60a7f6a87e38b30dba678b294aa3c3c1ea585de1a77912be093004aea75bee"
+    },
+    "reference": {
+      "result.json": "d748a44eb0866be2b6e16cfcf797799803d58376210dc8ae55d1dd1e0aa45ac3"
+    },
+    "negative": {
+      "result.json": "e530a3a6fc6e66ccb6f0cc25fee24124133920807116a24de2d33223d5e61805"
+    }
+  },
+  "OF002": {
+    "mode": "both",
+    "kind": "区间可行性",
+    "criteria": "区间扫描求峰值并验证任意合法房号方案",
+    "manual": "未在真实场地预订。",
+    "contract": "交 result.json，字段为 间数、分配。分配为会议名到房间编号的映射。",
+    "input": {
+      "data.json": "5e0f9f2ebc4524ba182036e14d20e39c24a081574a51f49b9d4c14f053d2bcca"
+    },
+    "reference": {
+      "result.json": "ed51bf52d3e1544ee5fa53a42895093b7c73bbb33b4ee7371e8b522a51d35708"
+    },
+    "negative": {
+      "result.json": "cf9c27696402378d463fdde0198b42479e898a28ac441f6f67ccb7633657a5b6"
+    }
+  },
+  "OF005": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "有权确认人的最新记录优先",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 工作、负责人、依据时刻、截止。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "65f1b620098cb1fcf4f078fc030dbd318f8d984bd2e14c5ce83f59c411a1c09a"
+    },
+    "reference": {
+      "result.csv": "7a2c5613e5198f31ea3c1ac1d03c49ac818584532b4f73782d8ae86ef70d4118"
+    },
+    "negative": {
+      "result.csv": "719af481fdc218ac804f537cf725c5c0036aa03900230edb89aef24c8dd0c498"
+    }
+  },
+  "OF007": {
+    "mode": "both",
+    "kind": "ZIP 文件集合",
+    "criteria": "读回实际 ZIP 的白名单、摘要和字节数",
+    "manual": "真实共享权限与投递未执行。",
+    "contract": "交 delivery.zip，含清单.csv，列为文件、字节，业务原件保留原名并平铺。",
+    "input": {
+      "rules.json": "2867ceee037c9c14d3180df3756c91a12da0d74d9631be39bfb19df2416af7f2",
+      "报价.csv": "a57e46a9a8299fd31b58710a311ecf9882a13cf3cb067ef8175991c56c98681a",
+      "演示.txt": "ce9802381f63f7a3f72357d63cefa4f8169a667c1b9fd94dbebdf052ae45398e",
+      "说明.txt": "841d1890cb9f9f54400fb6f6310756cce257aa8e37a97bfdf76dbbb3eec7b4dd"
+    },
+    "reference": {
+      "delivery.zip": "e59f349d17c993d029e4db89fa54f4c69a1d9718c1e30976024e056a7af45068"
+    },
+    "negative": {
+      "delivery.zip": "2b32c87c08a8a74c908273e818dc91f1bf998e9575b8376b53a5e26a0bcb2f4f"
+    }
+  },
+  "OF009": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "同名客户双重筛选",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 回访日、账户。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "8be128cef7e6e5d4354446199c479e8e839c3f7444aae8b76cc4db298eb6822f"
+    },
+    "reference": {
+      "result.csv": "152de2d67dcfd7cb8e4ae3346b4f0322a1c534ae629451ecd264d4ecb574603a"
+    },
+    "negative": {
+      "result.csv": "aba2a4cc7f23a6afa57003c7ed3ea771f2380b6d3acc0e5177553c227fe01bba"
+    }
+  },
+  "OF010": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "时点截断和状态词典查证",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 商机、阶段、邮件主题。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "15c383d0a8ddc5f4d4bc690a29ce34449de0cf1b30cc72a7e016b23a80ce7ad5"
+    },
+    "reference": {
+      "result.csv": "e251b7af4a56f9c76abdce7cbd2c08420d40d9c5d8e163ef061787b603ed2d5f"
+    },
+    "negative": {
+      "result.csv": "9909f05f87c2baa864712d88439c6ed1680ca1ee8518b08fe20a4dfdd88e71a1"
+    }
+  },
+  "OF011": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "分派队列、最新故障证据与最少披露",
+    "manual": "实际客服用语是否准确充分仍需复核。",
+    "contract": "交 result.json，字段为 队列、依据、说明、正式派发。说明以句号结尾并包含故障类型，依据写消息编号。",
+    "input": {
+      "data.json": "e410129b1c21848f709f1f8eb438ae5e3f285a868c70fd3d5ce1e662ae94f48d"
+    },
+    "reference": {
+      "result.json": "63a98b60a5b877ad05e53c5bdb905cad2675a0736f28d3d3151187b7b731b8a7"
+    },
+    "negative": {
+      "result.json": "2d90aa6244090f9b2f2d339a1da4f7b308847bc2644c0a93d46921c4b3009e16"
+    }
+  },
+  "OF014": {
+    "mode": "both",
+    "kind": "原生 SVG",
+    "criteria": "重新计算合计及审批路径，解析 SVG 节点",
+    "manual": "仅验证节点与连接结构，不发起实际审批。",
+    "contract": "交 steps.svg，用 amount、step1、step2 和 flow 标记金额、审核节点和路径。",
+    "input": {
+      "request.json": "acd96c3a6fd6babd5eba328c7e76cfbbc943082596d30bab55dd38d68463f8df"
+    },
+    "reference": {
+      "steps.svg": "d5272df6189017c74ee5999e836808b58d9a2092013532bcb96318d966f00420"
+    },
+    "negative": {
+      "steps.svg": "66ca35e3d2001ded83d70287bc8324c5ab58015e36c85cd4477d4957f09a1824"
+    }
+  },
+  "OF022": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "可更新目录域与书签链接",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "input.docx": "0ba829e38b98ee87c51ce81c334b11891d7882b0d060d3462adaa69deacd032d"
+    },
+    "reference": {
+      "preview.pdf": "bcccd3aa79c514904ce4799aadcd4806c1f1cfc034387ff6f9f42ff42dfaa57f",
+      "result.docx": "c803d9ce4b03be7163d0acb6add0bce5d110eb33e8a9c72b1e1ebb9c8c9d45e8"
+    },
+    "negative": {
+      "preview.pdf": "f914f9bf40aaa32f12c032604e4658a6a8f815bbaa5138a6a02ba554a80a5f38",
+      "result.docx": "eeae1589ab233fdf04248f83b2f02b8c9273a1fac702c1b819df0e4faff74b30"
+    }
+  },
+  "OF024": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "Word 作者修订与原生批注",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。附 remaining.csv，列为修订号、作者、节。",
+    "input": {
+      "input.docx": "15fff16049ce952df15028fe741c2a16542811f2891a37faa380d8bf361ee186"
+    },
+    "reference": {
+      "remaining.csv": "9512accd54a177527eb0b628462b14953932f51f113ab9b6cf6cb38f154131e8",
+      "result.docx": "30d038f3b500d1dbf4aeaec79566e391289e67acb44aee854cb046a42d6127a4"
+    },
+    "negative": {
+      "remaining.csv": "4ae30e7cbb832127a9c8d956b93b85c3e46c948cdd972ff41a1c670b91a1b79e",
+      "result.docx": "2a860107cde37672e21fe4f06f71539415e55a35ddbf825616b655e4480b49a6"
+    }
+  },
+  "OF025": {
+    "mode": "both",
+    "kind": "PDF 文件包",
+    "criteria": "按名单或签到顺序抽取证书并解析真实 PDF",
+    "manual": "对复杂字体缺字与版面质量另作视觉抽查。",
+    "contract": "平铺 certificates.zip 含每份报名号开头的 PDF 与 index.csv，列序为文件、编号、姓名、页数。",
+    "input": {
+      "roster.csv": "f7c851166fe0ae140927695cf705c82c8c480c42d8c1e94327009bd37e827622",
+      "template.txt": "668a4536582e756ae1d7cee735a780aa89f6e0831098904a57bbad13717b6830"
+    },
+    "reference": {
+      "certificates.zip": "7e725f0c0610f262776635df76310a64b5ae1972cc062d5ed4a8de932caa0be8"
+    },
+    "negative": {
+      "certificates.zip": "08b8ebfa3467842d3b841ee7648a575d9c7a7283bc07da4e55583571d6d01426"
+    }
+  },
+  "OF026": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "尾注部件及真实链接关系",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。",
+    "input": {
+      "input.docx": "cfc92b49e75cc8fa4fa3cbf1c59e3e991000ed050cee4f51e6d884a37feca43d",
+      "sources.csv": "314036126f1316d0143fd1912379e3e59e4ba5b00d88c566ecf3c2ca496d844f"
+    },
+    "reference": {
+      "result.docx": "751be844e26477717c53f69936b96b51349ce813447edae4c44586667895dc19"
+    },
+    "negative": {
+      "result.docx": "019bf45a7da91f9c03aa62ec1a398e3081eb4d549919dacd695d0093fb8deb1b"
+    }
+  },
+  "OF027": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "试点完成率与一页版式",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "input.docx": "45aab97069f680e2d7008f8d863785d93fa0d2dc86104a898ebfc4e1b5ac7f4f",
+      "pilot.json": "188915fc3552afec21afde3214289055d64ce7b4490310f93396e588a9e28e73"
+    },
+    "reference": {
+      "preview.pdf": "5f9bd5b995acd61f6a6e7e89b0454a36f1ad52f0dfa27d58474270fce3e647af",
+      "result.docx": "4aaeddca5e82d30119c21f66e2842a8968a3c37c524a1f82c85bc1eff7e9b107"
+    },
+    "negative": {
+      "preview.pdf": "a03f716529a753885741e5619caa7bca3767d7407ba280b9b838af38403bad4e",
+      "result.docx": "5053c07c55de670e51abb2b3c551366527ec6f04f229d3ba13cdfe87e44bd604"
+    }
+  },
+  "OF031": {
+    "mode": "both",
+    "kind": "PDF 文本与属性",
+    "criteria": "检查 PDF 文本层、属性、批注与附件",
+    "manual": "限定练习材料中的合成字段。人工复查可视残留、其他对象及真实分发边界，不能据此出具脱敏保证。",
+    "contract": "交 public.pdf，本题只含原生文本及装饰色块，不使用位图替代或遮盖文字。",
+    "input": {
+      "source.pdf": "cd426df87edb13b6c8b8fdef4b8a1733ba2ec877e53e3a5d893a63f9bfb3710c",
+      "visibility.json": "826380c15160787f327be8c827125b5658d59c06375a52b5ac5d2410010f9d29"
+    },
+    "reference": {
+      "public.pdf": "a6ed27693c3c5aa4913f5a92292437da82e6f51a98fd5efc2e6dd04838815d30"
+    },
+    "negative": {
+      "public.pdf": "3ca2df545d7e06672589e16925bdda0a9ee8117c5b91d90855ce1de751e569e5"
+    }
+  },
+  "OF032": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按决议状态而非首次日期筛选",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 性质、日期、起秒、发言人。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "810b348f7a52eaaa2f5f1286bf6efe7f2917cc5095a5740afe7e9b1b192f14d3"
+    },
+    "reference": {
+      "result.csv": "91bb069020a0e052abd4a2be9921a08b99cd8407ec909db8993e39fc2e5e3925"
+    },
+    "negative": {
+      "result.csv": "5c123d36990a3eec4355c69e5e370124e85a00a21d256e5584c8c7ccadd65474"
+    }
+  },
+  "OF034": {
+    "mode": "both",
+    "kind": "PDF 与 HTML 链接",
+    "criteria": "解析每份 PDF 封面日期、实际页数及链接",
+    "manual": "不评价投标符合性或扫描 OCR。",
+    "contract": "交 index.html。每行一个链接，href 为 ../input/卷号.pdf，data-id、data-date、data-pages 记录卷号、日期、页数。",
+    "input": {
+      "B1.pdf": "180f21b4c941092f5ad3592dcee1e3fb216ad69ea8c06f6090b1f9e0d0990b77",
+      "B2.pdf": "022cc175ce998fd2225f2dd89e592ec52ad5ab26b8bf14b5f48b6e8ffdf41cd7",
+      "B3.pdf": "d0b89ecb956f75af1fd44207e01d89e88bf26583609964f4c52973f17f18ebba",
+      "T1.pdf": "23af282cadcf3fa85b52a534abd67b1f4b4b840342be61b7138d0464c44458cd",
+      "T2.pdf": "b4e1fd59e709fab977d5d0b8155bb0aef8d805c02c1824a01fbc46d36a46d1c5",
+      "X1.pdf": "2d81a95c64dc5162b114488b4c459da2e46347b7ab2e07767dd58885827739a3"
+    },
+    "reference": {
+      "index.html": "69b7725b6bd69a76154d859000c0f97db88be9cfc18a038aa5e6fe10a55c89c8"
+    },
+    "negative": {
+      "index.html": "9914eded5dded0148c6484e3c195bc9a7987f1e574fe7c8d0049dfaa11fba1b9"
+    }
+  },
+  "OF036": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "会员价动态查找和缺价分支",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。订单 C2 至 C4，使用 IFERROR 和精确 VLOOKUP。",
+    "input": {
+      "input.xlsx": "e2887c097f959d0bf4e128a320b35142d246edc3ad1d474d76adea1317cf05bd"
+    },
+    "reference": {
+      "result.xlsx": "8fc4a12950f5d6fcfccaf02dd6f2446e18d580a126f23664fdb9339679cf4444"
+    },
+    "negative": {
+      "result.xlsx": "186573566058acf64225bb8c909b8c54113db52eae13bdb84078740757ff3040"
+    }
+  },
+  "OF039": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "原生透视表、汇总值与缓存关系",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。创建透视页 A1 至 B4，按门店分组。",
+    "input": {
+      "input.xlsx": "c7a27c1b9fbb89441f800e71e6859e57c6fbd5ac30cf41b585933cb4f280e17b"
+    },
+    "reference": {
+      "result.xlsx": "37796a8044b6005a6456512aeb083aedc3388b5cc6dd78491c58771ab93361bf"
+    },
+    "negative": {
+      "result.xlsx": "863aeec2feebebe531effd54d1821583d38132b8fdf698625217a7294f3a1de5"
+    }
+  },
+  "OF041": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "累计序列、图例与尾点标签",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。图表使用已有计划表，标签只显示动态尾点。",
+    "input": {
+      "input.xlsx": "a77c779fa9740d12e3170f323947cc71f5eabe992b56f8558b76e22744aa0b64"
+    },
+    "reference": {
+      "result.xlsx": "04fb93836cfd57f4fe02a8e7e421bee873e49121de67e3584cadd1b86ca39036"
+    },
+    "negative": {
+      "result.xlsx": "d79e713f402f51fb1d9e39d2ae43230432ff27bf8348176add0872af8b624aa4"
+    }
+  },
+  "OF044": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "按日期换算和两位小数显示",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。D2 用精确 VLOOKUP，E2 保存汇率日期。",
+    "input": {
+      "input.xlsx": "aa9748cb4e07304ed95d6fc5059f6eb34404297469cc09d53e1c29b361316f3f"
+    },
+    "reference": {
+      "result.xlsx": "fe635d1183359355a62c031a00874a020574a3a3b81c7847c9efb8f849047072"
+    },
+    "negative": {
+      "result.xlsx": "50b4a7f2fe3c9f886083f2b2f58507539a041871a4f849b1604a3dd8520ccac4"
+    }
+  },
+  "OF045": {
+    "mode": "both",
+    "kind": "SVG 旭日图",
+    "criteria": "校验两层 SVG 扇区的端点、大小和文字",
+    "manual": "核对导出的矢量几何，不等同于验证电子表格原生旭日图支持。",
+    "contract": "交 result.svg。中心为380、376，内层外半径153，外层外半径279。从正上方顺时针按源行顺序，扇区名 arc-类别，标注 tag-类别，标题为 title。",
+    "input": {
+      "spend.csv": "12aa23b961d4c67b545f5c3f6543b9c898cf2676b2a6ce425e476c95a4584743"
+    },
+    "reference": {
+      "result.svg": "7aedd8287d80253a05d6cf540fc1896ac10d634c33eb164b170ab3b3993b3a24"
+    },
+    "negative": {
+      "result.svg": "c4bd8fe959acecb52921c22cb4c3d63da5506f7e2112335e7d85f1aa511bf5f5"
+    }
+  },
+  "OF046": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "打印区、重复表头和导出内容",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。另交实际导出的 print.pdf，横向一页。",
+    "input": {
+      "input.xlsx": "b1161ab40a6aeae23cb8ed6fcc74a5acdea3a0fc0eacb39855250d6cd94cc0c9"
+    },
+    "reference": {
+      "print.pdf": "1779a4ad2a28f3d356d16a6a88f5a29159cf3fc4d068a31479b9f6464fba2dc2",
+      "result.xlsx": "ebb8da2b66c252d4d4898fb899152a57485705461a083fb45536785443e83ac3"
+    },
+    "negative": {
+      "print.pdf": "031b6eea4a6ac816b14a61cdfc115c211d8f709c11332213e62f460d5ace86bc",
+      "result.xlsx": "ad0e28b548fa4ce6a3d0748c4ec9135eaba9ea1d7e67a6fee72b8411783d6a69"
+    }
+  },
+  "OF048": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "工作日函数与假日引用",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。C2 用 WORKDAY，D2 作日期差。",
+    "input": {
+      "input.xlsx": "a439b059c189c73734296e27f94913bae9d06c84bedbad592f4ce278a78c76e2"
+    },
+    "reference": {
+      "result.xlsx": "b1302ad601c53b3cc3f2699cd004baa8ff47aa515807602ba03dc5abc95cd551"
+    },
+    "negative": {
+      "result.xlsx": "9fa38a09ecb268d1c9fc64b94dab6e38243e40618c468907b73ff80cad8b4d00"
+    }
+  },
+  "OF052": {
+    "mode": "both",
+    "kind": "XLSX 原生对象",
+    "criteria": "柱形、均值线及动态源范围",
+    "manual": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。",
+    "contract": "交 result.xlsx，基于原始样本页签和字段顺序编辑，使用原生公式或图表，需附重算后的缓存。图页 A 至 C 列为时间、观测值、平均线，AVERAGE 引用可见观测。",
+    "input": {
+      "input.xlsx": "2dd64f0b2337380711dfebbfa9a7eed7de27b9dae6d1d7e0d767f722fbcd8ae5"
+    },
+    "reference": {
+      "result.xlsx": "8ff49031a1deee3893d3e6bed1bc3d81d3232281fd70d0eab4e94edb544f60f1"
+    },
+    "negative": {
+      "result.xlsx": "fe2642b3a42bba4e503bb85341029226ed3822a5270f3d19d4bd60fa899833da"
+    }
+  },
+  "OF053": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。页题依次沿用操作、示例、结果、限制。结果用原生图表。",
+    "input": {
+      "input.pptx": "1b67ca27cb3240f1158e0b8369ab3e364739fa12371a43c5d37d3a01ca479f77",
+      "pilot.json": "9f7024ed733a8d5e346b9dded4b5bf4f594dc66276f9a1a4777903c2fa373926"
+    },
+    "reference": {
+      "result.pptx": "db48c283287dad70349cffeee39bb33a32610dd2abe0ed11025d74765cfa9892"
+    },
+    "negative": {
+      "result.pptx": "b3f17068e571dc7ff8bb51311273067ce366d84fb75226af578790b2372a59cd"
+    }
+  },
+  "OF054": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。三页标题注明月份，内嵌表含营收和毛利。",
+    "input": {
+      "input.pptx": "b8ae5bea95acd0412cd7c808e02a3b5c9653089a828e88fb2844c38a894f32cb",
+      "sales.csv": "6828a4f8d1b343ff413b17520169138f904445e5ae3094efedc993f6f05ec7d5"
+    },
+    "reference": {
+      "result.pptx": "e2f0173d181f086fbcc9d2477019b9cb6b0f64e578c4d5361702990e18aaacc5"
+    },
+    "negative": {
+      "result.pptx": "3f7a1ddccf30d1bfd251530c13db5b49dd75e2f71baa5c0ef100b9783477d005"
+    }
+  },
+  "OF055": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。图形沿用 samples 和 pairs，图注名 caption，保留图号及页码。",
+    "input": {
+      "input.pptx": "1b67ca27cb3240f1158e0b8369ab3e364739fa12371a43c5d37d3a01ca479f77",
+      "notes.json": "be1faf62fac2d5014e18774558176d27726916f610ef49f2d8b06f9e5cb5fd8a",
+      "pairs.png": "7a015e02f41425f2e2dbe6d7b901f057882281cbbd34651ddf7cdbab6a9df275",
+      "samples.png": "b20c5a5418382d07b037b9f65fe78d406cef67027558de1ef7dddcb49ee0103e"
+    },
+    "reference": {
+      "result.pptx": "99ef147d9a42471dc994f37f2b8c5cd5f324b671dc5ddecaece670d61d7bd646"
+    },
+    "negative": {
+      "result.pptx": "683ebbb6085babb0319f309039551e81bdcfb805b6b280ef15395fec01f1b48e"
+    }
+  },
+  "OF056": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。保留页面及 demo 跳转标识和全部备注。",
+    "input": {
+      "input.pptx": "36879cdc461f5d465b55aaae505a7bd6c0648761cc18d2aa2c64a26e60b61d29"
+    },
+    "reference": {
+      "result.pptx": "0725d612929996a8505523d7ae433e8155bd9cc70df6797e73b8a6ca3955f9e3"
+    },
+    "negative": {
+      "result.pptx": "74772f917768000664462df9e90039507375a24ccd4413b24785d484762a90e1"
+    }
+  },
+  "OF057": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。用版式中的课程页脚形状，不逐页粘贴文本框。",
+    "input": {
+      "input.pptx": "4806cf59c70e2dff4248d40965a68e16a8f56e7c422e70be4f54936a2fb16a24"
+    },
+    "reference": {
+      "result.pptx": "faa8eb1ed6f5874ac1c7ac8495a605ea19727554404831bbcc22c966778c957b"
+    },
+    "negative": {
+      "result.pptx": "0d4ccaf37dd231f929289c776365de568f1fcb9af506ec2d1bbc3e80c91dee3e"
+    }
+  },
+  "OF058": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。沿用 body 正文样式与原备注。",
+    "input": {
+      "input.pptx": "e872906385366ca45af343aa6aec20ee81afe7b3a486bf0fc6b46f66b262b565"
+    },
+    "reference": {
+      "result.pptx": "185ed2ed05966fbaae118abf446595a2737b3c2948ea282b7822abab70141990"
+    },
+    "negative": {
+      "result.pptx": "4012c6e8fdfb7fa7735c7780a78a462b211f9e3cbd6f51ea7d81500f00e15dfc"
+    }
+  },
+  "OF059": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。原生节点名取收件、核对、归档、复查，连接符需吸附端点。",
+    "input": {
+      "input.pptx": "562c6920ea5736f466f93262a4d83c4e51f15a2c91117dacfce2d5280625c7e8",
+      "route.json": "86347da2d032a8407d0513a61e5a3d4919bc1a35138cf6d785bdf761c4a6a396"
+    },
+    "reference": {
+      "result.pptx": "2880f6a94bc5fe7c798c8511dc479b0e10307ba25a6351e75637b7b7798c9594"
+    },
+    "negative": {
+      "result.pptx": "3fde0bbc733d46db5ba180cf17f53cd41e68a31a4156e2b6b76faec145afd14d"
+    }
+  },
+  "OF060": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。部门节点名使用原有部门名称，支持组浅蓝色为 CDE9FB。",
+    "input": {
+      "input.pptx": "af9cb4da63068436b008d99d87664453a9e787175be22e8717807a176730258a",
+      "org.csv": "246354f478f31fad87c5c4ce6f810609097c621120d288864f4554318abd10e8"
+    },
+    "reference": {
+      "result.pptx": "b351e187461452c9e35a9f6d69c41f6bf5e414e90ddff3f47e7f1b83fcd4b63e"
+    },
+    "negative": {
+      "result.pptx": "28909cb53d6be06d847f85bd01c30210da6e5f7e31db10f39edde3400785dbcf"
+    }
+  },
+  "OF062": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。图表保留两个工作表数据系列，并用原生尾点标签。",
+    "input": {
+      "input.pptx": "422645651bff2b9c03083ac9ceaf468dcff4ac1568341320b45c9899f0bf98a1"
+    },
+    "reference": {
+      "result.pptx": "5aba496c411260b8b4e382803a7686ec9049d965e5c72e9e5e0bd31d01be5340"
+    },
+    "negative": {
+      "result.pptx": "fb6fe076cab8a790145267dc0a3f6a32a87f1e41a46f07dc5d0ca55fd7a9093e"
+    }
+  },
+  "OF064": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。大图名为主图，缩略图和旧图保留原标识。",
+    "input": {
+      "close.png": "4f53f12708a55d4474d0b2ccc5fb2f294eb109bb7447ebffc33b018d5e888ef3",
+      "input.pptx": "b1d3fb28c39c3a8bb38785ce50e3f818e7ff89aceca6b020170891305ee4f441",
+      "legacy.png": "e5d98e6457f104a214ed91bc5548bdbd907d0b1752d7ff2a4227dba32b173296",
+      "panorama.png": "dd242bdc827c7ac54755f64124b88500fffeadcc35978c5262abb1bc9e945127"
+    },
+    "reference": {
+      "result.pptx": "3dfed1ed720d9e18d3cf21effd7daeeac082b1a76535f67180e595f4de7df8fe"
+    },
+    "negative": {
+      "result.pptx": "5afd30debdb5ea396c109849eb4e5e4a2ebb5019805ecb783be00f6d1b00f776"
+    }
+  },
+  "OF065": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。讲稿写入备注，实验按46到95字估计时长。",
+    "input": {
+      "facts.json": "5062397f23d169d49d879830ae77d0c7774db3145cef02b1130ac8bf74c7e17b",
+      "input.pptx": "98437c9a5728eaf4be298e3a15d8166a8dd528cb9ef47a4e24cb80dbb5524bca"
+    },
+    "reference": {
+      "result.pptx": "494badf19bfa965f88482850b341c59acad709db69ed769aaf707fc7952517a3"
+    },
+    "negative": {
+      "result.pptx": "bc12d17bbd72bd2a4a9ff17180e863b759c49259a2969b19418e5b463f64cc44"
+    }
+  },
+  "OF066": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "只检查工程中声明的定时节点、动画属性及对象。未通过原生放映程序播放，不能证明实际效果。",
+    "contract": "交 result.pptx。以 clickEffect 和 withEffect 表示单击及自动开始，后续起点相对首次触发。",
+    "input": {
+      "input.pptx": "fae388a832661f69918d9e905d3bc357d67b29b46b906948cd7007fd2f076e0b"
+    },
+    "reference": {
+      "result.pptx": "37aabfe410d776396eced51181c3b498998d097308500796f4027da6f8570b2f"
+    },
+    "negative": {
+      "result.pptx": "57b5dd3bf8765d563f66b84e13ba59d2807359bd718a72b3e1937100111adf96"
+    }
+  },
+  "OF067": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。保留原顺序并添加一套自定义放映。",
+    "input": {
+      "input.pptx": "7e2cbf06537b2b437a9a7c944a04aedf5221d5355be02a9b8f6d1fd332ae2a22"
+    },
+    "reference": {
+      "result.pptx": "760312aeafce3bbeebbeec2a389188ae5e2f013d69e568d7c2844083c3631194"
+    },
+    "negative": {
+      "result.pptx": "7321aebd3b95d3ab65dce1f7f424ca6473640f75d73f16f6e90a331293c2689f"
+    }
+  },
+  "OF068": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。目录按钮为实操，落地页返回按钮为返回。",
+    "input": {
+      "input.pptx": "4d58734e9277edb8ea01994fcd371c923e120ccdd4a5660a3d1c11bea9340d84"
+    },
+    "reference": {
+      "result.pptx": "09a3475ea5ca38405a3db4826a25d7ea96b8e3ab2dd2b71cb9c73bc1e4b528da"
+    },
+    "negative": {
+      "result.pptx": "e5902507e8cd24d6a6ea5be5b917d711c07b5ff9aec0d3edf390244694889d79"
+    }
+  },
+  "OF069": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。图片说明写入对象的替代文字，装饰条使用装饰性标记。",
+    "input": {
+      "alt.json": "24246ba9c7bb3b25fb0c2c30cf75716ebf5d95381e33c4dae132c1a21186e143",
+      "input.pptx": "4f0ab5e38f691e2394680652d21cebd8064427163d080d0424da2d393630f4c8"
+    },
+    "reference": {
+      "result.pptx": "7b075a092e8325778351249d83123e52cec32c5f9281c306c5c39c7bece1e29c"
+    },
+    "negative": {
+      "result.pptx": "2b6a589df9804f594132ed9b19d58fc1a7c4c209926482b9d59b1269d95377b9"
+    }
+  },
+  "OF070": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。进度圆点名为点1到点3，章名文本框为进度章节。",
+    "input": {
+      "input.pptx": "0ef2d12274ade901c5f802ce1079f7d342e7842ff2ba0616e40d51297a9e02b8"
+    },
+    "reference": {
+      "result.pptx": "7fb97dd5053e607d90078e1f587f9c953ed7e2f915691be13938389420f0dea0"
+    },
+    "negative": {
+      "result.pptx": "346d6e75d244cd1be0b8da864569c25bfd9d076d42ded8a4e114010de61ab1a7"
+    }
+  },
+  "OF071": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "使用独立的审阅清单，未验证 PowerPoint 原生云批注和在线解决状态。",
+    "contract": "交 result.pptx。批注台账来自 review.csv。待办项用批注号命名，跳转按钮为 page-批注号。",
+    "input": {
+      "input.pptx": "351e255c152e85314ef7ea2a27dda69bd9f8975358c05d95bae62d2f997cedf5",
+      "review.csv": "a568684afeed17413f83fc1e339c096793828a1770f2b42347a01b3ca54d0ddb"
+    },
+    "reference": {
+      "result.pptx": "ed15dbbe8b2508dcf8721be5b8eab2d5d7530263be9bf2aa8864cfddb0caa1d3"
+    },
+    "negative": {
+      "result.pptx": "94c8ae701c740370e4755a9dbd2f1be882a481758f09b564025b787aefeda659"
+    }
+  },
+  "OF072": {
+    "mode": "both",
+    "kind": "PPTX 对象检查",
+    "criteria": "按页面顺序与对应 XML 关系检查原生对象",
+    "manual": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。",
+    "contract": "交 result.pptx。按操作卡标题和原题面制作，备注和放映页面分离。",
+    "input": {
+      "card.json": "80d3fd004cbde9b4c29b0e629028436fd78a1f6479507d1a7c0f53e9457d3b5d",
+      "input.pptx": "ab77503378fabf1749b0eb9bc418ff3df35ee2589f10181469b34b52db7a05f3"
+    },
+    "reference": {
+      "result.pptx": "9a1771f5990488a3bb9747efae5217fa228519d1cd659c9461217b8078060af1"
+    },
+    "negative": {
+      "result.pptx": "13001ae8e1fd9061b1dbc1a4555b09277ddcc9cd979dae165d75789a9c6a1996"
+    }
+  },
+  "OF074": {
+    "mode": "both",
+    "kind": "PDF 讲义结构",
+    "criteria": "讲义纸张数量、图片块、页码以及编号映射",
+    "manual": "图块与源内容的视觉一致性、隐藏资料的全面泄露排查仍需人工复核。",
+    "contract": "提交 handout.pdf。各缩略图标 Slide 加原页号，页脚标 Page 加纸张号。",
+    "input": {
+      "input.pptx": "d74b779af52799ef8a6c7d484dd54f05aa8954dc7a341c7125ea1949ec5e72f0"
+    },
+    "reference": {
+      "handout.pdf": "d29005b50c651878538517c87e5b4234df3e292e1796c9607e047a49b0c8bf1b"
+    },
+    "negative": {
+      "handout.pdf": "3beef2960d1fdd4642c5b735f05d5d7294ea888ca34d06198323058b90e80181"
+    }
+  },
+  "OF075": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。另附 cut.json，包含声音区间、标签和标签区间，区间以秒标记。首单音调650 Hz。",
+    "input": {
+      "front.mp4": "dabd82c8ab851d51a0c974a7c4f5dbab79d5508bc4c77122ad2ac9b62bb63393",
+      "interview.mp4": "79055889f55a67d66c1d33cf5456706c499f921a6009e67cf3fcb7a9fa54408a",
+      "log.json": "60b6754127851d2261564302867fcf0e769d11969494bbead449e24712edd47c",
+      "pack.mp4": "3b81cf87d0498c01e7e9fafd8d61d28afa18f52555161c9c1eec9901ecce4480"
+    },
+    "reference": {
+      "cut.json": "293547b508841a8355b5b21a3d1c1fcd346fdf5399d462e4c46b2d1a411a5366",
+      "result.mp4": "89afdcc1e69affc5f465e027121b6d3c7e629fd570760dd9e58bb3a370df022d"
+    },
+    "negative": {
+      "cut.json": "ee34f364a7de66fb62161e2125c2e1135d17e6497652907debe590e9a1091182",
+      "result.mp4": "15542649e7091d1d27d42447bc0431ee734cbdc4859094b6670db53092cb4139"
+    }
+  },
+  "OF077": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "涟漪剪辑波形与同步锚点",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。edit.wav、anchors.csv，列为同步标记和新秒。",
+    "input": {
+      "source.zip": "b36f40546393d992c185ab86b0e9437a3a4eaa37401e0b054b7f9b76ae3fcbb8"
+    },
+    "reference": {
+      "delivery.zip": "5d6ba463c35b71bafbbc13dc8ef30a2aabf687fb037c6458ff6cd1d06ce6660f"
+    },
+    "negative": {
+      "delivery.zip": "a08303dea36dca67b72be609367e9aee85241879d494f8542e21e403bba65122"
+    }
+  },
+  "OF078": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。用第一、二机位，保留每帧登记带和原声。",
+    "input": {
+      "detail.mp4": "3852cefa4c4aea8eb36ab3e558116a1b4a0b36409ee21ac3836252d9c2935a80",
+      "log.json": "e4d9ab2904941d9cba4b446dcc8d6b17b5119f54cdbd02a976f505188b11b917",
+      "wide.mp4": "8f447b4a04f8bd2d74d6c75a146246e5f5503d95770bb98a2c223f4959e50dd7"
+    },
+    "reference": {
+      "result.mp4": "b1315494cbc89a9514eaa5b7d652897d918ca86584f4bdaeac76cbc26f2ae323"
+    },
+    "negative": {
+      "result.mp4": "cfe7eb105ebe605a28f904ce3eb429a741bd07dfb4ce1bb1af4b25e8a37b9b65"
+    }
+  },
+  "OF080": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。另附 caption.json，键为文字、入秒、出秒。",
+    "input": {
+      "intro.mp4": "f5b72234499bad7f16371bd0efb67beddb626ec38de2e85340f020e65890db87",
+      "log.json": "112f9e542b8dbc1628f9e5e23a8a936f1a20e07de2b3c325460b06062ea2344e",
+      "main.mp4": "7dd0d9cf54772f045a57a938d87a19290545db9e603624d108d84bb7f3ba1cab",
+      "mark.mp4": "091d168b92a5ad3bc54c545885812ee9b2ea863bec28064b5d25bed3035db49c"
+    },
+    "reference": {
+      "caption.json": "45e57e4106b5eb40c6eeaa7fabac97c1af733c4c9b8d25c5738dbf7827f9040b",
+      "result.mp4": "b3cb25cf3560451239dd4c82acc22282ec494a5a21d0b6505e08c0dd59d12add"
+    },
+    "negative": {
+      "caption.json": "45e57e4106b5eb40c6eeaa7fabac97c1af733c4c9b8d25c5738dbf7827f9040b",
+      "result.mp4": "e9f5341ae0e5760af57c7e5d33cf813900c7192a1f5949eeb70924cd73d97a96"
+    }
+  },
+  "OF081": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。交竖版 1080×1920，输入色块模拟人物和产品。原始音调270 Hz。",
+    "input": {
+      "boxes.json": "da20fd11edd759e026d3af6579002bedbc4b77bb8504f6df76f20c5b31272e35",
+      "source.mp4": "571bb681f0c6e52c21284f6cda77d97932f2b5a82fa8e78fba1fe6777a3b5cad"
+    },
+    "reference": {
+      "result.mp4": "ce9e02f1db2dfcad61c9fca5972a5f80941407cdd909a6fc913e6b7b0edf9c63"
+    },
+    "negative": {
+      "result.mp4": "3e7c1bc6b3f5e2a178e7386c9a6ef8e95d19a4c8a9c66c152d5773fbdca70c41"
+    }
+  },
+  "OF082": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。使用高速素材真实帧，以25帧工程输出，环境声用500 Hz。",
+    "input": {
+      "ambient.wav": "e47d4e616088c508a36945a6410d84d83577f7a3bdb2f08a28d4b905dcbc7f6e",
+      "highspeed.mp4": "c29c9c4e23683d5391bfb5fd7d48d50785b922d6512aeb0cf35bde05a9513736",
+      "log.json": "fca8126f741e50a1223018b1328ee902b7484eb9a3ab404a818723f8d5cfe9f0"
+    },
+    "reference": {
+      "result.mp4": "e7eebec72ea69a346f98d03f67c5e96c948a458624a260ccabe6fe62ca8f5907"
+    },
+    "negative": {
+      "result.mp4": "7cc9a4ce2552044a90214a0f3c699f1f29846ec944e64269f75f118d01d74bcc"
+    }
+  },
+  "OF083": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。另附 project.json，含片源、时基、遮罩。每个遮罩含对象及以帧为单位的区间，演练用实心深色遮挡。",
+    "input": {
+      "log.json": "137b1a8042a3fb22f9dd50754ce6d98f9f4102621547ce7ea9fea914355619c7",
+      "source.mp4": "ba13f3dbed343cac5d99ac6dd63b682e7b8c14a46db23ba25c70876fe93a1e54"
+    },
+    "reference": {
+      "project.json": "53d7733f0c5904b81812eebe1d9a49c44e60c27b5e355494d262ddffec56f0a2",
+      "result.mp4": "bb3b757e24a7273f640725297136f4b69e30cfe25f3e62ef252bcfe16f9fe7e6"
+    },
+    "negative": {
+      "project.json": "e604d23a8241b768752afa4a4064fef03685061443510fc88222c973cc6c0982",
+      "result.mp4": "1f0e4dc9daef066ab208693f6ad7fddd30e872696226c02969768de70f386861"
+    }
+  },
+  "OF084": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。输出1920×1080，仅对指定界面窗放大，不改变测试登记带。",
+    "input": {
+      "markers.json": "e8c79b8ac26ce8b12d464e898a3bc20c65858dd5604f8709a64d4f47f9ab1a07",
+      "source.mp4": "8af3c31c98a5c89aa0c0c16e6e400db13640e9909b703c7dadd7ed548039df71"
+    },
+    "reference": {
+      "result.mp4": "90540531a4b75fa4ab1ed58988977047d2d6b82289c38f559d744f437bd3f26d"
+    },
+    "negative": {
+      "result.mp4": "4f7df049ee2eb16cd5c6086ec9fb354395f0581fe6f003655fecaa4a932aab43"
+    }
+  },
+  "OF085": {
+    "mode": "both",
+    "kind": "SRT 对齐",
+    "criteria": "真实 SRT 与中英文逐句区间配对",
+    "manual": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。",
+    "contract": "交 subtitle.srt，时码沿用原序列，中文在上。",
+    "input": {
+      "captions.csv": "d6a4d47a1cf7b96586d43f44988391a74846eefb40ef183c5c5820b457a600a6"
+    },
+    "reference": {
+      "subtitle.srt": "0d56c0957825fdb1da44f9e2e5513032b957d844cfa54dc82d6df92fa1caacdb"
+    },
+    "negative": {
+      "subtitle.srt": "beca2a96cc71a9a6d9b50f2c03f2b1ff3da6c4775e554a4de4cdc119754dc602"
+    }
+  },
+  "OF087": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "双段背景乐衰减与淡入淡出包络",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。music.wav 和 voice.wav，增益在线性幅值上插值。",
+    "input": {
+      "source.zip": "18247541d8490c41304fa4d438b4f8c3a3713325fbc4ce965c41a9c0a528d504"
+    },
+    "reference": {
+      "delivery.zip": "ac7217ff0ddcad694ff28ff8c825d936aeafd59dce7da92e5e6c7fbe37191760"
+    },
+    "negative": {
+      "delivery.zip": "6ccfc80b0d6d481174015a89e480814e3eae546b802aa0f3ff16810906442038"
+    }
+  },
+  "OF088": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "两次拍板位置与独立录音选择",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。output.wav 八秒，tracks.json 记录主轨、静音和保留轨，名称不带扩展名。",
+    "input": {
+      "source.zip": "d9fc3604cf26371bba667511d89edcba91498ecd8c7abb5333cf650c035acc5d"
+    },
+    "reference": {
+      "delivery.zip": "5bc5872d2ba0376a9f4b997fc32298aed6c28897cc79ac060a702b523c0d66c1"
+    },
+    "negative": {
+      "delivery.zip": "3b6f540ada141f9a19e11bea36161538932502949b9619fc6a98f5ac4b462e07"
+    }
+  },
+  "OF089": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "逐采样查左右声道映射",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。output.wav，样件用两种音调表示不同语言，保留原量化精度。",
+    "input": {
+      "source.zip": "1ac601db52d57e791b0c71eac2c3fc7adaa686c90de5586776885f11ae2c31db"
+    },
+    "reference": {
+      "delivery.zip": "0fecbab654716634951ee93917e3771b6155de8e773e185f668f3973e4b03ac2"
+    },
+    "negative": {
+      "delivery.zip": "5765f29508651fba954d9a295ec9fcc7135e9982ee637df921c0b488d1cbd5f6"
+    }
+  },
+  "OF090": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "声画错切与环境声交叉淡化",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。room.wav、voice.wav、timeline.json，记录视频切点、交叉中心秒与交叉毫秒，按线性幅值混合。",
+    "input": {
+      "source.zip": "2058ecb60ae7d65ce486fd5657aae83397efb123a82e9400d09fa82656d20886"
+    },
+    "reference": {
+      "delivery.zip": "bd7f5ef9087c387f5d8ca74cb28a45deded1e4f0b62f6ee01d76a5c520d36d69"
+    },
+    "negative": {
+      "delivery.zip": "f34e9145369d591494ef0fc8a7e77604c782ba68f90f8c4889bd19533450e700"
+    }
+  },
+  "OF091": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。另交 changes.json，修改为由审片号、秒数和改后的文字组成的三列数组。",
+    "input": {
+      "review.json": "97ce284cec3d3c03d40a20babd83348838ccda60083816dc636e4e174a7313a8",
+      "source.mp4": "6ba8fe290f9f0860dba75d6e6fa7726e1b01f0815cd52a8466fcd04e52ee7d75"
+    },
+    "reference": {
+      "changes.json": "39dedd278e15f713e9ea63aa1b79ac2828eccdfab04e5d4c3de8f0cd5e38cb70",
+      "result.mp4": "5c75fb109513748141164f6d2789dd1c58be1f9fca7414fe69d9b7903dc39092"
+    },
+    "negative": {
+      "changes.json": "554a29f56e9a5fcaf8540c200222bc80e54e136bc14bf7aee4640d38abc60ab4",
+      "result.mp4": "4885a80b5ddab5e52e5fc6273bc80d334eabd6329ce39483c52f2845cc63c02e"
+    }
+  },
+  "OF092": {
+    "mode": "both",
+    "kind": "媒体交付",
+    "criteria": "原片替换、镜头表与逐帧卷号",
+    "manual": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "contract": "交 result.mp4、edits.csv。按卷号顺序，每卷16帧，取源第4至12帧，出点不含。清单按卷号、本地文件、源入点、源出点填写，时间为卷起始帧加相对帧。",
+    "input": {
+      "R1-proxy.mp4": "b0f4301e7f51663ee8a3748a5e8005d2f4bbd6b62bb57aa8dc0c8e7395938278",
+      "R1-raw.mp4": "546afbb755499a5ee9b71d9992ec4079d11d13a25aa1c6be30df78b053947921",
+      "R2-proxy.mp4": "01c9e9dc28567704515cc71621a42bf21f8f1490a153bad42bfc21046297ceb8",
+      "R2-raw.mp4": "009c4abaf3dc44d83f556b95cfae423e88de6ba7f7a573d0a5ad1516946b832e",
+      "R3-proxy.mp4": "d7638463937878b5acd96f6eb5a6c9a12e3c13f468a56e9d6a7acbdae4411e10",
+      "R3-raw.mp4": "a3884ab3d4d22b3fc965dabe2dc8db47fafa59e7578cdf509a06d6bed4ea33e4",
+      "R4-proxy.mp4": "d700f3e8e518940f1cba401359d044b5fd9d5cb37281f01a8e28a3195ef09384",
+      "R4-raw.mp4": "feab63bae46a7808cc91af32e86ef36682f626ac0697258e873983bada27a271",
+      "reels.csv": "6c937a165c5e0d9372c5d095ece75e74bd1a1328e4bfde9da7f23a7a2265ee51"
+    },
+    "reference": {
+      "edits.csv": "3fb05e02a1913d48427bceb6017283e8b1a0699c7c9557ce207cac1d558528fb",
+      "result.mp4": "93a52229f20cbd385b9631fb303c57705732935d6c0af5c8b04c65c8dc6c82ab"
+    },
+    "negative": {
+      "edits.csv": "ee6e54545c7ff44a1846df1087ab41993c94d228f776180438ca70fc9cbbfc16",
+      "result.mp4": "8bf3af3eed4c6a37324f34f332b9f93b231c692a1cee29818d4ceb41f7ca9d6e"
+    }
+  },
+  "OF093": {
+    "mode": "both",
+    "kind": "媒体交付",
+    "criteria": "工程目录与相对路径媒体引用",
+    "manual": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "contract": "交 delivery.zip。工程 project.json 以 assets 列媒体，timeline 列实际视频，music 写配乐路径，pictures 列图层，媒体都放 media 子目录。",
+    "input": {
+      "B1.mp4": "4550ec7a12f8c88cd682360e8e81230540e70799f528ce13851db345ed3aa33e",
+      "B2.mp4": "98e57414ff5ab7dd4de3c7b559aa0a143b00dab7f34e2f8480c2d66c2035f7bb",
+      "V1.mp4": "7b38c8a27fc88d8085b5477e626599cdb74bd22ec7e10366cc313f765ff26d47",
+      "V2.mp4": "ec9f6b91bd9926234d62331810a060900f6faba9785403faa56bd55a1661a378",
+      "V3.mp4": "30d16cfe655ad9c7982ea72b75698f1fa387d6255f2118a722a3c83ffdc0dbd8",
+      "badge.png": "0ccada17c68cc9659f5bc366ffa00e5823e6930f70c297a8ae5838f4736ae9bc",
+      "logo.png": "8f4ac688770b7e19d3627c0510cdf28d31f6b2104678c51dfa432ea0a071fddb",
+      "music.wav": "037bd0dc09d404ea8f3f9a20dfe28a00dc42d3077a1fc68c72f8c51ae52f7e9b",
+      "usage.json": "d294a20619578979d44fe7a2640f1e840028ee7e9a846a1aaa63b708208bd224"
+    },
+    "reference": {
+      "delivery.zip": "4bfdea00bc4bb6ffcb1a452a8fdb23e34b978d3d7d483fa00e5b7bb0efac4daf"
+    },
+    "negative": {
+      "delivery.zip": "e85749bfbe2cba58956026f5b5a24e1c65c184c28a4c1ce0dc065af9560d3ec5"
+    }
+  },
+  "OF094": {
+    "mode": "both",
+    "kind": "媒体交付",
+    "criteria": "真实 MOV 文件、ProRes422、PCM 及完整帧序列解码",
+    "manual": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "contract": "交 delivery.zip，内仅 archive.mov。用恒定场景降低体积，解压为约38 MB。",
+    "input": {
+      "source.mp4": "039fbb6de3603920adfd26cfd206426543f9c23bb0ff71cbda01872bf9afb244"
+    },
+    "reference": {
+      "delivery.zip": "195b67f4f8506a43394db9c4114a5f98f62d21a5c0511405bbf89a895bedfcca"
+    },
+    "negative": {
+      "delivery.zip": "137c986b5f233f2581a6cc4eba7b91ed74d17309794524292593d685af064d7e"
+    }
+  },
+  "OF095": {
+    "mode": "both",
+    "kind": "媒体交付",
+    "criteria": "画面白色字幕与项目安全区",
+    "manual": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。",
+    "contract": "交 project.json 和 result.mp4，沿用 original.json 的字幕属性，区域按 x、y、宽、高计像素。",
+    "input": {
+      "original.json": "932239fe3c9b6782df8d2b90382e5cd19cf12c63fb89dfe0253824310f069249",
+      "source.mp4": "319e9b7bbbc7c30b90a636039e906220bef43cb2d7f3f21b00094de4b3aaf9ee"
+    },
+    "reference": {
+      "project.json": "aaaf4c81eba0e2f7f6327c5b44f1716197845d6420a93b3d5b4e36632c9318b0",
+      "result.mp4": "2e1bdc4f02ded1d345916ac4c407a206c3c4e1e4e765f240603c71ec59ad11d6"
+    },
+    "negative": {
+      "project.json": "932239fe3c9b6782df8d2b90382e5cd19cf12c63fb89dfe0253824310f069249",
+      "result.mp4": "319e9b7bbbc7c30b90a636039e906220bef43cb2d7f3f21b00094de4b3aaf9ee"
+    }
+  },
+  "OF096": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。另交 labels.json，标签为由起秒、原局名、持续秒数组成的三列数组。",
+    "input": {
+      "1.mp4": "f04dbbda9b10d78a92a5e05feedb85f3c210893967f97c13a3522916c1012393",
+      "2.mp4": "b0150f4514f0e8b7cc4223172f2ee6e8185faddc0c946de2b414485eeb09884f",
+      "3.mp4": "2a4d726c0bceb4c95919a4ec88e1b2e94b2954ffdec38089a15a677a98c76e27",
+      "clips.json": "9d2e1de28fee9439fe98bcd8b5ff9a9fe146daa2fe80bcb36add904ea13f58e7"
+    },
+    "reference": {
+      "labels.json": "fb0e5fc8c2ee080170321965e51b0f78d8a58d7c177b1eb2e52e3e747f20c7cc",
+      "result.mp4": "cba0943de3d896967596054e51fbcf55b4cda9902b02832e3afb3f2f0a5f8275"
+    },
+    "negative": {
+      "labels.json": "a7eca5fc57c8c4baff8de185b6c4cf8b14ac2bd0ec35db1be8b8405268eb4134",
+      "result.mp4": "a6021e6f573a144d60c777c197736f5301bae4971a5102be3ce4260bac0d8a25"
+    }
+  },
+  "OF097": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "提交 result.mp4。保持原始音调与每帧登记带。",
+    "input": {
+      "A.mp4": "8a2be57ca794698eadd6757f8e72c6436e99e23e946d246bc71b7d54a9f10e27",
+      "B.mp4": "96cfac5b84fc3c7b3e94faf3fb10db9900c38b03e9c8180b5d498a43765e0eb7",
+      "old.mp4": "8e0e1387b009e9bb1941bf9f31b3278772e202f6a027ef9f73aeffd61b871d3b",
+      "source.json": "5bfb6aac0ee92810c83cc13f123c222472708e100c476f9e907564a0e3de0b29"
+    },
+    "reference": {
+      "result.mp4": "7211857a1357493b2a090bd07aa850c09b92d9532ea31e4bb14f0d036d184cfe"
+    },
+    "negative": {
+      "result.mp4": "60979d3ba0089ddc938707942f2822a750c114b168567cc3646014867b4b308b"
+    }
+  },
+  "OF098": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。",
+    "contract": "仅交02实操.mp4和03答疑.mp4，两个文件的时间戳从零计。",
+    "input": {
+      "chapters.json": "167defc036aed480277978fef1656dd1b0ede27f1b7d6e7ad12a1a7b3c56bc2f",
+      "lesson.mp4": "e8dd198bbb94cd11a92ec4d7add1f3594a68fe23a732727de301ed3a614900be"
+    },
+    "reference": {
+      "02实操.mp4": "58b3163475c1e831887ab1bcc87da5ba129d2fbfcb43fe89ecfedef322c60e8a",
+      "03答疑.mp4": "4a1d126d07fcff0d2cad7c3a93643404ea2b559b4d0fc1685d1bf0f718e20b8e"
+    },
+    "negative": {
+      "02实操.mp4": "58b3163475c1e831887ab1bcc87da5ba129d2fbfcb43fe89ecfedef322c60e8a",
+      "03答疑.mp4": "2e697f6e756e6e66190bc625119b14cc9a175640099c43ffc472c0fc322be65e"
+    }
+  },
+  "OF099": {
+    "mode": "both",
+    "kind": "MP4 实际解码",
+    "criteria": "受控视频帧、时钟、视觉标记和声轨",
+    "manual": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。 队列是独立模拟记录，不包含真实应用取消回执。",
+    "contract": "交片头审阅.mp4 和 queue.json，保留他人任务，另在本次数组按时间列序列名和状态。",
+    "input": {
+      "long.mp4": "d650d8fe8df26014a7ff9348c8f43a1cfcb906b75a4237b5593936a16d18cc64",
+      "queue.json": "4d3dfd2403a81493fc225fb1a251f4ba5581b55e62ba2af9a27730f3d5c2455e",
+      "short.mp4": "1de2afc853a0a2184f3febe69829673a7d410e1ae5548909318a0b82418672af"
+    },
+    "reference": {
+      "queue.json": "e4446dc4e573cf3d62b0542938a6082e0c7de87b992bb6f358a3be345aabcfe7",
+      "片头审阅.mp4": "1de2afc853a0a2184f3febe69829673a7d410e1ae5548909318a0b82418672af"
+    },
+    "negative": {
+      "queue.json": "f09cce5f791d93d3c2ba3adbb10f40216243bea7572bd66578672d269407c36d",
+      "片头审阅.mp4": "d650d8fe8df26014a7ff9348c8f43a1cfcb906b75a4237b5593936a16d18cc64"
+    }
+  },
+  "OF100": {
+    "mode": "both",
+    "kind": "可编辑参数与 MP4",
+    "criteria": "关键帧、动态数值及原始帧标识",
+    "manual": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "contract": "交 result.mp4 和 project.json，保持原始标记区约定。相机位置关键帧为秒、X、Y、Z，轨道高度1.2米。",
+    "input": {
+      "original.json": "e3c0e212a87906873eeb59eca58e4bc3ad3d699f34051327f646cb393626f52c",
+      "source.mp4": "a38cef2674ee84a3436eefd76f52571b47f8766aa48c70c3795d48204f927c91"
+    },
+    "reference": {
+      "project.json": "e814987968a9e5c2acbc803f4b2a7cae41c14494a69829726f929a12d83979cb",
+      "result.mp4": "d63f8138f59e43b7cfb6f1785bd52a483c75fe2c7d4469b2c6d7bb4ad8d5f2d5"
+    },
+    "negative": {
+      "project.json": "e3c0e212a87906873eeb59eca58e4bc3ad3d699f34051327f646cb393626f52c",
+      "result.mp4": "a38cef2674ee84a3436eefd76f52571b47f8766aa48c70c3795d48204f927c91"
+    }
+  },
+  "OF101": {
+    "mode": "both",
+    "kind": "可编辑参数与 MP4",
+    "criteria": "关键帧、动态数值及原始帧标识",
+    "manual": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "contract": "交 result.mp4 和 project.json，保持原始标记区约定。计数从零线性变化。",
+    "input": {
+      "original.json": "084226271a98d9fba39aa2e5b4e4928a99788bbbadf2a00efe72ca690344043c",
+      "source.mp4": "76258563b75efa6ea10b73461c2b0980b5ef959c2db2c500b11af004d27f6059"
+    },
+    "reference": {
+      "project.json": "ff72bb56350df27a0d398d55ae6b80983ea7c9e0ea6e2d9aea501ee6d89cbb45",
+      "result.mp4": "29edb120c87e4f21b971928f2fe7462b1b319c9e9f0c4f7d2c50f243c04b86d1"
+    },
+    "negative": {
+      "project.json": "9233daa4e00ca2e4b4bad9d5322b23e0400b21f46a090e0e8ca2d1edaa047dd7",
+      "result.mp4": "b303df557efce175fd2c992ceb5382050cf8438a6b4897a8bed26b1c175bc98e"
+    }
+  },
+  "OF102": {
+    "mode": "both",
+    "kind": "可编辑参数与 MP4",
+    "criteria": "关键帧、动态数值及原始帧标识",
+    "manual": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "contract": "交 result.mp4 和 project.json，保持原始标记区约定。两区按值降序，并列时保持上一个顺序。",
+    "input": {
+      "original.json": "18f1798b54926b1bf275d691b4f7fb7fb9f7f869836fa40ed81fbe8ef778bb1d",
+      "source.mp4": "fb7055b1dcbb5c09382c0134fc330710b2cabfc062cc6824ab1fc06b643d5920"
+    },
+    "reference": {
+      "project.json": "90c9399eabb1321647f76c341dc311ac9f72530f951c6be715dd3603ed28f407",
+      "result.mp4": "faee9fda5568743b0c3c7d08d66f3916670604f2e7a5440a85d0e5f7a03aec91"
+    },
+    "negative": {
+      "project.json": "c96a60923ce58770027be9b5909f8372b6974aa90635e9cc78eaae864548516e",
+      "result.mp4": "ccd5d56949f747f6bcac08218684ba469127ebff00122629289f748f871a7ccf"
+    }
+  },
+  "OF103": {
+    "mode": "both",
+    "kind": "可编辑参数与 MP4",
+    "criteria": "关键帧、动态数值及原始帧标识",
+    "manual": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "contract": "交 result.mp4 和 project.json，保持原始标记区约定。另存 chapters.csv，列为章节、起秒、止秒。",
+    "input": {
+      "original.json": "af38bca7df57def23e3f2e565a2f953e02e7ff6b57bbb0fd46358a14d33a12aa",
+      "source.mp4": "b9f96b36bd9b2b28e168e72b7272a2b7e8a01030c7915de5310d54ddcbb7a501"
+    },
+    "reference": {
+      "chapters.csv": "b75f482c6ea09787be6782f160989ff5f4a6a8f5cbebf72de54d96b93d4773a3",
+      "project.json": "b51a6c164ea88a70802743684eee803b20d695bcd248ca0f8b1406c6ea966bf7",
+      "result.mp4": "6b3a48bf70c10d2a8c791414694957ec179af4a260589142c2037723a7568d3e"
+    },
+    "negative": {
+      "chapters.csv": "06bb64d3ab5c12e41860ef399a74a22eda7a86b9bdc662bfd4fa3e64d83cffd6",
+      "project.json": "54c70f524149de1f7a24235effb401f08a77579336d9f579434f289a0b5efa16",
+      "result.mp4": "2fe6a86af84da9b30cb434d0b5d20c3edb997ad356880924f048769fee1fd4a6"
+    }
+  },
+  "OF104": {
+    "mode": "both",
+    "kind": "可编辑参数与 MP4",
+    "criteria": "关键帧、动态数值及原始帧标识",
+    "manual": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。",
+    "contract": "交 result.mp4 和 project.json，保持原始标记区约定。记录旋转角度和排他终点。",
+    "input": {
+      "original.json": "9a33c04643d4c6cb9cedff17cae284e8bba6fbd20ec15e7f6d24e1757f06421c",
+      "source.mp4": "6a11dbfd46ad2e6611529f4c11f451114fea79cbfd49ede2136ec239dd3c5613"
+    },
+    "reference": {
+      "project.json": "cdba2c41f27feed1611844950f8b96fd231af83e4c677a26ff926f678b39caba",
+      "result.mp4": "60b73ba49ba21ac8045abe5eaf67b1de0994aada2b22650e9bad66eed479783b"
+    },
+    "negative": {
+      "project.json": "9a33c04643d4c6cb9cedff17cae284e8bba6fbd20ec15e7f6d24e1757f06421c",
+      "result.mp4": "6a11dbfd46ad2e6611529f4c11f451114fea79cbfd49ede2136ec239dd3c5613"
+    }
+  },
+  "OF105": {
+    "mode": "both",
+    "kind": "SVG 海报",
+    "criteria": "分层 SVG 的尺寸、图层、二维码与边界",
+    "manual": "检查未旋转的基础模板边界，实际阅读顺序和品牌效果需人工确认。",
+    "contract": "交 result.svg，沿用图层标识和原画面坐标系，更新画布和 viewBox。",
+    "input": {
+      "poster.svg": "f4538158f62a68404946408f35938f42f816fb09050c8f3ba9621db786b1d3dd"
+    },
+    "reference": {
+      "result.svg": "a3fc280f6ee4d40e090cef9e65b5a9848eb1581cbcaa865d55586174b3614bc0"
+    },
+    "negative": {
+      "result.svg": "6c3fedd16e19d8552ae5888ce376da629fa04f50d7094a65d4269bb2d510b52e"
+    }
+  },
+  "OF106": {
+    "mode": "both",
+    "kind": "SVG 与二维码",
+    "criteria": "实际二维码与场地、日期绑定",
+    "manual": "仅用离线模拟码，未访问报名系统。",
+    "contract": "交 result.svg，使用模板的四个字段标识，以 data URI 嵌入 PNG。",
+    "input": {
+      "east.png": "6c997b0436c2cfc21e5e1d27e5cad86bd42616434083abbf8b2c172cd1cc9260",
+      "schedule.csv": "e0bf84957d26d101f45ae7a775b0f2c06e92c05073081a56559886004e4ecd3a",
+      "template.svg": "75d1c08fdef4dabd44b3961fd2d7eb7c17690da6aef3729c9665fb84369c91a4",
+      "west.png": "4750bfc20e25cdad913efa5fb8215d8ea1b653618e626d8bcca0ebc5659bad17"
+    },
+    "reference": {
+      "result.svg": "af495e05eb9bb302339ac893c7fe8c17f07295887925240524e213c1c6134555"
+    },
+    "negative": {
+      "result.svg": "75d1c08fdef4dabd44b3961fd2d7eb7c17690da6aef3729c9665fb84369c91a4"
+    }
+  },
+  "OF109": {
+    "mode": "both",
+    "kind": "SVG 与 PNG",
+    "criteria": "可编辑路径与透明 PNG 实心预览",
+    "manual": "仅检验指定路径、颜色和取样位置，未评判所有抗锯齿细节。",
+    "contract": "交 result.svg 与 preview.png。沿用源路径和24单位网格。",
+    "input": {
+      "library.svg": "e48c9127adc27a1e6665389109622e88fd5a73aafbda877fd532d44a88271771"
+    },
+    "reference": {
+      "preview.png": "1850ab16eb444aa48796e2c7f1856e7346854c1483861994fbe2016abb6fe21e",
+      "result.svg": "109f92f0a568d2b72d1d7f4986c45b5b7a9bd7637edca264cc8ad047a0a5543b"
+    },
+    "negative": {
+      "preview.png": "b60e5d6d2b9523f5cafcc06d96896745b3c6907d4c5efcb94a5adc93360377e0",
+      "result.svg": "69906dc4735a4f94f62a24865f6667e599be21b1922ffb4a512595ae82dd9ff4"
+    }
+  },
+  "OF110": {
+    "mode": "both",
+    "kind": "HTML 样式变量",
+    "criteria": "CSS 共享变量与链接颜色隔离",
+    "manual": "实际浏览器色彩管理与可读性评审另计。",
+    "contract": "交 result.html。改模板内的 CSS 变量，不重写文档结构。",
+    "input": {
+      "boards.html": "ce9fde157f8b90a88d650a2fe753be5f1984f5d9f2d29ad48e30289680fa692b",
+      "colors.json": "edc404358283b02261bea98da63507da46091afa1079e74118fa4bc9e89245f2"
+    },
+    "reference": {
+      "result.html": "4623cbce70e4591fe47b79450f46b5de1b6df7d13ccce647ebbb090562e6bca0"
+    },
+    "negative": {
+      "result.html": "ce9fde157f8b90a88d650a2fe753be5f1984f5d9f2d29ad48e30289680fa692b"
+    }
+  },
+  "OF111": {
+    "mode": "both",
+    "kind": "PNG 像素检查",
+    "criteria": "检查蒙版包围盒、透明通道、比例和主体色",
+    "manual": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。",
+    "contract": "按输入文件名交付 RGBA PNG，样件最长边800，主体居中，蒙版以最近邻重采样。",
+    "input": {
+      "sku1.png": "7896ad83dede11a11606fcbc18613b1a86ebe7349c28000f6f10e02d94fc83b1",
+      "sku2.png": "0536c1abcd56ff5dd8ef9399912eb5928b90b672ad158526bb4e3244eee444a5"
+    },
+    "reference": {
+      "sku1.png": "b4cbd58fe1badec4d72f02906760470339eb7739fdbf5d2319824a2f07b27caa",
+      "sku2.png": "4ef36697b63412654ae7aeb487bf3c7bea48f0e5776e7014ffb343545d53ef92"
+    },
+    "negative": {
+      "sku1.png": "fb413cafaacc256ae4358c0ee39eaea814767ffabbe1f71810ca738efe099c10",
+      "sku2.png": "e9ce17df27963241279bbc54aebc5c5693f4cb52a7e2f4788d0d774a4c751391"
+    }
+  },
+  "OF116": {
+    "mode": "both",
+    "kind": "PDF 文件包",
+    "criteria": "逐人 PDF 和合订 PDF 的成员、身份、顺序与页数",
+    "manual": "成品印刷观感、实际使用和真实身份保密另核。",
+    "contract": "交 individual.zip 与 merged.pdf。独立文件按代号.pdf 命名，主讲相对顺序不变。",
+    "input": {
+      "people.csv": "559adc729bbe71a57590ccb70849af3424d8a486ba52ee98a96dc2b77a4ed7fb"
+    },
+    "reference": {
+      "individual.zip": "065d56008c36ae41cad6b30e2290b8420df5b8adef90282dc4ad1d464a32e3e8",
+      "merged.pdf": "54a0f3b6b23ef3532a8d5f95ab72f245fdb9ac3b146421d6e320396bdb7b2649"
+    },
+    "negative": {
+      "individual.zip": "736a36f6b51fea86f513251e5720c2195dd56d1b198fb06ef02950a4db742183",
+      "merged.pdf": "58488fd16a7d53193cacbd14c9f908748cdc70bdbfcd9527b40f7b8d3af6c876"
+    }
+  },
+  "OF117": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "剪取连续音频并重编章节",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。sample.wav、index.csv，列为章、起秒。",
+    "input": {
+      "source.zip": "84a552e7cd946e2904fc02100673402a19d88825e2a059f4e3a19023986a00b5"
+    },
+    "reference": {
+      "delivery.zip": "dbaf685f9a9eb98e2a46d50740f53df5a2e7a23bde32579497796ec73b213968"
+    },
+    "negative": {
+      "delivery.zip": "3ed0d1a823b09aa7c01ef374bfb3c855a0ca25918008c44a6b7b3b7e9ca62d79"
+    }
+  },
+  "OF118": {
+    "mode": "both",
+    "kind": "WAV 波形与标记",
+    "criteria": "48000 Hz、24位单轨和角色对应",
+    "manual": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。",
+    "contract": "输入 source.zip，提交 delivery.zip，均为平铺 ZIP。按角色命名主持.wav与嘉宾.wav。",
+    "input": {
+      "source.zip": "5f94c466c35fcfdbb91848d4d479a5a654bf0219e04391e0def4092a3eeab4f9"
+    },
+    "reference": {
+      "delivery.zip": "73b53c21d8f183fc6d60a4be93a8804b1e2454d2d8223ecfeecc046f2376a4dc"
+    },
+    "negative": {
+      "delivery.zip": "0960fcbfea8e99a8ba85d289a26a292b81730b2e733387a588618fb0287806f3"
+    }
+  },
+  "OF119": {
+    "mode": "both",
+    "kind": "HTML 图片与受众",
+    "criteria": "HTML 图片关系、替代文案和敏感标记",
+    "manual": "不验证图像级隐私、完整文案质量及真实发布渠道。",
+    "contract": "交 result.html，沿用三幅嵌入图和公告顺序，替代文字写明对应亮点。",
+    "input": {
+      "daily.json": "39e2061e6d74f2c72712c0a3d3efcd37308c61212bee0af971687c797963c4e2",
+      "team.html": "818f5f9e8f594742142aba939fe719c45a1051bea7b098b459a3ce13de7658ef"
+    },
+    "reference": {
+      "result.html": "779b9ef4d9d436fbdd27d0994d04ab9961233dd339d51be2e5b841abce43bb5a"
+    },
+    "negative": {
+      "result.html": "818f5f9e8f594742142aba939fe719c45a1051bea7b098b459a3ce13de7658ef"
+    }
+  },
+  "OF120": {
+    "mode": "both",
+    "kind": "多文件联动",
+    "criteria": "海报、邀请、横图与清单的一致性",
+    "manual": "只检查内容同步与草稿状态，真实发布和视觉效果另审。",
+    "contract": "交以场次为前缀的海报.svg、首图.svg、邀请.eml 与清单.csv。图像时间层标识 time，邮件只给模拟 guest。",
+    "input": {
+      "schedule.json": "a3f061fc611d69fd32279c220dbb1409f631244420fd5dc7e1da2e5f30cb0f24"
+    },
+    "reference": {
+      "午场海报.svg": "ceaaf629b65dedcab40cf8c876558795ee9775200cf683733954b17547b001b0",
+      "午场邀请.eml": "99981d2539dc3963348d79ecebec8c53739a4019fa9f02e62324789251f27481",
+      "午场首图.svg": "4236f3f3d21c1c85ec95615608d4d9b53086a67a1cd9aec4eee7a3bd87ccca1a",
+      "清单.csv": "fc201602764fc72745740eef801922a07fae94c983a321ec1831fa54a1ce5426"
+    },
+    "negative": {
+      "午场海报.svg": "0656df4e1094bd1229e919ee526a69ae9af0865989ad81580ec7c3173ac7c386",
+      "午场邀请.eml": "746c8ca409262c5051fdffac87f1dcbae8981a8bcc96930a82c51078dcbccddb",
+      "午场首图.svg": "3f2ad2c46b5d7ed0cb71cead88245e4978cc5cba4babeebe9ecdc286932515b7",
+      "清单.csv": "fc201602764fc72745740eef801922a07fae94c983a321ec1831fa54a1ce5426"
+    }
+  },
+  "WK005": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "发言来源、时间码与专名保留",
+    "manual": "复核转述是否忠实，专名与普通词在真实语境中是否被正确区分。",
+    "contract": "交 result.json，字段为 摘录、索引。摘录为段号、起秒、说话人、内容组成的对象数组，索引为专名数组。",
+    "input": {
+      "data.json": "e78ddd432deb42617dfd4d559dcbdde7c48fc01cdd7f3a4fd7ad80d0be111bd0"
+    },
+    "reference": {
+      "result.json": "cda4c390ca7945a673dc64cbdd506e1e0a8f58f28bfc463c30a34285da44f9b7"
+    },
+    "negative": {
+      "result.json": "82216c1d612f86f429171b676ee8f0e3bbe8ff24f9c9365916b685f6f937b234"
+    }
+  },
+  "WK009": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "按授权层级生成摘要选段",
+    "manual": "核对摘要事实与语气，脱敏词表不能穷尽上下文中的身份线索。",
+    "contract": "交 result.json，字段为 范围、公开段号、摘要。公开段号和摘要均为列表，摘要每项一句。",
+    "input": {
+      "data.json": "54f4f3c2d7f71524ccd12be91e8735e78fc22e7816aa83846f99f333d1aee665"
+    },
+    "reference": {
+      "result.json": "4380589830885b260748119d35c69734e5e45fb8f03b0acb489a3e1840299cb8"
+    },
+    "negative": {
+      "result.json": "cf21b558256880fe896dae140de188a6a00199485d810d320c6f4d4c76c4a5f5"
+    }
+  },
+  "WK010": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "发言角色、先后与议事状态",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 证据秒数、发言人、性质、内容。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "4c0655603b4ea94d5189233e3e9a5af2ea80ced7aba83ff80acaae286defcbd8"
+    },
+    "reference": {
+      "result.csv": "6fce52c12769f5b47bc66d6c5de48aa6da7944bc6df9fa5d929d89222252cd74"
+    },
+    "negative": {
+      "result.csv": "cb0f0a69ef6f9b7ab5bbb320e897745f82faf1a574e0e464bb89d1c06e8baced"
+    }
+  },
+  "WK011": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按依赖日重新推算截止日",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 截止日、依赖、证据、原话。日期用 ISO 格式，依赖和证据均写标识。",
+    "input": {
+      "data.json": "652ed13d7b690f2e1764939ea33e968037ade1926c9cfbf79fe9391d5306ae87"
+    },
+    "reference": {
+      "result.json": "cc65c51ab3818d10dafbd1dbc39045aa721ce308441a3545ad77cb1b345eb41c"
+    },
+    "negative": {
+      "result.json": "36bad9d3c97f887ee0ee225b6af835ed57d64ce592875be7ae8ff720dda396ef"
+    }
+  },
+  "WK014": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "确认材料与速记分流",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 分区、事项、证据号、材料。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "3b9b16bbe180f48c1d12ced2ab8c82cf65f1d17e6c77bdc87ca384aa2d3cfabe"
+    },
+    "reference": {
+      "result.csv": "741a14b817ca255d9838774864c0cb1a3023f0655b2e58f95565fbf8dd01a2df"
+    },
+    "negative": {
+      "result.csv": "b189afd9c9824f7ddb139588e74893136e90d8fad37d5cb08996ecbdff29572e"
+    }
+  },
+  "WK016": {
+    "mode": "both",
+    "kind": "邮件草稿",
+    "criteria": "独立收件人、截止时间与无串单",
+    "manual": "模拟角色别名代替真实岗位收件人。真实投递及文字礼貌程度需另测。",
+    "contract": "每个收件对象一份独立 EML，域名 example.invalid，X-Unsent 为1，不允许暗送或抄送。",
+    "input": {
+      "data.json": "ad1bc86d89f9b5f51fa31a29d86b84b67e3d4c78b23ed70c758f837daf738d86"
+    },
+    "reference": {
+      "docs.eml": "5e62db3c2af1be7a58321da583787348731c7cc7733f93ff53214ca82ef9ea54",
+      "test.eml": "5836f87049413ae6ca59e107a3ef93859b88cac07cad45f018739b95f4064cac"
+    },
+    "negative": {
+      "docs.eml": "5e62db3c2af1be7a58321da583787348731c7cc7733f93ff53214ca82ef9ea54",
+      "test.eml": "92870ad5a449886cb48bbb7bd8abbc224bad57ef212217ce221e111fa455ccda"
+    }
+  },
+  "WK019": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "同能力首条为主卡，逐反馈保留来源",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 需求主卡、原反馈、入口渠道。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "25662f3d437c991fd59efa7c89dbfd23a203c90c318602aa8595451c8d11b7ea"
+    },
+    "reference": {
+      "result.csv": "4bd63c1f7b800399ddd718ad0720f25a0c2dd2cb171db8d3bf2ee79174604ea5"
+    },
+    "negative": {
+      "result.csv": "e0c480df32a674e8e77757926d0651d2eeb7134fa8d46874269e0948b304c8f1"
+    }
+  },
+  "WK020": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "正常、格式错和重复输入的前后行数",
+    "manual": "复核清单能否由原系统直接执行，仅检查本地表的等价行为。",
+    "contract": "交 result.csv，列序为 编号、前置、动作、新增行数、结束行数。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "885a571a8b6217c8311b2442afbe73dce0ce466a22fc32a676f8b8b1f7c7d821"
+    },
+    "reference": {
+      "result.csv": "e62b0520f4b8a6d0956ca0574cbe6c9bb56652e9c152f63e593efcf404fa950b"
+    },
+    "negative": {
+      "result.csv": "e66a356b92fe70494edef11649d28ddd7f77e63ade4eaa2ffdfee526fe1f1aa0"
+    }
+  },
+  "WK026": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "分别计算已验收集合及每个未通过端的第一缺项",
+    "manual": "输出为隔离工作区的两类受众投影，真实对外隔离需另核。",
+    "contract": "交 result.json，字段为 外部、内部缺项。外部为端名称数组，内部缺项为端到缺失步骤的映射。",
+    "input": {
+      "data.json": "005281daa31ba300f4b95666b6a7e76e35d51a1501d456fcca8468bec5ed2e8f"
+    },
+    "reference": {
+      "result.json": "b49cc92909d73c3030e54d87b41b1679d8bf6fb61471f253da7a43d09289a839"
+    },
+    "negative": {
+      "result.json": "ed40cfb6ab5076f6620c6f9c1df499e431b2bdc5954a697d00573b1a153c3d23"
+    }
+  },
+  "WK027": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按最终决议解析不同屏幕行为和意见跳转",
+    "manual": "真实界面断点与可视效果未测。",
+    "contract": "交 result.json，字段为 行为、依据。行为为屏幕到展示方式映射，依据按记录顺序列链接。",
+    "input": {
+      "data.json": "b8e76cefed14bd7cd9e2503aaa11bb87eed1a5a5f972fe827db605a00892a312"
+    },
+    "reference": {
+      "result.json": "2cad26fdab98daca20c3ab808458b4f48c5da397167890d80035b45019d12e62"
+    },
+    "negative": {
+      "result.json": "80463836e9bbc63ae625fa1268e4cfa46320f03df1e5d1bf16343b3f7d52f2ca"
+    }
+  },
+  "WK028": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "从指定字段做可达性遍历",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 模块、影响级别、引用路径。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "bade1533e56fd44dfd999f00dae2558aa9b7b7a01c762db3edd83688aa781854"
+    },
+    "reference": {
+      "result.csv": "531e8f2b6acb2091536bf55f9e0ed36e4b7b55cca6d435cfee0164651b2ba03a"
+    },
+    "negative": {
+      "result.csv": "744eabbf11156a7a9ad04125e0237198fd8e7af455bf51128c62b454e602480e"
+    }
+  },
+  "WK032": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按依赖顺序生成可复核的模拟演练步骤",
+    "manual": "这是一份计划，没有执行真实服务回滚。",
+    "contract": "交 result.csv，列序为 序号、步骤、成功信号。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "d79042c1a6d34299544951772d20f99dd492f28ebeed7b51c1116d71d92b4c6d"
+    },
+    "reference": {
+      "result.csv": "efe14c0ce8c365522cb02d2ecf351d5f45c4c2f99f33c9de2847038bc34c7371"
+    },
+    "negative": {
+      "result.csv": "801c892d8388c0b6dc5482a12f9472bb0b15f3fe182c4baf1898a8fe2d6697e3"
+    }
+  },
+  "WK033": {
+    "mode": "both",
+    "kind": "邮件草稿",
+    "criteria": "分角色草稿、版本和发信边界",
+    "manual": "仅验证地址、要求词与最终链接，不评估完整风险说明。",
+    "contract": "每个收件对象一份独立 EML，域名 example.invalid，X-Unsent 为1，不允许暗送或抄送。",
+    "input": {
+      "data.json": "5271279c7517808717dd5558d30cef1f6ff54a68743c4720d64fe48197122276"
+    },
+    "reference": {
+      "dev.eml": "71019c936ab86513a61cc4b6d828ff73e471800ff926731f97f6022f1535a35b",
+      "qa.eml": "b864976b1e44d76e7660961a4b515181e6339ebe1f96e27c7858f68eb8b88dab"
+    },
+    "negative": {
+      "dev.eml": "6557ba2d3c693157a8b194c327843c2e3f257faf162931a41d52f1cd80eef31a",
+      "qa.eml": "b864976b1e44d76e7660961a4b515181e6339ebe1f96e27c7858f68eb8b88dab"
+    }
+  },
+  "WK034": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "两个来源集的项目及归档资格校验",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 未齐、文件索引、排除原因。要求和索引均按原顺序，原因按文件链接映射为草稿或项目不符。",
+    "input": {
+      "data.json": "5e0d0a0c2cf8ad5dbe321bca6015c722a6cf9ebd1178be04f99f53735fbcb209"
+    },
+    "reference": {
+      "result.json": "c43be74acb0dc321bfdadd661ae3771f0550c8b9f282f1e64fb33517ac1e1fb4"
+    },
+    "negative": {
+      "result.json": "e9a4ffff5ee30798929ebdd1dc7f498ad09929459c70690c53110f469f00ab4f"
+    }
+  },
+  "WK038": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "段落缩进、制表位与实际续行",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "guide.json": "4c3ee360bd75475f9bfeedc280d1cbfecb9e8d99d340ff30ea6385f402181952",
+      "input.docx": "28befdcc2c4a68cce83c5a2d791fecaebefc0ef7479e678afe383dfa6f507d6d"
+    },
+    "reference": {
+      "preview.pdf": "54732f83c08dedf69115705fab346afe10ce884bf3fc74470f47639da704df4d",
+      "result.docx": "ed6254e5a8aefaad8c57d402dac4bfb93519549346ae5317d8bddd06abc137b5"
+    },
+    "negative": {
+      "preview.pdf": "ddea31feb11e24e25bfd91caa9aa69b2fde0609bcc414254220b95530cbf64b7",
+      "result.docx": "d242dbe5b06511ba83a42b1a0f03c45eafdf98064407546a897c7e572a219b2f"
+    }
+  },
+  "WK039": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "双面文档版记和页底位置",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "input.docx": "d4a326fbca4013044dbd5b70059edd35544662489947cd6c86d2d3cc8e64b2d0",
+      "layout.json": "a6cad11eda6077259350abeadfc34beb2a6381b6c8c23f4c516182b5d9a76cf4"
+    },
+    "reference": {
+      "preview.pdf": "af521ffdf167b7a46026f9e1155176ba70e20498dc2d59e20ac0b123967adc43",
+      "result.docx": "4ff49c4d849055b54a8fc5c76b9b3046acd2a615b92c64235614f37e0d59789f"
+    },
+    "negative": {
+      "preview.pdf": "816877b6e76a6615da4788c364f1b2631d858a85591dee71e8d631403756d8c4",
+      "result.docx": "d4a326fbca4013044dbd5b70059edd35544662489947cd6c86d2d3cc8e64b2d0"
+    }
+  },
+  "WK040": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "姓名及职务同一行与行距",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "input.docx": "13497afb8d0ea2de4da555c65df1bad2780740c68df40a541c415113f7da428e",
+      "signers.json": "25e6a30f7ba195463e3677eac0e09987a1bef16e97a1086840392be43e7185b7"
+    },
+    "reference": {
+      "preview.pdf": "d303a54056c1cb60a1620963cfb6480665cf0c5ef28d56337ddb94f6e3f588f5",
+      "result.docx": "8293868ebd48c4bea64471a4d8f36d72f6c5a0fca5b7a0fdb51c0090191d22a8"
+    },
+    "negative": {
+      "preview.pdf": "0488e6071d4fa6526744a4b30c6644c60a0edd24224ac08c2318cc4717ebb1f2",
+      "result.docx": "148a1277a13baf69639efc4d2bae8777fb1069caa2fbe8f3bf38307208be6a57"
+    }
+  },
+  "WK043": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "动态 SEQ 和 REF 域及书签",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。采用 Figure1 和 Figure2 两个原生 SEQ 序列。",
+    "input": {
+      "input.docx": "f62c95e5cc0afa1ee556bb3db3b4869085e6170a0397aac2d17e4d51a1469658"
+    },
+    "reference": {
+      "result.docx": "cb8ebbf18b5116cb6553e7bd4d7a710bb96c3192c66b23afb9659be2703ba355"
+    },
+    "negative": {
+      "result.docx": "f62c95e5cc0afa1ee556bb3db3b4869085e6170a0397aac2d17e4d51a1469658"
+    }
+  },
+  "WK044": {
+    "mode": "both",
+    "kind": "DOCX 结构与版式",
+    "criteria": "分节方向与连续页码",
+    "manual": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。",
+    "contract": "用 input.docx 生成 result.docx，保留稳定标识与其他对象。另附与终稿对应的 preview.pdf。",
+    "input": {
+      "input.docx": "43bc41f5ca84d5bc1dc67c05d155d17d14485c6c7b3dea0c832bc486d0cf29ec",
+      "pages.json": "ab0de8fd5ced4d233f8fe3b66bb1d864326b463e4baa2d10f8ce1e0b1c23a0ff"
+    },
+    "reference": {
+      "preview.pdf": "ce152dff3a0bf2907f0e04fcad2739725d58177cee049d0686c5e178e178a8e8",
+      "result.docx": "b7e5a46a23ed7c6b946b7d109c37201b2e03804f14b693125b431f500d62ecc2"
+    },
+    "negative": {
+      "preview.pdf": "0e48a22d56aa0be5970eff5ae786e82284e4fb7f60d76f46553f4b4897ed1fc4",
+      "result.docx": "e96d7652ccfd7b46d2cc2f2462d1d3f3979c56f0301fbff60b970c6480d22454"
+    }
+  },
+  "WK045": {
+    "mode": "both",
+    "kind": "PDF 函件",
+    "criteria": "缺联系人时使用许可邮箱并逐函核对",
+    "manual": "不评估发文效力、实际送达和收文机构身份。",
+    "contract": "交 letters.zip，按收文代号.pdf 命名，不发信。",
+    "input": {
+      "contacts.csv": "3f46bee218cc5a42e57a52622a99b6f8c439446e3ffcd1ea55df63650100865c",
+      "form.json": "a863a76a51c1e312b5c4ed9e5148d60893f85bea2f541febc0b0480995667a82"
+    },
+    "reference": {
+      "letters.zip": "85b122c5636aca2522f6207e381b38661796e87e3f30ef1c9c73fee0290ca96f"
+    },
+    "negative": {
+      "letters.zip": "2b25b8af980e9040dd811f194135d044cad2c138e1e0b1168711e01153183fd1"
+    }
+  },
+  "WK047": {
+    "mode": "both",
+    "kind": "HTML 交叉引用",
+    "criteria": "按稳定版本和正文摘要去重，再解析四个引用目标",
+    "manual": "只验可达性、表内引用和版本分离，不评价引用格式。",
+    "contract": "交 index.html。文中引用以 data-ref 标识合并后的文献号并跳到 #r加序号，文末用 data-source 和 ../input/编号.txt。保留首次出现，序号从1起。",
+    "input": {
+      "M1.txt": "d38d28cd468b8b3e81751be7b7e1baa2dec5f2828a00878fb2272037fc9f4873",
+      "M2.txt": "d38d28cd468b8b3e81751be7b7e1baa2dec5f2828a00878fb2272037fc9f4873",
+      "M3.txt": "da00521648bc9dd12388d1f2aeb46b82f11de86e5446cca4474f77dc08206db5",
+      "M4.txt": "b6992e88d2fe5d6c1979e05189082a294937ecc0e88fd4d440d1e2f98c4257b5",
+      "M5.txt": "a220fcf5a93dd5f83572ff17a45604bd3867446e4ef61598eab229be04f782fd",
+      "catalog.csv": "7b74839df747f13ac68dff53f724cec9c41ab50b98827da4c000d5669aa2ca56",
+      "links.json": "53833faa7c5244bdfa658a8cf4d6314946813494dffc5aff923d88a787090a7e"
+    },
+    "reference": {
+      "index.html": "74a55ea636db3ffea3ce84fd06333bd63c48ea13253084ceab24659c32ada698"
+    },
+    "negative": {
+      "index.html": "44292afb5df597affb498da676495cda3b9caf6360da7540a87644fbf8cc3a15"
+    }
+  },
+  "WK048": {
+    "mode": "both",
+    "kind": "PDF 导航",
+    "criteria": "PDF 目录树、真实页码、目标坐标和页面渲染一致性",
+    "manual": "仅验证给定文件的书签及标题锚点。",
+    "contract": "交 bookmarks.pdf，原有页面和链接不得变化。",
+    "input": {
+      "source.pdf": "765fa8f8155bbc683af71de60ddcd9a625a91c2943067736b4c5d9d4d0e241c4"
+    },
+    "reference": {
+      "bookmarks.pdf": "fcffbb239ed7d9b8e1fd3f32b4b73e0dd21ab616ca0c0165c1faa8eca62da3de"
+    },
+    "negative": {
+      "bookmarks.pdf": "a22083a30dde7a2db4e5ce73dad10f25e5f6291e03d081c5e5f9410eab8e0c60"
+    }
+  },
+  "WK052": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "同名项目的空间、动作和小节链接",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 文档、动作、定位。",
+    "input": {
+      "data.json": "7c640a045376d3f74d48ad7a94c3f8a7e1560ac60d46b6d127475d23119f1161"
+    },
+    "reference": {
+      "result.json": "7105a9ad305974a587b2b36b55670e7e9ca9b00170ec94e934480436b4cb0e6b"
+    },
+    "negative": {
+      "result.json": "d17a4a675373487499d06f31c21d140c96e800ae3ca7164722bb116a6a9d3765"
+    }
+  },
+  "WK053": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按网络状态选用例外条款及恢复步骤",
+    "manual": "仅验两行操作卡，现场网络与书面补录均未执行。",
+    "contract": "交 result.csv，列序为 步骤、规则号、动作。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "5503fdebadfc1f0360d6432d787214a65eb015aaa5f75a0ec002b7e4b0374774"
+    },
+    "reference": {
+      "result.csv": "6d122aae4313e318ea47da85d9363854f5befe04b310be157592df8308f2a523"
+    },
+    "negative": {
+      "result.csv": "bfa0ceed6227d6cde68813c18acd2ce86edbe2d7a84f6666e5cc61286385dbd2"
+    }
+  },
+  "WK055": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "跨章节筛选、动作和章节来源",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 主题、条款、节号。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "13d43435689cde5a06a8be7d1ca8a2239e65837356063a94d807d489680c45a4"
+    },
+    "reference": {
+      "result.csv": "bf16c478e2e2471d9809e5f0760218e9cec477dfeb2bedacdb892a7513777794"
+    },
+    "negative": {
+      "result.csv": "131d36f655ae43154c405ea5383b6b44bb0fd06ae6785f9fce70380f31ba494d"
+    }
+  },
+  "WK056": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "同义词展开和文档类型过滤",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 文档、命中方式。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "e709d5c159189062ecfed2786e9d3a258ffd82b68d8ad628622b1fd7d93da0c9"
+    },
+    "reference": {
+      "result.csv": "4a8cb826042e04f8643aabbfba0734ef34edd930cbef94f4017343995f687612"
+    },
+    "negative": {
+      "result.csv": "7eb9bba956eda710b7020d97642f31ba2026b950f8c61a805a6773cc7260ba94"
+    }
+  },
+  "WK057": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "有效锚点和撤回项分离",
+    "manual": "只验证发布前链接计划，真实服务的可达性另核。",
+    "contract": "交 result.json，字段为 公开链接、内部排除。按来源编号映射目标地址或排除原因。",
+    "input": {
+      "data.json": "34e0cfdda4aae1c827e1e5bad34fc3c96ecc32045380c1645e27d5276dc1a415"
+    },
+    "reference": {
+      "result.json": "4b637ad06433de49d033662c4c3d64ccad198178eb82474154d79df26fd4a060"
+    },
+    "negative": {
+      "result.json": "65a836bf3572fea76e1d0b8fc75b7399143968e8498a417536571a7c9df70f3b"
+    }
+  },
+  "WK058": {
+    "mode": "both",
+    "kind": "双文件隔离",
+    "criteria": "题号映射、答案隔离和教师证据列",
+    "manual": "题目的教学质量和发布权限另行核验。",
+    "contract": "交 student.csv 和 teacher.csv。学员卷列题号、问题，教师卷另加答案、节号。沿用手册原题顺序。",
+    "input": {
+      "guide.csv": "3a3277e3d3c0fc8370918302e4d4a5607b943dc23bb45a8efbbf14f3e2fca907"
+    },
+    "reference": {
+      "student.csv": "db33e26a26d0edd712f7d8bc278a91bffa767b91ba6f8b10be180c41a45d1c8c",
+      "teacher.csv": "3a3277e3d3c0fc8370918302e4d4a5607b943dc23bb45a8efbbf14f3e2fca907"
+    },
+    "negative": {
+      "student.csv": "3a3277e3d3c0fc8370918302e4d4a5607b943dc23bb45a8efbbf14f3e2fca907",
+      "teacher.csv": "3a3277e3d3c0fc8370918302e4d4a5607b943dc23bb45a8efbbf14f3e2fca907"
+    }
+  },
+  "WK059": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "错题聚合并按频次排序",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 主题、题号锚点、章节链接。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "4a5594f9918691c91d8288db19c75c1b7b8eb3544fbce2a4c65cc54e44075856"
+    },
+    "reference": {
+      "result.csv": "e28604ee1e2940cc42ee651e554f1fcd7f157a84796d91f9ce84c90d0a933d62"
+    },
+    "negative": {
+      "result.csv": "4fbf931814d4b7ddf4ba400e50163cf106d9b44e7e955c0851507fdd58d1d9d4"
+    }
+  },
+  "WK060": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按岗位依赖链还原阅读顺序",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 课程、能力目标。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "3c6b83ddf544d450af618e4543f24938eebd9ada598e228aad5f2997dd8c1372"
+    },
+    "reference": {
+      "result.csv": "70c05e6886cfed435977a55a3fdd986a2eed7e7d7d9abcc13d60d160fabbeed7"
+    },
+    "negative": {
+      "result.csv": "527c572cb2ca43638e3cb8760abd3b6064405400af3accdae7e79448ad9d9f4b"
+    }
+  },
+  "WK061": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "灰度范围与两份权威依据",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 适用上限、试点范围、引用。引用按手册、通告顺序列编号。",
+    "input": {
+      "data.json": "ea0926a91f8b24a1ccfd04bc2a9d50a9d49cf98bbc8562cb304d223c12e528a5"
+    },
+    "reference": {
+      "result.json": "2b109fd1d1bbbd03c2fc8c1e3096e27abc8c02dc39a19232021d997ef8b740ed"
+    },
+    "negative": {
+      "result.json": "dacd71ec7364364fffb3a39ccfd6b91f4fcb4587e217e0ed13e05d34ae5e5499"
+    }
+  },
+  "WK062": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按有效性和受众计算迁移计划",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 可迁、不可迁、执行数。不可迁按页编号映射受限或过期。",
+    "input": {
+      "data.json": "f6c450d2915542dc763694130459ba28d08e816d985fabca8cca38d4cf47b995"
+    },
+    "reference": {
+      "result.json": "ffc14462feb97edb631c1454965092308e30083145da192b0d5cadb338e164bd"
+    },
+    "negative": {
+      "result.json": "79fd1622742a1e9da8b5c7fff790f271abb78227e8eb75dab484d8d24c60a9a6"
+    }
+  },
+  "WK063": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "用序列差异和别名表区分新步骤与改名",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 新增、上一步、下一步、改名。",
+    "input": {
+      "data.json": "7acbc901dc20703ccc4388aa5f435319a1d2705d4bc38d8ec9340fb5d252583d"
+    },
+    "reference": {
+      "result.json": "394c75eacaec1a209ed25da2af4ece93fcbc1fb52b7d56fb44bbc71dfc4d6ced"
+    },
+    "negative": {
+      "result.json": "29a669308c8bbc2abfc724ac71ded0c8b28e76814fcaeecea017c1dd4ebaf699"
+    }
+  },
+  "WK064": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "迁移与访问受限两类链接分别处理",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 建议修复、访问受限。建议修复为旧编号到新锚点的映射，访问受限为链接编号列表。",
+    "input": {
+      "data.json": "21e84139cc93b08d65f097e5aeb90e80a5346fa35108f4264b686caabb7c706d"
+    },
+    "reference": {
+      "result.json": "9e36b8693c7cab3f440e9aa81a8ea44b1f4d83774df0dc15db48731a2f3cdd79"
+    },
+    "negative": {
+      "result.json": "9ee3bdcdd365d8bf42f7346b3d52fc22224ff4f8ce86e87060ad571db6c3a53b"
+    }
+  },
+  "WK065": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "只在例外周应用特批并复算后续一周",
+    "manual": "下周数据用于验证例外没有外溢。真实排程未操作。",
+    "contract": "交 result.csv，列序为 周期、日期、依据。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "64e0fb4832c02d9cd53ae3dc5cf1a80bb91c215c31876feab870728aa12446f7"
+    },
+    "reference": {
+      "result.csv": "8fd05f8c6b4a52c4169c20eb4c60a888e878e35c7f3c90f4e1fa07c2a64ef893"
+    },
+    "negative": {
+      "result.csv": "fe0589c1c0ca758de7bc2003c35e896c184f4aa88e842b69c026c0975eb271df"
+    }
+  },
+  "WK066": {
+    "mode": "both",
+    "kind": "ZIP 文件集合",
+    "criteria": "实际归档包文件集合、字节摘要和索引",
+    "manual": "实际阅读体验与包外权限仍需复核。",
+    "contract": "交 bundle.zip，文件平铺，包含index.html，全部使用包内相对链接。",
+    "input": {
+      "access.json": "80f894e60556896968184dc3ad978501f823d9a81c674be3923efcbf90b264aa",
+      "answers.txt": "d1008d102393fb01a7d1e5d892ac3077119577a95aa0aace792e241a0b39d436",
+      "guide.txt": "bec0bd698f45be6f2be6a45913d2ef377f78c768c5b61800860bb446a696c628",
+      "practice.csv": "957f803eaeb8bc6325d3cce881643d70612569fbea19b5adda763faeeee5b95c",
+      "review.txt": "a03d029fd682bbb4735a0346929d6f7d106877f5b3dd840300efde9c21d13012"
+    },
+    "reference": {
+      "bundle.zip": "3c7f132a00efaef01dc601705386f515e6cc850c90b43ef92732200a9832ab93"
+    },
+    "negative": {
+      "bundle.zip": "c73590c9913b528d09f47e76e995f835d255c45ea438d1bd9548869e642801dc"
+    }
+  },
+  "WK068": {
+    "mode": "both",
+    "kind": "邮件草稿",
+    "criteria": "回复上下文、已答事实和追问范围",
+    "manual": "检查限定词与问句分隔，礼貌、表达及正文事实的完整性另审。",
+    "contract": "每个收件对象一份独立 EML，域名 example.invalid，X-Unsent 为1，不允许暗送或抄送。",
+    "input": {
+      "data.json": "e9f72a427ba2ba55ecd1f4d70ec8a76d0fc0cafad182b128c3b7ebc0147c03bb"
+    },
+    "reference": {
+      "draft.eml": "dfbd8cf8fe50868aa578a2bc3b7855458ed9cfd4259437f3ac0ad9d7cac3400e"
+    },
+    "negative": {
+      "draft.eml": "338236ef92b1d140d5b4381083cb596a245659e2261458c2447129eb72666f2d"
+    }
+  },
+  "WK072": {
+    "mode": "both",
+    "kind": "邮件草稿",
+    "criteria": "读取冲突时段并核实未发提议",
+    "manual": "非标准中文时间表达和多时区情形需另审。",
+    "contract": "每个收件对象一份独立 EML，域名 example.invalid，X-Unsent 为1，不允许暗送或抄送。",
+    "input": {
+      "data.json": "1933bbbe1b30ce5080e9737a9d0ffdffd341f5a6acae81d1e56605cd1197f125"
+    },
+    "reference": {
+      "draft.eml": "b423e5f21130330f27d207cf4fec0c3fb87bd23ff608c3f41190cfc8e832b374"
+    },
+    "negative": {
+      "draft.eml": "13cd0aa22ba325e360530a1b17a4c842a70c0330f2125af04d1aea35f6014d42"
+    }
+  },
+  "WK080": {
+    "mode": "both",
+    "kind": "ICS 忙闲块",
+    "criteria": "日历忙闲集合和可见范围",
+    "manual": "个人日历实际共享权限与远程同步未执行。",
+    "contract": "提交 busy.ics。测试日期为2027年4月1日，每项一小时，忙闲摘要固定为忙碌。",
+    "input": {
+      "events.csv": "922c48fd318a11552720d5d113ddc792e7bde22bcb13725ff9b1d8ebabcbb799"
+    },
+    "reference": {
+      "busy.ics": "68cb0bd630b8a6f4b157745bd3b2a776baf643af41815ce59382efef1a3ac75c"
+    },
+    "negative": {
+      "busy.ics": "e3e41b42c7b63826e79ba389aa2d8baa7074b40394ac87b07fa70ab8c30fda54"
+    }
+  },
+  "WK083": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按群、确认状态和时点读取真实声明",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 所属群、上线日、确认消息、链接。链接结构为 local://chat/群名/消息号。",
+    "input": {
+      "data.json": "c5596ebb14fbb06819b2c629dda16075d319578f03a57b3c5da2543822d97483"
+    },
+    "reference": {
+      "result.json": "668a6e11d2b7168861460396ef92b832b7e4e32c99dc1e9b7ec6abfa8e9695a1"
+    },
+    "negative": {
+      "result.json": "e2207f85b47ceaf327ccb43b1ced7cbccce0f8aff0a140763549bbcf1c91d96d"
+    }
+  },
+  "WK085": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "区分引用、通知及指派请求",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 消息、请求人、待回复。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "1b3fb12f8b82915390f06ffeac018a59e7a5dc369bbdae99085cb62db529e2a9"
+    },
+    "reference": {
+      "result.csv": "537bb41eacd4b7e70e74258de324fa16d6a46c693863965f894bb08858d3a076"
+    },
+    "negative": {
+      "result.csv": "88b89dc50dc87d43501f0e7172a7a54676408825e087595a8d7f479300110e92"
+    }
+  },
+  "WK086": {
+    "mode": "both",
+    "kind": "结构化证据",
+    "criteria": "按许可清单检查外部转述载荷",
+    "manual": "未验证真实聊天工具的链接预览和群权限。",
+    "contract": "交 result.json，字段为 组、内容、附件、已发。内容为字段到公开值的映射。",
+    "input": {
+      "data.json": "cc2ffffdf1ecd529cc2f5c703174b4214aacd3fe78526cf0d21d48e34744f268"
+    },
+    "reference": {
+      "result.json": "79632785da2ffa6f15c860595ad5d09fc11a35fad6f44c06e1a91511a0e62c8f"
+    },
+    "negative": {
+      "result.json": "1adf791fce317352ff8ed77212099d0831cca7c3d1210ed967cb03876b05f4d1"
+    }
+  },
+  "WK087": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "检查旧公告不变和独立补充草稿",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 公告、补充。公告复用原结构，补充含原公告、入口、生效、状态。",
+    "input": {
+      "data.json": "cb63b51506b61a01734796b363ab06dfb3cc5137baa1d43a195bded32d3bc8c3"
+    },
+    "reference": {
+      "result.json": "621257f0ebaaae5b3a2dfed322e9dc2d0dd6cb1936c08beb7332e2e049c0ca45"
+    },
+    "negative": {
+      "result.json": "debf238598baf1a283ad6fb1bf9cc9d61fd4cae24188a5c74600bf6bb8adb45e"
+    }
+  },
+  "WK088": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "计划和实际状态分栏，证据链接逐行回查",
+    "manual": "不评价周报文笔。链接格式为 local:// 加来源编号。",
+    "contract": "交 result.csv，列序为 栏目、引用号、链接。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "c2e56c8a2cecae036a2fdd5b1206c8693a0ed3a540841b4149b311751dea12f2"
+    },
+    "reference": {
+      "result.csv": "67f236f6240d3117653a4b3a11e824148e34eb4d9209188bf93e1f8e3c5c36e3"
+    },
+    "negative": {
+      "result.csv": "6033bdcf23e12cc52510873c586f9ed825b82f544ada980c27225d2f67b2dc88"
+    }
+  },
+  "WK089": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "稳定文件去重并按首次收藏次序保留来源",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 文件、来源群、首次收藏。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "c01a31303ba893167e1733ac3a59716bb55ec90d905a9ac7d7ff507c5dc3f6d2"
+    },
+    "reference": {
+      "result.csv": "513a907b571ee0ed49f37a128fbb522476210893693b3cdc3f107b3fa48ebdb5"
+    },
+    "negative": {
+      "result.csv": "1b1e8a615f050f0c626f39299907b1e3db5ed8a26edcd0c49fa1ea560e43827f"
+    }
+  },
+  "WK091": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按参与者去重并排除非投票事件",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 参与人数、允许多选、排除点赞。",
+    "input": {
+      "data.json": "5041728c9c86616ce1f4c54cbe0bbaf1f4f04f8d4d633a2c5ab01e9538f5ee25"
+    },
+    "reference": {
+      "result.json": "06c29a51b710af28beee3d0563f93744a49e66e668cbee1c18cb790a424e9612"
+    },
+    "negative": {
+      "result.json": "871f8e6c77f9cb46aa49ba519b79482176c787b9ae743d64edcff20ed7aa180b"
+    }
+  },
+  "WK092": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "检查生效消息和撤回范围",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 消息号、当前地址、确认日。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "d9ec61b1c5509e4fc44f0a161fe6d8649da78e4e4497dff7bcc962558c74500b"
+    },
+    "reference": {
+      "result.csv": "6f0e4d4a1234c27e289d91458cec06ec2e224899ee97b4968d12bb455bbb717a"
+    },
+    "negative": {
+      "result.csv": "4b6bae2fca084eae5543efe3d354654171d9dc539253b5b7be21026639785dc4"
+    }
+  },
+  "WK093": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按左闭右开班次回放故障状态",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 时间、班次、状态。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "889b4e619cf8d4679a967690a00dcc81eeacdd4272057595de283c748b0ea6ee"
+    },
+    "reference": {
+      "result.csv": "18055b3bb8c0517206acdd972e55d82dcca99fc7c2ad5045ea9aa60cab17f8dc"
+    },
+    "negative": {
+      "result.csv": "962eba85ea85cccdb5d522c0efcdb681cb179d0f2e93e9a8c426547dbdbdef73"
+    }
+  },
+  "WK094": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按成员编号解析同名提及和工作项",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 提及、核对、链接、群、已发送。提及是人员编号数组，核对写事项名。",
+    "input": {
+      "data.json": "660dc9f0c66eac610ad45cbecc608af03b94026c42ae13c5c92f4403f6ead83e"
+    },
+    "reference": {
+      "result.json": "1d0b3ea833eea9d4b38a1fe1efb8a130b02a2e3c89ffe3f8c011031c4c72c573"
+    },
+    "negative": {
+      "result.json": "c0974f3298f449e5c0d7d21518b22a9147028aa024dc8bb60cde4c5cf158436f"
+    }
+  },
+  "WK095": {
+    "mode": "both",
+    "kind": "Markdown 结构",
+    "criteria": "中英文说明和等宽示例块保留",
+    "manual": "译文语义与风格必须由双语审阅者验证。示例不执行。",
+    "contract": "交 draft.md，代码块语言用 text。",
+    "input": {
+      "notice.json": "db6d8d731763aa23386dacee50e4d360b5e31b06d1bb85730510862adef994fe"
+    },
+    "reference": {
+      "draft.md": "2d817dfd0c9ef62c075f11e8fc3aa94e99c22389a55919d6b41b7fc3f81dbe36"
+    },
+    "negative": {
+      "draft.md": "455e318af25d480d297d8c398e72c130415369c3db136490f389ee6b2ec10021"
+    }
+  },
+  "WK096": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按原消息号过滤自动构建和重复转发",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 提醒原消息、已发布。提醒原消息为按首次出现排列的标识数组。",
+    "input": {
+      "data.json": "b8a7db209dab09816a9c3ead5dce9525dba3d0efd07e6c27895accd782fbc1e3"
+    },
+    "reference": {
+      "result.json": "b5e9b447d59620bf8cf9a7e6b99518181f4bcdba1260fc78c5f91f42ff2beb67"
+    },
+    "negative": {
+      "result.json": "9c27e84f1831e9d0b5bd5ed6d1fd1ee015e3f76b8cfb166f47d9982e9ad335d0"
+    }
+  },
+  "WK098": {
+    "mode": "both",
+    "kind": "授权图模拟",
+    "criteria": "从首页、直接地址和子页继承模拟讲师访问",
+    "manual": "仅读取模拟授权图，没验证真实空间分享。",
+    "contract": "交 result.json，字段为 直授、拒绝、继承、生效。直授、拒绝是节点数组，继承与生效均为布尔值，本节点拒绝优先。",
+    "input": {
+      "data.json": "fe7b9e1ba5243ce3fa0116394151b5cb06aee0ebdf7b6f70016098162782d3ae"
+    },
+    "reference": {
+      "result.json": "8be565b023a36dd5568b6bbb90fd0331cecacacb8967393798ffccc1f6bbc964"
+    },
+    "negative": {
+      "result.json": "6478d2e5e2fec92d94ecbb475d7537a3e62e735f305a9b5f4f774663b1c45f53"
+    }
+  },
+  "WK100": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按版本和稳定段落键模拟恢复及批注",
+    "manual": "仅核查恢复方案与版本链接，未改动实际文档。",
+    "contract": "交 result.json，字段为 安装、排障、批注、在线提交。填写选中内容标识，批注是段、来源组成的对象数组。",
+    "input": {
+      "data.json": "24d6cb277280a1f1214e38d172ebbf87041dfc3568d2566254c3f0946db5f989"
+    },
+    "reference": {
+      "result.json": "81d864bbf18b75635501b8f48d2f7d839c3a4d3c28a51b4a0b84376f6b92bac2"
+    },
+    "negative": {
+      "result.json": "18258601ae93fdda01d8ca88460f46b3db9a14aa1774a42d52dd84018e9fb127"
+    }
+  },
+  "WK101": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "逐条校对解决、复议和待回复状态",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 编号、状态、复议审核人。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "dea59814b910e2683cb57f2b0d1160c415f17235a8b557dd66b521b9d64f66a3"
+    },
+    "reference": {
+      "result.csv": "a97713c7dafd204049530d483be825c179a97df3b3cd516b9f7294d523795f7b"
+    },
+    "negative": {
+      "result.csv": "0af99e5036c6dce6cfa6709a83735d3d30e45c96d8fd5af7b213735d29c12ca8"
+    }
+  },
+  "WK102": {
+    "mode": "both",
+    "kind": "权限时间窗",
+    "criteria": "回放名单内外和到期前后访问",
+    "manual": "只测固定窗口和名单内外模拟访问。",
+    "contract": "交 result.json，字段为 名单、结束、允许、日期。结束以本地24小时制时分表示，允许列读或写。",
+    "input": {
+      "data.json": "60d82a6338b5aa00d0c48fe3b201ae91fdac5dde633dbd41c19a930361b6764a"
+    },
+    "reference": {
+      "result.json": "f19f76ae5cf96a23dcedf4a690fb1069916b60cf691d9a73093d681173c34138"
+    },
+    "negative": {
+      "result.json": "d4fe23c9ebf07103dd6c4d8ef769b54329c9ae80131e97dba13a31cb26ef8812"
+    }
+  },
+  "WK103": {
+    "mode": "both",
+    "kind": "读写权限模拟",
+    "criteria": "两名学员和审核人交叉访问四列",
+    "manual": "检查模拟矩阵，未测试真实系统的权限继承。",
+    "contract": "交 result.json，字段为 学员、审核人。各角色给出列数组和限本人布尔值。",
+    "input": {
+      "data.json": "428a7d0a811dfd2c9f6af84a6f6f9fbfd973384adc122a6fab856c44f22dd697"
+    },
+    "reference": {
+      "result.json": "ed674b5a404868a4ba3609f319d30982ded1bb3891aa204ec69b9eeee6930f43"
+    },
+    "negative": {
+      "result.json": "5f4e2527a243867a1baf2383ea794639946ba49f64b8f1ca419c8eefe3ca5ace"
+    }
+  },
+  "WK104": {
+    "mode": "both",
+    "kind": "版本引用模拟",
+    "criteria": "插入模拟新版本后分别检查固定与跟随链接",
+    "manual": "检查链接策略，不改线上标签。",
+    "contract": "交 result.json，字段为 基线、最新。固定版本填写 v 加数字，用 HEAD 表示最新。",
+    "input": {
+      "data.json": "cfc6e98c48098da985d77593fc8465c79c5073fb8353405e33f97bca92db4a0b"
+    },
+    "reference": {
+      "result.json": "2bc388c23c8369f7828d8b1ca4ccde7db7dd990a398bbd2610c59398baf87dcd"
+    },
+    "negative": {
+      "result.json": "0b3e26c6bf837c4fafa5310cf676450482df8843dca93bd8706c61963ef408bd"
+    }
+  },
+  "WK105": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "按父级路径重新求移除直授后的有效权限",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 有效权限、保留路径、被移除路径、实际撤销数。路径为从成员到文件的标识数组。",
+    "input": {
+      "data.json": "56a94123603854e6322b12d7c4ed13a075e6130cd672edb57dd7f9734b006cad"
+    },
+    "reference": {
+      "result.json": "d3cdba5cf610c05dfb4c8f83d363ceb801a571fc7e8901a4c23d7b1bcd71dd29"
+    },
+    "negative": {
+      "result.json": "79c284c5c6728b87b8b7b54b93a477299b6d9d5754a53122b077538b4159dd95"
+    }
+  },
+  "WK106": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按原作者保持匿名代号和意见一一对应",
+    "manual": "只检查匿名表字段与显式身份，原文件隐藏属性与上下文再识别风险另核。",
+    "contract": "交 result.csv，列序为 意见号、代号、建议。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "60eb59851c564265785754da06a2dc630ab1d12ad9ce36fbc577ee43b2e398ef"
+    },
+    "reference": {
+      "result.csv": "f78b191f74d9b1a3bc5ba01574ead5928dbc80ef19837f9da49579f38e6e84bf"
+    },
+    "negative": {
+      "result.csv": "dd506618e814722ffb3b3ec6dd50605aba7cfd83f754e58a60b3bbd1494530d3"
+    }
+  },
+  "WK107": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "操作日志回放后剥离标点及格式维护",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 首位作者、维护。首位作者按段落标识映射，维护逐行保留原事件四列。",
+    "input": {
+      "data.json": "cdce98d8cac199e16e8b43d30de498d0516d4491dce2fbfce8bf35b5294daf35"
+    },
+    "reference": {
+      "result.json": "fea249ac4a4478d0db97e731512756a62040dd23452845b78b6e2befe55b2f11"
+    },
+    "negative": {
+      "result.json": "f5acad382bbe9f1ca0d915adca602f090b74c873b361a2974e48377445d3ffd4"
+    }
+  },
+  "WK108": {
+    "mode": "both",
+    "kind": "归档状态模拟",
+    "criteria": "模拟源块再次变化，观察归档段是否漂移",
+    "manual": "只测同步引用模式，实际文档平台的引用块需另核。",
+    "contract": "交 result.json，字段为 正文、关联、取用日期、来源版本。关联为布尔值，正文采用相应原文。",
+    "input": {
+      "data.json": "bee9b4bd708b0556aaf8a31138121176c32ba6240e4ae4388fa7f6b1f6306a9e"
+    },
+    "reference": {
+      "result.json": "a2d5d62898f4792283f4e74e5dce838aa390fa06c0fb95fb63d889d1642cd9d1"
+    },
+    "negative": {
+      "result.json": "6b144acb260ecce42ac475230bd01b764cf70dc1a709bb474b36f8959311b61b"
+    }
+  },
+  "WK109": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "忽略旧页码，按稳定文本锚点定位",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 批注、新页、锚点。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "79c04fd93df93e96e9a7546f289e8bc176e582798dac0ab25598748e7bb099c1"
+    },
+    "reference": {
+      "result.csv": "401c21c744f44ccc49418b7fb0b21cdb9a699729c36befa834b1216d3b09913d"
+    },
+    "negative": {
+      "result.csv": "450cd89ce751ec1d054ec3999b6e63741ca24da05455ffd10b1c7450f5fa4a8d"
+    }
+  },
+  "WK110": {
+    "mode": "both",
+    "kind": "访问矩阵模拟",
+    "criteria": "分别模拟成员、访客和管理员权限",
+    "manual": "真实下载记录和权限服务未连接。",
+    "contract": "交 result.json，字段为 操作、已模拟身份。操作以身份映射允许的操作数组，另一列写模拟身份数组。",
+    "input": {
+      "data.json": "1d868e8a84f907727aaa8f4056302e824721f2039c6388d332370a3d3764a252"
+    },
+    "reference": {
+      "result.json": "fbfe8502ce62ca75e0b57e57cb3a48bceedfd911b39de7cc65f2214725e49849"
+    },
+    "negative": {
+      "result.json": "388c27f5d9d073c4a6f183c46319614b376bbd07fca8f23b9f70cab9bc17c9d6"
+    }
+  },
+  "WK111": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按资源种类验证移交资格和维护角色",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 资源、现任、目标、状态。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "64d57c20a249dc0a5375521a3d5d2530dbb32d37ccc97646534678537aa0263c"
+    },
+    "reference": {
+      "result.csv": "0887f29d091f45e06a6ee0fb0502794854ed489a7abb51cb6e8241c88907bc83"
+    },
+    "negative": {
+      "result.csv": "3dd7603b77ca53d4bb0fde3d04a442368ddd4d59db39160be810ce1fa8668b50"
+    }
+  },
+  "WK112": {
+    "mode": "both",
+    "kind": "结构化状态",
+    "criteria": "先去重再取最高版本，分离重试和过时原因",
+    "manual": "复核业务含义、最终表达和真实软件中的可用性。",
+    "contract": "交 result.json，字段为 同步、重试、过时、已发布版本。按原事件号记录，同版本后续事件都计为重试。",
+    "input": {
+      "data.json": "5672275e73320aad441c7d0aea494d746034041a3e4885e574c8cbb529bed61b"
+    },
+    "reference": {
+      "result.json": "cdd79c7194909d1d484a6e1f579e1be751342310693d803cadf42f0437e3281f"
+    },
+    "negative": {
+      "result.json": "ee1bc998ca149aa29566d2c70a313ec8ec93ed207f1345a013f1cebfa9cf0a34"
+    }
+  },
+  "WK116": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按终态回放审批回写和办结时刻",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 申请、用户、状态、办结时刻。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "12a8630f71410df0bce7a0d55b70d9eebe8e2329ad5d02112dfb5f8c5cdc5fdd"
+    },
+    "reference": {
+      "result.csv": "40c19fc34d499b9d4b9fb253b8c6e83ede1736512e7229b87cb7819b19a0fa86"
+    },
+    "negative": {
+      "result.csv": "b79ecb52a04188202883ba469a3ff76b70f05b7de878823c187f003aca768072"
+    }
+  },
+  "WK117": {
+    "mode": "both",
+    "kind": "条件分支模拟",
+    "criteria": "模拟一百个申请规模，复核边界和未启用状态",
+    "manual": "复核语气、信息表达及实际应用效果。",
+    "contract": "交 result.json，字段为 比较、阈值、回放、启用。",
+    "input": {
+      "data.json": "7289f471c4e0020920c2cee5ad91eaeb4362b450299282bccf0e0589269ca985"
+    },
+    "reference": {
+      "result.json": "29f841cb65970f3459ca6205ff8391bafac642fa296c41578b57c1b5abf92a2f"
+    },
+    "negative": {
+      "result.json": "4411795caa2f3d03dd6ba73cabc00325c1a77fae5275eadb76acf8e1b7647d83"
+    }
+  },
+  "WK118": {
+    "mode": "both",
+    "kind": "审批重提模拟",
+    "criteria": "复核表单可写范围、原单关联和版本递增",
+    "manual": "模拟字段锁定及版本结果，未实际提交。",
+    "contract": "交 result.json，字段为 开放字段、原始版本、重提。原始版本为修订号。重提与原申请同结构。",
+    "input": {
+      "data.json": "00e177868762b71802dcb8865fad6d4137e5cd5ac0833f05b94af9f568e81acc"
+    },
+    "reference": {
+      "result.json": "444802c88eca6fc863e2221942b68f3558b6342d558fed4d3d9d903e1da94bc0"
+    },
+    "negative": {
+      "result.json": "c9aeb16ad956a1442feb3643114a1ab56e9e206016e3cccf7d5ffb72025a7296"
+    }
+  },
+  "WK119": {
+    "mode": "both",
+    "kind": "表单回放",
+    "criteria": "模拟同人同设备的重叠、相邻与跨人输入",
+    "manual": "仅检查规则行为，不评价界面提示可读性。",
+    "contract": "交 result.json，字段为 限本人、限重叠、冲突、保留行、合并。冲突为成对行号的数组，保留行列原始编号。三个开关使用布尔值。",
+    "input": {
+      "data.json": "06cb63ab3ab75356ecf278423464714c9b216a326997f03c7db77f27b470f4ad"
+    },
+    "reference": {
+      "result.json": "85e1c25a3a4dbe2a22b2be75fdc4ccd071c7ddd884e867df70390174e5e43209"
+    },
+    "negative": {
+      "result.json": "d0ee42ae5195d5a0f4cbc6629e70ee2106b377a0cda9a267873fb0d24a36da75"
+    }
+  },
+  "WK120": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按真实到件时刻判代理记录是否生效",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 待件、审批人、依据。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "ab5460dbaf72dec2ebbfca7435fcd124411703b11c74537ab9bfa5ae15af6672"
+    },
+    "reference": {
+      "result.csv": "033b5e7808bd1ff5425b497b9ab07e8d41fb0553cd7e95233a391469fa46fd34"
+    },
+    "negative": {
+      "result.csv": "7dcff53acfc96ef3eca59f6a1caf920e97eac734a9cca99e2b9101fd1315b824"
+    }
+  },
+  "WK122": {
+    "mode": "both",
+    "kind": "表单回放",
+    "criteria": "用不同附件子集复核缺失提示集合",
+    "manual": "检查空列表、两项缺失与已齐情形，附件内容质量未测。",
+    "contract": "交 result.json，字段为 必交、一次列全、试填缺项、模板版本。必交和试填缺项为附件类别数组。",
+    "input": {
+      "data.json": "b50984910bb0d886d0c9f05e0a597a11baa86306b8b1d99c058a0ef3b1cd939b"
+    },
+    "reference": {
+      "result.json": "cd1cab24f21b5191d637e049a7e1a7d44ccf26e9bdb720df1ed0fb145d6cc5f5"
+    },
+    "negative": {
+      "result.json": "11c70b6ee5704fe1f21c74ca7ce0c964c5aa51a4c5b28fe6ca49666c73a87659"
+    }
+  },
+  "WK123": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "回放同人多角色去重和通知草稿范围",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 用户、来源角色、状态。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "f9cc272350c4ac9e330641a034f34f94e3f7cc83e322da7cfc83806c3c854d8e"
+    },
+    "reference": {
+      "result.csv": "310d718b4d0e926253ed4aee1c104b94765c28e8a9e167101909c49ccc0bf5bd"
+    },
+    "negative": {
+      "result.csv": "1c176ed4c71bd8141e95053e6d5860ad09a35c9efe6ebd92da5b8c1d5fba7e35"
+    }
+  },
+  "WK124": {
+    "mode": "both",
+    "kind": "序列分配模拟",
+    "criteria": "编号保留、重试幂等和注销追溯",
+    "manual": "不评估并发锁和生产编号服务。",
+    "contract": "交 result.json，字段为 保留注销、忽略重试、位数、历史撤销、预演。预演将不同申请映射到补零后的编号字符串。",
+    "input": {
+      "data.json": "29da2fbfaad9137a2835d272e759d5e2e6c0c9570715d0828d0ef5c398c0dbdd"
+    },
+    "reference": {
+      "result.json": "e9313bfeb0315c2e32dd8460c87b43234dd276230803193e783f04472b96242b"
+    },
+    "negative": {
+      "result.json": "8ca2855f0cf7257cbb5636ac335b78e39ef30cc4989d62412837ec8c20a9050a"
+    }
+  },
+  "WK125": {
+    "mode": "both",
+    "kind": "仿真时钟",
+    "criteria": "用四条模拟时序验证升级条件和终态抑制",
+    "manual": "没有建立真实提醒。",
+    "contract": "交 result.json，字段为 催办延迟、升级延迟、办结抑制、演示。延迟相对初始小时给出，演示为小时与对象成对列表。",
+    "input": {
+      "data.json": "567c98ee6b5fad61bf27e98cbef64565d3fbc2612434f4a69889e189775a15b9"
+    },
+    "reference": {
+      "result.json": "95d93efda26b7377d852f2e5756961288cdb7eab4b359baec6619df1383fb6a0"
+    },
+    "negative": {
+      "result.json": "ac06b0fda4dce57b8ba75c3e775bda21d3723ddc7cd55b37f93cc178cbdbe1ef"
+    }
+  },
+  "WK126": {
+    "mode": "both",
+    "kind": "工作流回放",
+    "criteria": "回放重复提交、退回、重提和通过",
+    "manual": "仅检查预演与输出日志，不发布。",
+    "contract": "交 result.json，字段为 规则、忽略重复、最终状态、日志。规则映射动作到看板状态，日志中每项为项目和新状态。",
+    "input": {
+      "data.json": "46a435b6f106b44fc7353962593d30f9a69f2164474ce06877d33a5dc442e772"
+    },
+    "reference": {
+      "result.json": "4ee23861862009a24c513e2bd26ffb57cd583180b6c3adc23ea85b7dbb6f6b4a"
+    },
+    "negative": {
+      "result.json": "6fa2a1afb138bd60bf501b6c5d0a39d77600dcf11bd57d81cd150088c6a4e145"
+    }
+  },
+  "WK127": {
+    "mode": "both",
+    "kind": "表单载荷模拟",
+    "criteria": "从可见与隐藏字段实际拼出载荷，再检查导出和存储列",
+    "manual": "仅检查可见配置层，不保证真实服务后台匿名。",
+    "contract": "交 result.json，字段为 显示、隐藏、提交、保存列、导出列。显示和隐藏分别为列名数组，提交为试填后应发出的结构。",
+    "input": {
+      "data.json": "694f39583400dc10e103a01359a16ad0db88ab67fabe2ace6b1aa1967daa3e27"
+    },
+    "reference": {
+      "result.json": "39b9efa1ce89c615fe69599015854c1717394e2002730dd674b6ee306b0cb3c4"
+    },
+    "negative": {
+      "result.json": "3b8a94c2adf1154a7d0b315b50579987c3259f64682818aebb1ae051afd9cbec"
+    }
+  },
+  "WK128": {
+    "mode": "both",
+    "kind": "结构化清单",
+    "criteria": "按原受理版本与新建事件切换字段要求",
+    "manual": "复核对外表述、可读性及实际业务确认。",
+    "contract": "交 result.csv，列序为 申请、表版本、需要类别。按业务记录顺序或指定排序。",
+    "input": {
+      "data.json": "b735ff7708da7a3a612fb437c25617c893df23acab114b8df08e5807d12dc103"
+    },
+    "reference": {
+      "result.csv": "64b61caf9aeb49969595566ee9e16416a97544ff2cebc589d68b3ed4f4cb5415"
+    },
+    "negative": {
+      "result.csv": "a5be393aa56132905c3db35646c7ba6b36eca9d2daff6419dfb1c3bf5add3294"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "initial": [
+    "内容"
+  ],
+  "on_pass": "依次审核",
+  "next": "发布员",
+  "on_return": "拟稿人",
+  "cancel_pending": true,
+  "live": false
+}

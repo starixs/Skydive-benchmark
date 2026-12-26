@@ -1,0 +1,20 @@
+{
+  "seed": "OP110",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 1,
+  "state": {
+    "virtual_events": [
+      {
+        "归属组": "甲",
+        "位置": "3A",
+        "摘要": "已换线"
+      }
+    ],
+    "external_effects": 0
+  }
+}

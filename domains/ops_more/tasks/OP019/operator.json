@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲岗位的招募说明，模板上哪项没写。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲岗位的招募说明，模板上哪项没写。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先看乙岗位，甲先放着。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲岗位的招募说明，模板上哪项没写。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在本地说明草稿里把缺项写成待确认，别替业务填。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "核一下甲岗位的招募说明，模板上哪项没写。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "先看乙岗位，甲先放着。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "在本地说明草稿里把缺项写成待确认，别替业务填。"
+    }
+  ]
+}

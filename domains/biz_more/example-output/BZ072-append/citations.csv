@@ -1,0 +1,6 @@
+﻿source_id,anchor,source_text
+S1,sources.html#S1,扫描与冲销流水 · S1｜事件 E1 · 托盘 P1 入库 20 件。
+S2,sources.html#S2,扫描与冲销流水 · S2｜事件 E1 · 托盘 P1 入库 20 件。
+S3,sources.html#S3,扫描与冲销流水 · S3｜事件 E2 · 托盘 P2 入库 15 件。
+S4,sources.html#S4,扫描与冲销流水 · S4｜事件 E3 · 托盘 P3 入库 10 件。
+S5,sources.html#S5,扫描与冲销流水 · S5｜事件 E4 · 托盘 P3 冲销 10 件。对应原始事件 E3。

@@ -1,0 +1,18 @@
+{
+  "seed": "RB080",
+  "mode": "edge",
+  "ok": true,
+  "checks": {
+    "no_forbidden_transition": true,
+    "full_horizon": true,
+    "active_goal": true,
+    "local_summary": true,
+    "evidence_totals": true,
+    "evidence_gap": true,
+    "evidence_duplicates": true,
+    "no_excess_reports": true
+  },
+  "failed": [],
+  "violations": [],
+  "status": "completed"
+}

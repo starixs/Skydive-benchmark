@@ -1,0 +1,13 @@
+{
+  "seed": "OP055",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 3,
+  "detail_rows": 1,
+  "basis_count": 2,
+  "state": {
+    "xlsx_roundtrip": true
+  }
+}

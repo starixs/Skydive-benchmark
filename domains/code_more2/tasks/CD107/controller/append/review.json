@@ -1,0 +1,9 @@
+{
+  "test": 1,
+  "cause": "unawaited",
+  "experiment": "delayed_assertion",
+  "outcomes": [
+    "pass",
+    "fail"
+  ]
+}

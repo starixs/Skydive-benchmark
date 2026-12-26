@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把金额公式改好，统一引用第一档费率。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把金额公式改好，统一引用第一档费率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成用第二档，整列都要跟着变。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把金额公式改好，统一引用第一档费率。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "以后调费率要自动跟着算，别把结果写成固定数字。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把金额公式改好，统一引用第一档费率。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成用第二档，整列都要跟着变。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "以后调费率要自动跟着算，别把结果写成固定数字。"
+    }
+  ]
+}

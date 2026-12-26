@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批借贷金额没对平的凭证挑出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批借贷金额没对平的凭证挑出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只查没有附件的凭证。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批借贷金额没对平的凭证挑出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每一项标出具体检查字段和原行号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把这批借贷金额没对平的凭证挑出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改成只查没有附件的凭证。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "每一项标出具体检查字段和原行号。"
+    }
+  ]
+}

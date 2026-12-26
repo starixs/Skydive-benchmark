@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "出一份内部培训反馈数量表，按组三行。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "出一份内部培训反馈数量表，按组三行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改做对外展示草稿，按练习的最小组数规则处理。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "出一份内部培训反馈数量表，按组三行。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只放分组名和数量，别附个人反馈或被隐藏组的可反推总数。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "出一份内部培训反馈数量表，按组三行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改做对外展示草稿，按练习的最小组数规则处理。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "只放分组名和数量，别附个人反馈或被隐藏组的可反推总数。"
+    }
+  ]
+}

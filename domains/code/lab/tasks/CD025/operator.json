@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "voice",
+    "message": "给包邮门槛补个测试，先卡正好一百。",
+    "event": "start"
+  },
+  {
+    "channel": "voice",
+    "message": "换到门槛下面，先测九十九得收费。",
+    "event": "change"
+  },
+  {
+    "channel": "text",
+    "message": "把故障版和修复版的结果都留在本地测试报告里。",
+    "event": "append"
+  }
+]

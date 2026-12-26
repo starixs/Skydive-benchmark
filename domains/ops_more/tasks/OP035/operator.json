@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按练习里的自然日口径，算一下材料准备的提醒日。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按练习里的自然日口径，算一下材料准备的提醒日。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改算复核那一个提醒日。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按练习里的自然日口径，算一下材料准备的提醒日。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把基准日、提前天数和依据的条号都列出来，不要真建日历提醒。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按练习里的自然日口径，算一下材料准备的提醒日。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "改算复核那一个提醒日。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "结果注明是内部准备日期，别登记真实提醒。"
+    }
+  ]
+}

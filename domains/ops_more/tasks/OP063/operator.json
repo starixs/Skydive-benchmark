@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找出总报修量最高的区域。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找出总报修量最高的区域。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "在刚才那个区域里再下钻，看哪个站最多。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找出总报修量最高的区域。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把排在第一的区域里两个站点的数也写在旁边，给我核一下总量。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我找出总报修量最高的区域。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "在刚才那个区域里再下钻，看哪个站最多。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "下钻结果旁边保留所属区域总数。"
+    }
+  ]
+}

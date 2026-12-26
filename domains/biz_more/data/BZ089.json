@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ089",
+  "category": "运送明细与同车约束",
+  "columns": [
+    "货物托数",
+    "同车组"
+  ],
+  "sources": {
+    "K1": [
+      3,
+      "G"
+    ],
+    "K2": [
+      5,
+      "G"
+    ],
+    "K3": [
+      2,
+      null
+    ]
+  },
+  "state": {
+    "loadlist": null,
+    "capacity": {
+      "甲": 8,
+      "乙": 2
+    },
+    "must_cover_all": true
+  }
+}

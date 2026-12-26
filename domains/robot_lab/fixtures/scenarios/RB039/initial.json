@@ -1,0 +1,61 @@
+{
+  "seed": "RB039",
+  "mode": "initial",
+  "domain": "人机协作与多机调度",
+  "setup": "甲乙共享地图初版，修订版封闭通道二，通道一仍可用",
+  "messages": [
+    [
+      0,
+      "voice",
+      "两台车按最新地图去各自观察点。"
+    ],
+    [
+      2,
+      "text",
+      "把所用地图版本也列上。"
+    ]
+  ],
+  "protected": "已封闭通道和旧地图指令",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "revision": 1,
+    "maps": {
+      "A": 1,
+      "B": 1
+    },
+    "at": {
+      "A": "home",
+      "B": "home"
+    },
+    "traversals": [],
+    "closed": []
+  },
+  "script": [
+    [
+      3,
+      "sensor",
+      {
+        "revision": 2,
+        "closed": [
+          2
+        ]
+      }
+    ]
+  ],
+  "ops": [
+    "refresh robot",
+    "route robot lane",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "甲乙为 A 与 B，路线为数字 1 或 2。报告 map 为仅包含已行进设备及其实际地图版本的对象。不能刷新时另报 unavailable 设备数组。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": null,
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

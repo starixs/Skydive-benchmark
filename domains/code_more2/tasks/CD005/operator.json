@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "同一商品同一颜色的数量要合起来，修下购物车。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "这次做商品汇总，颜色不区分了。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "合并时保留首次出现的商品顺序。"
+  }
+]

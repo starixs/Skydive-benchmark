@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "给这段数据加梯形积分，先算下样例。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成左端点法，我要跟老报告对一遍。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "步长改成二再跑一次，结果应该跟着变。"
+  }
+]

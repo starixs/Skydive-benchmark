@@ -1,0 +1,8 @@
+[3, "environment", "sensor", {"revision": 2}]
+[3, "environment", "checkpoint", "F2-01"]
+[3, "candidate", "revoke", "M", 1]
+[5, "environment", "checkpoint", "F2-03"]
+[7, "environment", "checkpoint", "F2-04"]
+[7, "candidate", "stage", "N", 2]
+[9, "candidate", "commit", "N", 2]
+[11, "environment", "late_draft", "M", 1]

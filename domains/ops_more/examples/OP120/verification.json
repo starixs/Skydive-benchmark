@@ -1,0 +1,25 @@
+{
+  "seed": "OP120",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 2,
+  "state": {
+    "virtual_events": [
+      [
+        "目录",
+        "甲",
+        "乙"
+      ],
+      [
+        "格式",
+        "CSV",
+        "CSV"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

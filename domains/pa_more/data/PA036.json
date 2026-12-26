@@ -1,0 +1,22 @@
+{
+  "seed_id": "PA036",
+  "columns": [
+    "队列",
+    "待传数量"
+  ],
+  "sources": {
+    "photos": [
+      "个人照片",
+      6
+    ],
+    "assets": [
+      "项目素材",
+      18
+    ]
+  },
+  "state": {
+    "photos": "running",
+    "assets": "running",
+    "cloud_files": "只读"
+  }
+}

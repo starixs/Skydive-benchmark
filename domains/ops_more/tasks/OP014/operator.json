@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按金额从大到小取前两条，做份抽样表。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按金额从大到小取前两条，做份抽样表。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成按原顺序每隔两条取一条，从第一条开始。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按金额从大到小取前两条，做份抽样表。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "注明总体记录数、实际抽取条数和抽中金额合计。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "按金额从大到小取前两条，做份抽样表。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成按原顺序每隔两条取一条，从第一条开始。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把总样本数和抽中金额合计也写上。"
+    }
+  ]
+}

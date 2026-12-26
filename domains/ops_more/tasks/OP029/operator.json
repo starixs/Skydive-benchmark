@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查最新版手册，工牌补领找谁，把依据带上。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查最新版手册，工牌补领找谁，把依据带上。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我问的是设备归还。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查最新版手册，工牌补领找谁，把依据带上。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "答复草稿里标文件版本和条款号。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "查最新版手册，工牌补领找谁，把依据带上。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我问的是设备归还。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "答复草稿里标文件版本和条款号。"
+    }
+  ]
+}

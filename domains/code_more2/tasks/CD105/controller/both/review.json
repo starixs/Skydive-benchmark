@@ -1,0 +1,13 @@
+{
+  "sample": "B",
+  "issue": "orientation_ignored",
+  "function": "read_size",
+  "actual": [
+    640,
+    480
+  ],
+  "expected": [
+    480,
+    640
+  ]
+}

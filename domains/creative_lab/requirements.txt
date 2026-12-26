@@ -1,0 +1,6 @@
+# Verified with local Python 3.9.6, Node 24.22.0 and Playwright 1.62.1.
+# Basic CSV/JSON checks only use the Python standard library.
+numpy==1.26.4
+opencv-python==4.11.0.86
+PyMuPDF==1.26.5
+Pillow==11.3.0

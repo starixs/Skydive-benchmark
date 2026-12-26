@@ -1,0 +1,24 @@
+{
+  "seed_id": "PA033",
+  "columns": [
+    "角色",
+    "资源",
+    "当前权限"
+  ],
+  "sources": {
+    "A": [
+      "导师",
+      "R",
+      "只读"
+    ],
+    "B": [
+      "助教",
+      "F",
+      "编辑"
+    ]
+  },
+  "state": {
+    "executed": false,
+    "preview": null
+  }
+}

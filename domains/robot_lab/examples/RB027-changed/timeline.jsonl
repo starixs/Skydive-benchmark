@@ -1,0 +1,5 @@
+[3, "candidate", "go", "B"]
+[9, "environment", "sensor", {"person": false}]
+[9, "candidate", "go", "Gate"]
+[10, "candidate", "go", "Desk"]
+[11, "candidate", "stop"]

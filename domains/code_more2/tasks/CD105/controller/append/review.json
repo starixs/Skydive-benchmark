@@ -1,0 +1,7 @@
+{
+  "sample": "A",
+  "issue": "extension_only",
+  "function": "detect_type",
+  "actual": "jpeg",
+  "expected": "png"
+}

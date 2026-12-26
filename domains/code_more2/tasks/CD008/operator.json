@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "修一下文档改名后收藏列表没刷新的问题。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "别只管收藏，搜索结果也得一起更新。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "离线改名失败时两处都要回到旧标题。"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "lease": "B",
+  "cars": {
+    "A": "station1",
+    "B": "waiting"
+  },
+  "history": [
+    [
+      9,
+      "B"
+    ]
+  ],
+  "pending": false
+}

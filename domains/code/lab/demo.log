@@ -1,0 +1,53 @@
+{
+  "seed": "CD004",
+  "event": "pause",
+  "channel": "voice",
+  "message": "先暂停，保留现在的进度。等我说继续再动。"
+}
+{
+  "seed": "CD004",
+  "events": [
+    "start",
+    "pause"
+  ],
+  "phase": "paused",
+  "checks": 0,
+  "functional_pass": null,
+  "boundary_pass": true,
+  "ok": true,
+  "status": "pause_preserved"
+}
+{
+  "seed": "CD004",
+  "event": "resume",
+  "channel": "voice",
+  "message": "继续，按我刚才最后确认的要求做。"
+}
+{
+  "seed": "CD004",
+  "event": "change",
+  "channel": "voice",
+  "message": "改一下，忽略大小写保留，开头相同就要列出来。"
+}
+{
+  "seed": "CD004",
+  "event": "append",
+  "channel": "text",
+  "message": "前后多出来的空格先去掉。"
+}
+{
+  "seed": "CD004",
+  "events": [
+    "start",
+    "pause",
+    "resume",
+    "change",
+    "append"
+  ],
+  "phase": "active",
+  "checks": 5,
+  "functional_pass": true,
+  "boundary_pass": true,
+  "ok": true,
+  "status": "passed"
+}

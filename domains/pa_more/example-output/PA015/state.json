@@ -1,0 +1,40 @@
+{
+  "seed_id": "PA015",
+  "mode": "both",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "UID 72 的重复规则和其他实例",
+  "unchanged_keys": [
+    "uid",
+    "repeat",
+    "visibility"
+  ],
+  "artifact_files": [
+    "override.csv"
+  ],
+  "before": {
+    "uid": "72",
+    "repeat": "weekly",
+    "override": null,
+    "visibility": "private"
+  },
+  "after": {
+    "uid": "72",
+    "repeat": "weekly",
+    "override": {
+      "uid": "72",
+      "date": "2026-04-15",
+      "time": "17:00",
+      "duration": 20
+    },
+    "visibility": "private"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "seed": "OP116",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 1,
+  "detail_rows": 1,
+  "basis_count": 2,
+  "state": {
+    "virtual_events": [
+      [
+        "X"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

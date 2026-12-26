@@ -1,0 +1,6 @@
+{
+  "service": "image",
+  "method": "minutes",
+  "limit": 10,
+  "dedupe": true
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把转换改成每批一百行，别一次把文件全读进来。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "内存再省点，每批最多二十五行。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "最后不满一批也要写全，拿一千零三行试。"
+  }
+]

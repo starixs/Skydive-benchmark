@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看甲区线上那部分，给我保存一张本地快照。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看甲区线上那部分，给我保存一张本地快照。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "撤掉线上那层，区域筛选要保留。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看甲区线上那部分，给我保存一张本地快照。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "快照上把当前有效的筛选项也列出来。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "看甲区线上那部分，给我保存一张本地快照。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "撤掉线上那层，区域筛选要保留。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "快照上把当前有效的筛选项也列出来。"
+    }
+  ]
+}

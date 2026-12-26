@@ -1,0 +1,17 @@
+[
+  {
+    "event": "prompt",
+    "channel": "voice",
+    "message": "今天之前该还但还没还的设备有哪些。"
+  },
+  {
+    "event": "change",
+    "channel": "voice",
+    "message": "把今天到期的也算进来。"
+  },
+  {
+    "event": "append",
+    "channel": "text",
+    "message": "表里按应还日期排好，带上逾期天数，今天到期的算零。"
+  }
+]

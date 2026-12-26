@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把评估改成平均绝对误差，给我跑个结果。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "改看均方根误差，想让大偏差更显眼。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "报告保留四位小数，并且写上参与计算的样本数。"
+  }
+]

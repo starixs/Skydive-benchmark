@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一次解决占所有请求的比例是多少。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一次解决占所有请求的比例是多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "分母换成已经解决的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一次解决占所有请求的比例是多少。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留一位小数，再标明排除的单数。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "一次解决占所有请求的比例是多少。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "分母换成已经解决的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "保留一位小数，再标明排除的单数。"
+    }
+  ]
+}

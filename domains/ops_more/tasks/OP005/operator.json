@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把分几次收齐的订单列出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把分几次收齐的订单列出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要的是拆开收了但还没收齐的。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把分几次收齐的订单列出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上每单用到的两笔流水金额。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "把分几次收齐的订单列出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "我要的是拆开收了但还没收齐的。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "附上每单用到的两笔流水金额。"
+    }
+  ]
+}

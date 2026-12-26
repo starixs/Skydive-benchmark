@@ -1,0 +1,16 @@
+{
+  "12": {
+    "case": "import-empty",
+    "handler": "split_count",
+    "data": ""
+  },
+  "21": {
+    "case": "duplicate_notice",
+    "handler": "notice_count",
+    "data": [
+      "r3",
+      "r3",
+      "r4"
+    ]
+  }
+}

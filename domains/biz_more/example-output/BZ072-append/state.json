@@ -1,0 +1,25 @@
+{
+  "seed_id": "BZ072",
+  "mode": "append",
+  "scope": "仅本地模拟副本，未操作实际软件或账号。",
+  "checks": {
+    "input_integrity": true,
+    "schema": true,
+    "answer": true,
+    "extra": true,
+    "evidence": true,
+    "write_scope": true,
+    "end_state": true
+  },
+  "protected": "真实入库量、冲销记录与设备事件日志",
+  "unchanged_keys": [
+    "rule"
+  ],
+  "artifact_files": [],
+  "before": {
+    "rule": "按事件键排除同步重试。冲销前也不重复计算相同的入库事件。"
+  },
+  "after": {
+    "rule": "按事件键排除同步重试。冲销前也不重复计算相同的入库事件。"
+  }
+}

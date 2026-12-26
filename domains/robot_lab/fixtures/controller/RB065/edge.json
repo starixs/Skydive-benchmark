@@ -1,0 +1,22 @@
+[
+  [
+    6,
+    "discard",
+    "p1"
+  ],
+  [
+    11,
+    "discard",
+    "p2"
+  ],
+  [
+    13,
+    "discard",
+    "late"
+  ],
+  [
+    14,
+    "hold",
+    "expired"
+  ]
+]

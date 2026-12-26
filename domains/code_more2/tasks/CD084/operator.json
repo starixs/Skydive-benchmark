@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把标签拆开，一次出现就算一行。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "同一份文档里标签重复只留一次。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "另外列出没有任何标签的文档编号。"
+  }
+]

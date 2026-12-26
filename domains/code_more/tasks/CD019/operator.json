@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把长度编码器移到 Go 客户端，长度按字节算。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "我说错了，要的是 Rust 客户端。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "空串也要和原实现完全一致。"
+  }
+]

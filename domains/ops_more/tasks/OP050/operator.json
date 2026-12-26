@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只把没填数量的行找出来。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只把没填数量的行找出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看真正填了零的，别把空白算进去。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只把没填数量的行找出来。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把对应备注和原始行号带上。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "只把没填数量的行找出来。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "看真正填了零的，别把空白算进去。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "把对应备注和原始行号带上。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "projects": [
+    "A",
+    "B"
+  ],
+  "environments": [
+    "test"
+  ],
+  "unit": "s"
+}

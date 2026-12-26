@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我让编程助手查一下应用端的导出失败，先只读。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "等下，是服务端那张单。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "委托里要写明先给复现步骤和涉及文件，不许直接改。"
+  }
+]

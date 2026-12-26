@@ -1,0 +1,5 @@
+# Optional score/transcription experiments. Neither the web portal nor the basic CLI needs these.
+numpy==2.5.5
+sherpa-onnx==2.0.4
+soundfile==0.14.0
+soxr==1.2.0

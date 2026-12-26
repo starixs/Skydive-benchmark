@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "让编程助手修一下标题换行，只动标题组件。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成修列表对齐，只能碰列表样式。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "要求先跑现有界面测试，再留下差异预览。"
+  }
+]

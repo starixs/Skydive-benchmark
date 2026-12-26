@@ -1,0 +1,42 @@
+{
+  "scope": "offline mixed PCM transport replay; virtual phase timing, no product or microphone",
+  "scenarios": {
+    "generic": 18000,
+    "original": 160
+  },
+  "by_interaction": {
+    "control": 1000,
+    "correction": 1000,
+    "append": 1000,
+    "both": 1000,
+    "edge": 1000,
+    "stop": 1000,
+    "ask": 1000,
+    "backchannel": 1000,
+    "background": 1000,
+    "distractor": 1000,
+    "disfl": 1000,
+    "pause": 1000,
+    "selfcorr": 1000,
+    "undo": 1000,
+    "switch": 1000,
+    "insert": 1000,
+    "recover": 1000,
+    "revoke": 1000,
+    "legacy": 160
+  },
+  "primary_voices": {
+    "xiaoxiao": 9080,
+    "yunxi": 9080
+  },
+  "total_phases": 34165,
+  "source_utterances": 23169,
+  "typed_messages": 19160,
+  "overlapping_inputs": 1004,
+  "pcm_frames": 4344236,
+  "pcm_samples": 1387810064,
+  "max_frame_ms": 20,
+  "sample_rate": 16000,
+  "replay_sha256": "9f30c82aec237b29b5014e60dce53dee19c81a4a3fece1f658ad3cbcdbfbefd4",
+  "errors": 0
+}

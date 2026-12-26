@@ -1,0 +1,104 @@
+{"seed": "OP003", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP004", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP005", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 1, "state": {}}
+{"seed": "OP006", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 1, "state": {}}
+{"seed": "OP007", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP008", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP009", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP010", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP011", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP012", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP013", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP014", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP015", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP018", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 3, "basis_count": 3, "state": {}}
+{"seed": "OP019", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"published": false}}
+{"seed": "OP020", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP021", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP022", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP023", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP024", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP025", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 1, "state": {}}
+{"seed": "OP026", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP027", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP028", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 5, "state": {}}
+{"seed": "OP029", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP030", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {"published": false}}
+{"seed": "OP033", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP034", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP035", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"calendar_writes": 0}}
+{"seed": "OP036", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP037", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP038", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"copied": 0}}
+{"seed": "OP039", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP040", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP041", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 1, "state": {"shared": false}}
+{"seed": "OP042", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP043", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP044", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP045", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP048", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 4, "detail_rows": 4, "basis_count": 4, "state": {"total": 43, "xlsx_roundtrip": true}}
+{"seed": "OP049", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 3, "basis_count": 3, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP050", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP051", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP052", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 1, "basis_count": 4, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP053", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 1, "basis_count": 2, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP054", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 3, "basis_count": 3, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP055", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 1, "basis_count": 2, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP056", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP057", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP058", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 3, "basis_count": 3, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP059", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 3, "basis_count": 3, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP060", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 1, "state": {"xlsx_roundtrip": true}}
+{"seed": "OP063", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP064", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 3, "state": {}}
+{"seed": "OP065", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 4, "detail_rows": 1, "basis_count": 4, "state": {}}
+{"seed": "OP066", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP067", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 6, "state": {}}
+{"seed": "OP068", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 10, "state": {}}
+{"seed": "OP069", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 5, "state": {}}
+{"seed": "OP070", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"done": 220, "target": 200}}
+{"seed": "OP071", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 5, "basis_count": 2, "state": {}}
+{"seed": "OP072", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 3, "state": {}}
+{"seed": "OP073", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"values": ["60", "90"]}}
+{"seed": "OP074", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {"notifications": 0}}
+{"seed": "OP075", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {"global_total": 40, "applied_filters": ["甲区"], "snapshots": [25, 15, 25]}}
+{"seed": "OP078", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP079", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {"orders": 0}}
+{"seed": "OP080", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP081", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP082", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"acceptances": 0}}
+{"seed": "OP083", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"moved": 0}}
+{"seed": "OP084", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {"printed": 0}}
+{"seed": "OP085", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"closed": 0}}
+{"seed": "OP086", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP087", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP088", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP089", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP090", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP093", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 3, "state": {"local_records": [["E11"], ["E12"], ["E13"]], "external_effects": 0}}
+{"seed": "OP094", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"local_records": [["S4", "应用组"]], "external_effects": 0}}
+{"seed": "OP095", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 1, "state": {"public_steps": ["4", "5"], "local_records": [["K9", "4"], ["K9", "5"]], "external_effects": 0}}
+{"seed": "OP096", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP097", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"local_records": [["B"]], "external_effects": 0}}
+{"seed": "OP098", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP099", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP100", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 3, "basis_count": 3, "state": {}}
+{"seed": "OP101", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP102", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 2, "state": {"local_records": [["D2"], ["D3"]], "external_effects": 0}}
+{"seed": "OP103", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {}}
+{"seed": "OP104", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {}}
+{"seed": "OP105", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 2, "detail_rows": 2, "basis_count": 2, "state": {}}
+{"seed": "OP108", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 1, "basis_count": 3, "state": {"virtual_events": [["三月统计.xlsx", "XLSX"], ["四月汇总.pdf", "PDF"], ["四月明细.pdf", "PDF"]], "external_effects": 0}}
+{"seed": "OP109", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"virtual_events": [["1", "D", "失败", "完成"]], "external_effects": 0}}
+{"seed": "OP110", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"virtual_events": [{"归属组": "甲", "位置": "3A", "摘要": "已换线"}], "external_effects": 0}}
+{"seed": "OP111", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 3, "basis_count": 3, "state": {"virtual_events": [["1", "0", "忙"], ["2", "5", "忙"], ["3", "10", "成功"]], "external_effects": 0}}
+{"seed": "OP112", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"virtual_events": [["B", "待确认"]], "external_effects": 0}}
+{"seed": "OP113", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 3, "detail_rows": 1, "basis_count": 3, "state": {"virtual_events": [["F1", "成功"], ["F2", "失败"], ["F3", "成功"]], "external_effects": 0}}
+{"seed": "OP114", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 4, "detail_rows": 1, "basis_count": 2, "state": {"virtual_events": [{"groups": ["A", "B"], "recipients": ["联调岗", "文档岗", "测试岗", "支持岗"]}], "external_effects": 0}}
+{"seed": "OP115", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"virtual_events": [["R3", "异常"]], "external_effects": 0}}
+{"seed": "OP116", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {"virtual_events": [["X"]], "external_effects": 0}}
+{"seed": "OP117", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 4, "detail_rows": 4, "basis_count": 11, "state": {"virtual_events": [["1", "1", "3"], ["2", "4", "6"], ["3", "7", "9"], ["4", "10", "11"]], "external_effects": 0}}
+{"seed": "OP118", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 2, "basis_count": 3, "state": {"virtual_events": [["D", "可执行"]], "external_effects": 0}}
+{"seed": "OP119", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 1, "state": {"virtual_events": [["8", "简报", true], ["8", "明细", true], ["8", "趋势", false]], "external_effects": 0}}
+{"seed": "OP120", "mode": "both", "passed": true, "product_run": false, "reason": "passed", "rows": 1, "detail_rows": 1, "basis_count": 2, "state": {"virtual_events": [["目录", "甲", "乙"], ["格式", "CSV", "CSV"]], "external_effects": 0}}

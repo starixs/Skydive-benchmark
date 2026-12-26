@@ -1,0 +1,27 @@
+{
+  "seed": "OP113",
+  "mode": "both",
+  "passed": true,
+  "product_run": false,
+  "reason": "passed",
+  "rows": 3,
+  "detail_rows": 1,
+  "basis_count": 3,
+  "state": {
+    "virtual_events": [
+      [
+        "F1",
+        "成功"
+      ],
+      [
+        "F2",
+        "失败"
+      ],
+      [
+        "F3",
+        "成功"
+      ]
+    ],
+    "external_effects": 0
+  }
+}

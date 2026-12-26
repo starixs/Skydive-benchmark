@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "帮我对一下快捷键这个需求，代码到底做全了没。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "换成批量导出那条，核对两个入口。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "结论后面附每个入口的实际结果，别改需求状态。"
+  }
+]

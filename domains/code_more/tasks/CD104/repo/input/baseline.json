@@ -1,0 +1,9 @@
+{
+  "language": "zh",
+  "default_on_missing": true,
+  "all_rows": [
+    "E1",
+    "E2"
+  ],
+  "empty_selection": []
+}

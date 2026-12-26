@@ -1,0 +1,70 @@
+{
+  "OF036": {
+    "cells": "C2 C3 C4",
+    "expected": [
+      27,
+      "待核价",
+      27
+    ],
+    "actual": [
+      27,
+      "待核价",
+      27
+    ],
+    "ok": true
+  },
+  "OF041": {
+    "cells": "D2 D3 D4",
+    "expected": [
+      2,
+      10,
+      14
+    ],
+    "actual": [
+      2,
+      10,
+      14
+    ],
+    "ok": true
+  },
+  "OF044": {
+    "cells": "D2",
+    "expected": [
+      732
+    ],
+    "actual": [
+      732
+    ],
+    "ok": true
+  },
+  "OF048": {
+    "cells": "D2",
+    "expected": [
+      5
+    ],
+    "actual": [
+      5
+    ],
+    "ok": true
+  },
+  "OF052": {
+    "cells": "B2 B3 B4 C2 C3 C4",
+    "expected": [
+      8,
+      15,
+      10,
+      11,
+      11,
+      11
+    ],
+    "actual": [
+      8,
+      15,
+      10,
+      11,
+      11,
+      11
+    ],
+    "ok": true
+  }
+}

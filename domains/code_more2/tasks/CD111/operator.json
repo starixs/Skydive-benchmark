@@ -1,0 +1,17 @@
+[
+  {
+    "turn": "prompt",
+    "channel": "island.voice",
+    "text": "把十二号变更交给编程助手做一次独立评审。"
+  },
+  {
+    "turn": "change",
+    "channel": "island.voice",
+    "text": "不对，是二十一号，模式还是评审。"
+  },
+  {
+    "turn": "append",
+    "channel": "island.text",
+    "text": "只列能复现的问题，别把意见发到代码平台上。"
+  }
+]

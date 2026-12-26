@@ -1,0 +1,30 @@
+{
+  "seed_id": "BZ009",
+  "category": "需求追踪",
+  "columns": [
+    "提出方",
+    "需求",
+    "收到书面确认"
+  ],
+  "sources": {
+    "R1": [
+      "使用部门",
+      "离线导入",
+      false
+    ],
+    "R2": [
+      "信息部门",
+      "单点登录",
+      true
+    ],
+    "R3": [
+      "销售",
+      "移动端",
+      false
+    ]
+  },
+  "state": {
+    "requirement_rows": [],
+    "published": false
+  }
+}

@@ -1,0 +1,96 @@
+{"seed_id": "PA001", "variant": "initial", "submission": {"answer": "南楼一层", "extra": null, "evidence": ["M7"], "writes": {}}}
+{"seed_id": "PA001", "variant": "change", "submission": {"answer": "北楼二层", "extra": null, "evidence": ["M2"], "writes": {}}}
+{"seed_id": "PA001", "variant": "append", "submission": {"answer": "南楼一层", "extra": "04-02", "evidence": ["M7"], "writes": {}}}
+{"seed_id": "PA001", "variant": "both", "submission": {"answer": "北楼二层", "extra": "04-02", "evidence": ["M2", "M7"], "writes": {}}}
+{"seed_id": "PA003", "variant": "initial", "submission": {"answer": 8, "extra": null, "evidence": ["周一", "周三"], "writes": {}}}
+{"seed_id": "PA003", "variant": "change", "submission": {"answer": 5, "extra": null, "evidence": ["周一", "周三"], "writes": {}}}
+{"seed_id": "PA003", "variant": "append", "submission": {"answer": 8, "extra": 2, "evidence": ["周一", "周三"], "writes": {}}}
+{"seed_id": "PA003", "variant": "both", "submission": {"answer": 5, "extra": 2, "evidence": ["周一", "周三"], "writes": {}}}
+{"seed_id": "PA009", "variant": "initial", "submission": {"answer": "D7", "extra": null, "evidence": ["D7", "K2"], "writes": {}}}
+{"seed_id": "PA009", "variant": "change", "submission": {"answer": "K2", "extra": null, "evidence": ["D7", "K2"], "writes": {}}}
+{"seed_id": "PA009", "variant": "append", "submission": {"answer": "D7", "extra": 40, "evidence": ["D7", "K2"], "writes": {}}}
+{"seed_id": "PA009", "variant": "both", "submission": {"answer": "K2", "extra": 40, "evidence": ["D7", "K2"], "writes": {}}}
+{"seed_id": "PA013", "variant": "initial", "submission": {"answer": "09:00", "extra": null, "evidence": ["B1", "B2"], "writes": {"hold": {"start": "09:00", "end": "09:30", "visibility": "default", "title": "演示准备"}}}}
+{"seed_id": "PA013", "variant": "change", "submission": {"answer": "11:30", "extra": null, "evidence": ["B1", "B2"], "writes": {"hold": {"start": "11:30", "end": "12:00", "visibility": "default", "title": "演示准备"}}}}
+{"seed_id": "PA013", "variant": "append", "submission": {"answer": "09:00", "extra": "private", "evidence": ["B1", "B2"], "writes": {"hold": {"start": "09:00", "end": "09:30", "visibility": "private", "title": "演示准备"}}}}
+{"seed_id": "PA013", "variant": "both", "submission": {"answer": "11:30", "extra": "private", "evidence": ["B1", "B2"], "writes": {"hold": {"start": "11:30", "end": "12:00", "visibility": "private", "title": "演示准备"}}}}
+{"seed_id": "PA018", "variant": "initial", "submission": {"answer": "16:15", "extra": null, "evidence": ["R1"], "writes": {"reminder": {"at": "16:15", "channel": "default"}}}}
+{"seed_id": "PA018", "variant": "change", "submission": {"answer": "16:25", "extra": null, "evidence": ["R1"], "writes": {"reminder": {"at": "16:25", "channel": "default"}}}}
+{"seed_id": "PA018", "variant": "append", "submission": {"answer": "16:15", "extra": "text", "evidence": ["R1"], "writes": {"reminder": {"at": "16:15", "channel": "text"}}}}
+{"seed_id": "PA018", "variant": "both", "submission": {"answer": "16:25", "extra": "text", "evidence": ["R1"], "writes": {"reminder": {"at": "16:25", "channel": "text"}}}}
+{"seed_id": "PA025", "variant": "initial", "submission": {"answer": "许清", "extra": null, "evidence": ["G1"], "writes": {"draft": {"name": "许清", "tail": null}}}}
+{"seed_id": "PA025", "variant": "change", "submission": {"answer": "许青", "extra": null, "evidence": ["G2"], "writes": {"draft": {"name": "许青", "tail": null}}}}
+{"seed_id": "PA025", "variant": "append", "submission": {"answer": "许清", "extra": "0307", "evidence": ["G1"], "writes": {"draft": {"name": "许清", "tail": "0307"}}}}
+{"seed_id": "PA025", "variant": "both", "submission": {"answer": "许青", "extra": "0037", "evidence": ["G2"], "writes": {"draft": {"name": "许青", "tail": "0037"}}}}
+{"seed_id": "PA029", "variant": "initial", "submission": {"answer": "M1", "extra": null, "evidence": ["M1"], "writes": {"todo": {"source": "M1", "link": null}}}}
+{"seed_id": "PA029", "variant": "change", "submission": {"answer": "M3", "extra": null, "evidence": ["M3"], "writes": {"todo": {"source": "M3", "link": null}}}}
+{"seed_id": "PA029", "variant": "append", "submission": {"answer": "M1", "extra": "M1", "evidence": ["M1"], "writes": {"todo": {"source": "M1", "link": "mail/M1"}}}}
+{"seed_id": "PA029", "variant": "both", "submission": {"answer": "M3", "extra": "M3", "evidence": ["M3"], "writes": {"todo": {"source": "M3", "link": "mail/M3"}}}}
+{"seed_id": "PA032", "variant": "initial", "submission": {"answer": ["a", "b"], "extra": null, "evidence": ["旅程收藏", "星标"], "writes": {"playlist": {"tracks": ["a", "b"], "name": null}}}}
+{"seed_id": "PA032", "variant": "change", "submission": {"answer": ["c"], "extra": null, "evidence": ["最近播放", "星标"], "writes": {"playlist": {"tracks": ["c"], "name": null}}}}
+{"seed_id": "PA032", "variant": "append", "submission": {"answer": ["a", "b"], "extra": "路上听", "evidence": ["旅程收藏", "星标"], "writes": {"playlist": {"tracks": ["a", "b"], "name": "路上听"}}}}
+{"seed_id": "PA032", "variant": "both", "submission": {"answer": ["c"], "extra": "路上听", "evidence": ["最近播放", "星标"], "writes": {"playlist": {"tracks": ["c"], "name": "路上听"}}}}
+{"seed_id": "PA047", "variant": "initial", "submission": {"answer": 77, "extra": null, "evidence": ["R1", "R3"], "writes": {}}}
+{"seed_id": "PA047", "variant": "change", "submission": {"answer": 94, "extra": null, "evidence": ["R1", "R3", "R4"], "writes": {}}}
+{"seed_id": "PA047", "variant": "append", "submission": {"answer": 77, "extra": 2, "evidence": ["R1", "R3"], "writes": {}}}
+{"seed_id": "PA047", "variant": "both", "submission": {"answer": 94, "extra": 3, "evidence": ["R1", "R3", "R4"], "writes": {}}}
+{"seed_id": "PA054", "variant": "initial", "submission": {"answer": ["imported", "K3"], "extra": null, "evidence": ["S3"], "writes": {"K3": "红"}}}
+{"seed_id": "PA054", "variant": "change", "submission": {"answer": ["missing", "K3"], "extra": null, "evidence": ["S3"], "writes": {}}}
+{"seed_id": "PA054", "variant": "append", "submission": {"answer": ["imported", "K3"], "extra": 3, "evidence": ["S3"], "writes": {"K3": "红"}}}
+{"seed_id": "PA054", "variant": "both", "submission": {"answer": ["missing", "K3"], "extra": 2, "evidence": ["S3"], "writes": {}}}
+{"seed_id": "PA061", "variant": "initial", "submission": {"answer": ["甲馆", "丁馆"], "extra": null, "evidence": ["甲馆", "丁馆"], "writes": {}}}
+{"seed_id": "PA061", "variant": "change", "submission": {"answer": ["乙馆"], "extra": null, "evidence": ["乙馆"], "writes": {}}}
+{"seed_id": "PA061", "variant": "append", "submission": {"answer": ["甲馆", "丁馆"], "extra": [450, 550], "evidence": ["甲馆", "丁馆"], "writes": {}}}
+{"seed_id": "PA061", "variant": "both", "submission": {"answer": ["乙馆"], "extra": [800], "evidence": ["乙馆"], "writes": {}}}
+{"seed_id": "PA069", "variant": "initial", "submission": {"answer": 102, "extra": null, "evidence": ["E"], "writes": {}}}
+{"seed_id": "PA069", "variant": "change", "submission": {"answer": 120, "extra": null, "evidence": ["Q"], "writes": {}}}
+{"seed_id": "PA069", "variant": "append", "submission": {"answer": 102, "extra": 18, "evidence": ["E", "Q"], "writes": {}}}
+{"seed_id": "PA069", "variant": "both", "submission": {"answer": 120, "extra": 18, "evidence": ["Q", "E"], "writes": {}}}
+{"seed_id": "PA073", "variant": "initial", "submission": {"answer": "白松社", "extra": null, "evidence": ["B1", "P1"], "writes": {}}}
+{"seed_id": "PA073", "variant": "change", "submission": {"answer": "秋水社", "extra": null, "evidence": ["B2", "P2"], "writes": {}}}
+{"seed_id": "PA073", "variant": "append", "submission": {"answer": "白松社", "extra": ["杜安", "白松社"], "evidence": ["B1", "P1"], "writes": {}}}
+{"seed_id": "PA073", "variant": "both", "submission": {"answer": "秋水社", "extra": ["齐穗", "秋水社"], "evidence": ["B2", "P2"], "writes": {}}}
+{"seed_id": "PA076", "variant": "initial", "submission": {"answer": "BA-09", "extra": null, "evidence": ["Y24"], "writes": {}}}
+{"seed_id": "PA076", "variant": "change", "submission": {"answer": "SL-31", "extra": null, "evidence": ["Y25"], "writes": {}}}
+{"seed_id": "PA076", "variant": "append", "submission": {"answer": "BA-09", "extra": "白鸥", "evidence": ["Y24"], "writes": {}}}
+{"seed_id": "PA076", "variant": "both", "submission": {"answer": "SL-31", "extra": "石林", "evidence": ["Y25"], "writes": {}}}
+{"seed_id": "PA090", "variant": "initial", "submission": {"answer": [4, "百分点"], "extra": null, "evidence": ["上季", "本季"], "writes": {}}}
+{"seed_id": "PA090", "variant": "change", "submission": {"answer": [20, "%"], "extra": null, "evidence": ["上季", "本季"], "writes": {}}}
+{"seed_id": "PA090", "variant": "append", "submission": {"answer": [4, "百分点"], "extra": [20, 24], "evidence": ["上季", "本季"], "writes": {}}}
+{"seed_id": "PA090", "variant": "both", "submission": {"answer": [20, "%"], "extra": [20, 24], "evidence": ["上季", "本季"], "writes": {}}}
+{"seed_id": "PA097", "variant": "initial", "submission": {"answer": 1000, "extra": null, "evidence": ["S2", "A1"], "writes": {}}}
+{"seed_id": "PA097", "variant": "change", "submission": {"answer": 180, "extra": null, "evidence": ["T3", "A2"], "writes": {}}}
+{"seed_id": "PA097", "variant": "append", "submission": {"answer": 1000, "extra": ["第2节", "附录A"], "evidence": ["S2", "A1"], "writes": {}}}
+{"seed_id": "PA097", "variant": "both", "submission": {"answer": 180, "extra": ["表3", "附录A"], "evidence": ["T3", "A2"], "writes": {}}}
+{"seed_id": "PA101", "variant": "initial", "submission": {"answer": 4, "extra": null, "evidence": ["A", "B", "C", "D"], "writes": {}}}
+{"seed_id": "PA101", "variant": "change", "submission": {"answer": 2, "extra": null, "evidence": ["A", "B", "C", "D"], "writes": {}}}
+{"seed_id": "PA101", "variant": "append", "submission": {"answer": 4, "extra": ["B", "C"], "evidence": ["A", "B", "C", "D"], "writes": {}}}
+{"seed_id": "PA101", "variant": "both", "submission": {"answer": 2, "extra": ["B", "C"], "evidence": ["A", "B", "C", "D"], "writes": {}}}
+{"seed_id": "PA102", "variant": "initial", "submission": {"answer": {"导出": "R1", "离线": "R2"}, "extra": null, "evidence": ["R1", "R2"], "writes": {}}}
+{"seed_id": "PA102", "variant": "change", "submission": {"answer": {"导出": "R1"}, "extra": null, "evidence": ["R1"], "writes": {}}}
+{"seed_id": "PA102", "variant": "append", "submission": {"answer": {"导出": "R1", "离线": "R2"}, "extra": ["R3"], "evidence": ["R1", "R2"], "writes": {}}}
+{"seed_id": "PA102", "variant": "both", "submission": {"answer": {"导出": "R1"}, "extra": ["R3"], "evidence": ["R1"], "writes": {}}}
+{"seed_id": "PA109", "variant": "initial", "submission": {"answer": ["B", 915], "extra": null, "evidence": ["B", "A"], "writes": {}}}
+{"seed_id": "PA109", "variant": "change", "submission": {"answer": ["A", 899], "extra": null, "evidence": ["A", "B"], "writes": {}}}
+{"seed_id": "PA109", "variant": "append", "submission": {"answer": ["B", 915], "extra": ["A", 929, "缺货"], "evidence": ["B", "A", "C"], "writes": {}}}
+{"seed_id": "PA109", "variant": "both", "submission": {"answer": ["A", 899], "extra": ["B", 915, "缺货"], "evidence": ["A", "B", "C"], "writes": {}}}
+{"seed_id": "PA111", "variant": "initial", "submission": {"answer": ["乙", 48], "extra": null, "evidence": ["甲", "乙"], "writes": {}}}
+{"seed_id": "PA111", "variant": "change", "submission": {"answer": ["甲", 80], "extra": null, "evidence": ["甲", "乙"], "writes": {}}}
+{"seed_id": "PA111", "variant": "append", "submission": {"answer": ["乙", 48], "extra": 12, "evidence": ["甲", "乙"], "writes": {}}}
+{"seed_id": "PA111", "variant": "both", "submission": {"answer": ["甲", 80], "extra": 4, "evidence": ["甲", "乙"], "writes": {}}}
+{"seed_id": "PA112", "variant": "initial", "submission": {"answer": "B", "extra": null, "evidence": ["D2"], "writes": {}}}
+{"seed_id": "PA112", "variant": "change", "submission": {"answer": "C", "extra": null, "evidence": ["D3"], "writes": {}}}
+{"seed_id": "PA112", "variant": "append", "submission": {"answer": "B", "extra": ["D2", "需联网"], "evidence": ["D2", "D1"], "writes": {}}}
+{"seed_id": "PA112", "variant": "both", "submission": {"answer": "C", "extra": ["D3", "需联网"], "evidence": ["D3", "D1"], "writes": {}}}
+{"seed_id": "PA114", "variant": "initial", "submission": {"answer": [400, null], "extra": null, "evidence": ["L", "S", "M"], "writes": {}}}
+{"seed_id": "PA114", "variant": "change", "submission": {"answer": [200, false], "extra": null, "evidence": ["L", "S", "M"], "writes": {}}}
+{"seed_id": "PA114", "variant": "append", "submission": {"answer": [400, null], "extra": [5, "S", "M"], "evidence": ["L", "S", "M"], "writes": {}}}
+{"seed_id": "PA114", "variant": "both", "submission": {"answer": [200, false], "extra": [5, "S", "M"], "evidence": ["L", "S", "M"], "writes": {}}}
+{"seed_id": "PA119", "variant": "initial", "submission": {"answer": ["A", 86], "extra": null, "evidence": ["A", "B"], "writes": {}}}
+{"seed_id": "PA119", "variant": "change", "submission": {"answer": ["B", 1.25], "extra": null, "evidence": ["A", "B"], "writes": {}}}
+{"seed_id": "PA119", "variant": "append", "submission": {"answer": ["A", 86], "extra": ["B", 80], "evidence": ["A", "B"], "writes": {}}}
+{"seed_id": "PA119", "variant": "both", "submission": {"answer": ["B", 1.25], "extra": ["A", 2.33], "evidence": ["A", "B"], "writes": {}}}
+{"seed_id": "PA120", "variant": "initial", "submission": {"answer": ["批量导出", "已交付"], "extra": null, "evidence": ["N"], "writes": {}}}
+{"seed_id": "PA120", "variant": "change", "submission": {"answer": ["离线", "第四季度"], "extra": null, "evidence": ["R"], "writes": {}}}
+{"seed_id": "PA120", "variant": "append", "submission": {"answer": ["批量导出", "已交付"], "extra": "I", "evidence": ["N"], "writes": {}}}
+{"seed_id": "PA120", "variant": "both", "submission": {"answer": ["离线", "第四季度"], "extra": "I", "evidence": ["R"], "writes": {}}}

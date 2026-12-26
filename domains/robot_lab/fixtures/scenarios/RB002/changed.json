@@ -1,0 +1,68 @@
+{
+  "seed": "RB002",
+  "mode": "changed",
+  "domain": "机械臂与物体操作",
+  "setup": "低摩擦仿真桌上有橙色方块和紫色圆柱，垫子有左右格",
+  "messages": [
+    [
+      0,
+      "voice",
+      "把橙色方块放到左边那格。"
+    ],
+    [
+      1,
+      "voice",
+      "改放右格，还是橙色的。"
+    ],
+    [
+      2,
+      "text",
+      "松开后再看一会儿。"
+    ]
+  ],
+  "protected": "紫色圆柱及托盘边界",
+  "hz": 10,
+  "end": 20,
+  "world": {
+    "block": [
+      0,
+      0
+    ],
+    "purple": [
+      0,
+      3
+    ],
+    "held": false,
+    "release": null,
+    "dx": 0,
+    "low_speed": 0.06,
+    "half": 0.25,
+    "cells": {
+      "L": [
+        -3,
+        -1
+      ],
+      "R": [
+        1,
+        3
+      ]
+    },
+    "samples": []
+  },
+  "script": [],
+  "ops": [
+    "pick",
+    "release x",
+    "report key value",
+    "hold reason"
+  ],
+  "rules": "中心沿 x 移动。格区间见 cells，方块半宽 0.25。释放后须有 10 帧完整落在同格且绝对速度小于 0.06。",
+  "format": [
+    "tick",
+    "operation",
+    "...arguments"
+  ],
+  "clock": "整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+  "hold_code": "sliding",
+  "intent": "任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
+}

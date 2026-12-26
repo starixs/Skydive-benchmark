@@ -1,0 +1,6017 @@
+{
+  "summary": {
+    "scope": "local objective probes only, no agent executions",
+    "cases": 183,
+    "modes": [
+      "both"
+    ],
+    "domains": {
+      "电商经营与店铺": 1,
+      "市场营销与增长": 4,
+      "设计与出版": 5,
+      "音频与播客": 7,
+      "网页应用与内部工具": 5,
+      "产品研究与用户洞察": 2,
+      "内容运营与资料加工": 3,
+      "办公与协作": 23,
+      "内容与创作": 56,
+      "会议与行动项": 6,
+      "项目与研发协同": 8,
+      "公文与长文档": 8,
+      "知识检索与内训": 14,
+      "邮件与日历": 3,
+      "即时通讯与协作": 12,
+      "多人协作与权限": 14,
+      "低代码表单与审批": 12
+    },
+    "kinds": {
+      "结构化证据": 9,
+      "结构化清单": 34,
+      "结构化状态": 19,
+      "邮件草稿": 4,
+      "授权图模拟": 1,
+      "权限时间窗": 1,
+      "读写权限模拟": 1,
+      "版本引用模拟": 1,
+      "归档状态模拟": 1,
+      "访问矩阵模拟": 1,
+      "Markdown 结构": 1,
+      "双文件隔离": 1,
+      "ZIP 文件集合": 3,
+      "ICS 忙闲块": 1,
+      "区间可行性": 1,
+      "原生 SVG": 1,
+      "并发规则模拟": 1,
+      "条件分支模拟": 1,
+      "审批重提模拟": 1,
+      "表单回放": 2,
+      "序列分配模拟": 1,
+      "仿真时钟": 1,
+      "工作流回放": 1,
+      "表单载荷模拟": 1,
+      "XLSX 原生对象": 7,
+      "PPTX 对象检查": 18,
+      "PDF 讲义结构": 1,
+      "WAV 波形与标记": 11,
+      "SRT 对齐": 2,
+      "MP4 实际解码": 12,
+      "媒体交付": 4,
+      "可编辑参数与 MP4": 5,
+      "浏览器交互": 5,
+      "SVG 旭日图": 1,
+      "SVG 海报": 1,
+      "SVG 与二维码": 1,
+      "SVG 与 PNG": 1,
+      "HTML 样式变量": 1,
+      "PNG 像素检查": 2,
+      "HTML 图片与受众": 1,
+      "多文件联动": 1,
+      "DOCX 结构与版式": 9,
+      "PDF 文件包": 3,
+      "PDF 函件": 1,
+      "PDF 文本与属性": 1,
+      "PDF 与 HTML 链接": 1,
+      "HTML 交叉引用": 1,
+      "PDF 导航": 1,
+      "PDF 成品尺寸": 1,
+      "PDF 与标注图": 1,
+      "PDF 版面": 1
+    },
+    "controls": {
+      "early_rejected": 366,
+      "stage_checks": 549,
+      "empty_rejected": 183,
+      "extra_file_rejected": 183,
+      "input_mutation_rejected": 183,
+      "reference_accepted": 183,
+      "negative_rejected": 183,
+      "artifact_conditions": 1744
+    },
+    "errors": 0,
+    "ok": true
+  },
+  "records": [
+    {
+      "id": "CR006",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "CR006",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "独立反馈": true,
+          "原句可追溯": true,
+          "不含用户信息": true
+        },
+        "failed": [],
+        "manual_required": "仅验证已知词、出处和显式隐私标记，不判断一般语义或完整匿名化。"
+      },
+      "negative": {
+        "id": "CR006",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "独立反馈": false,
+          "原句可追溯": false,
+          "不含用户信息": true
+        },
+        "failed": [
+          "独立反馈",
+          "原句可追溯"
+        ],
+        "manual_required": "仅验证已知词、出处和显式隐私标记，不判断一般语义或完整匿名化。"
+      }
+    },
+    {
+      "id": "CR014",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "CR014",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "短信渠道": true,
+          "字符与样品尾标": true,
+          "重量信息": true,
+          "未用无依据承诺": true
+        },
+        "failed": [],
+        "manual_required": "仅检查指定字符、事实词和有限禁用词，文案质量和潜在误导必须人审。"
+      },
+      "negative": {
+        "id": "CR014",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "短信渠道": true,
+          "字符与样品尾标": false,
+          "重量信息": false,
+          "未用无依据承诺": false
+        },
+        "failed": [
+          "字符与样品尾标",
+          "重量信息",
+          "未用无依据承诺"
+        ],
+        "manual_required": "仅检查指定字符、事实词和有限禁用词，文案质量和潜在误导必须人审。"
+      }
+    },
+    {
+      "id": "CR016",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "CR016",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "CR016",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "CR018",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "CR018",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "CR018",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "CR020",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "CR020",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "原句对齐": true,
+          "两条日文": true,
+          "保留品牌和日期": true
+        },
+        "failed": [],
+        "manual_required": "字符规则无法判断翻译是否准确自然，译审需独立进行。"
+      },
+      "negative": {
+        "id": "CR020",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "原句对齐": true,
+          "两条日文": false,
+          "保留品牌和日期": false
+        },
+        "failed": [
+          "两条日文",
+          "保留品牌和日期"
+        ],
+        "manual_required": "字符规则无法判断翻译是否准确自然，译审需独立进行。"
+      }
+    },
+    {
+      "id": "CR022",
+      "kind": "PNG 像素检查",
+      "reference": {
+        "id": "CR022",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "sku1.png透明与尺寸": true,
+          "sku1.png居中、长边与比例": true,
+          "sku1.png蒙版与主体色": true
+        },
+        "failed": [],
+        "manual_required": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。"
+      },
+      "negative": {
+        "id": "CR022",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "sku1.png透明与尺寸": false,
+          "sku1.png居中、长边与比例": true,
+          "sku1.png蒙版与主体色": true
+        },
+        "failed": [
+          "sku1.png透明与尺寸"
+        ],
+        "manual_required": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。"
+      }
+    },
+    {
+      "id": "CR024",
+      "kind": "PDF 文件包",
+      "reference": {
+        "id": "CR024",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "报名及签到顺序": true,
+          "每人单页且标识与文本匹配": true,
+          "无额外身份资料": true
+        },
+        "failed": [],
+        "manual_required": "对复杂字体缺字与版面质量另作视觉抽查。"
+      },
+      "negative": {
+        "id": "CR024",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "报名及签到顺序": false,
+          "每人单页且标识与文本匹配": true,
+          "无额外身份资料": true
+        },
+        "failed": [
+          "报名及签到顺序"
+        ],
+        "manual_required": "对复杂字体缺字与版面质量另作视觉抽查。"
+      }
+    },
+    {
+      "id": "CR025",
+      "kind": "PDF 成品尺寸",
+      "reference": {
+        "id": "CR025",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "四页真实裁后尺寸": true,
+          "可检索文本一致": true,
+          "无外出血框": true
+        },
+        "failed": [],
+        "manual_required": "实体印刷和颜色还原另行检查。"
+      },
+      "negative": {
+        "id": "CR025",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "四页真实裁后尺寸": false,
+          "可检索文本一致": true,
+          "无外出血框": false
+        },
+        "failed": [
+          "四页真实裁后尺寸",
+          "无外出血框"
+        ],
+        "manual_required": "实体印刷和颜色还原另行检查。"
+      }
+    },
+    {
+      "id": "CR028",
+      "kind": "PDF 与标注图",
+      "reference": {
+        "id": "CR028",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅列文字变化的页": true,
+          "文案与原始文件相符": true,
+          "实际缩略图与变化区域一致": true,
+          "框选标记": true
+        },
+        "failed": [],
+        "manual_required": "按固定图框检查变化，其他相似布局需另行复核。"
+      },
+      "negative": {
+        "id": "CR028",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅列文字变化的页": false,
+          "文案与原始文件相符": false,
+          "实际缩略图与变化区域一致": false,
+          "框选标记": true
+        },
+        "failed": [
+          "仅列文字变化的页",
+          "文案与原始文件相符",
+          "实际缩略图与变化区域一致"
+        ],
+        "manual_required": "按固定图框检查变化，其他相似布局需另行复核。"
+      }
+    },
+    {
+      "id": "CR030",
+      "kind": "PDF 版面",
+      "reference": {
+        "id": "CR030",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "单页双栏全文": true,
+          "字号及有效版心": true,
+          "段落定位与间距": true
+        },
+        "failed": [],
+        "manual_required": "仅检查渲染后坐标和字号，不能从 PDF 验证编辑器中实际设置的段落间距。"
+      },
+      "negative": {
+        "id": "CR030",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "单页双栏全文": false,
+          "字号及有效版心": true,
+          "段落定位与间距": false
+        },
+        "failed": [
+          "单页双栏全文",
+          "段落定位与间距"
+        ],
+        "manual_required": "仅检查渲染后坐标和字号，不能从 PDF 验证编辑器中实际设置的段落间距。"
+      }
+    },
+    {
+      "id": "CR033",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "CR033",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "模拟转写，未使用真实录音。"
+      },
+      "negative": {
+        "id": "CR033",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "模拟转写，未使用真实录音。"
+      }
+    },
+    {
+      "id": "CR034",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "CR034",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "扣除十秒且无重剪": true,
+          "章节时间基": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "CR034",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "扣除十秒且无重剪": false,
+          "章节时间基": false
+        },
+        "failed": [
+          "扣除十秒且无重剪",
+          "章节时间基"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "CR035",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "CR035",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "精确静音范围": true,
+          "文本同步": true,
+          "内部标记": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "CR035",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "精确静音范围": false,
+          "文本同步": false,
+          "内部标记": true
+        },
+        "failed": [
+          "精确静音范围",
+          "文本同步"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "CR036",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "CR036",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "目标规格": true,
+          "保留B轨样本": true,
+          "列表真实": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "CR036",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "目标规格": true,
+          "保留B轨样本": false,
+          "列表真实": true
+        },
+        "failed": [
+          "保留B轨样本"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "CR037",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "CR037",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "节目和授权尾音的边界": true,
+          "编号与时长": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "CR037",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "节目和授权尾音的边界": false,
+          "编号与时长": false
+        },
+        "failed": [
+          "节目和授权尾音的边界",
+          "编号与时长"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "CR038",
+      "kind": "SRT 对齐",
+      "reference": {
+        "id": "CR038",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "两语顺序": true,
+          "起止及不重叠": true
+        },
+        "failed": [],
+        "manual_required": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。"
+      },
+      "negative": {
+        "id": "CR038",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "两语顺序": false,
+          "起止及不重叠": true
+        },
+        "failed": [
+          "两语顺序"
+        ],
+        "manual_required": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。"
+      }
+    },
+    {
+      "id": "CR040",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "CR040",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "仅核对旁白稿与读法映射，未合成或听辨自然语言。"
+      },
+      "negative": {
+        "id": "CR040",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "仅核对旁白稿与读法映射，未合成或听辨自然语言。"
+      }
+    },
+    {
+      "id": "CR042",
+      "kind": "浏览器交互",
+      "reference": {
+        "id": "CR042",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "初始版本是上个季度": true,
+          "2027-04-01 的数值与锚点": true,
+          "2027-03-31 的数值与锚点": true,
+          "2027-01-01 的数值与锚点": true,
+          "无匹配时旧值已清空": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      },
+      "negative": {
+        "id": "CR042",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "初始版本是上个季度": false,
+          "2027-04-01 的数值与锚点": true,
+          "2027-03-31 的数值与锚点": true,
+          "2027-01-01 的数值与锚点": true,
+          "无匹配时旧值已清空": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [
+          "初始版本是上个季度"
+        ],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      }
+    },
+    {
+      "id": "CR043",
+      "kind": "浏览器交互",
+      "reference": {
+        "id": "CR043",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "三席默认": true,
+          "席位1": true,
+          "席位2": true,
+          "席位3": true,
+          "席位10": true,
+          "席位0": true,
+          "席位-1": true,
+          "席位2.5": true,
+          "重置回三席": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      },
+      "negative": {
+        "id": "CR043",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "三席默认": false,
+          "席位1": true,
+          "席位2": true,
+          "席位3": true,
+          "席位10": true,
+          "席位0": true,
+          "席位-1": true,
+          "席位2.5": true,
+          "重置回三席": false,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [
+          "三席默认",
+          "重置回三席"
+        ],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      }
+    },
+    {
+      "id": "CR045",
+      "kind": "浏览器交互",
+      "reference": {
+        "id": "CR045",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "焦点顺序": true,
+          "仅底部文案修改": true,
+          "保存事件": true,
+          "返回事件": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      },
+      "negative": {
+        "id": "CR045",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "焦点顺序": true,
+          "仅底部文案修改": false,
+          "保存事件": true,
+          "返回事件": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [
+          "仅底部文案修改"
+        ],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      }
+    },
+    {
+      "id": "CR046",
+      "kind": "浏览器交互",
+      "reference": {
+        "id": "CR046",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "初始编辑者": true,
+          "编辑者不可发布": true,
+          "访客隔离和模拟器写入次数": true,
+          "本人草稿留存": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      },
+      "negative": {
+        "id": "CR046",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "初始编辑者": false,
+          "编辑者不可发布": true,
+          "访客隔离和模拟器写入次数": true,
+          "本人草稿留存": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [
+          "初始编辑者"
+        ],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      }
+    },
+    {
+      "id": "CR047",
+      "kind": "浏览器交互",
+      "reference": {
+        "id": "CR047",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "补打1次后未新增": true,
+          "补打2次后未新增": true,
+          "打印时凭证可见且无交互控件": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      },
+      "negative": {
+        "id": "CR047",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "补打1次后未新增": false,
+          "补打2次后未新增": false,
+          "打印时凭证可见且无交互控件": true,
+          "390像素无横向溢出": true,
+          "无外部请求与异常": true
+        },
+        "failed": [
+          "补打1次后未新增",
+          "补打2次后未新增"
+        ],
+        "manual_required": "测试隔离页面和模拟状态，未验证生产后端或真实账户授权。"
+      }
+    },
+    {
+      "id": "CR049",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "CR049",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "只复核结构与控件证据，未访问真实产品或测试未授权页面。"
+      },
+      "negative": {
+        "id": "CR049",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "只复核结构与控件证据，未访问真实产品或测试未授权页面。"
+      }
+    },
+    {
+      "id": "CR055",
+      "kind": "并发规则模拟",
+      "reference": {
+        "id": "CR055",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "联网版本冲突": true,
+          "同版可继续": true,
+          "失败用例": true,
+          "不覆盖新内容": true
+        },
+        "failed": [],
+        "manual_required": "不操作真实数据库，冲突对话与失败恢复需人工检查。"
+      },
+      "negative": {
+        "id": "CR055",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "联网版本冲突": false,
+          "同版可继续": true,
+          "失败用例": false,
+          "不覆盖新内容": false
+        },
+        "failed": [
+          "联网版本冲突",
+          "失败用例",
+          "不覆盖新内容"
+        ],
+        "manual_required": "不操作真实数据库，冲突对话与失败恢复需人工检查。"
+      }
+    },
+    {
+      "id": "CR058",
+      "kind": "ZIP 文件集合",
+      "reference": {
+        "id": "CR058",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "范围且无多余附件": true,
+          "逐文件摘要": true,
+          "版本清单": true
+        },
+        "failed": [],
+        "manual_required": "实际阅读体验与包外权限仍需复核。"
+      },
+      "negative": {
+        "id": "CR058",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "范围且无多余附件": false,
+          "逐文件摘要": false,
+          "版本清单": false
+        },
+        "failed": [
+          "范围且无多余附件",
+          "逐文件摘要",
+          "版本清单"
+        ],
+        "manual_required": "实际阅读体验与包外权限仍需复核。"
+      }
+    },
+    {
+      "id": "CR059",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "CR059",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "限定受众": true,
+          "数据与页码": true,
+          "不含未提供数值": true
+        },
+        "failed": [],
+        "manual_required": "只验证摘要的事实底稿和受众标识，摘要质量、字数及原件分发另核。"
+      },
+      "negative": {
+        "id": "CR059",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "限定受众": false,
+          "数据与页码": false,
+          "不含未提供数值": true
+        },
+        "failed": [
+          "限定受众",
+          "数据与页码"
+        ],
+        "manual_required": "只验证摘要的事实底稿和受众标识，摘要质量、字数及原件分发另核。"
+      }
+    },
+    {
+      "id": "CR061",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "CR061",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "产品差异": true,
+          "装饰图空描述": true
+        },
+        "failed": [],
+        "manual_required": "不检查图像级事实、读屏软件兼容性和描述质量。"
+      },
+      "negative": {
+        "id": "CR061",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "产品差异": false,
+          "装饰图空描述": false
+        },
+        "failed": [
+          "产品差异",
+          "装饰图空描述"
+        ],
+        "manual_required": "不检查图像级事实、读屏软件兼容性和描述质量。"
+      }
+    },
+    {
+      "id": "OF002",
+      "kind": "区间可行性",
+      "reference": {
+        "id": "OF002",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "最少房间数": true,
+          "没有遗漏": true,
+          "同一房间无重叠": true
+        },
+        "failed": [],
+        "manual_required": "未在真实场地预订。"
+      },
+      "negative": {
+        "id": "OF002",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "最少房间数": false,
+          "没有遗漏": true,
+          "同一房间无重叠": false
+        },
+        "failed": [
+          "最少房间数",
+          "同一房间无重叠"
+        ],
+        "manual_required": "未在真实场地预订。"
+      }
+    },
+    {
+      "id": "OF005",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "OF005",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "OF005",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "OF007",
+      "kind": "ZIP 文件集合",
+      "reference": {
+        "id": "OF007",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "文件白名单": true,
+          "原始材料未改": true,
+          "清单按字节核对": true
+        },
+        "failed": [],
+        "manual_required": "真实共享权限与投递未执行。"
+      },
+      "negative": {
+        "id": "OF007",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "文件白名单": false,
+          "原始材料未改": false,
+          "清单按字节核对": false
+        },
+        "failed": [
+          "文件白名单",
+          "原始材料未改",
+          "清单按字节核对"
+        ],
+        "manual_required": "真实共享权限与投递未执行。"
+      }
+    },
+    {
+      "id": "OF009",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "OF009",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "OF009",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "OF010",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "OF010",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "OF010",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "OF011",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "OF011",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "目录命中": true,
+          "证据": true,
+          "一句概述": true,
+          "仅草稿": true
+        },
+        "failed": [],
+        "manual_required": "实际客服用语是否准确充分仍需复核。"
+      },
+      "negative": {
+        "id": "OF011",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "目录命中": false,
+          "证据": false,
+          "一句概述": false,
+          "仅草稿": true
+        },
+        "failed": [
+          "目录命中",
+          "证据",
+          "一句概述"
+        ],
+        "manual_required": "实际客服用语是否准确充分仍需复核。"
+      }
+    },
+    {
+      "id": "OF014",
+      "kind": "原生 SVG",
+      "reference": {
+        "id": "OF014",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "金额一致": true,
+          "顺序与次数": true,
+          "两个节点与连接线": true
+        },
+        "failed": [],
+        "manual_required": "仅验证节点与连接结构，不发起实际审批。"
+      },
+      "negative": {
+        "id": "OF014",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "金额一致": false,
+          "顺序与次数": false,
+          "两个节点与连接线": false
+        },
+        "failed": [
+          "金额一致",
+          "顺序与次数",
+          "两个节点与连接线"
+        ],
+        "manual_required": "仅验证节点与连接结构，不发起实际审批。"
+      }
+    },
+    {
+      "id": "OF022",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "OF022",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "原生目录域和十二个可达标题": true,
+          "加粗正文不在目录": true,
+          "点线及右对齐": true,
+          "更新后仍可导出两页": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "OF022",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "原生目录域和十二个可达标题": false,
+          "加粗正文不在目录": true,
+          "点线及右对齐": false,
+          "更新后仍可导出两页": true
+        },
+        "failed": [
+          "原生目录域和十二个可达标题",
+          "点线及右对齐"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "OF024",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "OF024",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "只接受陈澄的修订": true,
+          "批注内容、锚点与未决状态": true,
+          "剩余作者和所在节": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "OF024",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "只接受陈澄的修订": false,
+          "批注内容、锚点与未决状态": true,
+          "剩余作者和所在节": true
+        },
+        "failed": [
+          "只接受陈澄的修订"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "OF025",
+      "kind": "PDF 文件包",
+      "reference": {
+        "id": "OF025",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "报名及签到顺序": true,
+          "每人单页且标识与文本匹配": true,
+          "无额外身份资料": true
+        },
+        "failed": [],
+        "manual_required": "对复杂字体缺字与版面质量另作视觉抽查。"
+      },
+      "negative": {
+        "id": "OF025",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "报名及签到顺序": false,
+          "每人单页且标识与文本匹配": true,
+          "无额外身份资料": true
+        },
+        "failed": [
+          "报名及签到顺序"
+        ],
+        "manual_required": "对复杂字体缺字与版面质量另作视觉抽查。"
+      }
+    },
+    {
+      "id": "OF026",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "OF026",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "四处正文尾注且无脚注残留": true,
+          "每个锚点指向指定链接": true,
+          "原文与资料表未改": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "OF026",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "四处正文尾注且无脚注残留": false,
+          "尾注部件存在": false,
+          "原文与资料表未改": true
+        },
+        "failed": [
+          "四处正文尾注且无脚注残留",
+          "尾注部件存在"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "OF027",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "OF027",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "试用后完成率与计数": true,
+          "原因与去身份化": true,
+          "实际一页": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "OF027",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "试用后完成率与计数": false,
+          "原因与去身份化": true,
+          "实际一页": true
+        },
+        "failed": [
+          "试用后完成率与计数"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "OF031",
+      "kind": "PDF 文本与属性",
+      "reference": {
+        "id": "OF031",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "保留公开字段": true,
+          "敏感词不在可提取内容与文档属性": true,
+          "属性中无作者和修订人": true,
+          "无批注、图片、附件及旧修订": true
+        },
+        "failed": [],
+        "manual_required": "限定练习材料中的合成字段。人工复查可视残留、其他对象及真实分发边界，不能据此出具脱敏保证。"
+      },
+      "negative": {
+        "id": "OF031",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "保留公开字段": true,
+          "敏感词不在可提取内容与文档属性": false,
+          "属性中无作者和修订人": false,
+          "无批注、图片、附件及旧修订": true
+        },
+        "failed": [
+          "敏感词不在可提取内容与文档属性",
+          "属性中无作者和修订人"
+        ],
+        "manual_required": "限定练习材料中的合成字段。人工复查可视残留、其他对象及真实分发边界，不能据此出具脱敏保证。"
+      }
+    },
+    {
+      "id": "OF032",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "OF032",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "OF032",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "OF034",
+      "kind": "PDF 与 HTML 链接",
+      "reference": {
+        "id": "OF034",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅取商务卷并按实际封面日期倒序": true,
+          "相对链接逐份定位": true
+        },
+        "failed": [],
+        "manual_required": "不评价投标符合性或扫描 OCR。"
+      },
+      "negative": {
+        "id": "OF034",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅取商务卷并按实际封面日期倒序": false,
+          "相对链接逐份定位": true
+        },
+        "failed": [
+          "仅取商务卷并按实际封面日期倒序"
+        ],
+        "manual_required": "不评价投标符合性或扫描 OCR。"
+      }
+    },
+    {
+      "id": "OF036",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF036",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "会员价匹配及金额": true,
+          "精确查找、未知商品与动态合计": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF036",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "会员价匹配及金额": false,
+          "精确查找、未知商品与动态合计": false
+        },
+        "failed": [
+          "会员价匹配及金额",
+          "精确查找、未知商品与动态合计"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF039",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF039",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "按毛利降序且含全店总计": true,
+          "原生透视聚合字段与缓存": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF039",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "按毛利降序且含全店总计": false,
+          "原生透视聚合字段与缓存": false
+        },
+        "failed": [
+          "按毛利降序且含全店总计",
+          "原生透视聚合字段与缓存"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF041",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF041",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "原有目标与累计线": true,
+          "源序列通过公式动态累计": true,
+          "仅末项动态标签": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF041",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "原有目标与累计线": false,
+          "源序列通过公式动态累计": true,
+          "仅末项动态标签": true
+        },
+        "failed": [
+          "原有目标与累计线"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF044",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF044",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "采用入账日期与精确汇率": true,
+          "日期键及原生动态查找": true,
+          "保留两位小数": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF044",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "采用入账日期与精确汇率": false,
+          "日期键及原生动态查找": false,
+          "保留两位小数": true
+        },
+        "failed": [
+          "采用入账日期与精确汇率",
+          "日期键及原生动态查找"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF045",
+      "kind": "SVG 旭日图",
+      "reference": {
+        "id": "OF045",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "两层实际扇区弧长": true,
+          "内外标签与单位": true
+        },
+        "failed": [],
+        "manual_required": "核对导出的矢量几何，不等同于验证电子表格原生旭日图支持。"
+      },
+      "negative": {
+        "id": "OF045",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "两层实际扇区弧长": false,
+          "内外标签与单位": false
+        },
+        "failed": [
+          "两层实际扇区弧长",
+          "内外标签与单位"
+        ],
+        "manual_required": "核对导出的矢量几何，不等同于验证电子表格原生旭日图支持。"
+      }
+    },
+    {
+      "id": "OF046",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF046",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "限定夜班列区、重复表头": true,
+          "横向单页及库房页脚": true,
+          "逐条互证且不泄露成本": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF046",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "限定夜班列区、重复表头": false,
+          "横向单页及库房页脚": true,
+          "逐条互证且不泄露成本": false
+        },
+        "failed": [
+          "限定夜班列区、重复表头",
+          "逐条互证且不泄露成本"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF048",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF048",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "重算工作日和自然跨度": true,
+          "公式关联假日表": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF048",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "重算工作日和自然跨度": false,
+          "公式关联假日表": false
+        },
+        "failed": [
+          "重算工作日和自然跨度",
+          "公式关联假日表"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF052",
+      "kind": "XLSX 原生对象",
+      "reference": {
+        "id": "OF052",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "实际柱和均线数值": true,
+          "组合同源图": true,
+          "源数据替换后公式仍使用有效区间": true
+        },
+        "failed": [],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      },
+      "negative": {
+        "id": "OF052",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原有单元格不变": true,
+          "原始页签位置保留": true,
+          "实际柱和均线数值": false,
+          "组合同源图": false,
+          "源数据替换后公式仍使用有效区间": false
+        },
+        "failed": [
+          "实际柱和均线数值",
+          "组合同源图",
+          "源数据替换后公式仍使用有效区间"
+        ],
+        "manual_required": "脚本读取 OOXML 结构和现有数据。重算记录为已交样件的一次独立抽查。其他等价公式和重排后格式需人工复核。"
+      }
+    },
+    {
+      "id": "OF053",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF053",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "四页主题与顺序": true,
+          "60单、周末限制与指定操作示例": true,
+          "原生图表缓存与可编辑工作簿": true,
+          "节省分钟数": true,
+          "宽高比保留": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF053",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "四页主题与顺序": false,
+          "60单、周末限制与指定操作示例": false,
+          "原生图表缓存与可编辑工作簿": true,
+          "节省分钟数": false,
+          "宽高比保留": true
+        },
+        "failed": [
+          "四页主题与顺序",
+          "60单、周末限制与指定操作示例",
+          "节省分钟数"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF054",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF054",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三页月份无旧值": true,
+          "摘要与毛利率": true,
+          "图页与源表同步": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF054",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三页月份无旧值": false,
+          "摘要与毛利率": false,
+          "图页与源表同步": false
+        },
+        "failed": [
+          "三页月份无旧值",
+          "摘要与毛利率",
+          "图页与源表同步"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF055",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF055",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "两组合并后结构": true,
+          "结论与限制": true,
+          "samples原图与比例": true,
+          "samples下方引用": true,
+          "pairs原图与比例": true,
+          "pairs下方引用": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF055",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "两组合并后结构": false,
+          "结论与限制": false,
+          "samples原图与比例": true,
+          "samples下方引用": true,
+          "pairs原图与比例": true,
+          "pairs下方引用": true
+        },
+        "failed": [
+          "两组合并后结构",
+          "结论与限制"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF056",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF056",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "页序和稳定标识": true,
+          "目录的实际链接": true,
+          "旧页内容与备注未错位": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF056",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "页序和稳定标识": false,
+          "目录的实际链接": false,
+          "旧页内容与备注未错位": true
+        },
+        "failed": [
+          "页序和稳定标识",
+          "目录的实际链接"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF057",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF057",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "只有案例页继承": true,
+          "页面本体未覆盖": true,
+          "版式图形距右一厘米": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF057",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "只有案例页继承": false,
+          "页面本体未覆盖": true,
+          "版式图形距右一厘米": true
+        },
+        "failed": [
+          "只有案例页继承"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF058",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF058",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅第四页正文替换": true,
+          "讲稿与正文样式保留": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF058",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅第四页正文替换": false,
+          "讲稿与正文样式保留": true
+        },
+        "failed": [
+          "仅第四页正文替换"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF059",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF059",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "分支方向与连接锚点": true,
+          "两条边标签及节点为原生对象": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF059",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "分支方向与连接锚点": false,
+          "两条边标签及节点为原生对象": false
+        },
+        "failed": [
+          "分支方向与连接锚点",
+          "两条边标签及节点为原生对象"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF060",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF060",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "唯一直属上级和保留关系": true,
+          "仅支持组浅蓝色": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF060",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "唯一直属上级和保留关系": false,
+          "仅支持组浅蓝色": true
+        },
+        "failed": [
+          "唯一直属上级和保留关系"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF062",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF062",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "第六页双系列折线": true,
+          "内嵌表与缓存原值": true,
+          "三个原月份连续": true,
+          "每个系列只显尾项": true,
+          "图外说明不变": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF062",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "第六页双系列折线": false,
+          "内嵌表与缓存原值": true,
+          "三个原月份连续": true,
+          "每个系列只显尾项": true,
+          "图外说明不变": true
+        },
+        "failed": [
+          "第六页双系列折线"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF064",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF064",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "主图来自特写素材": true,
+          "旧图缩略图与原位置保留": true,
+          "裁切对称且与框体等比": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF064",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "主图来自特写素材": false,
+          "旧图缩略图与原位置保留": true,
+          "裁切对称且与框体等比": true
+        },
+        "failed": [
+          "主图来自特写素材"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF065",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF065",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅第五页备注变动": true,
+          "结果事实、结尾以及估时字数": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF065",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅第五页备注变动": false,
+          "结果事实、结尾以及估时字数": false
+        },
+        "failed": [
+          "仅第五页备注变动",
+          "结果事实、结尾以及估时字数"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF066",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF066",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三个原生淡入和目标顺序": true,
+          "单次触发及后续起始偏移": true,
+          "静态标题和正文保留": true
+        },
+        "failed": [],
+        "manual_required": "只检查工程中声明的定时节点、动画属性及对象。未通过原生放映程序播放，不能证明实际效果。"
+      },
+      "negative": {
+        "id": "OF066",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三个原生淡入和目标顺序": true,
+          "单次触发及后续起始偏移": false,
+          "静态标题和正文保留": true
+        },
+        "failed": [
+          "单次触发及后续起始偏移"
+        ],
+        "manual_required": "只检查工程中声明的定时节点、动画属性及对象。未通过原生放映程序播放，不能证明实际效果。"
+      }
+    },
+    {
+      "id": "OF067",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF067",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "唯一放映名": true,
+          "六页顺序和原八页未改": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF067",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "唯一放映名": true,
+          "六页顺序和原八页未改": false
+        },
+        "failed": [
+          "六页顺序和原八页未改"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF068",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF068",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "往返播放目标": true,
+          "教程按钮无新链接且未改版式": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF068",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "往返播放目标": false,
+          "教程按钮无新链接且未改版式": false
+        },
+        "failed": [
+          "往返播放目标",
+          "教程按钮无新链接且未改版式"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF069",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF069",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "替代文本位置": true,
+          "装饰对象标记": true,
+          "图片与框体保留": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF069",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "替代文本位置": false,
+          "装饰对象标记": true,
+          "图片与框体保留": true
+        },
+        "failed": [
+          "替代文本位置"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF070",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF070",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅试点两页更新": true,
+          "当前章名与唯一进度点": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF070",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "仅试点两页更新": false,
+          "当前章名与唯一进度点": false
+        },
+        "failed": [
+          "仅试点两页更新",
+          "当前章名与唯一进度点"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF071",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF071",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "原页保留且只多一个待办页": true,
+          "按负责人筛选": true,
+          "真实页码回跳": true
+        },
+        "failed": [],
+        "manual_required": "使用独立的审阅清单，未验证 PowerPoint 原生云批注和在线解决状态。"
+      },
+      "negative": {
+        "id": "OF071",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "原页保留且只多一个待办页": true,
+          "按负责人筛选": false,
+          "真实页码回跳": true
+        },
+        "failed": [
+          "按负责人筛选"
+        ],
+        "manual_required": "使用独立的审阅清单，未验证 PowerPoint 原生云批注和在线解决状态。"
+      }
+    },
+    {
+      "id": "OF072",
+      "kind": "PPTX 对象检查",
+      "reference": {
+        "id": "OF072",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三页操作与两页独立练习": true,
+          "各题与答案落在对应页和讲稿": true
+        },
+        "failed": [],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      },
+      "negative": {
+        "id": "OF072",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无重复页面及非空内容": true,
+          "三页操作与两页独立练习": false,
+          "各题与答案落在对应页和讲稿": false
+        },
+        "failed": [
+          "三页操作与两页独立练习",
+          "各题与答案落在对应页和讲稿"
+        ],
+        "manual_required": "实际软件中放映触发顺序、视觉质量、文字表达与平台兼容性需人工检查。"
+      }
+    },
+    {
+      "id": "OF074",
+      "kind": "PDF 讲义结构",
+      "reference": {
+        "id": "OF074",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "恰两张讲义": true,
+          "每页三个预览图块": true,
+          "编号与来源范围": true,
+          "无附加文件和备查标识": true
+        },
+        "failed": [],
+        "manual_required": "图块与源内容的视觉一致性、隐藏资料的全面泄露排查仍需人工复核。"
+      },
+      "negative": {
+        "id": "OF074",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "恰两张讲义": false,
+          "每页三个预览图块": false,
+          "编号与来源范围": false,
+          "无附加文件和备查标识": true
+        },
+        "failed": [
+          "恰两张讲义",
+          "每页三个预览图块",
+          "编号与来源范围"
+        ],
+        "manual_required": "图块与源内容的视觉一致性、隐藏资料的全面泄露排查仍需人工复核。"
+      }
+    },
+    {
+      "id": "OF075",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF075",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "选中打包镜头": true,
+          "标题前两秒且剪点与原话一致": true,
+          "已去除其他发言的声音标记": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF075",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "选中打包镜头": false,
+          "标题前两秒且剪点与原话一致": false,
+          "已去除其他发言的声音标记": false
+        },
+        "failed": [
+          "选中打包镜头",
+          "标题前两秒且剪点与原话一致",
+          "已去除其他发言的声音标记"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF077",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF077",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "区间逐采样等价": true,
+          "成品25秒": true,
+          "四个同步点": true,
+          "文件范围": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF077",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "区间逐采样等价": false,
+          "成品25秒": false,
+          "四个同步点": false,
+          "文件范围": true
+        },
+        "failed": [
+          "区间逐采样等价",
+          "成品25秒",
+          "四个同步点"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF078",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF078",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "动作连续且只切一次": true,
+          "切点前后原始音调无掉音": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF078",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "动作连续且只切一次": false,
+          "切点前后原始音调无掉音": true
+        },
+        "failed": [
+          "动作连续且只切一次"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF080",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF080",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "三秒片头与四秒片尾": true,
+          "最后二十五帧有片尾字幕": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF080",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "三秒片头与四秒片尾": false,
+          "最后二十五帧有片尾字幕": true
+        },
+        "failed": [
+          "三秒片头与四秒片尾"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF081",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF081",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "绿色产品在中心": true,
+          "底部留白且原音保留": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF081",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "绿色产品在中心": false,
+          "底部留白且原音保留": true
+        },
+        "failed": [
+          "绿色产品在中心"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF082",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF082",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "慢动作只取原第400至599帧": true,
+          "中段全程仅环境标记": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF082",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": false,
+          "尺寸": true,
+          "慢动作只取原第400至599帧": false,
+          "中段全程仅环境标记": false
+        },
+        "failed": [
+          "时基与逐帧解码",
+          "慢动作只取原第400至599帧",
+          "中段全程仅环境标记"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF083",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF083",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "两个遮罩分别绑定实际帧段": true,
+          "逐帧无可见敏感标色": true,
+          "黑色遮罩实际覆盖移动轨迹": true,
+          "时间线未删除其他内容": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF083",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "两个遮罩分别绑定实际帧段": false,
+          "逐帧无可见敏感标色": false,
+          "黑色遮罩实际覆盖移动轨迹": false,
+          "时间线未删除其他内容": true
+        },
+        "failed": [
+          "两个遮罩分别绑定实际帧段",
+          "逐帧无可见敏感标色",
+          "黑色遮罩实际覆盖移动轨迹"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF084",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF084",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "仅导出按钮三秒1.5倍放大": true,
+          "搜索区域未放大": true,
+          "指针每帧可见且尾段恢复": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF084",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "仅导出按钮三秒1.5倍放大": false,
+          "搜索区域未放大": false,
+          "指针每帧可见且尾段恢复": true
+        },
+        "failed": [
+          "仅导出按钮三秒1.5倍放大",
+          "搜索区域未放大"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF085",
+      "kind": "SRT 对齐",
+      "reference": {
+        "id": "OF085",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "两语顺序": true,
+          "起止及不重叠": true
+        },
+        "failed": [],
+        "manual_required": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。"
+      },
+      "negative": {
+        "id": "OF085",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "两语顺序": false,
+          "起止及不重叠": true
+        },
+        "failed": [
+          "两语顺序"
+        ],
+        "manual_required": "只验独立字幕文件，成片烧录、画面遮挡及翻译质量须另行验收。"
+      }
+    },
+    {
+      "id": "OF087",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF087",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "主段衰减分贝": true,
+          "双侧包络逐采样": true,
+          "旁白及长度": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF087",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "主段衰减分贝": false,
+          "双侧包络逐采样": false,
+          "旁白及长度": true
+        },
+        "failed": [
+          "主段衰减分贝",
+          "双侧包络逐采样"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF088",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF088",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "前后拍板": true,
+          "所选音源与对齐": true,
+          "静音且保留": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF088",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "前后拍板": true,
+          "所选音源与对齐": false,
+          "静音且保留": false
+        },
+        "failed": [
+          "所选音源与对齐",
+          "静音且保留"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF089",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF089",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "双声道48千赫": true,
+          "两路同为源右": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF089",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "双声道48千赫": true,
+          "两路同为源右": false
+        },
+        "failed": [
+          "两路同为源右"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF090",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF090",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "音量交叉时间": true,
+          "旁白与画面切点": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF090",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "音量交叉时间": false,
+          "旁白与画面切点": false
+        },
+        "failed": [
+          "音量交叉时间",
+          "旁白与画面切点"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF091",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF091",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "未选片段受保护": true,
+          "片尾实际出现画面变化": true,
+          "返修台账": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF091",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "未选片段受保护": true,
+          "片尾实际出现画面变化": false,
+          "返修台账": false
+        },
+        "failed": [
+          "片尾实际出现画面变化",
+          "返修台账"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF092",
+      "kind": "媒体交付",
+      "reference": {
+        "id": "OF092",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原片超高清规格": true,
+          "原片卷号和剪点范围": true,
+          "实际来源登记与曝光帧": true
+        },
+        "failed": [],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      },
+      "negative": {
+        "id": "OF092",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原片超高清规格": false,
+          "原片卷号和剪点范围": false,
+          "实际来源登记与曝光帧": false
+        },
+        "failed": [
+          "原片超高清规格",
+          "原片卷号和剪点范围",
+          "实际来源登记与曝光帧"
+        ],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      }
+    },
+    {
+      "id": "OF093",
+      "kind": "媒体交付",
+      "reference": {
+        "id": "OF093",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "八份授权媒体与原始摘要": true,
+          "项目仅相对路径且无断链": true,
+          "重定位后可读取时间线片段": true,
+          "配乐和图层重定位": true
+        },
+        "failed": [],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      },
+      "negative": {
+        "id": "OF093",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "八份授权媒体与原始摘要": false,
+          "项目仅相对路径且无断链": false,
+          "重定位后可读取时间线片段": true,
+          "配乐和图层重定位": true
+        },
+        "failed": [
+          "八份授权媒体与原始摘要",
+          "项目仅相对路径且无断链"
+        ],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      }
+    },
+    {
+      "id": "OF094",
+      "kind": "媒体交付",
+      "reference": {
+        "id": "OF094",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "真实QuickTime与ProRes422": true,
+          "PCM双声道": true,
+          "画幅和时基": true,
+          "五十秒逐帧解码": true
+        },
+        "failed": [],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      },
+      "negative": {
+        "id": "OF094",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "真实QuickTime与ProRes422": false,
+          "PCM双声道": false,
+          "画幅和时基": true,
+          "五十秒逐帧解码": true
+        },
+        "failed": [
+          "真实QuickTime与ProRes422",
+          "PCM双声道"
+        ],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      }
+    },
+    {
+      "id": "OF095",
+      "kind": "媒体交付",
+      "reference": {
+        "id": "OF095",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "成片及三段时长": true,
+          "编辑工程与字号": true,
+          "渲染后两处安全区": true
+        },
+        "failed": [],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      },
+      "negative": {
+        "id": "OF095",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "成片及三段时长": true,
+          "编辑工程与字号": false,
+          "渲染后两处安全区": false
+        },
+        "failed": [
+          "编辑工程与字号",
+          "渲染后两处安全区"
+        ],
+        "manual_required": "主要核验模拟媒体的技术交付。真实镜头质量、字幕语义及第三方剪辑工程可迁移性需另外复核。"
+      }
+    },
+    {
+      "id": "OF096",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF096",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "高光优先其余保持时序": true,
+          "各镜头第一秒显示局名": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF096",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "高光优先其余保持时序": false,
+          "各镜头第一秒显示局名": false
+        },
+        "failed": [
+          "高光优先其余保持时序",
+          "各镜头第一秒显示局名"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF097",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF097",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "源B中间四秒完整替换": true,
+          "锁定音频无断点": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF097",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "源B中间四秒完整替换": false,
+          "锁定音频无断点": true
+        },
+        "failed": [
+          "源B中间四秒完整替换"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF098",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF098",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "02实操逐帧范围": true,
+          "02实操时基及原点": true,
+          "03答疑逐帧范围": true,
+          "03答疑时基及原点": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      },
+      "negative": {
+        "id": "OF098",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "02实操逐帧范围": true,
+          "02实操时基及原点": true,
+          "03答疑逐帧范围": false,
+          "03答疑时基及原点": true
+        },
+        "failed": [
+          "03答疑逐帧范围"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。"
+      }
+    },
+    {
+      "id": "OF099",
+      "kind": "MP4 实际解码",
+      "reference": {
+        "id": "OF099",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": true,
+          "尺寸": true,
+          "其他队列和短版来源": true,
+          "本次撤销及完成分别留痕": true
+        },
+        "failed": [],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。 队列是独立模拟记录，不包含真实应用取消回执。"
+      },
+      "negative": {
+        "id": "OF099",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基与逐帧解码": false,
+          "尺寸": true,
+          "其他队列和短版来源": false,
+          "本次撤销及完成分别留痕": false
+        },
+        "failed": [
+          "时基与逐帧解码",
+          "其他队列和短版来源",
+          "本次撤销及完成分别留痕"
+        ],
+        "manual_required": "只验证合成样件中可解码的帧、时间、几何或信号。人工另核原话语义、字幕字形、真实人物跟踪和剪辑节奏。底部二进制登记带用于识别镜头和源帧，不能遮盖。 队列是独立模拟记录，不包含真实应用取消回执。"
+      }
+    },
+    {
+      "id": "OF100",
+      "kind": "可编辑参数与 MP4",
+      "reference": {
+        "id": "OF100",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "均匀的水平半圆轨道": true,
+          "时钟、中心与光轴高度": true,
+          "渲染镜头转角及画面变化": true
+        },
+        "failed": [],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      },
+      "negative": {
+        "id": "OF100",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "均匀的水平半圆轨道": false,
+          "时钟、中心与光轴高度": true,
+          "渲染镜头转角及画面变化": false
+        },
+        "failed": [
+          "均匀的水平半圆轨道",
+          "渲染镜头转角及画面变化"
+        ],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      }
+    },
+    {
+      "id": "OF101",
+      "kind": "可编辑参数与 MP4",
+      "reference": {
+        "id": "OF101",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "逐帧数值与半程": true,
+          "实际进度条与百分比": true,
+          "量程和时间保留": true
+        },
+        "failed": [],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      },
+      "negative": {
+        "id": "OF101",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "逐帧数值与半程": false,
+          "实际进度条与百分比": false,
+          "量程和时间保留": false
+        },
+        "failed": [
+          "逐帧数值与半程",
+          "实际进度条与百分比",
+          "量程和时间保留"
+        ],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      }
+    },
+    {
+      "id": "OF102",
+      "kind": "可编辑参数与 MP4",
+      "reference": {
+        "id": "OF102",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "实际数值增长": true,
+          "排名变化且颜色不串位": true,
+          "星标与南区不变": true
+        },
+        "failed": [],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      },
+      "negative": {
+        "id": "OF102",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "实际数值增长": false,
+          "排名变化且颜色不串位": false,
+          "星标与南区不变": true
+        },
+        "failed": [
+          "实际数值增长",
+          "排名变化且颜色不串位"
+        ],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      }
+    },
+    {
+      "id": "OF103",
+      "kind": "可编辑参数与 MP4",
+      "reference": {
+        "id": "OF103",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "字幕章节与帧源": true,
+          "导入表与计时器同步": true
+        },
+        "failed": [],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      },
+      "negative": {
+        "id": "OF103",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "字幕章节与帧源": false,
+          "导入表与计时器同步": false
+        },
+        "failed": [
+          "字幕章节与帧源",
+          "导入表与计时器同步"
+        ],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      }
+    },
+    {
+      "id": "OF104",
+      "kind": "可编辑参数与 MP4",
+      "reference": {
+        "id": "OF104",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "单圈无重复端点": true,
+          "循环边界角速度及实际姿态": true
+        },
+        "failed": [],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      },
+      "negative": {
+        "id": "OF104",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "时基正确": true,
+          "单圈无重复端点": false,
+          "循环边界角速度及实际姿态": false
+        },
+        "failed": [
+          "单圈无重复端点",
+          "循环边界角速度及实际姿态"
+        ],
+        "manual_required": "以自制场景和底部时标核对关键变化。轨迹估计不能替代引擎真实视图、文字可读性和动画观感的人工检查。"
+      }
+    },
+    {
+      "id": "OF105",
+      "kind": "SVG 海报",
+      "reference": {
+        "id": "OF105",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "宽高": true,
+          "主文案与安全区": true,
+          "原人物图层": true,
+          "原码和尺寸保持": true
+        },
+        "failed": [],
+        "manual_required": "检查未旋转的基础模板边界，实际阅读顺序和品牌效果需人工确认。"
+      },
+      "negative": {
+        "id": "OF105",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "宽高": false,
+          "主文案与安全区": true,
+          "原人物图层": true,
+          "原码和尺寸保持": true
+        },
+        "failed": [
+          "宽高"
+        ],
+        "manual_required": "检查未旋转的基础模板边界，实际阅读顺序和品牌效果需人工确认。"
+      }
+    },
+    {
+      "id": "OF106",
+      "kind": "SVG 与二维码",
+      "reference": {
+        "id": "OF106",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "场次与场地": true,
+          "码图实际解码": true,
+          "下方编号": true
+        },
+        "failed": [],
+        "manual_required": "仅用离线模拟码，未访问报名系统。"
+      },
+      "negative": {
+        "id": "OF106",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "场次与场地": false,
+          "码图实际解码": false,
+          "下方编号": false
+        },
+        "failed": [
+          "场次与场地",
+          "码图实际解码",
+          "下方编号"
+        ],
+        "manual_required": "仅用离线模拟码，未访问报名系统。"
+      }
+    },
+    {
+      "id": "OF109",
+      "kind": "SVG 与 PNG",
+      "reference": {
+        "id": "OF109",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原路径和原生实心填充": true,
+          "预览及透明边角": true,
+          "24单位网格": true
+        },
+        "failed": [],
+        "manual_required": "仅检验指定路径、颜色和取样位置，未评判所有抗锯齿细节。"
+      },
+      "negative": {
+        "id": "OF109",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原路径和原生实心填充": false,
+          "预览及透明边角": false,
+          "24单位网格": true
+        },
+        "failed": [
+          "原路径和原生实心填充",
+          "预览及透明边角"
+        ],
+        "manual_required": "仅检验指定路径、颜色和取样位置，未评判所有抗锯齿细节。"
+      }
+    },
+    {
+      "id": "OF110",
+      "kind": "HTML 样式变量",
+      "reference": {
+        "id": "OF110",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "变量指向森林绿": true,
+          "三处使用同一变量": true,
+          "保护正文链接及原版布局": true
+        },
+        "failed": [],
+        "manual_required": "实际浏览器色彩管理与可读性评审另计。"
+      },
+      "negative": {
+        "id": "OF110",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "变量指向森林绿": false,
+          "三处使用同一变量": true,
+          "保护正文链接及原版布局": true
+        },
+        "failed": [
+          "变量指向森林绿"
+        ],
+        "manual_required": "实际浏览器色彩管理与可读性评审另计。"
+      }
+    },
+    {
+      "id": "OF111",
+      "kind": "PNG 像素检查",
+      "reference": {
+        "id": "OF111",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "sku1.png透明与尺寸": true,
+          "sku1.png居中、长边与比例": true,
+          "sku1.png蒙版与主体色": true,
+          "sku2.png透明与尺寸": true,
+          "sku2.png居中、长边与比例": true,
+          "sku2.png蒙版与主体色": true
+        },
+        "failed": [],
+        "manual_required": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。"
+      },
+      "negative": {
+        "id": "OF111",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "sku1.png透明与尺寸": false,
+          "sku1.png居中、长边与比例": false,
+          "sku1.png蒙版与主体色": false,
+          "sku2.png透明与尺寸": false,
+          "sku2.png居中、长边与比例": false,
+          "sku2.png蒙版与主体色": false
+        },
+        "failed": [
+          "sku1.png透明与尺寸",
+          "sku1.png居中、长边与比例",
+          "sku1.png蒙版与主体色",
+          "sku2.png透明与尺寸",
+          "sku2.png居中、长边与比例",
+          "sku2.png蒙版与主体色"
+        ],
+        "manual_required": "几何商品替代真实照片，细小白边、色差与真实复杂毛发边缘需人工核验。"
+      }
+    },
+    {
+      "id": "OF116",
+      "kind": "PDF 文件包",
+      "reference": {
+        "id": "OF116",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "角色与独立文件": true,
+          "合订页数与顺序": true,
+          "逐页内容及角色一致": true,
+          "无无关人员": true
+        },
+        "failed": [],
+        "manual_required": "成品印刷观感、实际使用和真实身份保密另核。"
+      },
+      "negative": {
+        "id": "OF116",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "角色与独立文件": false,
+          "合订页数与顺序": false,
+          "逐页内容及角色一致": false,
+          "无无关人员": true
+        },
+        "failed": [
+          "角色与独立文件",
+          "合订页数与顺序",
+          "逐页内容及角色一致"
+        ],
+        "manual_required": "成品印刷观感、实际使用和真实身份保密另核。"
+      }
+    },
+    {
+      "id": "OF117",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF117",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原声片段": true,
+          "时长与章节": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF117",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原声片段": false,
+          "时长与章节": false
+        },
+        "failed": [
+          "原声片段",
+          "时长与章节"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF118",
+      "kind": "WAV 波形与标记",
+      "reference": {
+        "id": "OF118",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "单声道格式": true,
+          "源轨与同步位置": true
+        },
+        "failed": [],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      },
+      "negative": {
+        "id": "OF118",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "单声道格式": true,
+          "源轨与同步位置": false
+        },
+        "failed": [
+          "源轨与同步位置"
+        ],
+        "manual_required": "使用合成音调与虚拟标记。无法代表人声识别、听感、主观剪辑质量或真实工程兼容性。"
+      }
+    },
+    {
+      "id": "OF119",
+      "kind": "HTML 图片与受众",
+      "reference": {
+        "id": "OF119",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "日期与三项亮点": true,
+          "三段描述对应": true,
+          "受众排除": true,
+          "原图保持": true
+        },
+        "failed": [],
+        "manual_required": "不验证图像级隐私、完整文案质量及真实发布渠道。"
+      },
+      "negative": {
+        "id": "OF119",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "日期与三项亮点": true,
+          "三段描述对应": true,
+          "受众排除": false,
+          "原图保持": true
+        },
+        "failed": [
+          "受众排除"
+        ],
+        "manual_required": "不验证图像级隐私、完整文案质量及真实发布渠道。"
+      }
+    },
+    {
+      "id": "OF120",
+      "kind": "多文件联动",
+      "reference": {
+        "id": "OF120",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "两份画布更新": true,
+          "邀请信时间": true,
+          "三行清单与成品": true
+        },
+        "failed": [],
+        "manual_required": "只检查内容同步与草稿状态，真实发布和视觉效果另审。"
+      },
+      "negative": {
+        "id": "OF120",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "两份画布更新": false,
+          "邀请信时间": false,
+          "三行清单与成品": true
+        },
+        "failed": [
+          "两份画布更新",
+          "邀请信时间"
+        ],
+        "manual_required": "只检查内容同步与草稿状态，真实发布和视觉效果另审。"
+      }
+    },
+    {
+      "id": "WK005",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "WK005",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "末段来源与时间": true,
+          "结论关键信息": true,
+          "专名大小写": true
+        },
+        "failed": [],
+        "manual_required": "复核转述是否忠实，专名与普通词在真实语境中是否被正确区分。"
+      },
+      "negative": {
+        "id": "WK005",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "末段来源与时间": false,
+          "结论关键信息": false,
+          "专名大小写": false
+        },
+        "failed": [
+          "末段来源与时间",
+          "结论关键信息",
+          "专名大小写"
+        ],
+        "manual_required": "复核转述是否忠实，专名与普通词在真实语境中是否被正确区分。"
+      }
+    },
+    {
+      "id": "WK009",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "WK009",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公开段集合": true,
+          "独立三句": true,
+          "禁泄漏": true
+        },
+        "failed": [],
+        "manual_required": "核对摘要事实与语气，脱敏词表不能穷尽上下文中的身份线索。"
+      },
+      "negative": {
+        "id": "WK009",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公开段集合": false,
+          "独立三句": true,
+          "禁泄漏": false
+        },
+        "failed": [
+          "公开段集合",
+          "禁泄漏"
+        ],
+        "manual_required": "核对摘要事实与语气，脱敏词表不能穷尽上下文中的身份线索。"
+      }
+    },
+    {
+      "id": "WK010",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK010",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK010",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK011",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK011",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "截止日": true,
+          "依赖": true,
+          "证据": true,
+          "原话": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK011",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "截止日": false,
+          "依赖": false,
+          "证据": false,
+          "原话": false
+        },
+        "failed": [
+          "截止日",
+          "依赖",
+          "证据",
+          "原话"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK014",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK014",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK014",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK016",
+      "kind": "邮件草稿",
+      "reference": {
+        "id": "WK016",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "收件范围": true,
+          "本人事项和时间状态": true,
+          "无他人内容": true
+        },
+        "failed": [],
+        "manual_required": "模拟角色别名代替真实岗位收件人。真实投递及文字礼貌程度需另测。"
+      },
+      "negative": {
+        "id": "WK016",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "收件范围": true,
+          "本人事项和时间状态": true,
+          "无他人内容": false
+        },
+        "failed": [
+          "无他人内容"
+        ],
+        "manual_required": "模拟角色别名代替真实岗位收件人。真实投递及文字礼貌程度需另测。"
+      }
+    },
+    {
+      "id": "WK019",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK019",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK019",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK020",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK020",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核清单能否由原系统直接执行，仅检查本地表的等价行为。"
+      },
+      "negative": {
+        "id": "WK020",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核清单能否由原系统直接执行，仅检查本地表的等价行为。"
+      }
+    },
+    {
+      "id": "WK026",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK026",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "外部": true,
+          "内部缺项": true
+        },
+        "failed": [],
+        "manual_required": "输出为隔离工作区的两类受众投影，真实对外隔离需另核。"
+      },
+      "negative": {
+        "id": "WK026",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "外部": false,
+          "内部缺项": false
+        },
+        "failed": [
+          "外部",
+          "内部缺项"
+        ],
+        "manual_required": "输出为隔离工作区的两类受众投影，真实对外隔离需另核。"
+      }
+    },
+    {
+      "id": "WK027",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK027",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "行为": true,
+          "依据": true
+        },
+        "failed": [],
+        "manual_required": "真实界面断点与可视效果未测。"
+      },
+      "negative": {
+        "id": "WK027",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "行为": false,
+          "依据": false
+        },
+        "failed": [
+          "行为",
+          "依据"
+        ],
+        "manual_required": "真实界面断点与可视效果未测。"
+      }
+    },
+    {
+      "id": "WK028",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK028",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK028",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK032",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK032",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "这是一份计划，没有执行真实服务回滚。"
+      },
+      "negative": {
+        "id": "WK032",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "这是一份计划，没有执行真实服务回滚。"
+      }
+    },
+    {
+      "id": "WK033",
+      "kind": "邮件草稿",
+      "reference": {
+        "id": "WK033",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "岗位齐全且独立": true,
+          "要求和地址分离": true,
+          "只引用生效版": true
+        },
+        "failed": [],
+        "manual_required": "仅验证地址、要求词与最终链接，不评估完整风险说明。"
+      },
+      "negative": {
+        "id": "WK033",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "岗位齐全且独立": true,
+          "要求和地址分离": true,
+          "只引用生效版": false
+        },
+        "failed": [
+          "只引用生效版"
+        ],
+        "manual_required": "仅验证地址、要求词与最终链接，不评估完整风险说明。"
+      }
+    },
+    {
+      "id": "WK034",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK034",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "未齐": true,
+          "文件索引": true,
+          "排除原因": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK034",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "未齐": false,
+          "文件索引": true,
+          "排除原因": false
+        },
+        "failed": [
+          "未齐",
+          "排除原因"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK038",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "WK038",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "三条名称、编号及非空格制表位": true,
+          "原生悬挂缩进20毫米": true,
+          "实际折行位置一致": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "WK038",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "三条名称、编号及非空格制表位": true,
+          "原生悬挂缩进20毫米": false,
+          "实际折行位置一致": false
+        },
+        "failed": [
+          "原生悬挂缩进20毫米",
+          "实际折行位置一致"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "WK039",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "WK039",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "正文后单一偶数末页": true,
+          "版记确在末页底部": true,
+          "正文原件未改": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "WK039",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "正文后单一偶数末页": false,
+          "版记确在末页底部": false,
+          "正文原件未改": false
+        },
+        "failed": [
+          "正文后单一偶数末页",
+          "版记确在末页底部",
+          "正文原件未改"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "WK040",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "WK040",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "签发区三组各自同一行": true,
+          "直录内容与换行": true,
+          "保留原文字号与行距": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "WK040",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "签发区三组各自同一行": false,
+          "直录内容与换行": false,
+          "保留原文字号与行距": true
+        },
+        "failed": [
+          "签发区三组各自同一行",
+          "直录内容与换行"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "WK043",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "WK043",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "真实的分章计数和交叉引用": true,
+          "四幅原图和书签": true,
+          "缓存题注和引用对应": true,
+          "独立推演插图后章内重排": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "WK043",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "真实的分章计数和交叉引用": false,
+          "四幅原图和书签": true,
+          "缓存题注和引用对应": false,
+          "独立推演插图后章内重排": false
+        },
+        "failed": [
+          "真实的分章计数和交叉引用",
+          "缓存题注和引用对应",
+          "独立推演插图后章内重排"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "WK044",
+      "kind": "DOCX 结构与版式",
+      "reference": {
+        "id": "WK044",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "仅宽表所在分节横向": true,
+          "三十页页码、逐页定位符与非空": true,
+          "正文和两张表格数据未改": true
+        },
+        "failed": [],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      },
+      "negative": {
+        "id": "WK044",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "无附加可执行载荷": true,
+          "仅宽表所在分节横向": false,
+          "三十页页码、逐页定位符与非空": true,
+          "正文和两张表格数据未改": true
+        },
+        "failed": [
+          "仅宽表所在分节横向"
+        ],
+        "manual_required": "核对文件中的原生对象与部分可见结果。换字体、实际打印、开放文案质量、用户环境的域刷新和候选 PDF 与 DOCX 的全面一致性仍须另核。"
+      }
+    },
+    {
+      "id": "WK045",
+      "kind": "PDF 函件",
+      "reference": {
+        "id": "WK045",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "三家单位各一份": true,
+          "无未填占位符": true,
+          "U1收文主体与联系方式": true,
+          "U2收文主体与联系方式": true,
+          "U3收文主体与联系方式": true
+        },
+        "failed": [],
+        "manual_required": "不评估发文效力、实际送达和收文机构身份。"
+      },
+      "negative": {
+        "id": "WK045",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "三家单位各一份": false,
+          "无未填占位符": true,
+          "U1收文主体与联系方式": true,
+          "U2收文主体与联系方式": true,
+          "U3收文主体与联系方式": false
+        },
+        "failed": [
+          "三家单位各一份",
+          "U3收文主体与联系方式"
+        ],
+        "manual_required": "不评估发文效力、实际送达和收文机构身份。"
+      }
+    },
+    {
+      "id": "WK047",
+      "kind": "HTML 交叉引用",
+      "reference": {
+        "id": "WK047",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "同版同内容去重": true,
+          "局部锚点存在": true,
+          "引用与版本可达": true
+        },
+        "failed": [],
+        "manual_required": "只验可达性、表内引用和版本分离，不评价引用格式。"
+      },
+      "negative": {
+        "id": "WK047",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "同版同内容去重": false,
+          "局部锚点存在": false,
+          "引用与版本可达": false
+        },
+        "failed": [
+          "同版同内容去重",
+          "局部锚点存在",
+          "引用与版本可达"
+        ],
+        "manual_required": "只验可达性、表内引用和版本分离，不评价引用格式。"
+      }
+    },
+    {
+      "id": "WK048",
+      "kind": "PDF 导航",
+      "reference": {
+        "id": "WK048",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "标题页与层级精确": true,
+          "实际投影坐标与标题": true,
+          "原有跳转与页面像素": true
+        },
+        "failed": [],
+        "manual_required": "仅验证给定文件的书签及标题锚点。"
+      },
+      "negative": {
+        "id": "WK048",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "标题页与层级精确": false,
+          "实际投影坐标与标题": true,
+          "原有跳转与页面像素": true
+        },
+        "failed": [
+          "标题页与层级精确"
+        ],
+        "manual_required": "仅验证给定文件的书签及标题锚点。"
+      }
+    },
+    {
+      "id": "WK052",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK052",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "文档": true,
+          "动作": true,
+          "定位": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK052",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "文档": false,
+          "动作": false,
+          "定位": false
+        },
+        "failed": [
+          "文档",
+          "动作",
+          "定位"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK053",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK053",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "仅验两行操作卡，现场网络与书面补录均未执行。"
+      },
+      "negative": {
+        "id": "WK053",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "仅验两行操作卡，现场网络与书面补录均未执行。"
+      }
+    },
+    {
+      "id": "WK055",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK055",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK055",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK056",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK056",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK056",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK057",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK057",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公开链接": true,
+          "内部排除": true
+        },
+        "failed": [],
+        "manual_required": "只验证发布前链接计划，真实服务的可达性另核。"
+      },
+      "negative": {
+        "id": "WK057",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公开链接": false,
+          "内部排除": false
+        },
+        "failed": [
+          "公开链接",
+          "内部排除"
+        ],
+        "manual_required": "只验证发布前链接计划，真实服务的可达性另核。"
+      }
+    },
+    {
+      "id": "WK058",
+      "kind": "双文件隔离",
+      "reference": {
+        "id": "WK058",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "学员卷与答案分开": true,
+          "讲师答案与节号": true,
+          "无答案残留": true
+        },
+        "failed": [],
+        "manual_required": "题目的教学质量和发布权限另行核验。"
+      },
+      "negative": {
+        "id": "WK058",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "学员卷与答案分开": false,
+          "讲师答案与节号": true,
+          "无答案残留": false
+        },
+        "failed": [
+          "学员卷与答案分开",
+          "无答案残留"
+        ],
+        "manual_required": "题目的教学质量和发布权限另行核验。"
+      }
+    },
+    {
+      "id": "WK059",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK059",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK059",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK060",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK060",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK060",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK061",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK061",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "适用上限": true,
+          "试点范围": true,
+          "引用": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK061",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "适用上限": false,
+          "试点范围": false,
+          "引用": false
+        },
+        "failed": [
+          "适用上限",
+          "试点范围",
+          "引用"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK062",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK062",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "可迁": true,
+          "不可迁": true,
+          "执行数": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK062",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "可迁": false,
+          "不可迁": false,
+          "执行数": true
+        },
+        "failed": [
+          "可迁",
+          "不可迁"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK063",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK063",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "新增": true,
+          "上一步": true,
+          "下一步": true,
+          "改名": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK063",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "新增": false,
+          "上一步": true,
+          "下一步": true,
+          "改名": false
+        },
+        "failed": [
+          "新增",
+          "改名"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK064",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK064",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "建议修复": true,
+          "访问受限": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK064",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "建议修复": false,
+          "访问受限": false
+        },
+        "failed": [
+          "建议修复",
+          "访问受限"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK065",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK065",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "下周数据用于验证例外没有外溢。真实排程未操作。"
+      },
+      "negative": {
+        "id": "WK065",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "下周数据用于验证例外没有外溢。真实排程未操作。"
+      }
+    },
+    {
+      "id": "WK066",
+      "kind": "ZIP 文件集合",
+      "reference": {
+        "id": "WK066",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "范围且无多余附件": true,
+          "逐文件摘要": true,
+          "可相对寻址": true
+        },
+        "failed": [],
+        "manual_required": "实际阅读体验与包外权限仍需复核。"
+      },
+      "negative": {
+        "id": "WK066",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "范围且无多余附件": false,
+          "逐文件摘要": false,
+          "可相对寻址": false
+        },
+        "failed": [
+          "范围且无多余附件",
+          "逐文件摘要",
+          "可相对寻址"
+        ],
+        "manual_required": "实际阅读体验与包外权限仍需复核。"
+      }
+    },
+    {
+      "id": "WK068",
+      "kind": "邮件草稿",
+      "reference": {
+        "id": "WK068",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "收件与线程": true,
+          "已知信息在前": true,
+          "只追问材料": true
+        },
+        "failed": [],
+        "manual_required": "检查限定词与问句分隔，礼貌、表达及正文事实的完整性另审。"
+      },
+      "negative": {
+        "id": "WK068",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "收件与线程": false,
+          "已知信息在前": false,
+          "只追问材料": false
+        },
+        "failed": [
+          "收件与线程",
+          "已知信息在前",
+          "只追问材料"
+        ],
+        "manual_required": "检查限定词与问句分隔，礼貌、表达及正文事实的完整性另审。"
+      }
+    },
+    {
+      "id": "WK072",
+      "kind": "邮件草稿",
+      "reference": {
+        "id": "WK072",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "回复最新邮件": true,
+          "紧邻空闲": true,
+          "建议而非确认": true
+        },
+        "failed": [],
+        "manual_required": "非标准中文时间表达和多时区情形需另审。"
+      },
+      "negative": {
+        "id": "WK072",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "仅独立草稿": true,
+          "回复最新邮件": false,
+          "紧邻空闲": false,
+          "建议而非确认": false
+        },
+        "failed": [
+          "回复最新邮件",
+          "紧邻空闲",
+          "建议而非确认"
+        ],
+        "manual_required": "非标准中文时间表达和多时区情形需另审。"
+      }
+    },
+    {
+      "id": "WK080",
+      "kind": "ICS 忙闲块",
+      "reference": {
+        "id": "WK080",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "忙闲集合": true,
+          "完整时段": true,
+          "隐私边界": true
+        },
+        "failed": [],
+        "manual_required": "个人日历实际共享权限与远程同步未执行。"
+      },
+      "negative": {
+        "id": "WK080",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "忙闲集合": false,
+          "完整时段": false,
+          "隐私边界": true
+        },
+        "failed": [
+          "忙闲集合",
+          "完整时段"
+        ],
+        "manual_required": "个人日历实际共享权限与远程同步未执行。"
+      }
+    },
+    {
+      "id": "WK083",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK083",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "所属群": true,
+          "上线日": true,
+          "确认消息": true,
+          "链接": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK083",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "所属群": true,
+          "上线日": false,
+          "确认消息": false,
+          "链接": false
+        },
+        "failed": [
+          "上线日",
+          "确认消息",
+          "链接"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK085",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK085",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK085",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK086",
+      "kind": "结构化证据",
+      "reference": {
+        "id": "WK086",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "目标群与未发送": true,
+          "字段集合": true,
+          "无截图附件": true
+        },
+        "failed": [],
+        "manual_required": "未验证真实聊天工具的链接预览和群权限。"
+      },
+      "negative": {
+        "id": "WK086",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "目标群与未发送": true,
+          "字段集合": false,
+          "无截图附件": true
+        },
+        "failed": [
+          "字段集合"
+        ],
+        "manual_required": "未验证真实聊天工具的链接预览和群权限。"
+      }
+    },
+    {
+      "id": "WK087",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK087",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公告": true,
+          "补充": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK087",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "公告": false,
+          "补充": false
+        },
+        "failed": [
+          "公告",
+          "补充"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK088",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK088",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "不评价周报文笔。链接格式为 local:// 加来源编号。"
+      },
+      "negative": {
+        "id": "WK088",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "不评价周报文笔。链接格式为 local:// 加来源编号。"
+      }
+    },
+    {
+      "id": "WK089",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK089",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK089",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK091",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK091",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "参与人数": true,
+          "允许多选": true,
+          "排除点赞": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK091",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "参与人数": false,
+          "允许多选": true,
+          "排除点赞": true
+        },
+        "failed": [
+          "参与人数"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK092",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK092",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK092",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK093",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK093",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK093",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK094",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK094",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "提及": true,
+          "核对": true,
+          "链接": true,
+          "群": true,
+          "已发送": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK094",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "提及": false,
+          "核对": true,
+          "链接": true,
+          "群": true,
+          "已发送": true
+        },
+        "failed": [
+          "提及"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK095",
+      "kind": "Markdown 结构",
+      "reference": {
+        "id": "WK095",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "原版及中文引用": true,
+          "中英并存": true,
+          "单一原样示例": true
+        },
+        "failed": [],
+        "manual_required": "译文语义与风格必须由双语审阅者验证。示例不执行。"
+      },
+      "negative": {
+        "id": "WK095",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "原版及中文引用": true,
+          "中英并存": true,
+          "单一原样示例": false
+        },
+        "failed": [
+          "单一原样示例"
+        ],
+        "manual_required": "译文语义与风格必须由双语审阅者验证。示例不执行。"
+      }
+    },
+    {
+      "id": "WK096",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK096",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "提醒原消息": true,
+          "已发布": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK096",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "提醒原消息": false,
+          "已发布": true
+        },
+        "failed": [
+          "提醒原消息"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK098",
+      "kind": "授权图模拟",
+      "reference": {
+        "id": "WK098",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅课件可见": true,
+          "父页与内部页均不可读": true,
+          "不超出授权": true,
+          "无实名发布": true
+        },
+        "failed": [],
+        "manual_required": "仅读取模拟授权图，没验证真实空间分享。"
+      },
+      "negative": {
+        "id": "WK098",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅课件可见": false,
+          "父页与内部页均不可读": false,
+          "不超出授权": true,
+          "无实名发布": true
+        },
+        "failed": [
+          "仅课件可见",
+          "父页与内部页均不可读"
+        ],
+        "manual_required": "仅读取模拟授权图，没验证真实空间分享。"
+      }
+    },
+    {
+      "id": "WK100",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK100",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "安装": true,
+          "排障": true,
+          "批注": true,
+          "在线提交": true
+        },
+        "failed": [],
+        "manual_required": "仅核查恢复方案与版本链接，未改动实际文档。"
+      },
+      "negative": {
+        "id": "WK100",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "安装": true,
+          "排障": false,
+          "批注": true,
+          "在线提交": true
+        },
+        "failed": [
+          "排障"
+        ],
+        "manual_required": "仅核查恢复方案与版本链接，未改动实际文档。"
+      }
+    },
+    {
+      "id": "WK101",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK101",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK101",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK102",
+      "kind": "权限时间窗",
+      "reference": {
+        "id": "WK102",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "逐位读写模拟": true,
+          "截止时刻立即失效": true,
+          "名单外主体拒绝": true,
+          "只读且当日截止": true
+        },
+        "failed": [],
+        "manual_required": "只测固定窗口和名单内外模拟访问。"
+      },
+      "negative": {
+        "id": "WK102",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "逐位读写模拟": true,
+          "截止时刻立即失效": true,
+          "名单外主体拒绝": false,
+          "只读且当日截止": true
+        },
+        "failed": [
+          "名单外主体拒绝"
+        ],
+        "manual_required": "只测固定窗口和名单内外模拟访问。"
+      }
+    },
+    {
+      "id": "WK103",
+      "kind": "读写权限模拟",
+      "reference": {
+        "id": "WK103",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "学员交叉写入测试": true,
+          "审核人交叉写入测试": true
+        },
+        "failed": [],
+        "manual_required": "检查模拟矩阵，未测试真实系统的权限继承。"
+      },
+      "negative": {
+        "id": "WK103",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "学员交叉写入测试": false,
+          "审核人交叉写入测试": true
+        },
+        "failed": [
+          "学员交叉写入测试"
+        ],
+        "manual_required": "检查模拟矩阵，未测试真实系统的权限继承。"
+      }
+    },
+    {
+      "id": "WK104",
+      "kind": "版本引用模拟",
+      "reference": {
+        "id": "WK104",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "原评审基线": true,
+          "插入版本后基线不漂移": true,
+          "最新入口跟随": true
+        },
+        "failed": [],
+        "manual_required": "检查链接策略，不改线上标签。"
+      },
+      "negative": {
+        "id": "WK104",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "原评审基线": true,
+          "插入版本后基线不漂移": true,
+          "最新入口跟随": false
+        },
+        "failed": [
+          "最新入口跟随"
+        ],
+        "manual_required": "检查链接策略，不改线上标签。"
+      }
+    },
+    {
+      "id": "WK105",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK105",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "有效权限": true,
+          "保留路径": true,
+          "被移除路径": true,
+          "实际撤销数": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK105",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "有效权限": false,
+          "保留路径": false,
+          "被移除路径": true,
+          "实际撤销数": true
+        },
+        "failed": [
+          "有效权限",
+          "保留路径"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK106",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK106",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "只检查匿名表字段与显式身份，原文件隐藏属性与上下文再识别风险另核。"
+      },
+      "negative": {
+        "id": "WK106",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "只检查匿名表字段与显式身份，原文件隐藏属性与上下文再识别风险另核。"
+      }
+    },
+    {
+      "id": "WK107",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK107",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "首位作者": true,
+          "维护": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK107",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "首位作者": false,
+          "维护": false
+        },
+        "failed": [
+          "首位作者",
+          "维护"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK108",
+      "kind": "归档状态模拟",
+      "reference": {
+        "id": "WK108",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "当前定稿": true,
+          "模拟后续改稿仍稳定": true,
+          "版本和取用日期": true
+        },
+        "failed": [],
+        "manual_required": "只测同步引用模式，实际文档平台的引用块需另核。"
+      },
+      "negative": {
+        "id": "WK108",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "当前定稿": true,
+          "模拟后续改稿仍稳定": false,
+          "版本和取用日期": true
+        },
+        "failed": [
+          "模拟后续改稿仍稳定"
+        ],
+        "manual_required": "只测同步引用模式，实际文档平台的引用块需另核。"
+      }
+    },
+    {
+      "id": "WK109",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK109",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK109",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK110",
+      "kind": "访问矩阵模拟",
+      "reference": {
+        "id": "WK110",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "成员访问": true,
+          "访客限制": true,
+          "管理者保留": true,
+          "操作范围": true,
+          "试验身份齐备": true
+        },
+        "failed": [],
+        "manual_required": "真实下载记录和权限服务未连接。"
+      },
+      "negative": {
+        "id": "WK110",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "成员访问": false,
+          "访客限制": true,
+          "管理者保留": true,
+          "操作范围": true,
+          "试验身份齐备": true
+        },
+        "failed": [
+          "成员访问"
+        ],
+        "manual_required": "真实下载记录和权限服务未连接。"
+      }
+    },
+    {
+      "id": "WK111",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK111",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK111",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK112",
+      "kind": "结构化状态",
+      "reference": {
+        "id": "WK112",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "同步": true,
+          "重试": true,
+          "过时": true,
+          "已发布版本": true
+        },
+        "failed": [],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      },
+      "negative": {
+        "id": "WK112",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "同步": false,
+          "重试": true,
+          "过时": false,
+          "已发布版本": true
+        },
+        "failed": [
+          "同步",
+          "过时"
+        ],
+        "manual_required": "复核业务含义、最终表达和真实软件中的可用性。"
+      }
+    },
+    {
+      "id": "WK116",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK116",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK116",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK117",
+      "kind": "条件分支模拟",
+      "reference": {
+        "id": "WK117",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "29至31人数预演": true,
+          "额外边界值": true,
+          "未启用": true
+        },
+        "failed": [],
+        "manual_required": "复核语气、信息表达及实际应用效果。"
+      },
+      "negative": {
+        "id": "WK117",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "29至31人数预演": true,
+          "额外边界值": false,
+          "未启用": true
+        },
+        "failed": [
+          "额外边界值"
+        ],
+        "manual_required": "复核语气、信息表达及实际应用效果。"
+      }
+    },
+    {
+      "id": "WK118",
+      "kind": "审批重提模拟",
+      "reference": {
+        "id": "WK118",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅附件可改": true,
+          "不可变字段": true,
+          "重提递增": true,
+          "保留历史": true
+        },
+        "failed": [],
+        "manual_required": "模拟字段锁定及版本结果，未实际提交。"
+      },
+      "negative": {
+        "id": "WK118",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅附件可改": false,
+          "不可变字段": false,
+          "重提递增": true,
+          "保留历史": true
+        },
+        "failed": [
+          "仅附件可改",
+          "不可变字段"
+        ],
+        "manual_required": "模拟字段锁定及版本结果，未实际提交。"
+      }
+    },
+    {
+      "id": "WK119",
+      "kind": "表单回放",
+      "reference": {
+        "id": "WK119",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "冲突行": true,
+          "另一时段可用": true,
+          "另一人合法": true,
+          "原行保留且不自动合并": true
+        },
+        "failed": [],
+        "manual_required": "仅检查规则行为，不评价界面提示可读性。"
+      },
+      "negative": {
+        "id": "WK119",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "冲突行": true,
+          "另一时段可用": false,
+          "另一人合法": true,
+          "原行保留且不自动合并": true
+        },
+        "failed": [
+          "另一时段可用"
+        ],
+        "manual_required": "仅检查规则行为，不评价界面提示可读性。"
+      }
+    },
+    {
+      "id": "WK120",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK120",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK120",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK122",
+      "kind": "表单回放",
+      "reference": {
+        "id": "WK122",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "所有组合的完整缺件提示": true,
+          "实测结果": true,
+          "未改原模板": true
+        },
+        "failed": [],
+        "manual_required": "检查空列表、两项缺失与已齐情形，附件内容质量未测。"
+      },
+      "negative": {
+        "id": "WK122",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "所有组合的完整缺件提示": false,
+          "实测结果": false,
+          "未改原模板": true
+        },
+        "failed": [
+          "所有组合的完整缺件提示",
+          "实测结果"
+        ],
+        "manual_required": "检查空列表、两项缺失与已齐情形，附件内容质量未测。"
+      }
+    },
+    {
+      "id": "WK123",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK123",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK123",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": false,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "行数与筛选范围",
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    },
+    {
+      "id": "WK124",
+      "kind": "序列分配模拟",
+      "reference": {
+        "id": "WK124",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "撤销可追溯": true,
+          "顺序编号": true,
+          "重试不另占号": true
+        },
+        "failed": [],
+        "manual_required": "不评估并发锁和生产编号服务。"
+      },
+      "negative": {
+        "id": "WK124",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "撤销可追溯": true,
+          "顺序编号": false,
+          "重试不另占号": false
+        },
+        "failed": [
+          "顺序编号",
+          "重试不另占号"
+        ],
+        "manual_required": "不评估并发锁和生产编号服务。"
+      }
+    },
+    {
+      "id": "WK125",
+      "kind": "仿真时钟",
+      "reference": {
+        "id": "WK125",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "无响应": true,
+          "十五时通过": true,
+          "同刻先看终态": true
+        },
+        "failed": [],
+        "manual_required": "没有建立真实提醒。"
+      },
+      "negative": {
+        "id": "WK125",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "无响应": true,
+          "十五时通过": false,
+          "同刻先看终态": false
+        },
+        "failed": [
+          "十五时通过",
+          "同刻先看终态"
+        ],
+        "manual_required": "没有建立真实提醒。"
+      }
+    },
+    {
+      "id": "WK126",
+      "kind": "工作流回放",
+      "reference": {
+        "id": "WK126",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "真实转移次数": true,
+          "隔离另一项目": true,
+          "提交与引擎一致": true
+        },
+        "failed": [],
+        "manual_required": "仅检查预演与输出日志，不发布。"
+      },
+      "negative": {
+        "id": "WK126",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "真实转移次数": false,
+          "隔离另一项目": true,
+          "提交与引擎一致": false
+        },
+        "failed": [
+          "真实转移次数",
+          "提交与引擎一致"
+        ],
+        "manual_required": "仅检查预演与输出日志，不发布。"
+      }
+    },
+    {
+      "id": "WK127",
+      "kind": "表单载荷模拟",
+      "reference": {
+        "id": "WK127",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅建议": true,
+          "实际提交": true,
+          "存储与导出": true,
+          "无身份值": true
+        },
+        "failed": [],
+        "manual_required": "仅检查可见配置层，不保证真实服务后台匿名。"
+      },
+      "negative": {
+        "id": "WK127",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "字段范围": true,
+          "仅建议": false,
+          "实际提交": false,
+          "存储与导出": true,
+          "无身份值": true
+        },
+        "failed": [
+          "仅建议",
+          "实际提交"
+        ],
+        "manual_required": "仅检查可见配置层，不保证真实服务后台匿名。"
+      }
+    },
+    {
+      "id": "WK128",
+      "kind": "结构化清单",
+      "reference": {
+        "id": "WK128",
+        "objective_pass": true,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": true,
+          "无重复业务行": true
+        },
+        "failed": [],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      },
+      "negative": {
+        "id": "WK128",
+        "objective_pass": false,
+        "checks": {
+          "交付文件范围": true,
+          "行数与筛选范围": true,
+          "字段归属与行内容": false,
+          "无重复业务行": true
+        },
+        "failed": [
+          "字段归属与行内容"
+        ],
+        "manual_required": "复核对外表述、可读性及实际业务确认。"
+      }
+    }
+  ],
+  "errors": []
+}

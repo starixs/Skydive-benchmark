@@ -1,0 +1,4 @@
+job,status,dependency
+unit,failed,none
+integration,skipped,mock_service
+docs,passed,none

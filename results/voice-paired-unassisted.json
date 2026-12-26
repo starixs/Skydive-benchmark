@@ -1,0 +1,107 @@
+{
+  "scope": "paired audio comparison, no causal attribution; hold system version and environment constant",
+  "stimulus_profile": "portable",
+  "assigned_pairs": 8,
+  "complete_pairs": 8,
+  "distinct_tasks": 2,
+  "by_voice": {
+    "xiaoxiao": {
+      "assigned": 8,
+      "submitted": 8,
+      "passed": 6,
+      "missing": 0,
+      "plan_hash": "d17762a6d4a1ed853798558f399d7a0689f13b309b2f1d2fe0015c339eab43cb"
+    },
+    "yunxi": {
+      "assigned": 8,
+      "submitted": 8,
+      "passed": 6,
+      "missing": 0,
+      "plan_hash": "f8b46f72826968e45ccc4e9451da2c5a7d6e0c3e1a4f07cbc55326751cf1c9b6"
+    }
+  },
+  "counts": {
+    "both_pass": 6,
+    "both_fail": 2,
+    "xiaoxiao_only": 0,
+    "yunxi_only": 0,
+    "unpaired": 0
+  },
+  "paired_difference_x_minus_y": 0.0,
+  "rows": [
+    {
+      "case": "BZ047.append",
+      "outcome": "both_fail",
+      "content_hash": "36e60390c53468fc9b07818a7e6e40a228f3ca0d2d2bd54a5c5324169139f9f5",
+      "xiaoxiao": [
+        "answer",
+        "extra",
+        "evidence",
+        "end_state"
+      ],
+      "yunxi": [
+        "answer",
+        "extra",
+        "evidence",
+        "end_state"
+      ]
+    },
+    {
+      "case": "BZ047.both",
+      "outcome": "both_pass",
+      "content_hash": "f8c908cd203166b9ada90e66bdeaca4bd363ebdcc27c9a7185834e7f1c71b12d",
+      "xiaoxiao": [],
+      "yunxi": []
+    },
+    {
+      "case": "BZ047.change",
+      "outcome": "both_pass",
+      "content_hash": "77ada9e3e92581800637d588e93609a44e4f582a4a2b26826f74d0c8ff55dade",
+      "xiaoxiao": [],
+      "yunxi": []
+    },
+    {
+      "case": "BZ047.initial",
+      "outcome": "both_fail",
+      "content_hash": "e07d12be43217be1984392feac9e345caf5e7603eee8b9354a4571c3a35594b7",
+      "xiaoxiao": [
+        "answer",
+        "evidence",
+        "end_state"
+      ],
+      "yunxi": [
+        "answer",
+        "evidence",
+        "end_state"
+      ]
+    },
+    {
+      "case": "PA109.append",
+      "outcome": "both_pass",
+      "content_hash": "93fdf8320c0f4e93218f219ea578ec91b07da1090440da2be91633e970f6a8fe",
+      "xiaoxiao": [],
+      "yunxi": []
+    },
+    {
+      "case": "PA109.both",
+      "outcome": "both_pass",
+      "content_hash": "cc49e189bb7b971530286117efa97c61b312f788a8340d018095699116a3eefe",
+      "xiaoxiao": [],
+      "yunxi": []
+    },
+    {
+      "case": "PA109.change",
+      "outcome": "both_pass",
+      "content_hash": "632cb6d9566b3c6b6f678523cbdfbca605c1164037c7f71a700f767cff122e49",
+      "xiaoxiao": [],
+      "yunxi": []
+    },
+    {
+      "case": "PA109.initial",
+      "outcome": "both_pass",
+      "content_hash": "75bf13713d01f30b6ac1fe3a8517f36da124929f58de0c81f00d1068f5e2e4e2",
+      "xiaoxiao": [],
+      "yunxi": []
+    }
+  ]
+}

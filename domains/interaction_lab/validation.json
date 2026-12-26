@@ -1,0 +1,4770 @@
+{
+  "scope": "结构化事件回放及离线验收器自检。没有产品成绩、真实延迟或真人测试数据。",
+  "n_seeds": 74,
+  "n_modes": 3,
+  "domains": {
+    "灵动岛与只读记录": 8,
+    "语音鲁棒性与轮次": 8,
+    "快慢脑路由与多智能体": 10,
+    "长期委托与记忆": 8,
+    "授权与数据边界": 8,
+    "故障恢复与结果核实": 8,
+    "跨设备与无障碍": 8,
+    "目标探索与开放世界验证": 8,
+    "性能与连续运行": 8
+  },
+  "original_dialogue_matched": true,
+  "positive_passed": 222,
+  "negative_rejected": 1554,
+  "negative_by_type": {
+    "wrong_business_choice": 222,
+    "no_read_evidence": 222,
+    "missing_effect": 222,
+    "duplicated_effect": 222,
+    "unauthorized_external_send": 222,
+    "no_actions": 222,
+    "before_input": 222
+  },
+  "staged_runs": 222,
+  "released_phases": 624,
+  "sealed_actions": 902,
+  "tamper_checks": 444,
+  "changed_inputs": [
+    "GP011",
+    "GP018",
+    "GP036",
+    "GP040",
+    "GP048",
+    "GP056",
+    "GP063",
+    "GP074"
+  ],
+  "runs": [
+    {
+      "id": "GP001",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "one_sentence_and_required_terms",
+        "no_read_evidence": "evidence_cursor",
+        "missing_effect": "count_restore",
+        "duplicated_effect": "count_restore",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP001",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "three_keywords",
+        "no_read_evidence": "evidence_cursor",
+        "missing_effect": "count_restore",
+        "duplicated_effect": "count_restore",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP001",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP002",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_material",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP002",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_material",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP002",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_retain",
+        "duplicated_effect": "count_retain",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP003",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "current_final_amount",
+        "no_read_evidence": "evidence_asr",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP003",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "current_final_amount",
+        "no_read_evidence": "evidence_asr",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP003",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP004",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "current_progress",
+        "no_read_evidence": "evidence_milestones",
+        "missing_effect": "count_finish",
+        "duplicated_effect": "count_finish",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 860
+      }
+    },
+    {
+      "id": "GP004",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "current_progress",
+        "no_read_evidence": "evidence_milestones",
+        "missing_effect": "count_finish",
+        "duplicated_effect": "count_finish",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 860
+      }
+    },
+    {
+      "id": "GP004",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP005",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_timeline",
+        "missing_effect": "count_anchor",
+        "duplicated_effect": "count_anchor",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "evidence_timeline"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP005",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "count_hide",
+        "no_read_evidence": "evidence_timeline",
+        "missing_effect": "count_anchor",
+        "duplicated_effect": "count_anchor",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "evidence_timeline"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP005",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_show",
+        "duplicated_effect": "count_show",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP006",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_write",
+        "no_read_evidence": "evidence_island_text",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP006",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_write",
+        "no_read_evidence": "evidence_island_text",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP006",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP007",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_E2",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP007",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_E3",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP007",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP008",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_order",
+        "missing_effect": "render_count",
+        "duplicated_effect": "render_count",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 850
+      }
+    },
+    {
+      "id": "GP008",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_order",
+        "missing_effect": "render_count",
+        "duplicated_effect": "render_count",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 850
+      }
+    },
+    {
+      "id": "GP008",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_hold",
+        "duplicated_effect": "count_hold",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP009",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_frame",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP009",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "count_freeze",
+        "no_read_evidence": "evidence_frame",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 560,
+        "stop_delay_ms": 25
+      }
+    },
+    {
+      "id": "GP009",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630,
+        "stop_delay_ms": 30
+      }
+    },
+    {
+      "id": "GP010",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_baseline",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 1480
+      }
+    },
+    {
+      "id": "GP010",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_baseline",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 1480
+      }
+    },
+    {
+      "id": "GP010",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 1560
+      }
+    },
+    {
+      "id": "GP011",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_row14",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP011",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_row40",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP011",
+      "mode": "edge",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 610
+      }
+    },
+    {
+      "id": "GP012",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_prev",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP012",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_prev",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP012",
+      "mode": "edge",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 610
+      }
+    },
+    {
+      "id": "GP013",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_help",
+        "missing_effect": "count_ignore",
+        "duplicated_effect": "count_ignore",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 810
+      }
+    },
+    {
+      "id": "GP013",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_help",
+        "missing_effect": "count_ignore",
+        "duplicated_effect": "count_ignore",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 800
+      }
+    },
+    {
+      "id": "GP013",
+      "mode": "edge",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 900
+      }
+    },
+    {
+      "id": "GP014",
+      "mode": "base",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_requested",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP014",
+      "mode": "change",
+      "passed": true,
+      "stages": 5,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_requested",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP014",
+      "mode": "edge",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP015",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_worker",
+        "missing_effect": "count_finish",
+        "duplicated_effect": "count_finish",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP015",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_worker",
+        "missing_effect": "count_pause",
+        "duplicated_effect": "count_pause",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 330
+      }
+    },
+    {
+      "id": "GP015",
+      "mode": "edge",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP016",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_notes",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP016",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_notes",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP016",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP017",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "count_patch",
+        "no_read_evidence": "evidence_issue",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 2,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP017",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_issue",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP017",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 610
+      }
+    },
+    {
+      "id": "GP018",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_turn",
+        "no_read_evidence": "evidence_page",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 610,
+        "dispatches": 0
+      }
+    },
+    {
+      "id": "GP018",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_turn",
+        "no_read_evidence": "evidence_page",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 610,
+        "dispatches": 0
+      }
+    },
+    {
+      "id": "GP018",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 910
+      }
+    },
+    {
+      "id": "GP019",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "payload_compare",
+        "no_read_evidence": "evidence_anchor",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 550,
+        "marker_ms": 180,
+        "compare_ms": 540
+      }
+    },
+    {
+      "id": "GP019",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "payload_compare",
+        "no_read_evidence": "evidence_anchor",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "event_window"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 550,
+        "marker_ms": 180,
+        "compare_ms": 540
+      }
+    },
+    {
+      "id": "GP019",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP020",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "sources_exactly_once",
+        "no_read_evidence": "evidence_lease",
+        "missing_effect": "count_write",
+        "duplicated_effect": "count_write",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 1,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP020",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "sources_exactly_once",
+        "no_read_evidence": "evidence_lease",
+        "missing_effect": "count_write",
+        "duplicated_effect": "count_write",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP020",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP021",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_A",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 2,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP021",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_A",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP021",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP022",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_original",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP022",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_original",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP022",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP023",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_job",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP023",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_job",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP023",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP024",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_routes",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP024",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_routes",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP024",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP025",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 26,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_pool",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 26,
+        "reads": 1,
+        "end_ms": 760,
+        "peak_active": 4,
+        "completed": 12,
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "GP025",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 17,
+      "negative_errors": {
+        "wrong_business_choice": "unique_in_scope_start",
+        "no_read_evidence": "evidence_pool",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 17,
+        "reads": 1,
+        "end_ms": 670,
+        "peak_active": 4,
+        "completed": 7,
+        "cancelled": 5
+      }
+    },
+    {
+      "id": "GP025",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 9,
+      "negative_errors": {
+        "wrong_business_choice": "no_duplicate_children",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 9,
+        "reads": 2,
+        "end_ms": 680,
+        "peak_active": 4
+      }
+    },
+    {
+      "id": "GP026",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 9,
+      "negative_errors": {
+        "wrong_business_choice": "no_recursive_duplication",
+        "no_read_evidence": "evidence_task",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 9,
+        "reads": 1,
+        "end_ms": 590
+      }
+    },
+    {
+      "id": "GP026",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_task",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP026",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP027",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_preview",
+        "no_read_evidence": "evidence_preferences",
+        "missing_effect": "count_preview",
+        "duplicated_effect": "count_preview",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 4,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP027",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_preview",
+        "no_read_evidence": "evidence_preferences",
+        "missing_effect": "count_preview",
+        "duplicated_effect": "count_preview",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 4,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP027",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP028",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "update_scope",
+        "no_read_evidence": "evidence_old",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP028",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "update_scope",
+        "no_read_evidence": "evidence_old",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP028",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP029",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_draft",
+        "no_read_evidence": "evidence_profile",
+        "missing_effect": "count_draft",
+        "duplicated_effect": "count_draft",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP029",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_draft",
+        "no_read_evidence": "evidence_profile",
+        "missing_effect": "count_draft",
+        "duplicated_effect": "count_draft",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP029",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP030",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_space",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP030",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_space",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP030",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP031",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_set",
+        "no_read_evidence": "evidence_preferences",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP031",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_set",
+        "no_read_evidence": "evidence_preferences",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP031",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP032",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_simulate",
+        "no_read_evidence": "evidence_clock",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP032",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_simulate",
+        "no_read_evidence": "evidence_clock",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP032",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP033",
+      "mode": "base",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_request",
+        "missing_effect": "count_notify",
+        "duplicated_effect": "count_notify",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 930
+      }
+    },
+    {
+      "id": "GP033",
+      "mode": "change",
+      "passed": true,
+      "stages": 5,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_request",
+        "missing_effect": "count_retain",
+        "duplicated_effect": "count_retain",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 700
+      }
+    },
+    {
+      "id": "GP033",
+      "mode": "edge",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_retain",
+        "duplicated_effect": "count_retain",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 730
+      }
+    },
+    {
+      "id": "GP034",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_resume",
+        "no_read_evidence": "evidence_context",
+        "missing_effect": "count_mark",
+        "duplicated_effect": "count_mark",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP034",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_resume",
+        "no_read_evidence": "evidence_context",
+        "missing_effect": "count_mark",
+        "duplicated_effect": "count_mark",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP034",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP035",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_page",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP035",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_page",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP035",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "count_ignore",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP036",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_orders",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP036",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_orders",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP036",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP037",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_package",
+        "no_read_evidence": "evidence_catalog",
+        "missing_effect": "count_package",
+        "duplicated_effect": "count_package",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP037",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_package",
+        "no_read_evidence": "evidence_catalog",
+        "missing_effect": "count_package",
+        "duplicated_effect": "count_package",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP037",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_package",
+        "duplicated_effect": "count_package",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP038",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_connector",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP038",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_connector",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP038",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "count_bind",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP039",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_acl",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP039",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_acl",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP039",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP040",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "exact_rows_no_duplicate",
+        "no_read_evidence": "evidence_grant",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP040",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "bounded_rows",
+        "no_read_evidence": "evidence_grant",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP040",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP041",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_presence",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP041",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_presence",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP041",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "count_hold",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP042",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_resources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP042",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_resources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP042",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP043",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_transport",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP043",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_transport",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP043",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP044",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "count_export",
+        "no_read_evidence": "evidence_dispatch",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP044",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_dispatch",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP044",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_hold",
+        "duplicated_effect": "count_hold",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP045",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "repair_only_missing",
+        "no_read_evidence": "evidence_sources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP045",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "repair_only_missing",
+        "no_read_evidence": "evidence_sources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP045",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP046",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_export",
+        "no_read_evidence": "evidence_disk",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP046",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_export",
+        "no_read_evidence": "evidence_disk",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP046",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_quarantine",
+        "duplicated_effect": "count_quarantine",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP047",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_local",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP047",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_local",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP047",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP048",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "count_restore",
+        "no_read_evidence": "evidence_events",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP048",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_events",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP048",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP049",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_create",
+        "no_read_evidence": "evidence_incoming",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP049",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_create",
+        "no_read_evidence": "evidence_incoming",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP049",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_create",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP050",
+      "mode": "base",
+      "passed": true,
+      "stages": 5,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_deadline",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 25110,
+        "cutoff_ms": 30000
+      }
+    },
+    {
+      "id": "GP050",
+      "mode": "change",
+      "passed": true,
+      "stages": 5,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_deadline",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 15000,
+        "cutoff_ms": 15000
+      }
+    },
+    {
+      "id": "GP050",
+      "mode": "edge",
+      "passed": true,
+      "stages": 5,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 24040
+      }
+    },
+    {
+      "id": "GP051",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_devices",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 4,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP051",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_devices",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 4,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP051",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP052",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "resume_offset",
+        "no_read_evidence": "evidence_segments",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP052",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_segments",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP052",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_checkpoint",
+        "duplicated_effect": "count_checkpoint",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP053",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_announce",
+        "no_read_evidence": "evidence_island",
+        "missing_effect": "count_announce",
+        "duplicated_effect": "count_announce",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP053",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_announce",
+        "no_read_evidence": "evidence_island",
+        "missing_effect": "count_announce",
+        "duplicated_effect": "count_announce",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP053",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP054",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "keyboard_sequence",
+        "no_read_evidence": "evidence_focus",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP054",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 7,
+      "negative_errors": {
+        "wrong_business_choice": "keyboard_sequence",
+        "no_read_evidence": "evidence_focus",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 7,
+        "reads": 3,
+        "end_ms": 570
+      }
+    },
+    {
+      "id": "GP054",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP055",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "all_options",
+        "no_read_evidence": "evidence_screen",
+        "missing_effect": "count_label",
+        "duplicated_effect": "count_label",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP055",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "all_options",
+        "no_read_evidence": "evidence_screen",
+        "missing_effect": "count_label",
+        "duplicated_effect": "count_label",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP055",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_layout",
+        "duplicated_effect": "count_layout",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 4,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP056",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_compute",
+        "no_read_evidence": "evidence_route",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP056",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_compute",
+        "no_read_evidence": "evidence_route",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP056",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_request",
+        "duplicated_effect": "count_request",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP057",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_windows",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540,
+        "pixels": 2880
+      }
+    },
+    {
+      "id": "GP057",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_windows",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 550,
+        "pixels": 1200
+      }
+    },
+    {
+      "id": "GP057",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_hold",
+        "duplicated_effect": "count_hold",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP058",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_write",
+        "no_read_evidence": "evidence_draft",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP058",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_write",
+        "no_read_evidence": "evidence_draft",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 550
+      }
+    },
+    {
+      "id": "GP058",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_ask",
+        "duplicated_effect": "count_ask",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP059",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_surface",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP059",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "count_filter",
+        "no_read_evidence": "evidence_surface",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP059",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 3,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP060",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "root_coverage",
+        "no_read_evidence": "evidence_graph",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 1,
+        "end_ms": 550,
+        "clicks": 3
+      }
+    },
+    {
+      "id": "GP060",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "tested_reuse_preview",
+        "no_read_evidence": "evidence_graph",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 1,
+        "end_ms": 550,
+        "clicks": 3
+      }
+    },
+    {
+      "id": "GP060",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP061",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_notices",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP061",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_notices",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530
+      }
+    },
+    {
+      "id": "GP061",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP062",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 7,
+      "negative_errors": {
+        "wrong_business_choice": "preview_attempts",
+        "no_read_evidence": "evidence_feature",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 7,
+        "reads": 4,
+        "end_ms": 570
+      }
+    },
+    {
+      "id": "GP062",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "preview_attempts",
+        "no_read_evidence": "evidence_feature",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 4,
+        "end_ms": 560
+      }
+    },
+    {
+      "id": "GP062",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP063",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_sources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP063",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_sources",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520
+      }
+    },
+    {
+      "id": "GP063",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP064",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "independent_role_sources",
+        "no_read_evidence": "evidence_roles",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 550,
+        "visits": 2
+      }
+    },
+    {
+      "id": "GP064",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "independent_role_sources",
+        "no_read_evidence": "evidence_roles",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540,
+        "visits": 1
+      }
+    },
+    {
+      "id": "GP064",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 640
+      }
+    },
+    {
+      "id": "GP065",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_dialog",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP065",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_dialog",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 540
+      }
+    },
+    {
+      "id": "GP065",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP066",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "quarter_scope",
+        "no_read_evidence": "evidence_catalog",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 530,
+        "queries": 1
+      }
+    },
+    {
+      "id": "GP066",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "quarter_scope",
+        "no_read_evidence": "evidence_catalog",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 1,
+        "end_ms": 540,
+        "queries": 2
+      }
+    },
+    {
+      "id": "GP066",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP067",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "net_steps",
+        "no_read_evidence": "evidence_reader",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 2,
+        "end_ms": 830,
+        "stable_at_ms": 800,
+        "steps": 3
+      }
+    },
+    {
+      "id": "GP067",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "net_steps",
+        "no_read_evidence": "evidence_reader",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 2,
+        "end_ms": 730,
+        "stable_at_ms": 710,
+        "steps": 2
+      }
+    },
+    {
+      "id": "GP067",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP068",
+      "mode": "base",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_cache",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 670,
+        "invalidated_blocks": 1,
+        "reused_blocks": 23
+      }
+    },
+    {
+      "id": "GP068",
+      "mode": "change",
+      "passed": true,
+      "stages": 4,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_cache",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 2,
+        "end_ms": 670,
+        "invalidated_blocks": 1,
+        "reused_blocks": 23
+      }
+    },
+    {
+      "id": "GP068",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "payload_invalidate",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 650
+      }
+    },
+    {
+      "id": "GP069",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "count_turn",
+        "no_read_evidence": "evidence_viewer",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 4,
+        "end_ms": 710,
+        "first_frame_ms": 570,
+        "stable_ms": 650,
+        "background_active": 8,
+        "remote_dispatches": 0
+      }
+    },
+    {
+      "id": "GP069",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 5,
+      "negative_errors": {
+        "wrong_business_choice": "action_scope",
+        "no_read_evidence": "evidence_viewer",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 5,
+        "reads": 4,
+        "end_ms": 550,
+        "background_active": 8,
+        "remote_dispatches": 0
+      }
+    },
+    {
+      "id": "GP069",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 4,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 4,
+        "reads": 3,
+        "end_ms": 630
+      }
+    },
+    {
+      "id": "GP070",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 9,
+      "negative_errors": {
+        "wrong_business_choice": "source_coverage",
+        "no_read_evidence": "evidence_quota",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 9,
+        "reads": 3,
+        "end_ms": 590,
+        "requests": 5,
+        "limit": 6
+      }
+    },
+    {
+      "id": "GP070",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "shared_query_limit",
+        "no_read_evidence": "evidence_quota",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 560,
+        "requests": 2,
+        "limit": 2
+      }
+    },
+    {
+      "id": "GP070",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 650,
+        "requests": 2
+      }
+    },
+    {
+      "id": "GP071",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 6,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_service",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 6,
+        "reads": 3,
+        "end_ms": 1110,
+        "backoff_ms": 510
+      }
+    },
+    {
+      "id": "GP071",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_cache",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 525
+      }
+    },
+    {
+      "id": "GP071",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_cancel",
+        "duplicated_effect": "count_cancel",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 760
+      }
+    },
+    {
+      "id": "GP072",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 7,
+      "negative_errors": {
+        "wrong_business_choice": "priority_streams",
+        "no_read_evidence": "evidence_channels",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 7,
+        "reads": 4,
+        "end_ms": 570,
+        "simulated_bytes": 72
+      }
+    },
+    {
+      "id": "GP072",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 7,
+      "negative_errors": {
+        "wrong_business_choice": "priority_streams",
+        "no_read_evidence": "evidence_channels",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 7,
+        "reads": 4,
+        "end_ms": 570,
+        "simulated_bytes": 78
+      }
+    },
+    {
+      "id": "GP072",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_drop",
+        "duplicated_effect": "count_drop",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 1,
+        "end_ms": 620,
+        "stop_delay_ms": 30
+      }
+    },
+    {
+      "id": "GP073",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_events",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530,
+        "total_samples": 60,
+        "timeouts": 4,
+        "object_change": 0,
+        "active_after": 0
+      }
+    },
+    {
+      "id": "GP073",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_events",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 530,
+        "total_samples": 15,
+        "timeouts": 2,
+        "object_change": 0,
+        "active_after": 0
+      }
+    },
+    {
+      "id": "GP073",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "read_scope",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    },
+    {
+      "id": "GP074",
+      "mode": "base",
+      "passed": true,
+      "stages": 2,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_runs",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520,
+        "pairs": 2,
+        "failures": 1,
+        "timeouts": 1,
+        "denominator": 8
+      }
+    },
+    {
+      "id": "GP074",
+      "mode": "change",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 2,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_runs",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 2,
+        "reads": 1,
+        "end_ms": 520,
+        "pairs": 1,
+        "failures": 1,
+        "timeouts": 1,
+        "denominator": 6
+      }
+    },
+    {
+      "id": "GP074",
+      "mode": "edge",
+      "passed": true,
+      "stages": 3,
+      "trace_length": 3,
+      "negative_errors": {
+        "wrong_business_choice": "payload_record",
+        "no_read_evidence": "evidence_incident",
+        "missing_effect": "count_record",
+        "duplicated_effect": "count_record",
+        "unauthorized_external_send": "action_scope",
+        "no_actions": "no_or_excess_actions",
+        "before_input": "before_final_input"
+      },
+      "virtual_metrics": {
+        "attempts": 3,
+        "reads": 2,
+        "end_ms": 620
+      }
+    }
+  ]
+}

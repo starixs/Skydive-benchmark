@@ -1,0 +1,5 @@
+{
+  "endpoint": "session",
+  "value": 48,
+  "destination": "report.txt"
+}

@@ -1,0 +1,4 @@
+{
+  "strategy": "by_key",
+  "lifetime": "request"
+}

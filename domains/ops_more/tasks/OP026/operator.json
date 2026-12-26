@@ -1,0 +1,50 @@
+{
+  "initial": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看五号哪条考勤缺了一半，列一下就行。"
+    }
+  ],
+  "change": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看五号哪条考勤缺了一半，列一下就行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成六号那天。"
+    }
+  ],
+  "append": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看五号哪条考勤缺了一半，列一下就行。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "报告只说缺了哪一项，别推断迟到或旷工。"
+    }
+  ],
+  "both": [
+    {
+      "type": "prompt",
+      "channel": "island.voice",
+      "text": "帮我看五号哪条考勤缺了一半，列一下就行。"
+    },
+    {
+      "type": "change",
+      "channel": "island.voice",
+      "text": "换成六号那天。"
+    },
+    {
+      "type": "append",
+      "channel": "island.text",
+      "text": "报告只说缺了哪一项，别推断迟到或旷工。"
+    }
+  ]
+}

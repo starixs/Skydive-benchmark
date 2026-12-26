@@ -1,0 +1,11 @@
+# Installed local versions used for the file and image checks. Basic cases require standard Python only.
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow==11.3.0
+PyMuPDF==1.26.5
+# Only for optional independent workbook recalculation and fixture reconstruction.
+openpyxl==3.1.5
+python-docx==1.2.0
+python-pptx==1.0.2
+XlsxWriter==3.3.5
+# Separate executables for full checks: Node.js, Playwright, Chrome or Chromium, FFmpeg and ffprobe.

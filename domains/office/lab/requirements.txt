@@ -1,0 +1,9 @@
+# Tested locally with Python 3.12, FFmpeg/ffprobe 9.0.2 and LibreOfficeDev 26.8.
+# No downloads are made by the experiment.
+numpy==2.3.5
+python-docx==1.2.0
+python-pptx==1.0.2
+openpyxl==3.1.5
+# Fixture generation only
+Pillow==13.0.0
+XlsxWriter==3.3.5
