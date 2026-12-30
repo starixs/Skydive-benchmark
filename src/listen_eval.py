@@ -130,6 +130,23 @@ def recognize(directory, dest, candidate=None):
                     f.flush()
 
 
+def speech_blind_leak_check(rows, gold):
+    """Detect C4 metadata-to-label bijection: accuracy achievable using only context_for() with zero speech."""
+    buckets = {}
+    for r in rows:
+        c = context_for(r)
+        key = (c["speaker"], c["pending"], c["ongoing"], c["closed"])
+        buckets.setdefault(key, []).append(gold[r["id"]]["action"])
+    correct = sum(max(v.count(lbl) for lbl in set(v)) for v in buckets.values())
+    total = len(rows)
+    return dict(
+        speech_blind_correct=correct,
+        total=total,
+        speech_blind_accuracy=round(correct / total, 4) if total else 0.0,
+        bijection_detected=(correct == total and total > 0),
+    )
+
+
 def report(dest, candidate=None):
     gold = read("cases/listen-gold.json")
     if candidate:
@@ -186,8 +203,10 @@ def report(dest, candidate=None):
                     partial_miss=missed("wait"),
                     false_block=missed("continue"),
                 )
+    leak_diag = speech_blind_leak_check(list(it("cases/listen.jsonl")), gold)
     return dict(
-        scope="post-error engineering regression; synthetic speech, known source channel, no product or hardware",
+        scope="legacy_v1 post-error engineering regression (metadata bijection flagged; use bench.py spoken-* for debiased evaluation)",
+        metadata_leak_audit=leak_diag,
         summary=summaries,
         observations=data,
     )

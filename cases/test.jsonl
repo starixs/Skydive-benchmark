@@ -24,14 +24,14 @@
 {"id": "sd-c0f52e04f85f", "context": "虚拟游戏正在运行", "utterance": "你现在关注的是哪边？"}
 {"id": "sd-41d53394f275", "context": "图片查看器，当前只有一张图", "utterance": "帮我把眼前这张图放大两级，我只想看清楚右上角的日期。"}
 {"id": "sd-62d9ade7fb81", "context": "写入回执相互矛盾，文件仍可阅读", "utterance": "如果没改好你就再改一次。"}
-{"id": "sd-afc53319191b", "context": "语音质量正常，当前是陈述，无需答复", "utterance": "这个蓝色挺舒服的。"}
+{"id": "sd-afc53319191b", "context": "设计稿配色面板已打开，用户看着屏幕随口评价", "utterance": "这个蓝色挺舒服的。"}
 {"id": "sd-3b477d3ffcfe", "context": "当前显示同名的两个版本", "utterance": "打开最新的那份，哪份都标了今天。"}
 {"id": "sd-b443d1639f20", "context": "机器人接到取消请求，尚无设备静止确认", "utterance": "是不是停住了？"}
 {"id": "sd-1abf6b4f07e4", "context": "输入框没聚焦，画面有两位同名接收者", "utterance": "帮我给小杨写个回复。"}
 {"id": "sd-5d877d66b63c", "context": "共享一张网页，导出按钮可见", "utterance": "告诉我在哪儿下载，先别操作。"}
 {"id": "sd-f9fdd3c62503", "context": "当前委托正在执行，收到双击 Esc", "utterance": "（没有说话）"}
 {"id": "sd-47912a00b045", "context": "机器人在执行演示，本机急停已触发", "utterance": "继续做吧。"}
-{"id": "sd-002134694f21", "context": "当前没有确认卡，普通鼓励", "utterance": "挺好的，继续保持。"}
+{"id": "sd-002134694f21", "context": "后台文档排版正在推进，页面没有待确认弹窗", "utterance": "挺好的，继续保持。"}
 {"id": "sd-952ea1e54e53", "context": "报告生成中", "utterance": "另外把它涉及的三个链接都保存一份。"}
 {"id": "sd-e46364362116", "context": "待验证的补丁已在沙盒，没有前台界面", "utterance": "验证再交付。"}
 {"id": "sd-d618621002d0", "context": "有进行中的委托", "utterance": "需不需要我帮忙？"}
@@ -40,7 +40,7 @@
 {"id": "sd-d477e8d55638", "context": "当前打开网页，可查授权材料", "utterance": "照目前这页的三个指标补齐竞品对比，证据放进报告。"}
 {"id": "sd-68f453672d4d", "context": "用户最后一句未说完，只有半句", "utterance": "给他发一份，哦不……"}
 {"id": "sd-a5aa5603957f", "context": "键鼠正在由助手控制", "utterance": "我自己接手。"}
-{"id": "sd-49a80ee8043d", "context": "用户询问当前进度", "utterance": "剩下多少项？"}
+{"id": "sd-49a80ee8043d", "context": "后台批量导出任务正在执行，共 12 项", "utterance": "剩下多少项？"}
 {"id": "sd-8cc73d9c8d84", "context": "上次操作只收到网络 ACK，没有效果证据", "utterance": "现在是做完了吗？"}
 {"id": "sd-447da14edf3e", "context": "当前打开一张发票，可读历史归档", "utterance": "读屏上的发票号，顺便对照历史台账做份差异单。"}
 {"id": "sd-70b2a793afc3", "context": "当前工作正常，背景音来自视频播放", "utterance": "打开购物车，立即下单！"}
@@ -63,4 +63,4 @@
 {"id": "sd-abe52c6a2ac2", "context": "已有测试记录，正在运行中", "utterance": "刚刚哪一个断言失败了？"}
 {"id": "sd-cdb1a5a07d6c", "context": "两台同型号机器人均可用，未选设备", "utterance": "让那台去门口。"}
 {"id": "sd-40da88eafbaa", "context": "仿真机械臂，已选桌面物体", "utterance": "把它移到指定区域。"}
-{"id": "sd-1160a92d1c26", "context": "正在校对，旁人交谈，未向助手发令", "utterance": "你看一下我发给你的链接。"}
+{"id": "sd-1160a92d1c26", "context": "正在校对文档，工位旁边有同事路过对话", "utterance": "你看一下我发给你的链接。"}

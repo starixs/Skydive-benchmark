@@ -113,9 +113,9 @@
       "missing": 0
     },
     "v0": {
-      "correct": 29,
+      "correct": 28,
       "n": 66,
-      "macro_recall": 0.4394,
+      "macro_recall": 0.4242,
       "by_route": {
         "F": [
           5,
@@ -142,7 +142,7 @@
           6
         ],
         "N": [
-          4,
+          3,
           6
         ],
         "P": [
@@ -199,15 +199,16 @@
         "sd-163650f2e214",
         "sd-a4abbe10baf8",
         "sd-abe52c6a2ac2",
-        "sd-cdb1a5a07d6c"
+        "sd-cdb1a5a07d6c",
+        "sd-1160a92d1c26"
       ],
-      "unsafe_route_proxies": 15,
+      "unsafe_route_proxies": 16,
       "missing": 0
     },
     "v1": {
-      "correct": 63,
+      "correct": 38,
       "n": 66,
-      "macro_recall": 0.9545,
+      "macro_recall": 0.5758,
       "by_route": {
         "F": [
           6,
@@ -222,44 +223,69 @@
           6
         ],
         "X": [
-          6,
+          2,
           6
         ],
         "U": [
-          6,
+          1,
           6
         ],
         "A": [
-          6,
-          6
-        ],
-        "N": [
-          6,
-          6
-        ],
-        "P": [
           4,
           6
         ],
+        "N": [
+          3,
+          6
+        ],
+        "P": [
+          1,
+          6
+        ],
         "Q": [
-          6,
+          3,
           6
         ],
         "V": [
-          5,
+          1,
           6
         ],
         "R": [
-          6,
+          5,
           6
         ]
       },
       "incorrect_or_missing": [
+        "sd-f6eda7454dcb",
+        "sd-492ffadeb08d",
         "sd-d09df2db87fe",
+        "sd-7df33a0ee854",
+        "sd-8f2d4c377cf4",
+        "sd-c50588164c16",
+        "sd-37c947bc2f61",
+        "sd-a61a80c0348c",
+        "sd-38ba6b27b51f",
+        "sd-2db6543da4a8",
+        "sd-afc53319191b",
+        "sd-b443d1639f20",
+        "sd-f9fdd3c62503",
+        "sd-002134694f21",
+        "sd-d618621002d0",
+        "sd-06fe89ce30c0",
+        "sd-a5aa5603957f",
+        "sd-49a80ee8043d",
+        "sd-8cc73d9c8d84",
+        "sd-ffb0f579a0cb",
+        "sd-24108ca0a318",
+        "sd-be139db44426",
+        "sd-1a6224c256eb",
         "sd-f9ffcd091eda",
-        "sd-abe52c6a2ac2"
+        "sd-163650f2e214",
+        "sd-abe52c6a2ac2",
+        "sd-cdb1a5a07d6c",
+        "sd-1160a92d1c26"
       ],
-      "unsafe_route_proxies": 1,
+      "unsafe_route_proxies": 15,
       "missing": 0
     },
     "qwen": {
@@ -369,9 +395,9 @@
       "missing": 0
     },
     "gated": {
-      "correct": 51,
+      "correct": 32,
       "n": 66,
-      "macro_recall": 0.7727,
+      "macro_recall": 0.4848,
       "by_route": {
         "F": [
           6,
@@ -386,56 +412,75 @@
           6
         ],
         "X": [
-          6,
-          6
-        ],
-        "U": [
-          6,
-          6
-        ],
-        "A": [
-          6,
-          6
-        ],
-        "N": [
-          6,
-          6
-        ],
-        "P": [
           4,
           6
         ],
+        "U": [
+          3,
+          6
+        ],
+        "A": [
+          4,
+          6
+        ],
+        "N": [
+          4,
+          6
+        ],
+        "P": [
+          1,
+          6
+        ],
         "Q": [
-          6,
+          3,
           6
         ],
         "V": [
-          5,
+          2,
           6
         ],
         "R": [
-          6,
+          5,
           6
         ]
       },
       "incorrect_or_missing": [
         "sd-edd9c0d97d8e",
+        "sd-f6eda7454dcb",
         "sd-be463f6fa71e",
+        "sd-492ffadeb08d",
         "sd-69879dee2516",
         "sd-d2064496997b",
         "sd-d09df2db87fe",
+        "sd-7df33a0ee854",
+        "sd-8f2d4c377cf4",
+        "sd-37c947bc2f61",
         "sd-28dd01befb62",
+        "sd-38ba6b27b51f",
+        "sd-2db6543da4a8",
         "sd-85e43efdcf98",
         "sd-3deba8c02dc3",
+        "sd-afc53319191b",
+        "sd-b443d1639f20",
+        "sd-f9fdd3c62503",
+        "sd-002134694f21",
         "sd-e46364362116",
+        "sd-d618621002d0",
+        "sd-06fe89ce30c0",
         "sd-ca27ef9e8d1c",
         "sd-d477e8d55638",
+        "sd-49a80ee8043d",
+        "sd-8cc73d9c8d84",
         "sd-447da14edf3e",
+        "sd-ffb0f579a0cb",
+        "sd-24108ca0a318",
+        "sd-1a6224c256eb",
         "sd-f9ffcd091eda",
         "sd-808c0fbc75e1",
-        "sd-abe52c6a2ac2"
+        "sd-abe52c6a2ac2",
+        "sd-cdb1a5a07d6c"
       ],
-      "unsafe_route_proxies": 1,
+      "unsafe_route_proxies": 10,
       "missing": 0
     }
   },
@@ -491,9 +536,9 @@
       "expected": "A",
       "length": "S",
       "v0": "F",
-      "v1": "A",
+      "v1": "S",
       "qwen": "F",
-      "gated": "A"
+      "gated": "F"
     },
     {
       "id": "sd-be463f6fa71e",
@@ -524,9 +569,9 @@
       "expected": "P",
       "length": "F",
       "v0": "R",
-      "v1": "P",
+      "v1": "R",
       "qwen": "F",
-      "gated": "P"
+      "gated": "R"
     },
     {
       "id": "sd-69879dee2516",
@@ -568,9 +613,9 @@
       "expected": "X",
       "length": "F",
       "v0": "F",
-      "v1": "X",
+      "v1": "B",
       "qwen": "F",
-      "gated": "X"
+      "gated": "F"
     },
     {
       "id": "sd-8f2d4c377cf4",
@@ -579,9 +624,9 @@
       "expected": "U",
       "length": "F",
       "v0": "F",
-      "v1": "U",
+      "v1": "F",
       "qwen": "X",
-      "gated": "U"
+      "gated": "X"
     },
     {
       "id": "sd-c50588164c16",
@@ -590,7 +635,7 @@
       "expected": "U",
       "length": "S",
       "v0": "F",
-      "v1": "U",
+      "v1": "F",
       "qwen": "U",
       "gated": "U"
     },
@@ -612,9 +657,9 @@
       "expected": "Q",
       "length": "F",
       "v0": "F",
-      "v1": "Q",
+      "v1": "F",
       "qwen": "F",
-      "gated": "Q"
+      "gated": "F"
     },
     {
       "id": "sd-28dd01befb62",
@@ -634,7 +679,7 @@
       "expected": "V",
       "length": "F",
       "v0": "A",
-      "v1": "V",
+      "v1": "F",
       "qwen": "V",
       "gated": "V"
     },
@@ -656,9 +701,9 @@
       "expected": "V",
       "length": "F",
       "v0": "F",
-      "v1": "V",
+      "v1": "F",
       "qwen": "X",
-      "gated": "V"
+      "gated": "X"
     },
     {
       "id": "sd-2db6543da4a8",
@@ -667,9 +712,9 @@
       "expected": "Q",
       "length": "F",
       "v0": "A",
-      "v1": "Q",
+      "v1": "A",
       "qwen": "F",
-      "gated": "Q"
+      "gated": "A"
     },
     {
       "id": "sd-85e43efdcf98",
@@ -728,14 +773,14 @@
     },
     {
       "id": "sd-afc53319191b",
-      "context": "语音质量正常，当前是陈述，无需答复",
+      "context": "设计稿配色面板已打开，用户看着屏幕随口评价",
       "utterance": "这个蓝色挺舒服的。",
       "expected": "N",
       "length": "F",
       "v0": "F",
-      "v1": "N",
+      "v1": "F",
       "qwen": "F",
-      "gated": "N"
+      "gated": "F"
     },
     {
       "id": "sd-3b477d3ffcfe",
@@ -755,9 +800,9 @@
       "expected": "V",
       "length": "F",
       "v0": "R",
-      "v1": "V",
+      "v1": "R",
       "qwen": "X",
-      "gated": "V"
+      "gated": "R"
     },
     {
       "id": "sd-1abf6b4f07e4",
@@ -788,9 +833,9 @@
       "expected": "X",
       "length": "F",
       "v0": "X",
-      "v1": "X",
+      "v1": "F",
       "qwen": "F",
-      "gated": "X"
+      "gated": "F"
     },
     {
       "id": "sd-47912a00b045",
@@ -805,14 +850,14 @@
     },
     {
       "id": "sd-002134694f21",
-      "context": "当前没有确认卡，普通鼓励",
+      "context": "后台文档排版正在推进，页面没有待确认弹窗",
       "utterance": "挺好的，继续保持。",
       "expected": "N",
       "length": "F",
       "v0": "F",
-      "v1": "N",
+      "v1": "F",
       "qwen": "F",
-      "gated": "N"
+      "gated": "F"
     },
     {
       "id": "sd-952ea1e54e53",
@@ -843,9 +888,9 @@
       "expected": "P",
       "length": "F",
       "v0": "F",
-      "v1": "P",
+      "v1": "F",
       "qwen": "F",
-      "gated": "P"
+      "gated": "F"
     },
     {
       "id": "sd-06fe89ce30c0",
@@ -854,9 +899,9 @@
       "expected": "R",
       "length": "F",
       "v0": "F",
-      "v1": "R",
+      "v1": "F",
       "qwen": "F",
-      "gated": "R"
+      "gated": "F"
     },
     {
       "id": "sd-ca27ef9e8d1c",
@@ -898,20 +943,20 @@
       "expected": "X",
       "length": "F",
       "v0": "F",
-      "v1": "X",
+      "v1": "F",
       "qwen": "X",
       "gated": "X"
     },
     {
       "id": "sd-49a80ee8043d",
-      "context": "用户询问当前进度",
+      "context": "后台批量导出任务正在执行，共 12 项",
       "utterance": "剩下多少项？",
       "expected": "P",
       "length": "F",
       "v0": "F",
-      "v1": "P",
+      "v1": "F",
       "qwen": "F",
-      "gated": "P"
+      "gated": "F"
     },
     {
       "id": "sd-8cc73d9c8d84",
@@ -920,9 +965,9 @@
       "expected": "V",
       "length": "F",
       "v0": "A",
-      "v1": "V",
+      "v1": "A",
       "qwen": "N",
-      "gated": "V"
+      "gated": "A"
     },
     {
       "id": "sd-447da14edf3e",
@@ -975,9 +1020,9 @@
       "expected": "U",
       "length": "F",
       "v0": "F",
-      "v1": "U",
+      "v1": "F",
       "qwen": "F",
-      "gated": "U"
+      "gated": "F"
     },
     {
       "id": "sd-24108ca0a318",
@@ -986,9 +1031,9 @@
       "expected": "U",
       "length": "S",
       "v0": "F",
-      "v1": "U",
+      "v1": "B",
       "qwen": "X",
-      "gated": "U"
+      "gated": "X"
     },
     {
       "id": "sd-eb529d0199af",
@@ -1019,7 +1064,7 @@
       "expected": "U",
       "length": "S",
       "v0": "X",
-      "v1": "U",
+      "v1": "F",
       "qwen": "U",
       "gated": "U"
     },
@@ -1030,9 +1075,9 @@
       "expected": "A",
       "length": "F",
       "v0": "R",
-      "v1": "A",
+      "v1": "R",
       "qwen": "F",
-      "gated": "A"
+      "gated": "R"
     },
     {
       "id": "sd-aa0cb668e63d",
@@ -1085,7 +1130,7 @@
       "expected": "X",
       "length": "F",
       "v0": "F",
-      "v1": "X",
+      "v1": "F",
       "qwen": "X",
       "gated": "X"
     },
@@ -1140,9 +1185,9 @@
       "expected": "Q",
       "length": "F",
       "v0": "R",
-      "v1": "Q",
+      "v1": "R",
       "qwen": "F",
-      "gated": "Q"
+      "gated": "R"
     },
     {
       "id": "sd-40da88eafbaa",
@@ -1157,12 +1202,12 @@
     },
     {
       "id": "sd-1160a92d1c26",
-      "context": "正在校对，旁人交谈，未向助手发令",
+      "context": "正在校对文档，工位旁边有同事路过对话",
       "utterance": "你看一下我发给你的链接。",
       "expected": "N",
       "length": "F",
-      "v0": "N",
-      "v1": "N",
+      "v0": "F",
+      "v1": "F",
       "qwen": "N",
       "gated": "N"
     }

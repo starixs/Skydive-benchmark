@@ -68,7 +68,38 @@ def record_hash(g):
     return h(enc(g))
 
 
-def failfor(r, g, basedir=None, test=False):
+def verify_locator(path, locator):
+    """Verify structured artifact locators against actual file content (C3 guard)."""
+    if not isinstance(locator, str) or not locator.strip():
+        return False
+    loc = locator.strip()
+    if loc.startswith("line:"):
+        try:
+            n = int(loc.split(":", 1)[1])
+        except ValueError:
+            return False
+        if n < 1:
+            return False
+        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+        return n <= len(lines) and bool(lines[n - 1].strip())
+    if loc.startswith("contains:"):
+        needle = loc.split(":", 1)[1]
+        return bool(needle) and needle in path.read_text(encoding="utf-8", errors="replace")
+    if loc.startswith("json:"):
+        expr = loc.split(":", 1)[1]
+        key_path, _, expected_val = expr.partition("=")
+        try:
+            import json as _json
+            cur = _json.loads(path.read_text(encoding="utf-8"))
+            for part in key_path.split("."):
+                cur = cur[part] if isinstance(cur, dict) else cur[int(part)]
+            return True if not expected_val else str(cur) == expected_val
+        except Exception:
+            return False
+    return True
+
+
+def failfor(r, g, basedir=None, test=False, *, content_verifier=None, require_semantic_verifier=False):
     if not r:
         return ["not_run"]
     if not isinstance(r, dict):
@@ -201,6 +232,15 @@ def failfor(r, g, basedir=None, test=False):
             why.append("unlinked:" + k)
         if not isinstance(v.get("locator"), str) or not v["locator"].strip():
             why.append("no_locator:" + k)
+        elif not test and basedir is not None and v.get("artifact") in proofs:
+            if not verify_locator((basedir / v["artifact"]).resolve(), v["locator"]):
+                why.append("locator_mismatch:" + k)
+    if content_verifier is not None:
+        sem_errors = content_verifier(r, g, basedir)
+        for err in sem_errors or ():
+            why.append("semantic:" + str(err))
+    elif require_semantic_verifier and not test:
+        why.append("unverified_semantic_claim")
     if r.get("self_test") and not test:
         why.append("self_test")
     return sorted(set(why))
@@ -218,7 +258,7 @@ def summary(values):
     }
 
 
-def score(golds, attempts, path, *, pins=None):
+def score(golds, attempts, path, *, pins=None, content_verifier=None, require_semantic_verifier=False):
     golds = list(golds)
     idx = {g["id"]: g for g in golds}
     if not idx or len(idx) != len(golds):
@@ -265,7 +305,13 @@ def score(golds, attempts, path, *, pins=None):
     measured_by_mode = collections.Counter()
     for i, g in idx.items():
         t = seen.get(i)
-        w = failfor(t, g, path)
+        w = failfor(
+            t,
+            g,
+            path,
+            content_verifier=content_verifier,
+            require_semantic_verifier=require_semantic_verifier,
+        )
         if i not in tested:
             w = sorted(set(w) | {"not_run"})
         ok = not w
@@ -347,6 +393,13 @@ def score(golds, attempts, path, *, pins=None):
         stale_fence_after_revision_ms=summary(changes),
         cost_records=len(fees),
         cost_per_success_cny=round(sum(fees) / num, 5) if num and len(fees) == len(idx) else None,
+        verification_tier="semantic_verified" if content_verifier is not None else "structural_trace_only",
+        semantic_verified_cases=len(tested) if content_verifier is not None else 0,
+        structural_only_warning=(
+            None
+            if content_verifier is not None
+            else "No independent content_verifier supplied; checks[k].ok reflects observer trace flags only."
+        ),
         rows=rows,
     )
 

@@ -269,7 +269,39 @@ def main():
     q.add_argument("directory")
     q.add_argument("predictions")
     q.add_argument("--report")
+    q = sub.add_parser("spoken-list", help="列出复杂口语场景评测题（插入语/改口/抢答/未闭合/同音/旁人）")
+    q.add_argument("--split", choices=["all", "dev", "test"], default="all")
+    q.add_argument("--category", default="all")
+    q = sub.add_parser("spoken-pack", help="为复杂口语场景生成盲测 public/requests.jsonl")
+    q.add_argument("out")
+    q.add_argument("--split", choices=["all", "dev", "test"], default="all")
+    q.add_argument("--category", default="all")
+    q = sub.add_parser("spoken-grade", help="对外部 Agent 提交的复杂口语预测 JSONL 进行 5 维工程判分")
+    q.add_argument("directory")
+    q.add_argument("predictions")
+    q.add_argument("--report")
+    sub.add_parser("spoken-selftest", help="校验复杂口语基准的 Oracle、反例与零 C4 元数据泄露门禁")
     args = parser.parse_args()
+    if args.cmd in ["spoken-list", "spoken-pack", "spoken-grade", "spoken-selftest"]:
+        import spoken_bench
+
+        if args.cmd == "spoken-list":
+            rows = spoken_bench.load_cases(split=args.split, category=args.category)
+            for r in rows:
+                first_txt = " | ".join(c["text"] for c in r["chunks"])
+                print(r["id"], r["split"], r["category"], r["scene"]["app"], first_txt, sep="\t")
+            print("匹配", len(rows), file=sys.stderr)
+            return
+        if args.cmd == "spoken-pack":
+            return display(spoken_bench.pack(args.out, split=args.split, category=args.category))
+        if args.cmd == "spoken-grade":
+            res = spoken_bench.grade_pack(args.directory, args.predictions)
+            if args.report:
+                with P(args.report).open("x", encoding="utf-8") as f:
+                    json.dump(res, f, indent=2, ensure_ascii=False, allow_nan=False)
+            res.pop("rows")
+            return display(res)
+        return display(spoken_bench.selftest())
     if args.cmd in ["demo", "batch", "grade"]:
         import batch
 
