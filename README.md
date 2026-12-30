@@ -11,7 +11,7 @@ python3 -B tools/serve.py
 
 第一条会跑完两道小任务的 8 种输入，检查 4 次故意忽略改口的错误及 1 次漏交。预期输出 `"ok": true`。这是接口自检。第二条仅在本机启动只读浏览器，打开终端打印的地址。按 Ctrl+C 退出。也可直接双击 [index.html](index.html) 浏览、试听、按来源筛题。GitHub 网页只显示 HTML 源码，交互请在本地查看。
 
-[离线出题](docs/出题.html) · [双声校听](docs/双声校听.html) · [入门和接口](docs/运行与判分.md) · [中文任务总表](catalog/中文任务总表.csv) · [原始四方向](domains/legacy_lab/README.md) · [基准接入与许可](docs/公开基准与原题.md) · [已测结果](docs/实验结果.md) · [分层与授权](docs/授权与材料.md) · [覆盖缺口](docs/缺口与回归优先级.md) · [如何加题](docs/新增任务.md)
+[离线出题](docs/出题.html) · [双声校听](docs/双声校听.html) · [复杂口语工程评测](docs/复杂口语工程评测规范.md) · [入门和接口](docs/运行与判分.md) · [中文任务总表](catalog/中文任务总表.csv) · [原始四方向](domains/legacy_lab/README.md) · [基准接入与许可](docs/公开基准与原题.md) · [已测结果](docs/实验结果.md) · [分层与授权](docs/授权与材料.md) · [覆盖缺口](docs/缺口与回归优先级.md) · [如何加题](docs/新增任务.md)
 
 [执行与验收矩阵](catalog/执行与验收矩阵.csv)逐题给出实验入口、可核验范围、音频命令和进入对应工作区的命令。[领域覆盖表](catalog/领域覆盖.csv)可按业务域查看两种声线、题型和评测分区。
 

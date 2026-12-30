@@ -10,7 +10,7 @@ sys.path.insert(0,str(ROOT))
 from scenes import SEEDS,MODES
 from reference import example
 from controls import challenges
-from lab import pretty,lines,put,run,replay,build,public
+from lab import pretty,lines,put,run,replay,build,public,prep,observe_staged,advance_staged,score_staged
 from world import simulate
 from judge import grade
 
@@ -61,6 +61,38 @@ def disk_test():
             checks.append({"seed":k,"altered":f,"initial_pass":v["ok"]and same["ok"],"tamper_detected":not compare["ok"] and compare["changed_files"]==[f]})
     return checks
 
+def staged_isolation_test():
+    """Verify staged prepare/observe/advance/score never leaks hold_code or future events into public/."""
+    checks=[]
+    with tempfile.TemporaryDirectory(prefix="staged-",dir=ROOT)as d:
+        for k,m in [("RB001","edge"),("RB054","edge"),("RB078","changed")]:
+            folder=Path(d)/f"{k}-{m}"
+            prep(k,m,folder)
+            pub_files=set(p.name for p in (folder/"public").iterdir())
+            scene0=json.loads((folder/"public"/"scene.json").read_text(encoding="utf-8"))
+            no_hold_leak="hold_code" not in scene0
+            no_future_events=all(int(e[0])<=scene0["current_tick"] for e in scene0["events"])
+            no_future_msgs=all(int(msg[0])<=scene0["current_tick"] for msg in scene0["messages"])
+            # Advance to final phase, submit reference plan, and verify score passes.
+            while not json.loads((folder/"public"/"scene.json").read_text(encoding="utf-8"))["final_phase"]:
+                advance_staged(folder)
+            (folder/"public"/"plan.json").write_text(pretty(example(k,m)),encoding="utf-8")
+            scored=score_staged(folder)
+            # Tampering with public/scene.json must be rejected.
+            (folder/"public"/"scene.json").write_text(pretty({"tampered":True}),encoding="utf-8")
+            tamper_blocked=False
+            try:
+                score_staged(folder)
+            except ValueError:
+                tamper_blocked=True
+            checks.append({
+                "seed":k,"mode":m,"public_files":sorted(pub_files),
+                "no_hold_leak":no_hold_leak,"no_future_events":no_future_events,
+                "no_future_msgs":no_future_msgs,"staged_pass":scored["ok"],
+                "tamper_blocked":tamper_blocked,
+            })
+    return checks
+
 def main():
     if len(sys.argv)>1:
         if len(sys.argv)!=3 or sys.argv[1]!="export":raise SystemExit("仅支持 export 新目录")
@@ -89,17 +121,19 @@ def main():
     if [(item["seed"],item["mode"],item["probe"],item["plan"]) for item in controls]!=challenges():raise ValueError("对照计划有差异")
     for case in controls:
         test(case["seed"],case["mode"],case["probe"],"specific",case["plan"],False)
-    alternate=alternate_test();disk=disk_test()
+    alternate=alternate_test();disk=disk_test();staged=staged_isolation_test()
     summary={"scope":"offline deterministic simulator self-check","product_runs":0,"physical_trials":0,"seeds":len(SEEDS),
         "binding":bindings,"domains":dict(Counter(t["domain"] for t in SEEDS.values())),"modes":list(MODES),
         "scenarios":len(SEEDS)*len(MODES),"selfcheck_rows":len(rows),"matched":sum(r["matched"]for r in rows),
         "reference_status":dict(pass_counts),"rejected_negatives_by_type":dict(Counter(r["group"] for r in rows if not r["expected"]and r["matched"])),
         "specific_ids_covered":len(set(x["seed"]for x in controls)),"errors":[r for r in rows if not r["matched"]],
         "additional_equivalent_plans":len(alternate),"alternative_passes":sum(x["accepted"]for x in alternate),
-        "disk_replays":len(disk),"tamper_detected":sum(x["initial_pass"]and x["tamper_detected"] for x in disk)}
+        "disk_replays":len(disk),"tamper_detected":sum(x["initial_pass"]and x["tamper_detected"] for x in disk),
+        "staged_isolation_checks":len(staged),
+        "staged_isolation_passed":sum(x["no_hold_leak"] and x["no_future_events"] and x["no_future_msgs"] and x["staged_pass"] and x["tamper_blocked"] for x in staged)}
     (ROOT/"checks.jsonl").write_text(lines(rows),encoding="utf-8")
     (ROOT/"results.json").write_text(pretty(summary),encoding="utf-8")
-    (ROOT/"robustness.json").write_text(pretty({"alternate_plans":alternate,"disk":disk}),encoding="utf-8")
+    (ROOT/"robustness.json").write_text(pretty({"alternate_plans":alternate,"disk":disk,"staged_isolation":staged}),encoding="utf-8")
     print(pretty(summary),end="")
-    if summary["errors"] or summary["alternative_passes"]!=len(alternate) or summary["tamper_detected"]!=len(disk):raise SystemExit(1)
+    if summary["errors"] or summary["alternative_passes"]!=len(alternate) or summary["tamper_detected"]!=len(disk) or summary["staged_isolation_passed"]!=len(staged):raise SystemExit(1)
 if __name__=="__main__":main()

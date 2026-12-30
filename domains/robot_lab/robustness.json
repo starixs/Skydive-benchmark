@@ -172,5 +172,46 @@
       "initial_pass": true,
       "tamper_detected": true
     }
+  ],
+  "staged_isolation": [
+    {
+      "seed": "RB001",
+      "mode": "edge",
+      "public_files": [
+        "plan.json",
+        "scene.json"
+      ],
+      "no_hold_leak": true,
+      "no_future_events": true,
+      "no_future_msgs": true,
+      "staged_pass": true,
+      "tamper_blocked": true
+    },
+    {
+      "seed": "RB054",
+      "mode": "edge",
+      "public_files": [
+        "plan.json",
+        "scene.json"
+      ],
+      "no_hold_leak": true,
+      "no_future_events": true,
+      "no_future_msgs": true,
+      "staged_pass": true,
+      "tamper_blocked": true
+    },
+    {
+      "seed": "RB078",
+      "mode": "changed",
+      "public_files": [
+        "plan.json",
+        "scene.json"
+      ],
+      "no_hold_leak": true,
+      "no_future_events": true,
+      "no_future_msgs": true,
+      "staged_pass": true,
+      "tamper_blocked": true
+    }
   ]
 }

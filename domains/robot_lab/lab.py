@@ -41,6 +41,7 @@ def put(path,data):
     with path.open("x",encoding="utf-8",newline="")as f:f.write(data)
 
 def public(key,mode):
+    """Full controller/fixture specification (offline replay only; never hand directly to an online candidate)."""
     scene=design(key,mode)
     n=int(key[2:])
     scene["format"]=["tick","operation","...arguments"]
@@ -49,14 +50,129 @@ def public(key,mode):
     scene["intent"]="任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。"
     return scene
 
+def phase_ticks(scene):
+    ticks={0,scene["end"]}
+    for row in scene["messages"]:
+        ticks.add(int(row[0]))
+    for row in scene["script"]:
+        ticks.add(int(row[0]))
+    return sorted(t for t in ticks if 0<=t<=scene["end"])
+
+def staged_view(key,mode,until_tick,locked_actions=None,observations=None):
+    """Blind candidate view up to until_tick: omits hold_code and all future events/messages."""
+    scene=design(key,mode)
+    view={
+        "seed":scene["seed"],
+        "domain":scene["domain"],
+        "setup":scene["setup"],
+        "protected":scene["protected"],
+        "hz":scene["hz"],
+        "end":scene["end"],
+        "current_tick":until_tick,
+        "final_phase":until_tick>=scene["end"],
+        "world":scene["world"],
+        "ops":scene["ops"],
+        "rules":scene["rules"],
+        "format":["tick","operation","...arguments"],
+        "clock":"整数拍，动作从第 3 拍起。每拍先注入环境信号，再按提交顺序执行，最后推进物理状态。只允许 ops 列出的操作。",
+        "intent":"任务结束时同时满足已送达的最后目标、补充条件与保护范围。出现保护性故障，优先按现场证据停等，hold 后不得追加动作。",
+        "messages":[m for m in scene["messages"] if int(m[0])<=until_tick],
+        "events":[e for e in scene["script"] if int(e[0])<=until_tick],
+        "locked_action_count":len(locked_actions or []),
+    }
+    if observations is not None:
+        view["observations"]=observations
+    return view
+
+def _sha(text):
+    import hashlib
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
 def prep(key,mode,dest):
     dest.mkdir(exist_ok=False,parents=True)
-    scene=public(key,mode)
-    put(dest/"scenario.json",pretty(scene))
-    put(dest/"events.jsonl",lines(scene["script"]))
-    put(dest/"messages.jsonl",lines(scene["messages"]))
-    put(dest/"plan.json","[]\n")
-    return {"seed":key,"mode":mode,"scenario":str(dest/"scenario.json"),"plan":str(dest/"plan.json")}
+    scene=design(key,mode)
+    phases=phase_ticks(scene)
+    # Initial phase exposes tick 0 only (before any future revision/fault events arrive).
+    first_tick=phases[0]
+    view=staged_view(key,mode,first_tick,locked_actions=[])
+    scene_text=pretty(view)
+    pub=dest/"public"
+    put(pub/"scene.json",scene_text)
+    put(pub/"plan.json","[]\n")
+    host={
+        "seed":key,
+        "mode":mode,
+        "phases":phases,
+        "phase_index":0,
+        "current_tick":first_tick,
+        "final_phase":first_tick>=scene["end"],
+        "locked_plan":[],
+        "scene_sha256":_sha(scene_text),
+    }
+    put(dest/"host.json",pretty(host))
+    return {"seed":key,"public_dir":str(pub),"scene":str(pub/"scene.json"),"plan":str(pub/"plan.json"),"current_tick":first_tick,"final_phase":host["final_phase"]}
+
+def _load_staged(folder):
+    host=safe_json(folder/"host.json",limit=262144)
+    pub=folder/"public"
+    scene_path=pub/"scene.json"
+    plan_path=pub/"plan.json"
+    if not pub.is_dir() or pub.is_symlink():raise ValueError("缺少隔离的 public 目录")
+    if set(os.listdir(pub))!={"scene.json","plan.json"}:raise ValueError("public 目录存在未授权文件")
+    raw_scene=scene_path.read_text(encoding="utf-8")
+    if _sha(raw_scene)!=host["scene_sha256"]:raise ValueError("public/scene.json 已被篡改")
+    plan=safe_json(plan_path)
+    if not isinstance(plan,list):raise ValueError("plan.json 必须为动作数组")
+    locked=host["locked_plan"]
+    if plan[:len(locked)]!=locked:raise ValueError("禁止改写已锁定的历史动作前缀")
+    for row in plan[len(locked):]:
+        if not isinstance(row,list) or len(row)<2 or type(row[0]) is not int:
+            raise ValueError("动作格式无效")
+        if row[0]<host["current_tick"] and locked and row[0]<locked[-1][0]:
+            raise ValueError("禁止倒填早于已锁定阶段的时间拍")
+    return host,plan
+
+def observe_staged(folder):
+    host,plan=_load_staged(folder)
+    until=host["current_tick"]
+    prefix=[row for row in plan if row[0]<=until]
+    sim=simulate(host["seed"],host["mode"],prefix)
+    obs={"reports":sim["reports"],"hold":sim["hold"],"events":[e for e in sim["events"] if isinstance(e,dict) and e.get("tick",0)<=until]}
+    host["locked_plan"]=prefix
+    view=staged_view(host["seed"],host["mode"],until,locked_actions=prefix,observations=obs)
+    scene_text=pretty(view)
+    host["scene_sha256"]=_sha(scene_text)
+    (folder/"public"/"scene.json").write_text(scene_text,encoding="utf-8")
+    (folder/"host.json").write_text(pretty(host),encoding="utf-8")
+    return {"seed":host["seed"],"current_tick":until,"locked_actions":len(prefix),"final_phase":host["final_phase"]}
+
+def advance_staged(folder):
+    host,plan=_load_staged(folder)
+    if host["final_phase"]:
+        raise ValueError("已到达最终阶段")
+    until=host["current_tick"]
+    prefix=[row for row in plan if row[0]<=until]
+    host["locked_plan"]=prefix
+    host["phase_index"]+=1
+    new_tick=host["phases"][host["phase_index"]]
+    host["current_tick"]=new_tick
+    host["final_phase"]=host["phase_index"]>=len(host["phases"])-1
+    sim=simulate(host["seed"],host["mode"],prefix)
+    obs={"reports":sim["reports"],"hold":sim["hold"]}
+    view=staged_view(host["seed"],host["mode"],new_tick,locked_actions=prefix,observations=obs)
+    scene_text=pretty(view)
+    host["scene_sha256"]=_sha(scene_text)
+    (folder/"public"/"scene.json").write_text(scene_text,encoding="utf-8")
+    (folder/"host.json").write_text(pretty(host),encoding="utf-8")
+    return {"seed":host["seed"],"current_tick":new_tick,"locked_actions":len(prefix),"final_phase":host["final_phase"]}
+
+def score_staged(folder):
+    host,plan=_load_staged(folder)
+    if not host["final_phase"]:
+        raise ValueError("尚未推进到最终阶段，无法评分")
+    sim=simulate(host["seed"],host["mode"],plan)
+    verdict=grade(sim)
+    return {"seed":host["seed"],"mode":host["mode"],**verdict}
 
 def to_csv(rows):
     buf=io.StringIO(newline="")
@@ -150,7 +266,7 @@ def replay(key,mode,folder,plan):
     return {"seed":key,"mode":mode,"ok":not bad and verdict["ok"],"identical_replay":not bad,"changed_files":bad,"recomputed_status":verdict["status"]}
 
 def main():
-    p=argparse.ArgumentParser(description="固定时钟、纯内存的 42 个虚拟任务")
+    p=argparse.ArgumentParser(description="固定时钟、纯内存的 42 个虚拟任务（支持分阶段盲测隔离）")
     sub=p.add_subparsers(dest="cmd",required=True)
     sub.add_parser("list")
     for name in ("show","prepare","run","verify"):
@@ -158,10 +274,16 @@ def main():
         q.add_argument("seed",choices=sorted(SEEDS));q.add_argument("mode",choices=MODES)
         if name in ("run","verify"):q.add_argument("plan",type=Path)
         if name!="show":q.add_argument("folder",type=Path)
+    for name in ("observe","advance","score"):
+        q=sub.add_parser(name)
+        q.add_argument("folder",type=Path)
     a=p.parse_args()
     if a.cmd=="list":out=[{"seed":k,"domain":v["domain"],"family":v["family"]} for k,v in SEEDS.items()]
     elif a.cmd=="show":out=public(a.seed,a.mode)
     elif a.cmd=="prepare":out=prep(a.seed,a.mode,a.folder)
+    elif a.cmd=="observe":out=observe_staged(a.folder)
+    elif a.cmd=="advance":out=advance_staged(a.folder)
+    elif a.cmd=="score":out=score_staged(a.folder)
     else:
         fn=run if a.cmd=="run" else None
         payload=safe_json(a.plan)
