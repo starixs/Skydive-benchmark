@@ -1,0 +1,281 @@
+{
+  "AlisdairO_pgexercises": {
+    "commit": "c226557fd393c6c977d4ec398caa5a4cec2089c4",
+    "kind": "source",
+    "sha256": "505991a479aa11ebfa9528c2734c2455a85d098cffc958e4e4f9e925fd02a0a6",
+    "size": 3601112,
+    "url": "https://codeload.github.com/AlisdairO/pgexercises/tar.gz/c226557fd393c6c977d4ec398caa5a4cec2089c4"
+  },
+  "LibreOffice_help": {
+    "commit": "e564a41380abf3c7c5f5262bc574a351284ca293",
+    "kind": "source",
+    "sha256": "f26f147509381975cbf113904c01cd1f79df46161213cf38aa6fe82566b4ae30",
+    "size": 71558826,
+    "url": "https://codeload.github.com/LibreOffice/help/tar.gz/e564a41380abf3c7c5f5262bc574a351284ca293"
+  },
+  "eficode-academy_git-katas": {
+    "commit": "f0aa825b4793e81cc88deadc1c5cc0ea02bb2919",
+    "kind": "source",
+    "sha256": "48adb52902981adcebcdc1a78a254a04e9a4a2461da272b8a07e32fcf248baf3",
+    "size": 2439526,
+    "url": "https://codeload.github.com/eficode-academy/git-katas/tar.gz/f0aa825b4793e81cc88deadc1c5cc0ea02bb2919"
+  },
+  "exercism_python": {
+    "commit": "619ef744f099b5ca08997c3e7f341746177ac3f7",
+    "kind": "source",
+    "sha256": "e5b4bcb650f0e20bbef38e32a5470851837311ce7a9ac8c44b64fc2f6765e4f7",
+    "size": 1767690,
+    "url": "https://codeload.github.com/exercism/python/tar.gz/619ef744f099b5ca08997c3e7f341746177ac3f7"
+  },
+  "filebrowser/filebrowser@darwin-amd64": {
+    "kind": "program",
+    "platform": "darwin-amd64",
+    "sha256": "6117f440538d442e7ef831749f6ca085f9928c27fc4c62d9944c96b2d20333a1",
+    "url": "https://github.com/filebrowser/filebrowser/releases/download/v2.63.23/darwin-amd64-filebrowser.tar.gz"
+  },
+  "filebrowser/filebrowser@darwin-arm64": {
+    "kind": "program",
+    "platform": "darwin-arm64",
+    "sha256": "b7d451cb6e31497d649895d410df5e2786fe23c58b6c2341073c967388959f8e",
+    "url": "https://github.com/filebrowser/filebrowser/releases/download/v2.63.23/darwin-arm64-filebrowser.tar.gz"
+  },
+  "filebrowser/filebrowser@linux-amd64": {
+    "kind": "program",
+    "platform": "linux-amd64",
+    "sha256": "b14db2bb8033caa3f80205eb6578b2ed0744ebd9e716b790bc4a9703ce909e88",
+    "url": "https://github.com/filebrowser/filebrowser/releases/download/v2.63.23/linux-amd64-filebrowser.tar.gz"
+  },
+  "filebrowser/filebrowser@linux-arm64": {
+    "kind": "program",
+    "platform": "linux-arm64",
+    "sha256": "c55b3450b6ac07ef73b5b49f0b2955a8e755100b71af1df73f9e5d25b12fd27a",
+    "url": "https://github.com/filebrowser/filebrowser/releases/download/v2.63.23/linux-arm64-filebrowser.tar.gz"
+  },
+  "himalaya/himalaya@darwin-amd64": {
+    "kind": "program",
+    "platform": "darwin-amd64",
+    "sha256": "1e25542b573d23072b03cf24869ecf44daad33ed5813f8fd4d6f8ca905e3c882",
+    "url": "https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-darwin.tgz"
+  },
+  "himalaya/himalaya@darwin-arm64": {
+    "kind": "program",
+    "platform": "darwin-arm64",
+    "sha256": "9668e824c7d518ce0db4f01a10aa2f6a8d6c631b03a4ad20c4aba58f19d85ccb",
+    "url": "https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.aarch64-darwin.tgz"
+  },
+  "himalaya/himalaya@linux-amd64": {
+    "kind": "program",
+    "platform": "linux-amd64",
+    "sha256": "508514408465f03578b36d2c57e7ad5bbcfd023193931d7524a3a36664a2128b",
+    "url": "https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-linux.tgz"
+  },
+  "himalaya/himalaya@linux-arm64": {
+    "kind": "program",
+    "platform": "linux-arm64",
+    "sha256": "2045bb610f8c6829866a5f89f5e0e91606c3612c66533ff93c7eebbf36c1815f",
+    "url": "https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.aarch64-linux.tgz"
+  },
+  "jlab": {
+    "commit": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49",
+    "kind": "source",
+    "sha256": "868b076cc6d2788eb43f2208bc69bbdb98394907570e6184834084117641f80c",
+    "size": 25613614,
+    "url": "https://codeload.github.com/jupyterlab/jupyterlab/tar.gz/88e8203f85997960fa3f6f0a20b7eb7e6921bf49"
+  },
+  "meeting/audio/ami-en2002b-bc-0859.example.wav": {
+    "sha256": "8ea55110fc7888a05e1ffb5613fb5d9acfb737cbd5ece0b968cd2858ca18a623",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-bc-0859.example.wav"
+  },
+  "meeting/audio/ami-en2002b-bc-1049.example.wav": {
+    "sha256": "23f20d2a3f033b4725306f589059034d8e822a60250b6e605a67808e4229fc42",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-bc-1049.example.wav"
+  },
+  "meeting/audio/ami-en2002b-bc-1114.example.wav": {
+    "sha256": "3a202f285c252606417cc0b8c422b5288fcdf245b5bb4f6a53eb3de24225cece",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-bc-1114.example.wav"
+  },
+  "meeting/audio/ami-en2002b-bc-1416.example.wav": {
+    "sha256": "92fa56c97d3f899de73f718566837a9333eab4481a364cb304844e02ac9e2849",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-bc-1416.example.wav"
+  },
+  "meeting/audio/ami-en2002b-take-0149.example.wav": {
+    "sha256": "aa9302125f2f05bd7225c3ef4b81a77de6e3c004e008dbe20ec9e98a3c548c99",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-take-0149.example.wav"
+  },
+  "meeting/audio/ami-en2002b-take-0772.example.wav": {
+    "sha256": "f2213d1f227dbd5fa0baa77334f651812ae313feb69e73de50fd8679965ff216",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-take-0772.example.wav"
+  },
+  "meeting/audio/ami-en2002b-take-0913.example.wav": {
+    "sha256": "3fa5603da6d6a8e86fee2dd9ce30001b54841d554fa7484e2469d865556a7400",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-take-0913.example.wav"
+  },
+  "meeting/audio/ami-en2002b-take-0930.example.wav": {
+    "sha256": "3b69ea8fc6d9d2273de2b38aa14c0ba270c392481e326edf4bd258d32e49240c",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-take-0930.example.wav"
+  },
+  "meeting/audio/ami-en2002b-take-1069.example.wav": {
+    "sha256": "94180b2b18c71564027374f2bd6fe8002fed65bc054f59cf208129328cfb7c96",
+    "size": 576044,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/audio/ami-en2002b-take-1069.example.wav"
+  },
+  "meeting/cmvn.json": {
+    "sha256": "f3dabbc5d611fd2d73edadb0730909b4f03ac93538cff75c6a43c23f4cd771b4",
+    "size": 3269,
+    "url": "https://huggingface.co/Mazino0/fire-red-streaming-vad-onnx/resolve/e6aa50a817e8788a0cbfaf06ca8922469edde506/cmvn.json"
+  },
+  "meeting/firered_vad.onnx": {
+    "sha256": "e91eb229a5f7c91d76976b186d89fa0798141abd473bcc06113a67ccfcf401f6",
+    "size": 2312089,
+    "url": "https://huggingface.co/Mazino0/fire-red-streaming-vad-onnx/resolve/e6aa50a817e8788a0cbfaf06ca8922469edde506/firered_vad.onnx"
+  },
+  "meeting/manifest.json": {
+    "sha256": "2f4c52476b6c07870bbc1a841b460c90a1aa2f3cf7474aa248c06b5842aafa6f",
+    "size": 10623,
+    "url": "https://raw.githubusercontent.com/attenlabs/hotato/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real/manifest.json"
+  },
+  "meeting/silero_vad.onnx": {
+    "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f",
+    "size": 2327524,
+    "url": "https://raw.githubusercontent.com/snakers4/silero-vad/v5.1.2/src/silero_vad/data/silero_vad.onnx"
+  },
+  "minds-en-US.parquet": {
+    "sha256": "37004471dc896ce20771b3fdda0ee8fb33ec7a030fb4e2fd047c561ec0a1ee30",
+    "size": 34196221,
+    "url": "https://huggingface.co/datasets/PolyAI/minds14/resolve/40ce77cb32a384e4d50a568e1ec39ac804019d33/en-US/train-00000-of-00001.parquet"
+  },
+  "minds-zh-CN.parquet": {
+    "sha256": "cea0246e1a54afe5a3ab9d9542baa53c7cb45fc8f4e28e7872ebafefb25ba99d",
+    "size": 32357378,
+    "url": "https://huggingface.co/datasets/PolyAI/minds14/resolve/40ce77cb32a384e4d50a568e1ec39ac804019d33/zh-CN/train-00000-of-00001.parquet"
+  },
+  "models/sensevoice-small/model.int8.onnx": {
+    "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+    "size": 239233841,
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/model.int8.onnx"
+  },
+  "models/sensevoice-small/tokens.txt": {
+    "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+    "size": 315894,
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/tokens.txt"
+  },
+  "nq0.parquet": {
+    "sha256": "6566a5b9ac5dbe569f77cd7e565908a4194b538353d5dcd6243d7ea15e8e29fa",
+    "size": 193231423,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00000-of-00007.parquet"
+  },
+  "nq1.parquet": {
+    "sha256": "b919537b9fb8bd4a2cfa3dd4e80d330efd699bae29f0b5d82dd52107949c71bb",
+    "size": 185358345,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00001-of-00007.parquet"
+  },
+  "nq2.parquet": {
+    "sha256": "5563dcb73c204dc6e35cf74db9c6f66357eb7e546e4f5cbe4bbb6f625574f8db",
+    "size": 188512970,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00002-of-00007.parquet"
+  },
+  "nq3.parquet": {
+    "sha256": "6eef9059390bd60620d304d666851e696420b1910f2121d31ebd8f9812d7cdd7",
+    "size": 190204207,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00003-of-00007.parquet"
+  },
+  "nq4.parquet": {
+    "sha256": "e103d41d9821dda8edd5d2f1ee709953a1720d4aaeac08d0c3debfc598b429fb",
+    "size": 195713724,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00004-of-00007.parquet"
+  },
+  "nq5.parquet": {
+    "sha256": "bcfb9bb030f08a999043f1cc68480e48ae7daccc813a0766a1db1ca00e35ac32",
+    "size": 190264679,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00005-of-00007.parquet"
+  },
+  "nq6.parquet": {
+    "sha256": "4c82530fa32d129db257f12b1ffdd9f4db208083b701e4937ec5e0221d47e465",
+    "size": 195203006,
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/e8103d566bef4154c2c12b17c6095ec5275840cc/default/validation-00006-of-00007.parquet"
+  },
+  "odoo-docs": {
+    "commit": "9a850cb73dff04c0b82be550bf68431aad712122",
+    "kind": "source",
+    "sha256": "667abb3175f7eacd013cb751a3071ecc480f488676ca301d0a7ee61d71d81b6c",
+    "size": 225958884,
+    "url": "https://codeload.github.com/odoo/documentation/tar.gz/9a850cb73dff04c0b82be550bf68431aad712122"
+  },
+  "odoo-src": {
+    "commit": "65925f0865665363ea837dc0334cd60a028c9b84",
+    "kind": "source",
+    "sha256": "792b74e92c55190d3c25f1ae9e84a082dc5f5418ff093507795fbf4e348f6ff0",
+    "size": 198319960,
+    "url": "https://codeload.github.com/odoo/odoo/tar.gz/65925f0865665363ea837dc0334cd60a028c9b84"
+  },
+  "reveal/dist/plugin/highlight.js": {
+    "sha256": "a45efa0c20dc41a8ca4aa9f4b5ec97f4ec3ee6e672938a385c50392098291859",
+    "size": 921053,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/plugin/highlight.js"
+  },
+  "reveal/dist/plugin/highlight/monokai.css": {
+    "sha256": "504e51314144f3f8327155dc69502ba10b1a4991ae4cc3fa70086cf155465999",
+    "size": 940,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/plugin/highlight/monokai.css"
+  },
+  "reveal/dist/plugin/markdown.js": {
+    "sha256": "b90ecd30d958d4c235ace689755b7f762295bc9e3a94d4c4198fff27f2caeacf",
+    "size": 49531,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/plugin/markdown.js"
+  },
+  "reveal/dist/plugin/math.js": {
+    "sha256": "c1990472103c0640a9b21077f32b20347a79615f495ad36c2dd5698ce0ec6a92",
+    "size": 4015,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/plugin/math.js"
+  },
+  "reveal/dist/plugin/notes.js": {
+    "sha256": "946159680c70354c665dbf4f3c9023a737d8b14b48c6c9af452553717a046729",
+    "size": 67832,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/plugin/notes.js"
+  },
+  "reveal/dist/reveal.css": {
+    "sha256": "5c38071afd0e46673eda82211146fbcf4e66b671a8a86f9763e1c3b0a883c271",
+    "size": 53875,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/reveal.css"
+  },
+  "reveal/dist/reveal.js": {
+    "sha256": "aa1bbbf2617b23a623b23612cb3c5bdb63de512e652bf20fcfa832b045d37844",
+    "size": 118912,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/reveal.js"
+  },
+  "reveal/dist/theme/white.css": {
+    "sha256": "41e9507d97eb13ce6804645a9ce9f16220ddc3bfd6e7888aa3a0b5f61777d8f3",
+    "size": 575268,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/dist/theme/white.css"
+  },
+  "reveal/examples/markdown.html": {
+    "sha256": "554acd389523ce170f3ef29e8bbcd816e49ad9e2c47a93c77073d342451ef854",
+    "size": 4159,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/examples/markdown.html"
+  },
+  "reveal/examples/markdown.md": {
+    "sha256": "661768cad3ee7d0273f906c8fd3351a62f2e007c6fe928e1f45d658ab13b6fd9",
+    "size": 398,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/examples/markdown.md"
+  },
+  "reveal/examples/transitions.html": {
+    "sha256": "d430258c0f89940750c6f86ac46452fe48608a03e3029c5a9bfb2d8990118cac",
+    "size": 1932,
+    "url": "https://raw.githubusercontent.com/hakimel/reveal.js/75dff6f515d2d08df0c32cf2b7328b89425c6f25/examples/transitions.html"
+  },
+  "vega-src": {
+    "commit": "a8ecde51aa589047537b0b1de5a3fafd54548b57",
+    "kind": "source",
+    "sha256": "0acecfa2904eb7f3ecc78e1845d9a070a95df17391545cb6b8962d6e894f87ca",
+    "size": 203494,
+    "url": "https://codeload.github.com/vega/editor/tar.gz/a8ecde51aa589047537b0b1de5a3fafd54548b57"
+  }
+}

@@ -1,0 +1,1352 @@
+{
+  "VG-airport-connections": {
+    "canonical": "1556790ee6a73aa1b018c080637305a2c44ca9c7cf8c70bbd96e0385cb95520e",
+    "mark_groups": "30563a746cc2956839da2064874b3f689c9b14067cdb1b617841d5a0948ab129",
+    "policy": "fixed"
+  },
+  "VG-annual-precipitation": {
+    "canonical": "881321e035b178cc22d3912816ebf7e082377a34a25e30895a315bcb3df6fd50",
+    "mark_groups": "fb772e1f0a53f727c9ba7910b882e74fb91b3b2c330802650af0d1a07506d5de",
+    "policy": "fixed"
+  },
+  "VG-annual-temperature": {
+    "canonical": "f01a77cf21c12337a057807aa03d49ff7779ddb4c2e09dfa155c297d7c14a67d",
+    "mark_groups": "675cf2466fa9b95fd8c617dde4140353f0ed2ce451917bdae31f73a90bd7073c",
+    "policy": "fixed"
+  },
+  "VG-arc-diagram": {
+    "canonical": "cb4f23aa3cc9445c60554338459690459582d40cbb05d0149b4fbecb1fee882c",
+    "mark_groups": "3e124e09a08d71194e986a16f6873440f7bda5469a5a06eb7aa5a7de70afae16",
+    "policy": "fixed"
+  },
+  "VG-area-chart": {
+    "canonical": "4292d0a719721f1f487ef595784426b0ce9cef0d273adff3ab84161442466cf9",
+    "mark_groups": "c25bfaddd7328f8da77a77b51ed72ac7af71af587e34d99117e59c7e0ca623c9",
+    "policy": "fixed"
+  },
+  "VG-bar-chart": {
+    "canonical": "92c6dc01e0ff237e69cfb434f1c793ae05f453a4dd865f2b79366fee94c7938b",
+    "mark_groups": "e942930dc65e6e0003b05d6737a007f97d29e94cd055c4b8496df8fe2f4ef8b9",
+    "policy": "fixed"
+  },
+  "VG-bar-line-toggle": {
+    "canonical": "9b7c293587ff43face060566aa04770a1ad4360416aa173e2a158e933f25065b",
+    "mark_groups": "253db33a0aed9c0bb8b0f0ef11408a24881013f5c2d735e56ceda1ddaecf20f3",
+    "policy": "sampling"
+  },
+  "VG-barley-trellis-plot": {
+    "canonical": "4bc497df243117a63d98166da093a78e334930148a493c4715142b37199f6477",
+    "mark_groups": "25bbc1685c3478b7f6d1b0fc57df326134a8cbc423bf963badb113761a557d1b",
+    "policy": "fixed"
+  },
+  "VG-beeswarm-plot": {
+    "canonical": "ce239236b10d881481e1fff80fdf4322a098151bebf328efccc366728a9f5358",
+    "mark_groups": "409b2cd4d77198d502094eb4c930f405a349a70c3b58fb48347a71c0549ccc7d",
+    "policy": "fixed"
+  },
+  "VG-binned-scatter-plot": {
+    "canonical": "f680f1340d95c4c61ac9db30d5fcf3f6c27951196ce378bb3743e22260901850",
+    "mark_groups": "a56caaf706c733a95f6523ff35be6f3555d0b8a6992d2a4f9a5ebea90101e37e",
+    "policy": "fixed"
+  },
+  "VG-biofabric": {
+    "canonical": "83d0255ac6a8d7f5f5416305005d0d2d8a7bb98cd40359660f7f12804004e6f3",
+    "mark_groups": "4069a239fffdb002268ce271196b019d54cb05cbcfa72dc363e4ebb781569857",
+    "policy": "fixed"
+  },
+  "VG-box-plot": {
+    "canonical": "02ed8d1ecc675a57d9fabb7e96063dfaeea4ef01708b419782d3b6c24eaf2809",
+    "mark_groups": "cb962094c1ce90c2f832bd6b6a14a94f0aa1fa6790d8f6e086441eef38b83300",
+    "policy": "fixed"
+  },
+  "VG-brushing-scatter-plots": {
+    "canonical": "1caf0a2d912b6466c07726d9eb2c981f60f90201bc26f86af97c4fb243d69d65",
+    "mark_groups": "be689526295bf77447eb9e736c672f2a3b04caa532fc928f4b1d1f2b1c58f37f",
+    "policy": "fixed"
+  },
+  "VG-budget-forecasts": {
+    "canonical": "bfc88b53003512828aed16ec946eeb4176041ca221c7e8fdd139d2623a755223",
+    "mark_groups": "6c48dfa6236423b93f5cbf3f1c09c0fbbc5d5ab4942c602ed741d06a2e09afc8",
+    "policy": "fixed"
+  },
+  "VG-calendar-view": {
+    "canonical": "68367b452a0053c049e767c08c549fae357467acafca05a2b0349513d0fad6e3",
+    "mark_groups": "af257ac1bbfdafa52b09e3916ae869956e2c8a55e74680dda2bf58643127d188",
+    "policy": "fixed"
+  },
+  "VG-circle-packing": {
+    "canonical": "da2f6ded9d68d2389426f625a9d527191405f3a9f204b8214c1bb8da097557c3",
+    "mark_groups": "20cf1f1e12919592daf5a54c7facad885ffca11afc0d29fe56780b7eecd19b0f",
+    "policy": "fixed"
+  },
+  "VG-clock": {
+    "canonical": "d606da481ac292ca9d8cdf0816c1fcf8117dbec582d656b2ce861ff76579a017",
+    "mark_groups": "7be9e2658167b6e280ff48a5deeeb259acea32f321b2529aa186ae815842637c",
+    "policy": "clock"
+  },
+  "VG-connected-scatter-plot": {
+    "canonical": "9de14c367291e6c12c2d1aff035e7f85f5e5639757afbc5f758ee0790f746466",
+    "mark_groups": "16c6a036782dc5f9587f91ebbf95d6256f018d088baf2874015af7bac6142acc",
+    "policy": "fixed"
+  },
+  "VG-county-unemployment": {
+    "canonical": "1e846a4ac4e6291422a167be4a010543b11fc286759968aee0d6dd14b99c0137",
+    "mark_groups": "6ab45257d416845faae14af9dae63d53eeeafa8f444de6ac4972caca32d6a09c",
+    "policy": "fixed"
+  },
+  "VG-crossfilter-flights": {
+    "canonical": "8ab8d9c6e3366e162f03bd9a9ef9b5d7973060e1d46e7c263c2702030588d688",
+    "mark_groups": "3610ddcdc09eb62a2737aec6bdaf49a588df641eec8d4a63a96c236864897520",
+    "policy": "fixed"
+  },
+  "VG-density-heatmaps": {
+    "canonical": "108fc2950536ec438ceb72e986a407a016719eb1b9831768999ece2d14687548",
+    "mark_groups": "6556af5c4a1baa2facaaf519e2fedd17f9d35584519bf436bcddddb2cf47dd5b",
+    "policy": "fixed"
+  },
+  "VG-distortion-comparison": {
+    "canonical": "9aa45febed1f983ac284923c0c9b071ce61dbc232d74d38355cffc7235ee379e",
+    "mark_groups": "35653948c7640c5f600c9b394de2d4e48f85aa80334c15f08b3b111f3b82430d",
+    "policy": "fixed"
+  },
+  "VG-dorling-cartogram": {
+    "canonical": "b951012d494dde16d981a7c791aa79fd5128cb5566c90a0f2a8a154f3e44a28e",
+    "mark_groups": "594da72da1e8b0234a234916dffc1b644a7dd5e5a6d756ba71fa6bf412795852",
+    "policy": "fixed"
+  },
+  "VG-dot-plot": {
+    "canonical": "e55c55af9ad37b08b4fd7011c2823f053886c11bdbe584b4966b66962eac96b4",
+    "mark_groups": "c685e6888af370473ee1c75708265f6bc9547eb701c8a175412a563649946cb9",
+    "policy": "fixed"
+  },
+  "VG-earthquakes": {
+    "canonical": "c80f88cf8818971b61ed1669d54d5c1a6d356c4360b54f0eb0ac7fdb4740a970",
+    "mark_groups": "781c727062c6cc9994fe78fd8d3ae27e9dec0b6a59c822912e7fbe94052a5222",
+    "policy": "fixed"
+  },
+  "VG-earthquakes-globe": {
+    "canonical": "9ccc4c9bc2b551e2d69edf8a857f5cef7ded2fe62886c15199cae62601724cb7",
+    "mark_groups": "04b1197bf2f31f4e6f6e556a3222370b8fa2e6338a88f0445e35db1a63f8e351",
+    "policy": "animation"
+  },
+  "VG-edge-bundling": {
+    "canonical": "582180be808e54d851ce984a06ac9828ef963b4557006ca818807de0e4614521",
+    "mark_groups": "2217ede4c8f622e47f9eb9f3554074136e651fa864d88d3151d54dc4780d8d03",
+    "policy": "fixed"
+  },
+  "VG-error-bars": {
+    "canonical": "312b22f37bee4f1b26b5babae747fae75aa89129c6615ad581adf9132d363ba7",
+    "mark_groups": "7e9294d8faf34a7e80a92edb3b0ef8dfeeb54745597ebef9a824a7a7800318dc",
+    "policy": "bootstrap"
+  },
+  "VG-falkensee-population": {
+    "canonical": "7af4a5e5b15f61f455914ee92c417a6dfbeeb7aad1ddd734ea3e420cf11d0c66",
+    "mark_groups": "0dd7a2f3930221ccd4c3aaefbe183124669f4deb97ce0df588245b6e9c67ef3e",
+    "policy": "fixed"
+  },
+  "VG-force-directed-layout": {
+    "canonical": "e72341647e70b7b383567f0bdbfaccabe85dd079dd404846b65bcdb2df893e7b",
+    "mark_groups": "e1dd665b933a0a59966d7b514da0b677c327342d4eb9e1da552c82593d6f0063",
+    "policy": "fixed"
+  },
+  "VG-global-development": {
+    "canonical": "0b51b92201fe651811d2cf78ee96177afdc72d6b089c942683b214677eb0c5aa",
+    "mark_groups": "2181a450bebb55da9247b5814d3d1ae4b06fde517ea5307bf52aa435899d2348",
+    "policy": "fixed"
+  },
+  "VG-grouped-bar-chart": {
+    "canonical": "f44164fcf1f4b9c7f7553519f915f3d20a9c8ca9cedfb69dcc96e0e2d8764bec",
+    "mark_groups": "26b4a059da915ee88570217d03c4d361b02bb2aa47051eff169bcd4d6eaa1a27",
+    "policy": "fixed"
+  },
+  "VG-heatmap": {
+    "canonical": "9234cdefbf2766002c06bf320fd537bff47d0dfb2d7f5e520ff3048390e82d31",
+    "mark_groups": "973f362a3d917da89eb37f543390298fc044b78ab039b0333421ff2d42ec3276",
+    "policy": "fixed"
+  },
+  "VG-histogram": {
+    "canonical": "bba3f2a1b6a69e22e6e31748e8795c61ff513bfa76031f3a65ae18ca6ee69b37",
+    "mark_groups": "e56a8c2f24d72b32d6a634ef5535d4f4a11df2328a8f3276bae23a237ddf7163",
+    "policy": "fixed"
+  },
+  "VG-histogram-null-values": {
+    "canonical": "e653034bd0eb768184eca705a984eeb9fae4d6d9761b95de1bd6695516dc6c5b",
+    "mark_groups": "22ed0a976376ede1c6533843210b785f5fe77d5de88140c7e9aeb3feb676cfa0",
+    "policy": "fixed"
+  },
+  "VG-horizon-graph": {
+    "canonical": "93e2cd024245ad0cfb77670bbefec7f6b545f1d40767ae01e48c6b9aa9315ebc",
+    "mark_groups": "159416ed4b23b1d5bf8d16d8ddd2020920f627928ee6e0beb6af8aa48b289540",
+    "policy": "fixed"
+  },
+  "VG-hypothetical-outcome-plots": {
+    "canonical": "56c9ce6d58b22212a7caed1d0f2b151ba4baacd1277156731c9828788580d87b",
+    "mark_groups": "70ec073464f0de2c9e2a5fdee7513fa88b9028eed48302f2350149ee4883c123",
+    "policy": "animation"
+  },
+  "VG-interactive-legend": {
+    "canonical": "10d87b39e89061d45d406ec2d1db13784520d022ceb63321f790071b36fbfdda",
+    "mark_groups": "ed1501d6ca671bd1acffa771ac4b3f2411b733dfb27c47112fe9fa88c3b378cd",
+    "policy": "fixed"
+  },
+  "VG-job-voyager": {
+    "canonical": "ac6a58f7851a764cc244ac49d7dff41a28295a1d5980a1ca6106addd3643f785",
+    "mark_groups": "fa9a0f75ba584c23ee812ad23152ea0aba572fa252e02088ca65a4a0dbcf09a3",
+    "policy": "fixed"
+  },
+  "VG-labeled-scatter-plot": {
+    "canonical": "2341fdceaee2c0e26c0fb45765303d76ee41d36dca82a6cf9f2677b75f0a4f2b",
+    "mark_groups": "2d0b12d66043809c0712bdca21df8bc16723963f63ff1f480c6c2435e1bcae70",
+    "policy": "fixed"
+  },
+  "VG-line-chart": {
+    "canonical": "facd661592b6003af6d45588995d51e665e68168b30263f93ad19af633639779",
+    "mark_groups": "42e94fa07c581a63fec2fbec817f964836137818fadcc86641cd43449fec4137",
+    "policy": "fixed"
+  },
+  "VG-loess-regression": {
+    "canonical": "78d9f0abaf97b837a8c8ea28ef607cd4bcbb564e11a22e36ddd81eca599f525e",
+    "mark_groups": "47917dee73f3d96fd86af0d4d88ff8870fc5b8de26aec371429a053991935da7",
+    "policy": "fixed"
+  },
+  "VG-map-with-tooltip": {
+    "canonical": "d484695aff7d235adce7df483422d1c0e8fcd9b4f565680e8f2d15b68505b8d7",
+    "mark_groups": "4a1fc66d86b800c2bb608f64885965463eeb215b3300bd5190298511f74160df",
+    "policy": "fixed"
+  },
+  "VG-nested-bar-chart": {
+    "canonical": "7199554ed059ca17fdfaa740516a8c69782c6709e27d2f865695e21436270d34",
+    "mark_groups": "2d92a0694a25377d7c57e0db1ebc91214ddf09325d128c81499fdaae79ecdf8e",
+    "policy": "fixed"
+  },
+  "VG-overview-plus-detail": {
+    "canonical": "d7dc46078f0087774734d18e6562ba998776a7f947e0de15dd7fb492ab48eb4b",
+    "mark_groups": "4346aa804434cb62c06f578b3c472b487b2ad7b12416a79c380ca0f3ca8f6525",
+    "policy": "fixed"
+  },
+  "VG-packed-bubble-chart": {
+    "canonical": "ef346f8e8f93dfb74cd10aa2751896dd2fcf5e5bd38b8588e6c6a723291e1bc2",
+    "mark_groups": "6e2d53c345887c26ddacea36e4aeea6c1a803e6ec40a4d2873926faf26829f67",
+    "policy": "layout"
+  },
+  "VG-parallel-coordinates": {
+    "canonical": "976df4f0bc7a3c03b42fe32ea098742d93219b65ce52ab01d8cb2fe481385b34",
+    "mark_groups": "53225ab886602a78ffda6f55e8510a8b9f88d81d41643cb6b40e82115d3b4c55",
+    "policy": "fixed"
+  },
+  "VG-parallel-coordinates-interactive": {
+    "canonical": "3f67b223848eb68872816bcbd9dfa11559053099ba2d7dfb60b67d777cf97494",
+    "mark_groups": "b529e62b618c4e6f7b7b85818aaf25c92cb2372000ab1edec9fb0bb888fabbe6",
+    "policy": "fixed"
+  },
+  "VG-pi-monte-carlo": {
+    "canonical": "e1228886decc33927182e4f5d89e9d54ece28cfd664485573dedbe2abcd62dd3",
+    "mark_groups": "c9a578444d83e9f12661ed4f3fd8c102acec3819788ba62537e9dd0d16ec3dbd",
+    "policy": "sampling"
+  },
+  "VG-platformer": {
+    "canonical": "5e814bb298178198963d513e2a8d54f0d77ede07a39d3a0b6e7ab4b29c6fc319",
+    "mark_groups": "ead734c52f21871180a28264df39b8b55f53b17020d2fd19de114f0c9d7674e0",
+    "policy": "animation"
+  },
+  "VG-population-pyramid": {
+    "canonical": "fa77edc6e018e06afda55cccaed679e716b9d28ce14e9e6873604ef8fc76ac5a",
+    "mark_groups": "3da2d6eb6f18e302c80af52e0b366f0ca11fb974e162b13dc498f17503ab2e9a",
+    "policy": "fixed"
+  },
+  "VG-probability-density": {
+    "canonical": "3cc3bc1e2fa803f0dd8994adb9b3a0d06deddbb4386b3c1169dba4a1606670f9",
+    "mark_groups": "7b706c41af1a546b9a8475cf6544d8365b4dbdfdb648406a7e73ee4e56fc99ed",
+    "policy": "fixed"
+  },
+  "VG-projections": {
+    "canonical": "ef157be2143b7e3d2f7b16588507ef9c0c1bc118859ce33e523f7230fdffc3bf",
+    "mark_groups": "bd42966e73cba7b906e93d89962d002591dc5b668d161da2046f835246ef090a",
+    "policy": "fixed"
+  },
+  "VG-quantile-dot-plot": {
+    "canonical": "cce3c2759564f269e9b46e9fc6a68137cdfdc0e5fd6cd43cc87b45ba72a9d42c",
+    "mark_groups": "2bd462c91dccc48526a1dbfee848c00f499ca94b21061744b1dbf7663369a4a8",
+    "policy": "fixed"
+  },
+  "VG-quantile-quantile-plot": {
+    "canonical": "5bedbdb097ce9d823fa36c80f2dd4b1ea41d0eec41657f45d0e98c4be7db58f3",
+    "mark_groups": "74367ee1142cfe170fa27bd42f025e615de19c6b6086f3667fbf2688e67f54b9",
+    "policy": "fixed"
+  },
+  "VG-radar-chart": {
+    "canonical": "bf6720a77d8289ef8f3e79136e60566ba0c6bb9ded8f3b645bdfec6353b0393a",
+    "mark_groups": "e6a1c1b9d4cca92632c2990b49e6c158a35dff9742a8893f59849915fb3dadb9",
+    "policy": "fixed"
+  },
+  "VG-radial-plot": {
+    "canonical": "7d0f71fd1a0580800666a5b9fc529d4c3529858d0505de470313ac1bcb1c06cd",
+    "mark_groups": "8740e7e35c2399d9ff6ed1096c3bbe530374a8fcaf50b3696f60beac2f084523",
+    "policy": "fixed"
+  },
+  "VG-radial-tree-layout": {
+    "canonical": "c0acd7baae2917cfe700dfc5cd0687b9912ee623a8a0866fea6e548378075e25",
+    "mark_groups": "b71e8f24533cefcd5087c97dc013173e60ca188e979934677c9c80f442db07ce",
+    "policy": "fixed"
+  },
+  "VG-regression": {
+    "canonical": "c4711069d6bfb7ac4f44228c25089cc2519d631105400ea0c217545a340e8f26",
+    "mark_groups": "47917dee73f3d96fd86af0d4d88ff8870fc5b8de26aec371429a053991935da7",
+    "policy": "fixed"
+  },
+  "VG-reorderable-matrix": {
+    "canonical": "727899df0ead9b8ddaafa15640c5508a015c6e236773278fbd4094b3d7a17276",
+    "mark_groups": "9ef7a61f28b591d92dfdcebd970820d3f4091fabfa1f82972f67452df5651799",
+    "policy": "fixed"
+  },
+  "VG-scatter-plot": {
+    "canonical": "89d46468c51aaf9bf0962f66caeae8a47f8bb09b8d09366508e4587f8df8ab93",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VG-scatter-plot-null-values": {
+    "canonical": "1e88ac13d48979bf7d2bba43ab8583998fa4dfbf3be64f0a583204744010009b",
+    "mark_groups": "9a92b9c86ff653840316f16a2eb299a96bfe0e51614475c93cfa90fb806a2c9a",
+    "policy": "fixed"
+  },
+  "VG-stock-index-chart": {
+    "canonical": "6498001514785c3298fd830d4c3991e3da9618d2f0700a701c3d01b73c8161ff",
+    "mark_groups": "1fb4eadb0fbc6a9b251ba3c5544fc4d816c4d05774c5c368adc8c11b1ae245a0",
+    "policy": "fixed"
+  },
+  "VG-sunburst": {
+    "canonical": "13636fda4b22c0fe4e3f07350ba9fe067c0ca7e01bd14365b887eea5bae81619",
+    "mark_groups": "ec7072a567d89175251c1f8959e9c0721f1e7286f5844c87b6dcbd49a89f7077",
+    "policy": "fixed"
+  },
+  "VG-table-scrollbar": {
+    "canonical": "f62d21648ec61c7ebaf2d7606f1bb5018a519b0eaf6ffd27985787367d759779",
+    "mark_groups": "aa6e4bcfd69529b766d09f6ec06e8d5842e23280d550e497085df14e31ccdbca",
+    "policy": "fixed"
+  },
+  "VG-time-units": {
+    "canonical": "8938a48be6c8639cff9bb6100bd15a8971b0ed6c67eb22bf379431ccb47b6242",
+    "mark_groups": "8ae7e0969b3d269f5ed2cbabf3d616bdcfb8157b968c80970f0959638a549a72",
+    "policy": "fixed"
+  },
+  "VG-top-k-plot": {
+    "canonical": "a384f88baf644ceda8e4b0517b5c1128055a51fb4b46705e8b4af7730c00e093",
+    "mark_groups": "d12806d96d8800bc830cb46b67eb40736e4f63536ccc401f1ac47ba9c22e8ee9",
+    "policy": "fixed"
+  },
+  "VG-top-k-plot-with-others": {
+    "canonical": "6f19bdec3f0b6179efb67c93418652de06a9b47adda85970a8ac335a67dc49df",
+    "mark_groups": "d12806d96d8800bc830cb46b67eb40736e4f63536ccc401f1ac47ba9c22e8ee9",
+    "policy": "fixed"
+  },
+  "VG-tree-layout": {
+    "canonical": "806fe54b1209cc3f623d7381557e0c279b534ecf4f170e6fdbda31c568c2d8ba",
+    "mark_groups": "b71e8f24533cefcd5087c97dc013173e60ca188e979934677c9c80f442db07ce",
+    "policy": "fixed"
+  },
+  "VG-treemap": {
+    "canonical": "342ae5569e5743905c3524a956b532647b24f7f795d0c89a6e7ec36701abb4e3",
+    "mark_groups": "e1b88934a845860a5f6afedecc7826e71c22dc4d242a7d19b223abc46c6503d9",
+    "policy": "fixed"
+  },
+  "VG-u-district-cuisine": {
+    "canonical": "7cf9a8589cdeb9b04a059157f883a2622b94ed6a4f4dd731805bf938049a4134",
+    "mark_groups": "b01cb62ecb12970a1ac5c36abed1376650d12ac4bc01162c7f41098aa8f0707d",
+    "policy": "fixed"
+  },
+  "VG-violin-plot": {
+    "canonical": "062763994d8fc0a277729c2af0fcef7e3cd550dc751bc279de122940e5acf212",
+    "mark_groups": "348f70f162cc84d5569f593438a67788b0696c11c7e3ecbc442f16bfae21272d",
+    "policy": "fixed"
+  },
+  "VG-volcano-contours": {
+    "canonical": "05b86cf7b8f76e042c0d7af2c0871da80d422bf17e257e2aa780d8fa2f4e3900",
+    "mark_groups": "5f736baea9494e60bd1b77a180529df74f1a17a81d6db8b7deef2788270a2276",
+    "policy": "fixed"
+  },
+  "VG-warming-stripes": {
+    "canonical": "9dec4ae56e135d534d15eb4194f95104f14c1efef7c76d2f223cff61bad9b2ed",
+    "mark_groups": "9deec26d9926786b4ded0170f55f3ca88687bbc7f7acb2f75609b570f4394285",
+    "policy": "fixed"
+  },
+  "VG-watch": {
+    "canonical": "f1a9513c3cc134751ab7dc2faf1a877ebe6bd4a5559fe2042df49a9110d0cee1",
+    "mark_groups": "968854ed108975989fa40321121025194c70d82bedac7cf902c095777c0917f5",
+    "policy": "clock"
+  },
+  "VG-weekly-temperature": {
+    "canonical": "434ed834cd1cefaa2515d68e4c368cf8263243d02b8a2da49d16c3d1f563f154",
+    "mark_groups": "7f3c4778c8c3b1e3b394af55fa8694eb91072dbad0b56a93103bc31288fd86fe",
+    "policy": "fixed"
+  },
+  "VG-wheat-and-wages": {
+    "canonical": "23e528890314b1710295540044ece7e8243e9898a83d83f024e5b496479143c8",
+    "mark_groups": "e0e34099707bbe6cbdb50fcdccab23b6fd1dca9423b2d24296044a205c0333fd",
+    "policy": "fixed"
+  },
+  "VG-wheat-plot": {
+    "canonical": "3dfc89222365353c44d76feb04dbeecdc9cb8a86cc8082d0159dc5f098b4661b",
+    "mark_groups": "f4069416570f2b12c2063d92dca55d0655aa1ba864f095b29181e1b8acba30ce",
+    "policy": "fixed"
+  },
+  "VG-wind-vectors": {
+    "canonical": "75b95b52d16027d1a332257abad3668ca3cf57b6d037f098b4cc3ae6a751e91b",
+    "mark_groups": "2c0fd32645630b2543305ac3c5802876063f9bb0e79c83542025d9ae266022e9",
+    "policy": "fixed"
+  },
+  "VG-word-cloud": {
+    "canonical": "2291594d8eee1247dba7b812cca6b767a1d524ddc5fb0fd9af5ec9828b58bef9",
+    "mark_groups": "e48c0c89e078344e6036dac02030e5b4eea425368e0964ec836765656945d3cc",
+    "policy": "layout"
+  },
+  "VG-world-map": {
+    "canonical": "83bcc182347e445ae1e63df986ec73ce8a1544b219528bd6ff10fe7534f9f00f",
+    "mark_groups": "63cd8de9f5347d000c2745253d4ffaef86b0cfd8aa296aa648ef541bdfe59d7f",
+    "policy": "fixed"
+  },
+  "VG-zoomable-binned-plot": {
+    "canonical": "06a050c61bb5d02a62433887b270b8404672f193d75c16f372671c62ced3f209",
+    "mark_groups": "3010ced12da3f3375e2d3231643a5ee3e6a4076efdab575dcfcd4cf91e1971dd",
+    "policy": "fixed"
+  },
+  "VG-zoomable-circle-packing": {
+    "canonical": "5893abe7c349d9e9290eab7acd7b8ed93aa9392d3ff57617004d195db3e1f68a",
+    "mark_groups": "f8ed4995241f59716bd8c46fa84b493e6f494533368c66fdca7633b885da179c",
+    "policy": "fixed"
+  },
+  "VG-zoomable-scatter-plot": {
+    "canonical": "cfb39741d52f1f940c25923150d6654788d36ccc7caa0e15086359912ef4ca97",
+    "mark_groups": "f4069416570f2b12c2063d92dca55d0655aa1ba864f095b29181e1b8acba30ce",
+    "policy": "fixed"
+  },
+  "VG-zoomable-world-map": {
+    "canonical": "8e90c226546927c4045bb53e481a833bc936d5389f8e6f79d855028d8d6c8b38",
+    "mark_groups": "63cd8de9f5347d000c2745253d4ffaef86b0cfd8aa296aa648ef541bdfe59d7f",
+    "policy": "fixed"
+  },
+  "VL-airport-connections": {
+    "canonical": "9e1c60bd98f4ab2502b6bc377bdc50138f8d1923c8bf44fa942af4570be5a974",
+    "mark_groups": "16a6f1eabacd67563f6d2dc1af9ed23dba6ad92402e094e3860acd5f57adc800",
+    "policy": "fixed"
+  },
+  "VL-arc-donut": {
+    "canonical": "76013cbcbff6213c82424aa534e1e170f115014b6a85962c4c4228ae7423bdc2",
+    "mark_groups": "07e281553573744c4c571b558ed38e678e5b0e1ada717e39ddb28bb4675d0c94",
+    "policy": "fixed"
+  },
+  "VL-arc-pie": {
+    "canonical": "7a8de3970d25a96b0b417ced4cd5ea789816c8c78ef2576f7c1c569982d8d2c1",
+    "mark_groups": "07e281553573744c4c571b558ed38e678e5b0e1ada717e39ddb28bb4675d0c94",
+    "policy": "fixed"
+  },
+  "VL-arc-pie-normalize-tooltip": {
+    "canonical": "56bdbd697d22f1e1ab12bce511bfde20a31d0e559652e8696dbf22435a97ee7e",
+    "mark_groups": "07e281553573744c4c571b558ed38e678e5b0e1ada717e39ddb28bb4675d0c94",
+    "policy": "fixed"
+  },
+  "VL-arc-pie-pyramid": {
+    "canonical": "b04a708fc39849c2c3cadd901dc76b6f3d484158535e7a8fa59a09a4f86efb9e",
+    "mark_groups": "007d867696729f08f7889849b4ee3287b7ce118d40c2a9900734cc93365b2c24",
+    "policy": "fixed"
+  },
+  "VL-arc-radial": {
+    "canonical": "fec66273740fb78085a0f9339f60c6c69456d720e9c76929fdd92c6106c44528",
+    "mark_groups": "8740e7e35c2399d9ff6ed1096c3bbe530374a8fcaf50b3696f60beac2f084523",
+    "policy": "fixed"
+  },
+  "VL-area": {
+    "canonical": "23e495ae82e2a66fc95a4f17ecf37bd02afde0ab283500c3fbb4db21bbab8758",
+    "mark_groups": "c25bfaddd7328f8da77a77b51ed72ac7af71af587e34d99117e59c7e0ca623c9",
+    "policy": "fixed"
+  },
+  "VL-area-cumulative-freq": {
+    "canonical": "ba8ae32674dd1d7aebe22f4292797b1570f9f3bb1a25c2b4234d53a335ac0183",
+    "mark_groups": "c25bfaddd7328f8da77a77b51ed72ac7af71af587e34d99117e59c7e0ca623c9",
+    "policy": "fixed"
+  },
+  "VL-area-density": {
+    "canonical": "519dcad300880cdbca66694cbd36ea123a47c7b04ed0e6012affa0ad53ec123e",
+    "mark_groups": "c25bfaddd7328f8da77a77b51ed72ac7af71af587e34d99117e59c7e0ca623c9",
+    "policy": "fixed"
+  },
+  "VL-area-density-facet": {
+    "canonical": "fa276e9e898f11c9ef264b6269a9f03ca0467dc5d864f5b37595a40881c1883a",
+    "mark_groups": "a2c0368c3c7813e520dc3fcbd3af65a089f0a555f1314f469e4b91174e44244c",
+    "policy": "fixed"
+  },
+  "VL-area-density-stacked": {
+    "canonical": "62d1ed79a3eeef3657d60ce0c7aecf40e0bd163d7c3dff7eb400dcf32ecfaf8e",
+    "mark_groups": "a2c0368c3c7813e520dc3fcbd3af65a089f0a555f1314f469e4b91174e44244c",
+    "policy": "fixed"
+  },
+  "VL-area-gradient": {
+    "canonical": "b6ab3b9090c9a610e2303056a1eedded1bcfa767370dc5208942c25fb1d88515",
+    "mark_groups": "bb0970ea04f1e75d237ca39fbf44a286c853dc57a761b3ba005d7694f2482e72",
+    "policy": "fixed"
+  },
+  "VL-area-horizon": {
+    "canonical": "3cd24f2ddeddfa4ae44375916d512a6bed0af8a620d090b9aceef02d6f0e55ab",
+    "mark_groups": "159416ed4b23b1d5bf8d16d8ddd2020920f627928ee6e0beb6af8aa48b289540",
+    "policy": "fixed"
+  },
+  "VL-area-overlay": {
+    "canonical": "5fb9c9c541f23e7d17b97c37103be73633b1603bdb73c8317ce8c3516e954371",
+    "mark_groups": "2b484b60316963ccf77691bb30c9d1904f88265b8361292a503eb557b2e8e5e1",
+    "policy": "fixed"
+  },
+  "VL-bar": {
+    "canonical": "145ef47fb4c5c56682275fcdcf3df4b4dc57acf96945794cd2d9fb379418cdfd",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-bar-aggregate": {
+    "canonical": "537b767f7a6885bd13f7bb9a747889a411073c348bad6b76e4e993579c197120",
+    "mark_groups": "cfc1271fe139ac5dc7cb43cccd821d2745eae1581c5fcb55d79779935a4c8671",
+    "policy": "fixed"
+  },
+  "VL-bar-aggregate-sort-by-encoding": {
+    "canonical": "33e495c12512f7e9cc4a53d4b04634b9416aa285a957c8c5b95f6cabe0f7b539",
+    "mark_groups": "cfc1271fe139ac5dc7cb43cccd821d2745eae1581c5fcb55d79779935a4c8671",
+    "policy": "fixed"
+  },
+  "VL-bar-argmax": {
+    "canonical": "1d545481c8f2aee4d55e867f409a787902a4760429caf61dfda2c0788543582c",
+    "mark_groups": "235c7e420da00c1d4e2b68d88901a56cd572db6c0dabba4be17e3b5ba0d08fbd",
+    "policy": "fixed"
+  },
+  "VL-bar-axis-space-saving": {
+    "canonical": "689660441c5e540434cbe2ae2c36659961b64073c1e9a7817f63a6ccbb86722a",
+    "mark_groups": "8d26626c0833a18f1eb39d38f5fe726b2343ebd8316701474f3ee728c4d584b7",
+    "policy": "fixed"
+  },
+  "VL-bar-binned-data": {
+    "canonical": "7c7cd727255c0d9930b27e4719bf22e17afd9c1cfa4b3f2523f63988205512e7",
+    "mark_groups": "35b4aea44dde31d488a598b5f9b027a16e5e8b89623ca390c58b586e185cdf81",
+    "policy": "fixed"
+  },
+  "VL-bar-color-disabled-scale": {
+    "canonical": "aded341129c0153e7d1e2d1799ef20a816718c44f309bbb11076fed5b63b753f",
+    "mark_groups": "8d26626c0833a18f1eb39d38f5fe726b2343ebd8316701474f3ee728c4d584b7",
+    "policy": "fixed"
+  },
+  "VL-bar-count-minimap": {
+    "canonical": "afc4e03151cb56c2ee4cf264c18c29d6af675d1784cc4771e5bf792f4d6b5a08",
+    "mark_groups": "caa64022f618186a61ccdd593570ccd32f15de8f2585a651ac17a04391caa3e7",
+    "policy": "fixed"
+  },
+  "VL-bar-diverging-stack-population-pyramid": {
+    "canonical": "51b93faeb38fe240bb369d900c7d41d9617a3d369a7d359aa1efe983eebe603a",
+    "mark_groups": "11156094e2951d17a84f5c16af761969a9345e7d6aff0796cfa403a9ad8d479d",
+    "policy": "fixed"
+  },
+  "VL-bar-diverging-stack-transform": {
+    "canonical": "4d69a4d1150042dfe1b702cedf4aa2b8590c4f7de53866d7a12f17417103299e",
+    "mark_groups": "8d3d2485ec34bc0a92f2525f479021b7c5f816279252c604ac12864db899b77e",
+    "policy": "fixed"
+  },
+  "VL-bar-gantt": {
+    "canonical": "c5f23261b5dad6e2960b1321e83f51e68bbf06ecc4b5761725ada593a1ad005a",
+    "mark_groups": "8d26626c0833a18f1eb39d38f5fe726b2343ebd8316701474f3ee728c4d584b7",
+    "policy": "fixed"
+  },
+  "VL-bar-grouped": {
+    "canonical": "98d28165b3492a7fcf3d1e396ecabacc7b3b6dfd926ffb6264eb6b183d5317ac",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-bar-grouped-repeated": {
+    "canonical": "33f34b2b58d5ac741c389f0881a35831a0903bdf5b36157d4ed8e7ce7bab5ab8",
+    "mark_groups": "4d80249a671bf4d2fa31a326485c04d45bef5357a83d1b532038bc78465d5d30",
+    "policy": "fixed"
+  },
+  "VL-bar-heatlane": {
+    "canonical": "2cf6ce6b39b061deb931f45a23698a718ac00abcc1bc040b843f34a1d398bc3f",
+    "mark_groups": "22a1939a2758cbc58565b0f9da784d90d12e70503db872b9a9f30f5b32114557",
+    "policy": "fixed"
+  },
+  "VL-bar-layered-transparent": {
+    "canonical": "eb9d81494749b0c8b73ed20e483556dd64648d4c3038ec48690a5e8d00dc74c4",
+    "mark_groups": "11156094e2951d17a84f5c16af761969a9345e7d6aff0796cfa403a9ad8d479d",
+    "policy": "fixed"
+  },
+  "VL-bar-layered-weather": {
+    "canonical": "5122dbfb2ff581e0fffa392e9e2574a9b12704a339d9827fe1b8fa746cb16dba",
+    "mark_groups": "f30df2ed06a2cdaa2933996ef200c626cc36612ff026828fde591c6a34f47394",
+    "policy": "fixed"
+  },
+  "VL-bar-month-temporal-band-center": {
+    "canonical": "d0bba84397f7bd138db8ebbca68104ca22144e88eb4eb8a05e34d9ef6bea034c",
+    "mark_groups": "70ec073464f0de2c9e2a5fdee7513fa88b9028eed48302f2350149ee4883c123",
+    "policy": "fixed"
+  },
+  "VL-bar-month-temporal-initial": {
+    "canonical": "0af3ef7d211484fdadf044efee1669474747f97fa7b29ed34662361e8be4ac47",
+    "mark_groups": "70ec073464f0de2c9e2a5fdee7513fa88b9028eed48302f2350149ee4883c123",
+    "policy": "fixed"
+  },
+  "VL-bar-negative": {
+    "canonical": "50a904545ec3058a7992a4c2963982eea379093744eeb3ee2b40233eee2f01f4",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-bar-negative-horizontal-label": {
+    "canonical": "4807d6f18f6da4b8ebac03a8f0e3644f5afec6ec2b8d1e75339440c9ff475a31",
+    "mark_groups": "ee9d1a96bc0cf30246d085176af0c7386fcdbdb0addb802ac50b56be6ea1a5be",
+    "policy": "fixed"
+  },
+  "VL-bar-percent-of-total": {
+    "canonical": "a86ccb11c3c457e0165ee71aff3fc73ca34afd81ed5dfbe8c0bb10516f221f38",
+    "mark_groups": "c3599d6f6232576ec88d2683593d0d1c36bd533840f2c04e75cc733c0a0694bd",
+    "policy": "fixed"
+  },
+  "VL-bar-size-responsive": {
+    "canonical": "493a8f9a2814d08238c31a8ac76ef401564f3741fe04df158880b3298948f406",
+    "mark_groups": "8d26626c0833a18f1eb39d38f5fe726b2343ebd8316701474f3ee728c4d584b7",
+    "policy": "fixed"
+  },
+  "VL-boxplot-2D-vertical": {
+    "canonical": "34e5f5e3ecd4672d851dd1b9f8f945a5426265bc0847725c1b474759b544444e",
+    "mark_groups": "f8a9f2724347f833ebc71e5285e685526a2d615dc133503af417d720c803a6e2",
+    "policy": "fixed"
+  },
+  "VL-boxplot-minmax-2D-vertical": {
+    "canonical": "1daffc1eb18d9bff467b9acd32e708a52fc23d4926f7060c1c2ed8ecb150b454",
+    "mark_groups": "ce8c2c22e7b2a4fc3c4789c7e330ba9151807f1c5b6ffdef81891384cae9a12e",
+    "policy": "fixed"
+  },
+  "VL-boxplot-preaggregated": {
+    "canonical": "b39929959a609f4651581af5bef268930951b1d8614098a2727c777247329bac",
+    "mark_groups": "b2e9a8efabedb5b01b6c2eb5dbe88ef19f89adfa474503482164cddb315187b3",
+    "policy": "fixed"
+  },
+  "VL-brush-table": {
+    "canonical": "4e286e5ceb4191730b3f56cedcf790b57e0b25ea6452a07760f2fe957fe9e4de",
+    "mark_groups": "40424a31f6411f4c9adc1c91ad38875992cfd680d9e03ed1bd1b8fb2873b9c68",
+    "policy": "fixed"
+  },
+  "VL-circle": {
+    "canonical": "b286fdd1cec6eabe9c9364a7ebe271b48f7e0e94c2c7bc9f4c3186827c58b098",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-circle-binned": {
+    "canonical": "c6f97a72b1e0e3552e4fba434f80746365845332bd31340e77085fd16686c93e",
+    "mark_groups": "86c2b5c33e70fecdee49ee06b48d7328be9332b3ce6410041da369c2da58acff",
+    "policy": "fixed"
+  },
+  "VL-circle-bubble-health-income": {
+    "canonical": "d6db90bdcb5219604cecb9be30742759fc812af21f6b6fbb9b9484606f9e71fa",
+    "mark_groups": "b3e462cf30db3d3b794b08514ff3b6289a1ed983df457cb28754be38155508cc",
+    "policy": "fixed"
+  },
+  "VL-circle-custom-tick-labels": {
+    "canonical": "3fe9dc9363f8a7951f68d4e77fb3e7cc59b634aabd8df79b5232b398494c4e51",
+    "mark_groups": "930cf478f052fcd17a1007871abf91427b9b9c5d59abb5fc0db81c81d40d20e4",
+    "policy": "fixed"
+  },
+  "VL-circle-github-punchcard": {
+    "canonical": "a9ca1a66c7d28b60964405cff574f4b3eea47a5bc810002e69cfa05e6a9ac0bc",
+    "mark_groups": "102d6c27522d28dd8c7c747fe56e868cbafee2d512e300b5fa9a4e7a228a3e8d",
+    "policy": "fixed"
+  },
+  "VL-circle-natural-disasters": {
+    "canonical": "5eb9fdf10732ab1c59e45b22d3cdea54bad51b41e83efe80f83a43302ee99ea8",
+    "mark_groups": "c0d10687a12157e2210c420b9e457197d8ee86d2c13593065b0a834eed4bd8df",
+    "policy": "fixed"
+  },
+  "VL-circle-wilkinson-dotplot": {
+    "canonical": "097452ccbfd6b055ad26c6c3818afe09bb1e294d1fec3e9aeb6846a078cf0968",
+    "mark_groups": "105fb842c4374425896511f2d2ee78bfe3ccd94d363809d27f8ea99381e9bfd0",
+    "policy": "fixed"
+  },
+  "VL-concat-bar-scales-discretize": {
+    "canonical": "2ebce2a577f134490996b2950514a90a2c9b4d817aa37cb73e3efe41a57258c5",
+    "mark_groups": "0e6fd63af7d20c4012b289738230148a6b335ff879cbe6d36209d3c11937d11c",
+    "policy": "fixed"
+  },
+  "VL-concat-layer-voyager-result": {
+    "canonical": "c21e50cf2be69142db607315d7cfb3b32c5b0d77d411ed6647125000e861997c",
+    "mark_groups": "4e0cd7a964757a760e7617a601faebd4c5ba91d2bcab70dc48781bb5e7934eb8",
+    "policy": "fixed"
+  },
+  "VL-concat-marginal-histograms": {
+    "canonical": "dbb4bd0c68eb85ce66bce2e1feb6475060fa8e473dbd045a35e14bec5ea41dd2",
+    "mark_groups": "8af80c1222dc6e891b4f8e00de7fd139d5c6f6404ec84e3b515bc0e77718221e",
+    "policy": "fixed"
+  },
+  "VL-concat-population-pyramid": {
+    "canonical": "57388ba7399d543e79674e17315d7df0d4db4cbf07bba7b23c17c2aee7639440",
+    "mark_groups": "1398c148efce48589f13be426393852f00548a9c6e49c461703d8327c84f4c04",
+    "policy": "fixed"
+  },
+  "VL-connected-scatterplot": {
+    "canonical": "a9dccb150e13bfde1db32e6f700adb59143189eab14d43edd5a8407925b34563",
+    "mark_groups": "1b712e7daf8aa2aef3ff90682f0a334ac904bbdf5c1b923ad62b79612a45a7fd",
+    "policy": "fixed"
+  },
+  "VL-dynamic-color-legend": {
+    "canonical": "23f37fe35ea583ca7cc8257bf6791b044917a1c2781fb38d3bd240286b1e2ef0",
+    "mark_groups": "196f431127c877500c387133b8dcef22c2d56863558a1c774785d6933ca23719",
+    "policy": "fixed"
+  },
+  "VL-facet-bullet": {
+    "canonical": "1cb45722141a9ed4155d9f331eb63339143f929c50ce0cc832d389402f74ca4e",
+    "mark_groups": "6cd0e4ca63b826738c9e17aa46ef91b8dc5cd3dcc0cd41aa1dfe21e83c479979",
+    "policy": "fixed"
+  },
+  "VL-facet-grid-bar": {
+    "canonical": "4da64ee57a886c4ec7ef41758ea6e6591f935d8fa7bfffa21d1ece3ae897ca1f",
+    "mark_groups": "48f3bbf3ec89efbae2246781e21351b57240b00259193b4baa5fdf931f8bdfd0",
+    "policy": "fixed"
+  },
+  "VL-geo-choropleth": {
+    "canonical": "58690ccdb0c51c643ebbada3fe151f5ffd89dd184a2adf16aeb57763c050c9e6",
+    "mark_groups": "6ab45257d416845faae14af9dae63d53eeeafa8f444de6ac4972caca32d6a09c",
+    "policy": "fixed"
+  },
+  "VL-geo-circle": {
+    "canonical": "12edd0c6daeed0230ca6da308f4f93c6531beb8376b6fed6f0efa240d2ba614d",
+    "mark_groups": "10b8ae8aa9d786fe1e73475f1d370729bc0e664f1530f1327a80d8665b39bee7",
+    "policy": "fixed"
+  },
+  "VL-geo-layer": {
+    "canonical": "f61475ee6c9da88824a4ae64a5faaf4887241372e26855226c25da53d1f4441d",
+    "mark_groups": "41c177f949e5e9ca99a5bea052429aebda7513c58eaccf584a5080b11b75b926",
+    "policy": "fixed"
+  },
+  "VL-geo-layer-line-london": {
+    "canonical": "582cec2db5bbf9420e19b250e07afe64f9c8295fce27173c219abf6bb66179b3",
+    "mark_groups": "1b0ba02870c28df319b53a0a9401b5fe4c0a353ef894b4e5b52e2a02e09a6643",
+    "policy": "fixed"
+  },
+  "VL-geo-line": {
+    "canonical": "82eadd7105582d47dc1bfa27fdcdadc4dcbcbb22766369c8e8c7a44086a1fd77",
+    "mark_groups": "f6a96d9f86389d6c57ad2a4b2e8893c9d1e122deebf13f9223e99b38036e2e89",
+    "policy": "fixed"
+  },
+  "VL-geo-params-projections": {
+    "canonical": "3ea8160a8a49b06cede3be72b0fa543a10bb03a0a457ed505d3d1b70c26e78db",
+    "mark_groups": "e40a1ae4fddca4c3676378f785fe50ee7347af4890ad51b4505d7d7a3b63d066",
+    "policy": "fixed"
+  },
+  "VL-geo-repeat": {
+    "canonical": "d852a1822906f1153941a107e9ffc24e40460fb8a6d3de21dfc57cdbf189ba7e",
+    "mark_groups": "d58ea5d5f37630c0b1f3be1a247594ad936967bb25f41eba7cd6317cdbad8eb3",
+    "policy": "fixed"
+  },
+  "VL-geo-rule": {
+    "canonical": "5273747bcc42da90d1d8f3cfff34ffd482825dd427d44a96d6457adb273a5a31",
+    "mark_groups": "1edf891bad9d1c54d86f5b8cb357c9f1c2b079989c4d09ba745fd08c9d014504",
+    "policy": "fixed"
+  },
+  "VL-geo-text": {
+    "canonical": "0450bc36b8e23ae7fa4c29a8a07f4a11b73683f81dc3fdf53184099d5dfe9db6",
+    "mark_groups": "20a2bfce246012790faf03170f080eb3c50e12532b73f0a4c903aca21785e291",
+    "policy": "fixed"
+  },
+  "VL-geo-trellis": {
+    "canonical": "1b3e8e3e73acc24d52f2925016e9c20d570f119df00b03cab4cfb54820efb3a4",
+    "mark_groups": "abec2173f28591a96d2d69fbf84a19e760b947ba25c9f5a6058714f5649bc90d",
+    "policy": "fixed"
+  },
+  "VL-histogram": {
+    "canonical": "867ccfc1140b689e8b804b0537b0237b6ead4ac83dd8e734bb3b78c5892492e5",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-histogram-log": {
+    "canonical": "8a148a70bc279fec8197108bc101d1989cbac672e70afba58fa8680ebaa2d97e",
+    "mark_groups": "d0e2ebdddbf5ffe2fe6ea83f13c9a5417c99e4c87c3bbc780d57648f8ff17698",
+    "policy": "fixed"
+  },
+  "VL-histogram-nonlinear": {
+    "canonical": "677c43ffce2e65a86b5f7c419f57272e97ec1ee16feaeefd3e7da8bc380c96de",
+    "mark_groups": "35b4aea44dde31d488a598b5f9b027a16e5e8b89623ca390c58b586e185cdf81",
+    "policy": "fixed"
+  },
+  "VL-histogram-rel-freq": {
+    "canonical": "f8b9c4beedb738cf35f61a0a5178484773543de7f409c1775b9d0a0f77125991",
+    "mark_groups": "9c25572caa3fb59a5a6541d26f512b46169153d2397e1e6ce146aa80dd15a61d",
+    "policy": "fixed"
+  },
+  "VL-interactive-area-brush": {
+    "canonical": "e248caac07df10e29fae161b1e7de1b80233db6553ab646bb82e53f6729ddeab",
+    "mark_groups": "985e87057408edd51c0e1559f5430fc6c70c1165cddb3b5c67295c6f1eb1e3e7",
+    "policy": "fixed"
+  },
+  "VL-interactive-bar-select-highlight": {
+    "canonical": "72fab5f8d22797ea883b726f81a02045bb6206d06ff49f4968431a4fae7b9652",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-interactive-bin-extent": {
+    "canonical": "6d54d918dd3954fd2698f6ffede8d0b8b7d28441d776f52e93dc31d556bd2bdb",
+    "mark_groups": "9692b1068472b2e2de53980e004c59216a5daca239dc2f32d8bd6a88f9f45318",
+    "policy": "fixed"
+  },
+  "VL-interactive-brush": {
+    "canonical": "f7fe99947c9de574fafe668196d76eff197ff1ed651ef892a6ec6578c71ac7dd",
+    "mark_groups": "6370f390ce91ef6e7e98706d951ce68a62ccae9308c486eb8d3aac381ba9add1",
+    "policy": "fixed"
+  },
+  "VL-interactive-concat-layer": {
+    "canonical": "8854802ee40b42f4205c817d50b25b492289c7c8649a13e49ba670c94b9244dd",
+    "mark_groups": "cfff5ee02b4d4278d7e19fe964fab80108c86e648d9e895381e473ee6dd56359",
+    "policy": "fixed"
+  },
+  "VL-interactive-crossfilter": {
+    "canonical": "ba79bf0e57fc31b669a4ed380949653409744415743dfc000ae52fa5ba28101c",
+    "mark_groups": "9ca80bfcd56ba24f57d47af7a03dd63bd5cbebaa002e01f43133619e231e7be4",
+    "policy": "fixed"
+  },
+  "VL-interactive-geo-earthquakes": {
+    "canonical": "bfd78be19d39a2dbb42083ea32806ea73c4a9eaf725572fbb3dc6ab67cdc3b5c",
+    "mark_groups": "be006a1e5b73e4e82436def9a9d3060bd2efee9062cc72d7876b7d8f381bf934",
+    "policy": "fixed"
+  },
+  "VL-interactive-geo-facet-species": {
+    "canonical": "cd8add3749c6daff1ecd3c8dcab7983a713de53f714c25cbf27c1367ae39bfa4",
+    "mark_groups": "3f51b94823f1bcba2d70713482535eab3a7193c52e8dbb6c7d09979b5ef3fd8f",
+    "policy": "fixed"
+  },
+  "VL-interactive-global-development": {
+    "canonical": "bb38efd4c53866427204a27b80683f67310d6232d8bcc8b970a02f84b3c1cf4b",
+    "mark_groups": "de450a7488cc62b2bec309eb6bc6cdbf470426391b2d27f0200219c79da35241",
+    "policy": "fixed"
+  },
+  "VL-interactive-histogram-full-height-hover": {
+    "canonical": "917f71938b6968b18fea89279066a094e2f0b572e3dcd3daa4403132bca65b2a",
+    "mark_groups": "3e12c2331d599183f06baf53c092d4f6ef282cbc4be9beefc99d43f0b641a717",
+    "policy": "fixed"
+  },
+  "VL-interactive-index-chart": {
+    "canonical": "77a3c0f4e1df3ee65fb9d600fb44e7beaef21b2da19e7dd56cff62029201adf1",
+    "mark_groups": "d293d11630673da9d85bb0c46e225631b48e5230e28d6b30acba4942603ec66e",
+    "policy": "fixed"
+  },
+  "VL-interactive-layered-crossfilter": {
+    "canonical": "3f96e6e112603c147fc53d04cc21ff62b601a7fdf56f983262fa912271184691",
+    "mark_groups": "b16a6e4c9ae08e8a215370f0c53c181b84b395387cca12dd31f51741e4eec19a",
+    "policy": "fixed"
+  },
+  "VL-interactive-line-hover": {
+    "canonical": "dcff99f674026eb55b71b8aa2e6b35d83db4d9a2c7d7923bf7f92e3ad55d434f",
+    "mark_groups": "1d5688628548887e19d5beeff0880b4b1c486480e47908dff42cc62d133ef61e",
+    "policy": "fixed"
+  },
+  "VL-interactive-line-point-hover": {
+    "canonical": "22810d1ee38b4a58ff4faeba160ddf02bec39a01d0d3f4dbf732965c764942fe",
+    "mark_groups": "48e344bf18ed9fb83fc6bcf148099c0a32465f69ef82fe420cb296e97d0dddb8",
+    "policy": "fixed"
+  },
+  "VL-interactive-multi-line-label": {
+    "canonical": "69396d153795f0c85088064fb23d068e01df6e06fda22947b2e928dde89110a3",
+    "mark_groups": "5dc622910699ab6526be835a35a6db78f901b6da0c7a4008e89b9dd84066202d",
+    "policy": "fixed"
+  },
+  "VL-interactive-multi-line-pivot-tooltip": {
+    "canonical": "a0b119878839333f1cbe4e85e4cefd754ac42bb22857e6f6f014dd5b0b63a76e",
+    "mark_groups": "a362e7f3075f3d05bf3792faf048f0e8efb016ed55885ee61ca41cace67126b8",
+    "policy": "fixed"
+  },
+  "VL-interactive-multi-line-tooltip": {
+    "canonical": "e8bf631fb78b5cdfb97816fdc6e21e4caa161e197dc1844cc7d330729790fa9d",
+    "mark_groups": "48bbb65ab69bd157de59c7609679db1faae5db385d13e0235d8861f826f84e24",
+    "policy": "fixed"
+  },
+  "VL-interactive-overview-detail": {
+    "canonical": "4a4e38034f91d5bec461c3887455923c00363d237344a1a37356b2d2d67a7282",
+    "mark_groups": "2b1ea4484ec3326cb5952c0753b2a7e7b51b7103863679ce36f4e5a54faff1af",
+    "policy": "fixed"
+  },
+  "VL-interactive-paintbrush": {
+    "canonical": "ce952a1913670b0909ce14be8b694ad3d2fd4708e6bcc8501b0d954330f32f7b",
+    "mark_groups": "b0cc33aa6d1711d5e6371c34a4f55aafe57789b1e71d245abe03c86298deb2e2",
+    "policy": "fixed"
+  },
+  "VL-interactive-query-widgets": {
+    "canonical": "1ee6dce3bc0327cf30a62c5578408f82ef697a97df8719a30dca621af539a7a5",
+    "mark_groups": "dac9ec700a5d1e888d06be44b254ec454e4ac5152378281262423b5a0af20c35",
+    "policy": "fixed"
+  },
+  "VL-interactive-seattle-weather": {
+    "canonical": "ccd8897c8c38f465fcc3d30b4c9150529e157625a39db0f5af8ab6476f0f9160",
+    "mark_groups": "196f431127c877500c387133b8dcef22c2d56863558a1c774785d6933ca23719",
+    "policy": "fixed"
+  },
+  "VL-interactive-splom": {
+    "canonical": "288a27189a58c1631b275ee0c58ec99956119859f4978111eb53415216332983",
+    "mark_groups": "40d99797be83799e36e59e3385dff0f7343665415061c8d9835069629c154555",
+    "policy": "fixed"
+  },
+  "VL-isotype-bar-chart": {
+    "canonical": "d1e809fee6affb4c351f819fd4866b097e383303a7d30a990cfcab344f5d2e25",
+    "mark_groups": "d8462a9a416c2dcbccdd4f87bd3bd754975cb5f4f3e4ec74493be57aa194a61a",
+    "policy": "fixed"
+  },
+  "VL-isotype-bar-chart-emoji": {
+    "canonical": "2ea5027c117b0eec0cd545f12dd6880034fcddfcaba62705fa7cdf55c2f6268b",
+    "mark_groups": "c9c7494abc0ad6d3dd7631dd476d437b595f18139e1b4be2231a1519138adeda",
+    "policy": "fixed"
+  },
+  "VL-isotype-grid": {
+    "canonical": "4b39657ba47e939d2fbf6fb0a2942266c56f6624eb651f119a128939948eb2ff",
+    "mark_groups": "97a00492f7cb66fae25b2618f519c048c769c96baf337420d15571f3111f17f9",
+    "policy": "fixed"
+  },
+  "VL-joinaggregate-mean-difference": {
+    "canonical": "bdd48156f3105a6dcb1774ccaa9ec744dc25f7a1bdab780a2f7d08946af1683a",
+    "mark_groups": "9652bb08aee6e36adf74e3f615dae2826537d356350ad181b9ad3c1193d1ebbe",
+    "policy": "fixed"
+  },
+  "VL-joinaggregate-mean-difference-by-year": {
+    "canonical": "57ea564c933da961f1577997b2359f1dbb180f49566406bd25cab6d0b07e5144",
+    "mark_groups": "f32bd568da48bb511b5e20c2ea0b5b220799e99394ec2ee8fd0c41b5021c6737",
+    "policy": "fixed"
+  },
+  "VL-joinaggregate-residual-graph": {
+    "canonical": "5c6ada6e835e8dd844910c566f425202e6f8c234019740e3c046b00014b713df",
+    "mark_groups": "625ddbd5aecc3963f4dac4903c2b086f960bb730b9c53b49b0f15cf2d0ae6ba4",
+    "policy": "fixed"
+  },
+  "VL-layer-arc-label": {
+    "canonical": "14b39fe081b9486c17ab21b09b2a6d19fbda11dc17182362b661f04f56a7d6de",
+    "mark_groups": "8740e7e35c2399d9ff6ed1096c3bbe530374a8fcaf50b3696f60beac2f084523",
+    "policy": "fixed"
+  },
+  "VL-layer-bar-annotations": {
+    "canonical": "df2ca2b3646e357ddf02b3a6c93d1669898494bfa28f2227eecb9acd05a0e978",
+    "mark_groups": "e56f1b1228d6428a5458a4a35a8b697f6b2a509fea9b4792ac97f990c7e98ece",
+    "policy": "fixed"
+  },
+  "VL-layer-bar-fruit": {
+    "canonical": "71f89d34af4ad829d309d000eff992b2d4c017932a95f74ec0d8174810ab4d2b",
+    "mark_groups": "d54bd51cc5247b0de23fa4a8e723bc552460cb6660acf96e59a89f2dda8886ba",
+    "policy": "fixed"
+  },
+  "VL-layer-bar-labels": {
+    "canonical": "7b331f629f194e65ac8a782f7b5af1fa435881f1bef32b5407ab9c9061db6903",
+    "mark_groups": "a1579d7fc6730f0824f0876aaac2a42b53ec72ad67bf2f671ac1b312c48371c7",
+    "policy": "fixed"
+  },
+  "VL-layer-bar-labels-grey": {
+    "canonical": "ef55e0aa649c5b5b65de2273ebb270cfd86f2976f0e69bba619857bb6119c81b",
+    "mark_groups": "f0c3a9318891ba85c7db63cd0d5e9986e8e3bb7dd880fa9908c3710e3b0128c4",
+    "policy": "fixed"
+  },
+  "VL-layer-candlestick": {
+    "canonical": "66fca7b3f5811ffcc76fdf024cde5a3d3e69744bb683eefd0b1c11fd0e13af63",
+    "mark_groups": "ea40d1648b04c0c693b3bed25e1b9be6e90c849bd66ea4415eafef1e7166530e",
+    "policy": "fixed"
+  },
+  "VL-layer-cumulative-histogram": {
+    "canonical": "ca1eef4ba5ce046dc07a42cbd568cad9aa85953fe2becf0e160b2646f29e065a",
+    "mark_groups": "3e12c2331d599183f06baf53c092d4f6ef282cbc4be9beefc99d43f0b641a717",
+    "policy": "fixed"
+  },
+  "VL-layer-dual-axis": {
+    "canonical": "6175309e9710ef20c4e56a62470651b3103cf809be31736657a3d34550f72a26",
+    "mark_groups": "bb0970ea04f1e75d237ca39fbf44a286c853dc57a761b3ba005d7694f2482e72",
+    "policy": "fixed"
+  },
+  "VL-layer-falkensee": {
+    "canonical": "95cddfab48596779aac3509e864f21cc93c589516a3cdd10ee64a6d0ce4544c5",
+    "mark_groups": "0dd7a2f3930221ccd4c3aaefbe183124669f4deb97ce0df588245b6e9c67ef3e",
+    "policy": "fixed"
+  },
+  "VL-layer-histogram-global-mean": {
+    "canonical": "be573b6efe77f88df85e15535b286db07ece6272b7655026f28ea6f4feedf63e",
+    "mark_groups": "d0e89be157d8ac5d08ed960836e17a9bfb846e80ec6a078c0b23e86c42398ebd",
+    "policy": "fixed"
+  },
+  "VL-layer-likert": {
+    "canonical": "2134064d0627573b8d4da2d701d49f7394769e53dbff6461afcbfea0301c0780",
+    "mark_groups": "c9fac6fa0f40cdaa6a98e0c3394c067ad54defee7ff74f144733ec133dfbe65c",
+    "policy": "fixed"
+  },
+  "VL-layer-line-co2-concentration": {
+    "canonical": "4a318a762e066c153a83acb957f4f272474c188c671c8b19064763987404cdb6",
+    "mark_groups": "fe2fa5cf11a7d4dc98d7484a344d04e9f3aa69eb9e5461ebdf2d7300c683c189",
+    "policy": "fixed"
+  },
+  "VL-layer-line-errorband-ci": {
+    "canonical": "9b276f55ebaaa9c58083bbbdac67c20532b58696d1358959c16a4ddad801e859",
+    "mark_groups": "bb0970ea04f1e75d237ca39fbf44a286c853dc57a761b3ba005d7694f2482e72",
+    "policy": "bootstrap"
+  },
+  "VL-layer-line-mean-point-raw": {
+    "canonical": "59bd22f33138df5d0ba67e10b33f7285453e9445d9f293c7a82d8321e91f4e0b",
+    "mark_groups": "a5b4acdf59042e4bbf537658bfbb453d49c8a9a115dcd7af5ebaa327e130cafb",
+    "policy": "fixed"
+  },
+  "VL-layer-line-rolling-mean-point-raw": {
+    "canonical": "55a92ee962222c0c050cb35b85689412f0520a29fe9deb1cd0c2432238f1fe61",
+    "mark_groups": "b1148c4ca5fab0465660cf9aedf82bef9e122299bae3dd5a378bc11589e426ed",
+    "policy": "fixed"
+  },
+  "VL-layer-line-window": {
+    "canonical": "adfdf0ac900be4ac0c69987cb7c6add4c80f56c9b1585ddeabd62b127d64db32",
+    "mark_groups": "42e94fa07c581a63fec2fbec817f964836137818fadcc86641cd43449fec4137",
+    "policy": "fixed"
+  },
+  "VL-layer-point-errorbar-ci": {
+    "canonical": "0fdba0458449b0f26b72d1edb2c77145368aa8f7f098a9bd724ab8a71e6825d1",
+    "mark_groups": "27648f457d2e0b67898a0b857d376292c3af3b84a0a8d314e6d1795e7f8f61f0",
+    "policy": "bootstrap"
+  },
+  "VL-layer-point-line-loess": {
+    "canonical": "2b7c235ac8eb6c5033dbba23f58d1132cc5bbe4f343aead179d2e53631d5b72c",
+    "mark_groups": "47917dee73f3d96fd86af0d4d88ff8870fc5b8de26aec371429a053991935da7",
+    "policy": "fixed"
+  },
+  "VL-layer-point-line-regression": {
+    "canonical": "dc9119cacc7ed3eb132b8276debe7d2d12fb7e9307b2aec70430a7340041056e",
+    "mark_groups": "a0a81261601eb3cbb4c42bd165f35de179b9b50a7afc1bbb6bc4ce023ca1272b",
+    "policy": "fixed"
+  },
+  "VL-layer-precipitation-mean": {
+    "canonical": "ae7efcf5923a293f4df8cffb192192e1bb7058dca4d13707273f275b064e63e1",
+    "mark_groups": "01e4b06e1de3444675779609d2a453b818289bcf7ce9db1580e209632a06fc38",
+    "policy": "fixed"
+  },
+  "VL-layer-ranged-dot": {
+    "canonical": "87b3b9ee32823f9fd23771381ac948de11d672840822f7940a30849176b026ac",
+    "mark_groups": "03be36deba2e936d69c7b3db8924df8e8c07b67db9bf6859eb1518ada3ef9d5d",
+    "policy": "fixed"
+  },
+  "VL-layer-scatter-errorband-1D-stdev-global-mean": {
+    "canonical": "4a9f123d3d72ae7043ab41b2945212cd42fedf5bf25f722e0e5299b8a5db5c1b",
+    "mark_groups": "8c180c69b4d53befe5e94d0f7479848233c9d77211bb609a1e1892f67e24a741",
+    "policy": "fixed"
+  },
+  "VL-layer-text-heatmap": {
+    "canonical": "51d74fd73304d03eab9e545bbc805aa1c87d09affd5af80ad6b900b043e7bc61",
+    "mark_groups": "ee9d1a96bc0cf30246d085176af0c7386fcdbdb0addb802ac50b56be6ea1a5be",
+    "policy": "fixed"
+  },
+  "VL-line": {
+    "canonical": "775312c8dfa0ae115219ee300fe33d7be4090b7476ae3ae69b14ac7930369194",
+    "mark_groups": "1e7ce4b0a25ca5976127d96bfc872e835b3e4eead75c1727c465cbca8011bb04",
+    "policy": "fixed"
+  },
+  "VL-line-bump": {
+    "canonical": "c6c1e9e6503ef8d945a46f73d279b742597ef27b3f73ec459bb6be18f75f7f00",
+    "mark_groups": "d1287f5a85c36828950ce92071100031f3ae65ab24f685836bbc07f3cf5c8514",
+    "policy": "fixed"
+  },
+  "VL-line-color": {
+    "canonical": "e2904eca31f965382f742d40f9cdc31cd58cce875ec35e7bf4c966e799b5b053",
+    "mark_groups": "f4b3986fdff9fd9e7bac0a02deccbf2007b1ee932109806fb956505efd1f1221",
+    "policy": "fixed"
+  },
+  "VL-line-color-halo": {
+    "canonical": "e0f767add650bf385636b4880083a4091f049e26180951f4be4f14b0cd1f3636",
+    "mark_groups": "3b7489e71461d5b30f865a6ebdc90dc3a9dce054942550f4afc6af975f2e1a09",
+    "policy": "fixed"
+  },
+  "VL-line-conditional-axis": {
+    "canonical": "ecf9cc2501bc809797c585e2d4034a713fd076c34ebe48ad14647f046f367a67",
+    "mark_groups": "1e7ce4b0a25ca5976127d96bfc872e835b3e4eead75c1727c465cbca8011bb04",
+    "policy": "fixed"
+  },
+  "VL-line-dashed-part": {
+    "canonical": "275f4529833b635e74e67b43c88d79fb109ddfabcd9d9073680631f0d1888769",
+    "mark_groups": "42e94fa07c581a63fec2fbec817f964836137818fadcc86641cd43449fec4137",
+    "policy": "fixed"
+  },
+  "VL-line-overlay": {
+    "canonical": "a88ff36edd1f670f62fadc557328c0b328fc1d2a4489ed3193870ecb4535bf78",
+    "mark_groups": "7811187ad635aaf0ba30ed57a9b42b85e88b455f65f1f358f1fe7994079ab177",
+    "policy": "fixed"
+  },
+  "VL-line-overlay-stroked": {
+    "canonical": "a4c9b36f6e84639ac7a66545c9c0f837292da10045fac1697db9ec3bede3a139",
+    "mark_groups": "7811187ad635aaf0ba30ed57a9b42b85e88b455f65f1f358f1fe7994079ab177",
+    "policy": "fixed"
+  },
+  "VL-line-slope": {
+    "canonical": "7e4850be8dc18348f3c1403494d5711beef28d488ef20257038c7190d320d442",
+    "mark_groups": "78399709ac18277dc1339c63df42bbf2391d277f72501eac3b01b40e92649ea8",
+    "policy": "fixed"
+  },
+  "VL-line-step": {
+    "canonical": "d1f522de783acb5b6f871b7e479a75be69cc472c5fd18d66567aadd778924f49",
+    "mark_groups": "1e7ce4b0a25ca5976127d96bfc872e835b3e4eead75c1727c465cbca8011bb04",
+    "policy": "fixed"
+  },
+  "VL-line-strokedash": {
+    "canonical": "061532d8356ad957f13ce52bfaa01b8599e87603246af547e562aeb3745b0034",
+    "mark_groups": "f4b3986fdff9fd9e7bac0a02deccbf2007b1ee932109806fb956505efd1f1221",
+    "policy": "fixed"
+  },
+  "VL-lookup": {
+    "canonical": "d014e5750ddd19cea1717dd8e59dec0446606790865e96ec8f6f35bd95346001",
+    "mark_groups": "8d26626c0833a18f1eb39d38f5fe726b2343ebd8316701474f3ee728c4d584b7",
+    "policy": "fixed"
+  },
+  "VL-nested-concat-align": {
+    "canonical": "445894bf7abedae0dae796b6974cf99fed53154bc127164bed925341534056b4",
+    "mark_groups": "1407c81e9276cf2a87775b7cec428a0ff35cea510e61a82e67b7ec48320f297d",
+    "policy": "fixed"
+  },
+  "VL-parallel-coordinate": {
+    "canonical": "ec502be3f5ea4033ab3bb7716dcf8e5f9ec810e2ac6f8ef384886f5f4def81bb",
+    "mark_groups": "40e651e0ae4b26a65e609db45f31f516540ab6a82fa9a999e6e761a9bb190a2f",
+    "policy": "fixed"
+  },
+  "VL-param-search-input": {
+    "canonical": "2eb4545b356ec369b17122fd6fa6f2ce71b5d96dca2e9a3b19893c0aa63a59c6",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-point-2d": {
+    "canonical": "5e4ca1c12a7eee3fd0f7a3eb64351ad6ddfb830215412ad7c25d854233dd6dee",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-point-angle-windvector": {
+    "canonical": "df9cb9de961720218ae18dbcc487a8ea41e73f5b252aa7ff9ff904db0efb51f2",
+    "mark_groups": "2c0fd32645630b2543305ac3c5802876063f9bb0e79c83542025d9ae266022e9",
+    "policy": "fixed"
+  },
+  "VL-point-bubble": {
+    "canonical": "4eecede4da701fd9b1d5ca3c0dff200ef3ebcd052efe896312e394f946dff1bd",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-point-color-with-shape": {
+    "canonical": "3cd6431bbbceab2479d3474cb2e09340535cb8da57d0d077d728208971f5816b",
+    "mark_groups": "307ee75ec2639d423e6bc8931c089c673e4944b01dec6aa0a6498caef86c87ec",
+    "policy": "fixed"
+  },
+  "VL-point-href": {
+    "canonical": "4749b507bb42561cf56e2d0f77b4474369d80eb0f45f20a3dcb47f8a95e44378",
+    "mark_groups": "2bb42e1241c29000b5b8221b4c7b4117f3050cff67fa183ecde6344f8eabe88c",
+    "policy": "fixed"
+  },
+  "VL-point-invalid-color": {
+    "canonical": "f5b1e0b3cea61c52d32c71084558b7b0fcc3fe3191ec4f39745bd2e521d6e13e",
+    "mark_groups": "12afa8f3901805c441e6c99bad243735fdc7a69392a45b522640f08f4b4b7080",
+    "policy": "fixed"
+  },
+  "VL-point-offset-random": {
+    "canonical": "80484c9d0ce3804c999fe0fc445cd956432f7a8a1f701a4e16d8d217585a769f",
+    "mark_groups": "e0df2f7d032bc6bac5f73d3b9352a6e3316a766fc5866f09f1b39ab5ae866508",
+    "policy": "sampling"
+  },
+  "VL-point-quantile-quantile": {
+    "canonical": "84fe616e519fb213ba70342bd082facfc8883705f36fbeffb0c9e4c1941fe664",
+    "mark_groups": "58f331c1965458d7f1799ce757451acbffa244ff127699dda9adfbd4ccee003c",
+    "policy": "fixed"
+  },
+  "VL-rect-binned-heatmap": {
+    "canonical": "f517696e8860109b5e549c99f0b553d2f85c773d4719ced24e4c8f0f94df8543",
+    "mark_groups": "8929f51a521de101ef56660bd9fa392419a0d3d11eb82c2c5f5d4a713e366742",
+    "policy": "fixed"
+  },
+  "VL-rect-heatmap": {
+    "canonical": "07cd96b83b02cd830dc0267b3e168c052aecd37f68eab25a214aa9e9db57199c",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-rect-heatmap-weather": {
+    "canonical": "0cc449bc24c90fccd4ec4591f69caa718d1d423be659be5a73882a366f766362",
+    "mark_groups": "35737806f8dadf3e2e1a918649731350d242073f2ffbbf0cb4670608a35b63ea",
+    "policy": "fixed"
+  },
+  "VL-rect-lasagna": {
+    "canonical": "7bf9dab6a0bd49909719b9c4f2b9e908289c4863b818b6b484d238c380dd27fb",
+    "mark_groups": "eec18ebbb53e9232e4308cac86bd256d405e29ef2e79ae0ad0bd20310bf68035",
+    "policy": "fixed"
+  },
+  "VL-rect-mosaic-labelled-with-offset": {
+    "canonical": "3a4f72f2f7483c44629ec042dba0de41ece5dd8cb0bf9f5c8422449a27bb476b",
+    "mark_groups": "6168f224643d1ad2a39c19d70faf1c6f4c61f7a6c02d1bf889759cbbb2c8ab30",
+    "policy": "fixed"
+  },
+  "VL-repeat-histogram": {
+    "canonical": "e3b20ac1459e11b368e738eae64702805914bb6042b93ffbea3b47be1af50148",
+    "mark_groups": "b5b9ded2c239b1ee2bcc6de5bc5e787014fb9bbe53bea91b8a25e4ebb13b9668",
+    "policy": "fixed"
+  },
+  "VL-repeat-layer": {
+    "canonical": "1e6f3cf69def626a8bb45d1d789c1e499bccb0611cb242b16ad429e09920e26a",
+    "mark_groups": "42e94fa07c581a63fec2fbec817f964836137818fadcc86641cd43449fec4137",
+    "policy": "fixed"
+  },
+  "VL-scatter-image": {
+    "canonical": "639748feaff4ac43c29935f8ddae2144d3e432520b52977d400530f6704af084",
+    "mark_groups": "191f80121ba05b2e72762f8af465d03a1b8acf6528ee728b819dbe99da45d74b",
+    "policy": "fixed"
+  },
+  "VL-selection-heatmap": {
+    "canonical": "fd0a88521a84af97b469df5f2d57150803c0e65dc07d75026f8fa7592b5b74bb",
+    "mark_groups": "da1fa8ffc5487a3962dfe6416b5db33875af6f5e3ee13c58effd17eb11617316",
+    "policy": "fixed"
+  },
+  "VL-selection-layer-bar-month": {
+    "canonical": "481213235386fffd9533c3e7e969e0c08e41fcce537ea5f53ecdedbd1be18724",
+    "mark_groups": "14a2c3a36cf22aafabc64d1cd85027e604bd170f9f45b19724b7f85d314eff95",
+    "policy": "fixed"
+  },
+  "VL-selection-translate-scatterplot-drag": {
+    "canonical": "22251fd10b48a659f238af08f3a3fcc49288e59edd40a4f7cf3c97ac778559a7",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-selection-type-point-zorder": {
+    "canonical": "22c195b544b4d5a4c3520f75ce03a1e2b378907f331eaa5a607d0052fc0cdb29",
+    "mark_groups": "28bc4e6f719a8eb9b69536e3b2fb7f2d84a172eacab510a51b167b4e73b418eb",
+    "policy": "fixed"
+  },
+  "VL-sequence-line-fold": {
+    "canonical": "a541429daf24d511f51a1f20bbcfc46b84a0134f86454d1166c0cfb3e86bf7d4",
+    "mark_groups": "42e94fa07c581a63fec2fbec817f964836137818fadcc86641cd43449fec4137",
+    "policy": "fixed"
+  },
+  "VL-stacked-area": {
+    "canonical": "87334109dab4b175888a83d51705c1b4e934f77017115a5cd8c4776ac651cfb5",
+    "mark_groups": "3b6095a96a34f0e9ff46e3e84c7b506c68848e1eb0429a459b3fd598e07a3fb1",
+    "policy": "fixed"
+  },
+  "VL-stacked-area-horizontal": {
+    "canonical": "4d3c8f1b4b327ec58853e8d367408fcb99986bef0a8c603bacfafe19744eac33",
+    "mark_groups": "159416ed4b23b1d5bf8d16d8ddd2020920f627928ee6e0beb6af8aa48b289540",
+    "policy": "fixed"
+  },
+  "VL-stacked-area-normalize": {
+    "canonical": "54a69fb47d666a7c83c207303be5a7027d36cbb17cef5108fbdffe6f1a37b926",
+    "mark_groups": "3b6095a96a34f0e9ff46e3e84c7b506c68848e1eb0429a459b3fd598e07a3fb1",
+    "policy": "fixed"
+  },
+  "VL-stacked-area-stream": {
+    "canonical": "f47a08a798cee91a722ef5bd582691677a5041edc45278baca2bdb1f6a9d5b2f",
+    "mark_groups": "3b6095a96a34f0e9ff46e3e84c7b506c68848e1eb0429a459b3fd598e07a3fb1",
+    "policy": "fixed"
+  },
+  "VL-stacked-bar-count-corner-radius-mark": {
+    "canonical": "a98d7a9176cea3376fdd13bb58841016336ddc2ffcb49c4305ee2d8d94e44f92",
+    "mark_groups": "34705f678fa91447fd2ace0dff634c830b69390ac711f5615b2cf78c4f2261b5",
+    "policy": "fixed"
+  },
+  "VL-stacked-bar-h": {
+    "canonical": "a79d273541ed3011153c2cd842c433cd3bbee6145ec8ea4bf25cbc3731bb4bbd",
+    "mark_groups": "2077effd1c37e336370fa089dd0966675e835e6e75c2217e7aa07eafae8dfb41",
+    "policy": "fixed"
+  },
+  "VL-stacked-bar-h-normalized-labeled": {
+    "canonical": "ebff8eef0e589ed356edf463d1e9b1e8478f6f9bdcdff59facac58c6e1e13582",
+    "mark_groups": "e46146a4e0fa1b4b5718e7e75484a1bdc8f5af5e6deb4cf5b490c5fcdc7f5cea",
+    "policy": "fixed"
+  },
+  "VL-stacked-bar-normalize": {
+    "canonical": "b6b789b0f6cb5b9b88e07e37299d54465431e66e8c993bbbe3f779a00e71fe67",
+    "mark_groups": "11156094e2951d17a84f5c16af761969a9345e7d6aff0796cfa403a9ad8d479d",
+    "policy": "fixed"
+  },
+  "VL-stacked-bar-weather": {
+    "canonical": "78e38e145fcdf19974ab95cdb55311fe1105116a4bfafd474363ae1fb32de818",
+    "mark_groups": "e362e886dabbccb0bf8b0ae88d5af340d9d35e5cb6c401c67e18dadb2df01b1c",
+    "policy": "fixed"
+  },
+  "VL-ternary": {
+    "canonical": "5f925f6a564831e0d2de089321dea98850a316227645619084f8a649b6ed50dc",
+    "mark_groups": "4e3de5ee33c12e2b9bc91d2552552d968933b805ccd2e23cf3635a2aa0e5b1de",
+    "policy": "fixed"
+  },
+  "VL-text-scatterplot-colored": {
+    "canonical": "37e913b7a49f4865509b9ea851620c0c982fda5e006f3fc52cf9c2e36cc54a95",
+    "mark_groups": "d2b1802f200f9d0a9955b22982a0c7c3060212a3592cf9ce261707a431d97099",
+    "policy": "fixed"
+  },
+  "VL-tick-dot": {
+    "canonical": "2b7d129e6bd0df20380fd3b69700fae0e9a50b49626bc0171c3042eb628fd2f2",
+    "mark_groups": "7c092e8abbbd0d5d2382022ed04eb49e715698809f7aba2d9341e1b8e29954c7",
+    "policy": "fixed"
+  },
+  "VL-tick-strip": {
+    "canonical": "fdaa6575b334c1d761a9560635c91cffeeb5c1bc22ab8829a846f2bc2315579c",
+    "mark_groups": "c481f8f38fba2b9aa4119f6a86156b5b66f6d0fd16f1797ed87cc9126051b350",
+    "policy": "fixed"
+  },
+  "VL-trail-color": {
+    "canonical": "ef6bb19eb5050889bdab5072d957a8068e09a7234ad283c775253c31dd7e70c4",
+    "mark_groups": "2bd6dc8a5724a0dcf2a60a741cdcf172aa06ef90e4630f9a0b60bd3e1c9dabe2",
+    "policy": "fixed"
+  },
+  "VL-trellis-anscombe": {
+    "canonical": "230da74e7d1154fb51d7b2ea2d3385dad7a3310da9e7c73d245ac0aa79a61b87",
+    "mark_groups": "c6ab96a334bf5222d8e2f5f9cb45d7b9721e1c8ba7620cb987d2d4d5d6069645",
+    "policy": "fixed"
+  },
+  "VL-trellis-area": {
+    "canonical": "08df49aed53759366d8d23d99e8db5776db17c385fd325838ee27abfcc0962fb",
+    "mark_groups": "4929479cbebcaf37c07384a0befec4a6e61cddbabc9793194264032aedb49a80",
+    "policy": "fixed"
+  },
+  "VL-trellis-area-seattle": {
+    "canonical": "75634b8a34a13cb0eb42a2bcec6e9855589527a01cc58e03d468aa20c609e2ec",
+    "mark_groups": "675cf2466fa9b95fd8c617dde4140353f0ed2ce451917bdae31f73a90bd7073c",
+    "policy": "fixed"
+  },
+  "VL-trellis-bar": {
+    "canonical": "a9bc397db3be2ecb6fceed6984431d9ec14e7f1a4f71601b8184fb8f0513e025",
+    "mark_groups": "f7ed97ffbaa88191b0eeb5610c06a609f3c720383a63e35662b67c427865c7ec",
+    "policy": "fixed"
+  },
+  "VL-trellis-bar-histogram": {
+    "canonical": "de8b508c8227cc341e918aab64d805f1f8d3ebfd7b1018796db0ce71e71b8b2d",
+    "mark_groups": "05ffe8fb34fa22bfd4e0152e79150bd41fba037baad4bdd880e8ca3634e3c9f7",
+    "policy": "fixed"
+  },
+  "VL-trellis-barley": {
+    "canonical": "3b91aae9c545a5f261f27d16fa4b2833bfc14e9c1c7cfe1f7bba796186b22c5f",
+    "mark_groups": "595ecae6014334e961a7ca9f0a892460e875e6e3ad0add863853bd96e3cc093c",
+    "policy": "fixed"
+  },
+  "VL-trellis-scatter": {
+    "canonical": "b3fe0c68734497526067e1152329434999a8a98aa9a2df3353d853c34d88ba26",
+    "mark_groups": "f5916ffb2a7d6fda6d856623d397e8264debbb9c3ed839cf83fa928574dd4a21",
+    "policy": "fixed"
+  },
+  "VL-trellis-stacked-bar": {
+    "canonical": "932375e336c526f4f6529078e9d506eac95d0da90450c1f840caf452c3812f1c",
+    "mark_groups": "68eae4bda2bd6a328c40e26d8e1868c0689e02eb9678e542c43f48d3de8f3b2c",
+    "policy": "fixed"
+  },
+  "VL-vconcat-weather": {
+    "canonical": "dce151fe1f0f2bd6627bf2c737c2eee6ccca60aa1faba251fb627dc23cecd97b",
+    "mark_groups": "62f78feba65af34848acb45458178539e1bcb1afdfe9fa2e374dfaa33a27ff94",
+    "policy": "fixed"
+  },
+  "VL-waterfall-chart": {
+    "canonical": "5c264b1402ecb4565674da1f84e05aad5ad94ea911928d69ea17b39173e35659",
+    "mark_groups": "f402c1c956da562cc408f4d0abf3946e88e091127fa62bf6ed4e422daf9f4248",
+    "policy": "fixed"
+  },
+  "VL-wheat-wages": {
+    "canonical": "c3cc427c647df7631ebd09cff1d26bc93f31d66317bde64873edada8d53b067f",
+    "mark_groups": "c6effb2a66687a3f811501623e5bbd05a997926a91cddfe052cb3bc95b028228",
+    "policy": "fixed"
+  },
+  "VL-window-impute-null": {
+    "canonical": "3538646b5e0abd8cc506ca4e9e34cf0edbcb54d8674661f3931699d2142feb15",
+    "mark_groups": "c9337eb12bfff3b1cce50c9512d31c1a2595cc107b675c7c19d667e659e2e1a8",
+    "policy": "fixed"
+  },
+  "VL-window-rank": {
+    "canonical": "bd394615a8fecacbdea72721d80d118fb08399cf8b5e4ade46440bd40afb50b9",
+    "mark_groups": "dad48d372779b456cf508888d1b3d1a11df844c66067f4adf6c21dc1b3999aef",
+    "policy": "fixed"
+  },
+  "VL-window-top-k": {
+    "canonical": "58a161939fb951102dde16812a7d8fef4db39dc46f175514b535c1310d4b8f31",
+    "mark_groups": "c3599d6f6232576ec88d2683593d0d1c36bd533840f2c04e75cc733c0a0694bd",
+    "policy": "fixed"
+  },
+  "VL-window-top-k-others": {
+    "canonical": "46cc97579fdaa0b78995e4f2c80399c6088f52bd5a39add7ed079eca2ef40f13",
+    "mark_groups": "9c25572caa3fb59a5a6541d26f512b46169153d2397e1e6ce146aa80dd15a61d",
+    "policy": "fixed"
+  }
+}

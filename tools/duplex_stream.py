@@ -15,7 +15,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src")]
 from library import enc, h
 from media import asset
 
-from bench import selected
+from legacy_bench import selected
 
 SR = 16000
 

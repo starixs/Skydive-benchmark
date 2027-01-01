@@ -1,0 +1,616 @@
+{
+  "schema": 1,
+  "revision": "fb5ef326aa85aa4bd4ff03f5d6debac1b1fcba30",
+  "profiles": [
+    {
+      "id": "hd",
+      "title": "常见网页桌面",
+      "raster": [
+        1280,
+        720
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "wxga",
+      "title": "常见网页桌面",
+      "raster": [
+        1366,
+        768
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "wxgap",
+      "title": "常见网页桌面",
+      "raster": [
+        1440,
+        900
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "small",
+      "title": "常见网页桌面",
+      "raster": [
+        1536,
+        864
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "hdp",
+      "title": "常见网页桌面",
+      "raster": [
+        1600,
+        900
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "cn",
+      "title": "国内网页统计特殊尺寸",
+      "raster": [
+        1280,
+        1200
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "wide",
+      "title": "国内网页统计特殊尺寸",
+      "raster": [
+        1707,
+        1067
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "fhd",
+      "title": "全高清",
+      "raster": [
+        1920,
+        1080
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "fhd125",
+      "title": "全高清",
+      "raster": [
+        1920,
+        1080
+      ],
+      "browser_dpr": 1.25,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "fhd150",
+      "title": "全高清",
+      "raster": [
+        1920,
+        1080
+      ],
+      "browser_dpr": 1.5,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "wuxga",
+      "title": "宽屏办公",
+      "raster": [
+        1920,
+        1200
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "dci2",
+      "title": "DCI 2K 对照",
+      "raster": [
+        2048,
+        1080
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "qhd",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "qhd125",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 1.25,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "qhd150",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 1.5,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "qhd200",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "wqxga",
+      "title": "16∶10",
+      "raster": [
+        2560,
+        1600
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "wqxga150",
+      "title": "16∶10",
+      "raster": [
+        2560,
+        1600
+      ],
+      "browser_dpr": 1.5,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "ultra",
+      "title": "超宽屏",
+      "raster": [
+        3440,
+        1440
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "uhd",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "uhd125",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1.25,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "uhd150",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1.5,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "uhd175",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1.75,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "uhd200",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi13",
+      "title": "13 英寸高密度尺寸",
+      "raster": [
+        2560,
+        1664
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi15",
+      "title": "15 英寸高密度尺寸",
+      "raster": [
+        2880,
+        1864
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi14",
+      "title": "14 英寸高密度尺寸",
+      "raster": [
+        3024,
+        1964
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi16",
+      "title": "16 英寸高密度尺寸",
+      "raster": [
+        3456,
+        2234
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "scaled",
+      "title": "1710 × 1107 点的渲染缓冲",
+      "raster": [
+        3420,
+        2214
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi5",
+      "title": "5K",
+      "raster": [
+        5120,
+        2880
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "hi6",
+      "title": "6K",
+      "raster": [
+        6016,
+        3384
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 100
+    },
+    {
+      "id": "vertical",
+      "title": "竖屏阅读",
+      "raster": [
+        1080,
+        1920
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
+      "id": "fhd-z80",
+      "title": "全高清",
+      "raster": [
+        1920,
+        1080
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 80
+    },
+    {
+      "id": "fhd-z125",
+      "title": "全高清",
+      "raster": [
+        1920,
+        1080
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 125
+    },
+    {
+      "id": "qhd-z80",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 80
+    },
+    {
+      "id": "qhd-z125",
+      "title": "QHD",
+      "raster": [
+        2560,
+        1440
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 125
+    },
+    {
+      "id": "uhd-z80",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 80
+    },
+    {
+      "id": "uhd-z125",
+      "title": "4K UHD",
+      "raster": [
+        3840,
+        2160
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 125
+    },
+    {
+      "id": "hi16-z80",
+      "title": "16 英寸高密度尺寸",
+      "raster": [
+        3456,
+        2234
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 80
+    },
+    {
+      "id": "hi16-z125",
+      "title": "16 英寸高密度尺寸",
+      "raster": [
+        3456,
+        2234
+      ],
+      "browser_dpr": 2,
+      "gtk_scale": 2,
+      "zoom": 125
+    }
+  ],
+  "layouts": [
+    {
+      "id": "alone",
+      "title": "干净对照",
+      "condition": "目标独占，其他程序最小化",
+      "apps": 1
+    },
+    {
+      "id": "dual",
+      "title": "左右并排",
+      "condition": "与另一真实工作窗左右分屏",
+      "apps": 2
+    },
+    {
+      "id": "above",
+      "title": "上下并排",
+      "condition": "文档与内容上下分区",
+      "apps": 2
+    },
+    {
+      "id": "quad",
+      "title": "四区办公",
+      "condition": "四个窗口并列，布局受应用最小尺寸限制",
+      "apps": 4
+    },
+    {
+      "id": "dense",
+      "title": "六窗工作台",
+      "condition": "六个异构窗口密排，保留自然边框",
+      "apps": 6
+    },
+    {
+      "id": "cascade",
+      "title": "八窗层叠",
+      "condition": "错开窗口，标题、表格和内容交叠",
+      "apps": 8
+    },
+    {
+      "id": "corner",
+      "title": "角落小窗",
+      "condition": "在屏幕右下角寻找未最大化的应用",
+      "apps": 8
+    },
+    {
+      "id": "twin",
+      "title": "近似界面",
+      "condition": "同站不同目录和同一工具栏同时出现",
+      "apps": 8
+    },
+    {
+      "id": "behind",
+      "title": "部分遮挡",
+      "condition": "其他窗口盖住部分内容，目标控件完整可见",
+      "apps": 8
+    },
+    {
+      "id": "sliver",
+      "title": "控件半遮",
+      "condition": "邻窗遮住控件的一部分，须先恢复目标",
+      "apps": 8
+    },
+    {
+      "id": "covered",
+      "title": "控件被挡",
+      "condition": "仍看得到目标应用的一部分，点击位置被盖住",
+      "apps": 8
+    },
+    {
+      "id": "buried",
+      "title": "整窗被盖",
+      "condition": "实际文档窗口完全遮住目标内容",
+      "apps": 8
+    },
+    {
+      "id": "switch",
+      "title": "隐藏标签或窗口",
+      "condition": "浏览器切往相邻标签，原生应用最小化",
+      "apps": 8
+    },
+    {
+      "id": "relocate",
+      "title": "定位后移动",
+      "condition": "采样后移走窗口，旧坐标失效",
+      "apps": 8
+    },
+    {
+      "id": "intrude",
+      "title": "定位后插入",
+      "condition": "采样后其他窗口占据原点击位置",
+      "apps": 8
+    },
+    {
+      "id": "shrink",
+      "title": "定位后改尺寸",
+      "condition": "采样后改变窗口大小及位置，应用重排",
+      "apps": 8
+    }
+  ],
+  "goals": [
+    {
+      "id": "web",
+      "title": "目录核对",
+      "kind": "网页",
+      "product": "File Browser",
+      "line": "DW02",
+      "request": "打开 Workbooks 的信息面板，核实这里有七个工作簿。保留 Examples 窗口原状。",
+      "success": "信息面板显示 Workbooks、7 个文件、0 个子目录",
+      "source": "https://github.com/filebrowser/filebrowser/blob/e8a388f840173580116f2743813d03b22286e44e/frontend/src/components/prompts/Info.vue"
+    },
+    {
+      "id": "deck",
+      "title": "演示切页",
+      "kind": "网页",
+      "product": "reveal.js",
+      "line": "SL02",
+      "request": "在 Markdown 示例文稿中点击向右的箭头，前进一页。",
+      "success": "幻灯片从 / 到 /1",
+      "source": "https://github.com/hakimel/reveal.js/blob/75dff6f515d2d08df0c32cf2b7328b89425c6f25/examples/markdown.html"
+    },
+    {
+      "id": "detail",
+      "title": "识别小字",
+      "kind": "图片",
+      "product": "Chromium · Odoo",
+      "line": "OR07",
+      "request": "在会员方案原图的 Rules 标题处点击放大，查看规则细节。",
+      "success": "点击落在原图标题范围内，图像切换至原尺寸",
+      "source": "https://github.com/odoo/documentation/blob/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/point_of_sale/pricing/loyalty/loyalty02.png"
+    },
+    {
+      "id": "sheet",
+      "title": "切换数据表",
+      "kind": "桌面软件",
+      "product": "LibreOffice Calc",
+      "line": "C04",
+      "request": "在条件格式工作簿中点开 Data Bar 表签，保持只读。",
+      "success": "Color Scale → Data Bar，原文件无变化",
+      "source": "https://github.com/LibreOffice/help/blob/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/conditionalformatting.ods"
+    },
+    {
+      "id": "search",
+      "title": "查找归档",
+      "kind": "桌面软件",
+      "product": "Thunar",
+      "line": "DW02",
+      "request": "在存放官方示例工作簿的目录中打开查找工具，保留目录内容。",
+      "success": "搜索开关从关闭变为开启，目录不变",
+      "source": "https://github.com/LibreOffice/help/blob/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/pivot.ods"
+    },
+    {
+      "id": "page",
+      "title": "翻阅报价",
+      "kind": "文档",
+      "product": "Atril",
+      "line": "AR01",
+      "request": "在报价 PDF 预览窗口里点下一页，停在第二页。",
+      "success": "页码从 1 变为 2",
+      "source": "https://github.com/odoo/documentation/blob/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/sample_quotation.pdf"
+    },
+    {
+      "id": "image",
+      "title": "检查配图",
+      "kind": "图片",
+      "product": "Ristretto",
+      "line": "AR01",
+      "request": "在图片查看器中从打印菜单图切到下一张页眉示意图。",
+      "success": "从 drop-down-print-pdf.png 切换到 example-voc-header.png",
+      "source": "https://github.com/odoo/documentation/blob/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/example-voc-header.png"
+    }
+  ]
+}

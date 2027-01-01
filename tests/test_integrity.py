@@ -18,7 +18,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src"), str(ROOT / "tools")]
 import compare
 
 import batch
-import bench
+import legacy_bench as bench
 import judge
 import library as lib
 import media

@@ -358,7 +358,7 @@ def webdata():
             .replace("<!--CSS-->", (d / "style.css").read_text())
             .replace("<!--JS-->", (d / "ui.js").read_text())
         )
-        (ROOT / "index.html").write_text(doc)
+        (ROOT / "legacy-index.html").write_text(doc)
     print(
         "offline bank",
         len(data["rows"]),

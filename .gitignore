@@ -28,3 +28,10 @@ __pycache__/
 /media/.*
 /test-results/
 /node_modules/
+
+# Private challenge plans, original product material and local recordings
+/.real-lab/
+/.local-runs/
+/challenges/
+/observations/
+**/observer.key

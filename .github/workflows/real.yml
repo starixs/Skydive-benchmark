@@ -1,0 +1,69 @@
+name: Real-product benchmark
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  admission:
+    name: Offline evidence / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check sources, receipts, denominators and fail-closed controls
+        run: python -m unittest discover -s realtests -v
+      - name: Check L0 contracts
+        run: python bench.py gate L0
+      - name: Recompute L1 from recorded application observations
+        run: python bench.py gate L1
+      - name: Check offline matrix and recorded panes
+        run: python tools/real_index.py --check
+      - name: Require physical evidence for L2, L3 and L4
+        shell: bash
+        run: |
+          set -eu
+          for level in L2 L3 L4; do
+            code=0
+            python bench.py gate "$level" || code=$?
+            test "$code" = 2
+          done
+
+  native:
+    name: Original Git and Python exercises
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Acquire the pinned public source distributions without credentials
+        run: python -B bench.py prepare GIT-basic-stashing EX-two-fer --fetch
+      - name: Run original projects in clean temporary folders
+        run: python -B bench.py run GIT-basic-stashing EX-two-fer --out .local-runs/native
+      - name: Reopen the ledger independently
+        run: python -B bench.py verify-run .local-runs/native
+      - name: Exercise plan separation
+        run: |
+          python -B bench.py pack --all --out challenges/audit
+          python -B bench.py audit-pack challenges/audit

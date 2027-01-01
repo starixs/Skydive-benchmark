@@ -9,7 +9,7 @@ sys.path[:0] = [str(R), str(R / "src"), str(R / "tools")]
 import serve
 
 import batch
-import bench
+import legacy_bench as bench
 import judge
 from library import CYBO, MODES, enc, expected, h, it, read, resolve, track, view
 from media import asset

@@ -14,7 +14,7 @@ import voice_compare
 from library import it, split
 from speakers import KEYS, default_voice
 
-import bench
+import legacy_bench as bench
 
 
 class VoiceInventory(unittest.TestCase):
