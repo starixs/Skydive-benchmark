@@ -5,12 +5,12 @@ import os
 import subprocess
 import sys
 import unittest
-from pathlib import Path
+from pathlib import Path, PurePosixPath, PureWindowsPath
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from realbench import attestation, integration, materials
-from realbench.catalog import Catalog
+from realbench.catalog import Catalog, ledger_name
 from realbench.encoding import HERE, decode, hash_object
 from realbench.products import odoo
 
@@ -19,6 +19,14 @@ class Portability(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.c = Catalog()
+
+    def test_lock_keys_match_across_checkout_platforms(self):
+        unix = PurePosixPath("/work/realbench")
+        win = PureWindowsPath("D:/work/realbench")
+        for parent in (unix, win):
+            self.assertEqual(ledger_name(parent / "data" / "tasks.jsonl", parent), "data/tasks.jsonl")
+            with self.assertRaises(ValueError):
+                ledger_name(parent.parent / "other", parent)
 
     def test_isolation_is_explicit(self):
         job = self.c.jobs["OD-272"]

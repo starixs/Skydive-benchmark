@@ -194,9 +194,14 @@ def file_sha(path):
         return hashlib.file_digest(reader, "sha256").hexdigest()
 
 
+def ledger_name(path, root):
+    """The manifest identifies repository paths, regardless of the runner OS."""
+    return path.relative_to(root).as_posix()
+
+
 def fingerprint():
     registered = sorted([p for root in (DATA, EVIDENCE) for p in root.rglob("*") if p.is_file()])
-    return {str(p.relative_to(HERE)): file_sha(p) for p in registered}
+    return {ledger_name(p, HERE): file_sha(p) for p in registered}
 
 
 def verify_lock():
