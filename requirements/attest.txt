@@ -1,0 +1,2 @@
+# Only on the independent acceptance host.
+cryptography==51.0.1

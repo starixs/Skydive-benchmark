@@ -1,0 +1,12 @@
+# Python 3.12. The offline audit and Git / Exercism adapters are standard-library only.
+defusedxml==0.7.1
+packaging==26.4
+playwright==1.57.0
+Pillow==13.0.0
+pyarrow==27.0.0
+pypdf==7.4.2
+psycopg2-binary==2.9.11
+soundfile==0.14.0
+numpy==2.5.5
+gymnasium==1.2.3
+pygame-ce==2.5.9

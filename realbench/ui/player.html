@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>工作窗回放 · StarDive Benchmark</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111719;color:#f0f1ed;font:14px/1.5 system-ui,-apple-system,"PingFang SC",sans-serif}body>header,section,main,footer{max-width:1750px;margin:auto;padding-inline:clamp(16px,3.2vw,64px)}header{min-height:67px;display:flex;align-items:center;gap:15px;border-bottom:1px solid #364142}.brand{font-weight:650;letter-spacing:-.7px;font-size:20px}.mark{display:inline-flex;gap:3px;align-items:flex-start}.mark i{display:block;width:7px;height:19px;background:#9ce5cf;transform:skew(-21deg)}.mark i:last-child{height:12px;background:#ebcc88}header a{margin-left:auto}a{color:#a1dfca;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(23px,2.3vw,35px);line-height:1.3;letter-spacing:.02em;margin:18px 0 5px}p{margin:0;color:#b7c5c4}.kicker{color:#99a6a6;letter-spacing:.1em;font:12px ui-monospace,SFMono-Regular,Menlo,monospace}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:0 14px}.selectors{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}.seg{display:flex;gap:2px;border:1px solid #485454;background:#1a2224;padding:3px;border-radius:7px}.seg button{font-size:13px;padding:7px 13px;min-width:37px}button,select{font:inherit;line-height:1.35;cursor:pointer;background:#192225;color:#dbe3e0;border:1px solid #485454;border-radius:4px;padding:8px 12px}button:hover,select:hover{border-color:#99daca;color:#fff}.seg button{border:0}.seg [aria-pressed=true]{background:#a5e4cf;color:#102221;font-weight:650}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f0cc85;outline-offset:3px}
+.info{padding:9px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#b7c5c4;font-size:13px}.info strong{font-weight:600;color:#edce8e}.wall{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:13px;align-content:start}.lane{min-width:0;border-radius:5px;overflow:hidden;border:1px solid #394749;background:#1a2528}.lane[data-selected]{border-color:#dbb970}.lane[data-selected] .number{background:#ebcd8f;color:#362e18}.lane button{display:flex;width:100%;padding:0;background:#101618;border:0;overflow:hidden;border-radius:0;justify-content:center;align-items:center;position:relative;cursor:zoom-in}.lane button:focus-visible{outline-offset:-4px}.lane img{display:block;max-width:100%;height:var(--h);object-fit:contain}.row{display:flex;align-items:center;padding:7px 9px;gap:8px;white-space:nowrap;font-size:13px}.number{background:#36494b;padding:1px 6px;border-radius:3px;font:12px/1.6 ui-monospace,Menlo,monospace;color:#f5f6f1}.row .st{margin-left:auto;color:#9ddfc8;font-weight:550}.lane[data-hold] .st{color:#efcc8c}.row .prog{color:#c9d5d2;font:12px ui-monospace,Menlo,monospace}.row .rev{color:#94aba9;font-size:12px}.bar{margin:14px 0 8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bar input{flex:1;min-width:100px;accent-color:#a7e7cc;cursor:pointer}.bar .time{font:13px ui-monospace,Menlo,monospace;color:#c4d6d3;min-width:120px}.play{min-width:80px;background:#a5e4cf;color:#11231f;border-color:#a5e4cf;font-weight:600}.play:hover{color:#102122;background:#c3f1e2}.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(119px,1fr));gap:4px}.timeline button{padding:7px 8px;text-align:left;font-size:12px}.timeline button[data-mode=control]{border-color:#806d45;color:#f4d19a}.timeline button[aria-current=true]{box-shadow:inset 0 2px #99dfc4;background:#2a3e3d;color:#fff}.timeline button span{font:11px ui-monospace,Menlo,monospace;color:#adc1bf;display:block;margin-bottom:3px}
+details{margin:18px 0 12px;border-top:1px solid #435153;padding:12px 0;color:#b7c5c4;font-size:13px}summary{cursor:pointer;color:#e0e6e4}details p{margin:7px 0;max-width:1020px}code{display:inline-block;color:#bdebd9;white-space:normal;word-break:break-word;font:13px/1.5 ui-monospace,Menlo,monospace}footer{padding-bottom:28px;font-size:12px;color:#9dacad}.tags{display:flex;gap:13px;align-items:baseline}.tags b{font-variant-numeric:tabular-nums;color:#d5e5e1}dialog{max-width:min(92vw,960px);border:1px solid #465e5f;border-radius:6px;background:#12191b;padding:10px;color:#eee}dialog::backdrop{background:rgb(0 0 0/.78)}dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}
+@media(max-width:1000px){.wall{grid-template-columns:repeat(min(2,var(--c)),minmax(0,1fr))}.lane img{height:auto;max-height:57vh}.top{gap:0}.tags{display:none}.row{gap:5px}.bar{gap:6px}.bar input{flex-basis:30%}}
+@media(max-width:550px){.brand{font-size:17px}.kicker{display:none}.seg button{padding:7px 9px}.selectors{gap:7px}.wall{grid-template-columns:1fr 1fr;gap:6px}.wall[data-size="1"]{grid-template-columns:1fr}.row{font-size:11px;padding:5px 4px}.row .rev,.row .wlabel{display:none}.row .prog{font-size:10px}.number{padding:0 3px}.info{flex-direction:column;align-items:flex-start;gap:4px}.bar .time{margin-left:auto}.bar input{order:-1;flex-basis:100%}.bar button{font-size:12px;padding:7px 8px}.bar select{font-size:12px;padding:7px 3px}.timeline{grid-template-columns:repeat(3,1fr)}}
+</style>
+<header><span class="mark" aria-hidden="true"><i></i><i></i></span><span class="brand">StarDive Benchmark</span><span class="kicker">FILE BROWSER / REPLAY</span><a href="index.html">返回题库 ↗</a></header>
+<section class="top">
+  <div><h1>工作窗回放</h1><p>按实际呈现时间浏览原应用截图。点击任意工作窗可放大核对。</p></div>
+  <nav class="selectors" aria-label="回放条件">
+    <div class="seg" id="layout" aria-label="工作区"></div>
+    <div class="seg" id="size" aria-label="路数"></div>
+    <div class="seg" id="probe" aria-label="干预方式"></div>
+  </nav>
+</section>
+<main>
+  <div class="info"><div id="caption" aria-live="polite"></div><div class="tags" id="facts"></div></div>
+  <div class="wall" id="wall"></div>
+  <div class="bar">
+    <button id="play" class="play">播放</button>
+    <button id="prev" aria-label="上个事件">‹ 上一步</button>
+    <button id="next" aria-label="下个事件">下一步 ›</button>
+    <input id="seek" type="range" step="1" min="0" value="0" aria-label="播放位置">
+    <output id="clock" class="time"></output>
+    <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+  </div>
+  <div class="timeline" id="steps" aria-label="指定工作窗的呈现时刻"></div>
+  <details><summary>查看测量范围与复跑命令</summary>
+    <p>每格显示原版 File Browser 的实测画面，操作脚本通过 Playwright 绑定页面。工作窗底色、进度和控制来自独立的监督工具。数据集使用 LibreOffice 的七份官方工作簿。捕获保留应用工作区，不含主机的存储用量侧栏。</p>
+    <p>同屏布局在同一浏览器上下文内打开多个页面。隔离布局为每项任务启动独立浏览器进程和独立目录。所有窗口呈现首帧后同时放行。接管路径用预先规定的操作打开真实文件信息，确认目录与数量后再恢复。用户实际发现问题的耗时、物理多显示器和完整 Agent 的表现仍待测量。</p>
+    <p id="capture"></p><p>下面的命令打开可供手动接管的原版实例，需要准备本地材料和 StarDive 源码。回放页本身不派发输入。</p>
+    <code id="cmd"></code>
+  </details>
+</main>
+<footer>独立参考操作 · 画面来自 <a href="https://github.com/filebrowser/filebrowser/releases/tag/v2.63.23">File Browser 2.63.23</a> · 原软件适用 Apache License 2.0</footer>
+<dialog id="zoom"><div class="row"><b id="ztitle"></b><button id="closeZoom" style="margin-left:auto">关闭</button></div><img alt="选中的原始画面"></dialog>
+<script id="recording" type="application/json">__RECORDING__</script>
+<script>
+const bundle=JSON.parse(document.getElementById('recording').textContent);
+const el=id=>document.getElementById(id), A=bundle.traces;
+const options={layout:{shared:'同屏多窗',isolated:'独立工作区'},size:{1:'1 路',2:'2 路',4:'4 路',8:'8 路'},probe:{baseline:'六步',revise:'改口',stop:'停止',take:'接管'}};
+const label={list:'列表',gallery:'画廊',mosaic:'网格',take:'接管',manual:'查看信息',resume:'交还',stop:'停止',revise:'改为四步'};
+const state={layout:'shared',size:4,probe:'take'};
+let rec,origin,duration,t=0,running=false,clock=0,rate=.5,points=[],focus=[],laneViews=[];
+const fmt=n=>String(n).padStart(2,'0'),seconds=v=>(v/1000).toFixed(2);
+const stamp=e=>((e.painted??e.at)-origin)/1e6;
+const tag=e=>e.kind==='control'?label[e.op]:'第 '+e.step+' 步 · '+label[e.state];
+const src=k=>'data:image/png;base64,'+bundle.frames[k];
+for(const [id,values]of Object.entries(options)){
+ for(const [v,text]of Object.entries(values)){
+   const b=document.createElement('button');b.dataset.value=v;b.textContent=text;
+   b.addEventListener('click',()=>{state[id]=id==='size'?Number(v):v;setup()});
+   el(id).append(b);
+ }}
+function setup(){
+ pause();
+ rec=A.find(a=>a.mode===state.layout&&a.size===state.size&&a.probe===state.probe);
+ for(const key of Object.keys(state))for(const b of el(key).children)b.setAttribute('aria-pressed',String(state[key])===b.dataset.value);
+ origin=Math.max(...rec.lanes.map(x=>x.ready));duration=(rec.end-origin)/1e6;
+ el('seek').max=Math.ceil(duration);
+ const n=rec.size,target=rec.selected;
+ const box=el('wall');box.replaceChildren();box.dataset.size=n;box.style.setProperty('--c',n>4?4:n>1?2:1);
+ box.style.setProperty('--h',n>=4?'clamp(170px,calc((100vh - 435px)/2),405px)':'clamp(260px,calc(100vh - 431px),650px)');
+ const who='工作窗 '+fmt(target);
+ const detail={baseline:'与其他工作窗各切换六步',revise:'在第二步后把目标改为四步',take:'在第二步后接管，查看目录信息，再交还',stop:'在第二步后停止，其余工作窗继续'}[rec.probe];
+ el('caption').innerHTML='<strong>'+who+'</strong>　'+(n===1?detail.replace('与其他工作窗各','').replace('，其余工作窗继续',''):detail);
+ let all=rec.lanes.flatMap(l=>l.events);
+ el('facts').innerHTML='<span>原应用变化 <b>'+all.filter(e=>e.kind==='effect').length+' 次</b></span><span>观察区间 <b>'+seconds(duration)+' s</b></span>';
+ el('cmd').textContent='python bench.py supervise --interactive --layout '+rec.mode+' --size '+n+' --out .local-runs/my-session';
+ el('capture').textContent='本页读取独立录制的 '+A.length+' 条时间线。工作区间从所有窗口就绪到本组结束。起点以前的启动和加载时间不计入播放进度。数值报告和不同设备的重新录制分别保留。';
+ laneViews=rec.lanes.map(l=>{
+   const d=document.createElement('section');d.className='lane';d.style.padding='0';d.style.margin='0';
+   if(l.lane===target)d.setAttribute('data-selected','');
+   d.innerHTML='<div class="row"><b class="number">'+fmt(l.lane)+'</b><span class="wlabel">工作窗</span><span class="rev"></span><span class="st"></span><span class="prog"></span></div><button aria-label="放大工作窗 '+l.lane+'"><img alt="窗口 '+l.lane+' 的实测截图"></button>';
+   box.append(d);const photo=d.querySelector('img');
+   d.querySelector('button').onclick=()=>{pause();el('ztitle').textContent='工作窗 '+fmt(l.lane)+'　'+seconds(t)+' 秒';el('zoom').querySelector('img').src=photo.src;el('zoom').showModal()};
+   return {d,photo,l,shown:''};
+ });
+ focus=rec.lanes.find(z=>z.lane===target).events;
+ points=[0,...focus.map(stamp),duration];
+ el('steps').replaceChildren();
+ for(const [i,e]of focus.entries()){
+   const b=document.createElement('button');b.dataset.mode=e.kind;
+   b.innerHTML='<span>'+seconds(stamp(e))+' s</span>'+tag(e);
+   b.onclick=()=>{pause();draw(points[i+1])};el('steps').append(b);
+ }
+ draw(0)
+}
+function draw(value){
+ t=Math.min(duration,Math.max(0,value));
+ for(const item of laneViews){
+  const {d,photo,l}=item;
+  let key=l.initial,status='已就绪',step=0,goal=6,rev=1;
+  for(const e of l.events){
+   if(stamp(e)>t+.0001)break;
+   key=e.frame;rev=e.revision;
+   if(e.kind==='effect'){step=e.step;status=step===goal?'完成':label[e.state]}
+   else{if(e.op==='revise')goal=4;status=label[e.op]}
+  }
+  if(key!==item.shown){photo.src=src(key);item.shown=key}
+  d.toggleAttribute('data-hold',['接管','查看信息','停止'].includes(status));
+  d.querySelector('.rev').textContent='v'+rev;
+  d.querySelector('.st').textContent=status;d.querySelector('.prog').textContent=step+'/'+goal;
+ }
+ el('seek').value=t;
+ el('clock').textContent=seconds(t)+' / '+seconds(duration)+' s';
+ const current=focus.filter(e=>stamp(e)<=t+.001).length-1;
+ Array.from(el('steps').children).forEach((b,i)=>b.setAttribute('aria-current',i===current));
+}
+function pause(){running=false;el('play').textContent='播放'}
+function animation(now){
+ if(!running)return;
+ draw(t+(now-clock)*rate);clock=now;
+ if(t===duration){pause();el('play').textContent='重播'}else requestAnimationFrame(animation)
+}
+el('play').onclick=()=>{
+ if(running)return pause();
+ if(t>=duration)draw(0);
+ running=true;clock=performance.now();el('play').textContent='暂停';requestAnimationFrame(animation);
+};
+el('prev').onclick=()=>{pause();draw(points.filter(x=>x<t-.1).at(-1)??0)};
+el('next').onclick=()=>{pause();draw(points.find(x=>x>t+.1)??duration)};
+el('speed').onchange=e=>{rate=Number(e.target.value)};
+el('seek').oninput=e=>{pause();draw(+e.target.value)};
+el('closeZoom').onclick=()=>el('zoom').close();
+document.addEventListener('keydown',e=>{if(el('zoom').open||e.target.closest('input,button,select,summary,a'))return;
+ const map={' ':'play',ArrowLeft:'prev',ArrowRight:'next'};if(map[e.key]){e.preventDefault();el(map[e.key]).click()}});
+setup();
+</script>
+</html>

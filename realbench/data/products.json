@@ -1,0 +1,163 @@
+{
+  "odoo": {
+    "name": "Odoo",
+    "version": "18.0 · 65925f0865",
+    "channel": "原版网页 · 官方操作流程",
+    "license": "LGPL-3.0",
+    "source": "https://github.com/odoo/odoo/tree/65925f0865665363ea837dc0334cd60a028c9b84"
+  },
+  "odoo-api": {
+    "name": "Odoo",
+    "version": "18.0 · 65925f0865",
+    "channel": "原版应用后端 · 业务事务",
+    "license": "LGPL-3.0",
+    "source": "https://github.com/odoo/odoo/tree/65925f0865665363ea837dc0334cd60a028c9b84"
+  },
+  "wiki": {
+    "name": "Wikipedia",
+    "version": "Google Natural Questions · validation",
+    "channel": "公开网站 · 历史原页",
+    "license": "CC BY-SA 3.0",
+    "source": "https://huggingface.co/datasets/google-research-datasets/natural_questions/tree/e8103d566bef4154c2c12b17c6095ec5275840cc"
+  },
+  "calc": {
+    "name": "LibreOffice Calc",
+    "version": "26.8.0.0.alpha0 · 2c87e51eea",
+    "channel": "原版无界面引擎 · 文档回读",
+    "license": "LibreOffice Help 来源文件逐项标注",
+    "source": "https://github.com/LibreOffice/help/tree/e564a41380abf3c7c5f5262bc574a351284ca293"
+  },
+  "vega": {
+    "name": "Vega Editor",
+    "version": "Editor a8ecde51 · Vega 6.5.0 · Lite 6.6.0",
+    "channel": "原版网页 · 原生导出",
+    "license": "BSD-3-Clause，数据另见来源",
+    "source": "https://github.com/vega/editor/tree/a8ecde51aa589047537b0b1de5a3fafd54548b57"
+  },
+  "python": {
+    "name": "Exercism · CPython",
+    "version": "Python 3.12 · 619ef744f0",
+    "channel": "原版工具 · 官方测试",
+    "license": "MIT",
+    "source": "https://github.com/exercism/python/tree/619ef744f099b5ca08997c3e7f341746177ac3f7"
+  },
+  "pg": {
+    "name": "PostgreSQL",
+    "version": "16.2 · PGExercises",
+    "channel": "原版数据库 · 事务回滚",
+    "license": "PGExercises 题目和程序各自的许可",
+    "source": "https://github.com/AlisdairO/pgexercises/tree/c226557fd393c6c977d4ec398caa5a4cec2089c4"
+  },
+  "speech": {
+    "name": "StarDive · SenseVoice",
+    "version": "SenseVoice Small · 2365baea",
+    "channel": "原产品组件 · 真实公开录音",
+    "license": "MINDS-14 · CC BY 4.0",
+    "source": "https://huggingface.co/datasets/PolyAI/minds14/tree/40ce77cb32a384e4d50a568e1ec39ac804019d33"
+  },
+  "himalaya": {
+    "name": "Himalaya",
+    "version": "3.0.0",
+    "channel": "原版邮件客户端 · 隔离 Maildir",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://github.com/pimalaya/himalaya/releases/tag/v3.0.0"
+  },
+  "windows": {
+    "name": "File Browser",
+    "version": "2.63.23",
+    "channel": "原版网页 · 可视化监督",
+    "license": "Apache-2.0",
+    "source": "https://github.com/filebrowser/filebrowser/releases/tag/v2.63.23"
+  },
+  "lab": {
+    "name": "JupyterLab",
+    "version": "4.7.0 · 88e8203f",
+    "channel": "原版网页 · 原生文件及内核",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/jupyterlab/jupyterlab/tree/88e8203f85997960fa3f6f0a20b7eb7e6921bf49"
+  },
+  "deck": {
+    "name": "reveal.js",
+    "version": "6.0.2",
+    "channel": "原版放映及演讲者窗口",
+    "license": "MIT",
+    "source": "https://github.com/hakimel/reveal.js/tree/75dff6f515d2d08df0c32cf2b7328b89425c6f25"
+  },
+  "git": {
+    "name": "Git",
+    "version": "Git Katas · f0aa825b",
+    "channel": "原生 Git · 本地练习仓",
+    "license": "MIT · Praqma",
+    "source": "https://github.com/eficode-academy/git-katas/tree/f0aa825b4793e81cc88deadc1c5cc0ea02bb2919"
+  },
+  "uv": {
+    "name": "uv",
+    "version": "0.13.9 · Ruff 0.14.13/14",
+    "channel": "原版工具 · 离线独立目录",
+    "license": "MIT OR Apache-2.0",
+    "source": "https://docs.astral.sh/uv/guides/tools/"
+  },
+  "pdf": {
+    "name": "Odoo PDF · Poppler · Calc",
+    "version": "Odoo 18.0 · pypdf 7.4.2",
+    "channel": "原件 · 本地 PDF 渲染和独立复算",
+    "license": "Odoo 文档与示例按上游许可",
+    "source": "https://github.com/odoo/documentation/tree/9a850cb73dff04c0b82be550bf68431aad712122"
+  },
+  "audio": {
+    "name": "FFmpeg",
+    "version": "9.0.2",
+    "channel": "原版工具 · 无损音频归档",
+    "license": "MINDS-14 · CC BY 4.0",
+    "source": "https://ffmpeg.org/ffmpeg.html"
+  },
+  "pole": {
+    "name": "Gymnasium",
+    "version": "1.2.3 · CartPole-v1",
+    "channel": "原版控制仿真器 · 无物理设备",
+    "license": "MIT",
+    "source": "https://gymnasium.farama.org/environments/classic_control/cart_pole/"
+  },
+  "github": {
+    "name": "GitHub",
+    "version": "Git Trees REST API",
+    "channel": "原站只读 · 固定提交",
+    "license": "只记录公开仓库路径与摘要",
+    "source": "https://docs.github.com/en/rest/git/trees#get-a-tree"
+  },
+  "osrm": {
+    "name": "OSRM",
+    "version": "Route v1",
+    "channel": "原站公开示例 · 地图会更新",
+    "license": "© OpenStreetMap contributors · ODbL",
+    "source": "https://project-osrm.org/docs/v5.24.0/api/"
+  },
+  "pg-plan": {
+    "name": "PostgreSQL · EXPLAIN",
+    "version": "16.2",
+    "channel": "原版数据库 · 只读执行计划",
+    "license": "PGExercises 数据与题目按源站许可",
+    "source": "https://www.postgresql.org/docs/16/using-explain.html"
+  },
+  "gate": {
+    "name": "StarDive · AudioGate",
+    "version": "39f5a68281bd · FireRed / Silero",
+    "channel": "原产品组件 · AMI 自然会议",
+    "license": "AMI Meeting Corpus · CC BY 4.0",
+    "source": "https://github.com/attenlabs/hotato/tree/ee03293e03ded9267c38c77168d1c89f0cb50f0e/corpus/real"
+  },
+  "dictate": {
+    "name": "StarDive · JupyterLab",
+    "version": "39f5a68281bd · 4.7.0",
+    "channel": "真实转写组件 · 原版网页传递",
+    "license": "MINDS-14 · CC BY 4.0，JupyterLab · BSD-3-Clause",
+    "source": "https://github.com/starixs/StarDive/tree/39f5a68281bd4a17bc2181b1e06c3fc7ab0d41ed"
+  },
+  "local": {
+    "name": "StarDive · 本地决策与控制",
+    "version": "39f5a68281bd",
+    "channel": "原产品组件 · 原生页面回读",
+    "license": "StarDive 及原软件的许可见来源",
+    "source": "https://github.com/starixs/StarDive/tree/39f5a68281bd4a17bc2181b1e06c3fc7ab0d41ed"
+  }
+}

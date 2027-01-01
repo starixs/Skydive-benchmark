@@ -1,0 +1,2 @@
+# Optional bundled binaries, or specify BENCH_PGBIN with PostgreSQL 16 in a private runtime.
+pgserver==0.1.4

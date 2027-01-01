@@ -1,0 +1,64 @@
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/point_of_sale:TestUi.test_rounding_half_up"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/point_of_sale:TestUi.test_pos_closing_cash_details"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/point_of_sale:TestUi.test_cash_payments_should_reflect_on_next_opening"}
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/point_of_sale:TestUi.test_product_search"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/project:TestProjectSharingUi.test_04_project_sharing_chatter_message_reactions"}
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/stock:TestStockPickingTour.test_generate_serial_2"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/web:TestUserSwitch.test_user_switch"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestConfiguratorTranslation.test_01_configurator_translation"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestSnippets.test_cookies_consent"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUiHtmlEditorWithExternal.test_media_dialog_external_library"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUiTranslate.test_admin_tour_rte_translator"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_04_website_navbar_menu"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_08_website_style_custo"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_19_website_page_options"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_20_snippet_editor_panel_options"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_21_website_start_cloned_snippet"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_22_website_gray_color_palette"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_23_website_multi_edition"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_24_snippet_cache_across_websites"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_29_website_text_edition"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestUi.test_29_website_backend_menus_redirect"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestWebsiteFormEditor.test_website_form_conditional_required_checkboxes"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website:TestWebsiteFormEditor.test_website_form_special_characters"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_livechat:TestLivechatSessionUserChanges.test_livechat_login_after_chat_start"}
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/website_livechat:TestLivechatUI.test_ok_rating_flow_ui"}
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/website_livechat:TestLivechatUI.test_bad_rating_flow_ui"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_profile:TestWebsiteProfile.test_save_change_description"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_sale:TestCustomize.test_01_admin_shop_custom_attribute_value_tour"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_sale:TestUi.test_01_free_delivery_when_exceed_threshold"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_sale:TestWebsiteSaleCartRecovery.test_01_shop_cart_recovery_tour"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_sale:TestWebsiteSaleReorderFromPortal.test_website_sale_reorder_from_portal"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_sale_mrp:TestWebsiteSaleMrpAvailability.test_website_sale_availability_kit"}
+{"product":"odoo","reason":"相近流程保留为变体，不增加题数","source_id":"/website_sale_stock:TestWebsiteSaleStockProductConfigurator.test_02_stock_message_update_after_close_without_optional_products"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_slides:TestUi.test_course_review_modification"}
+{"product":"odoo","reason":"缺完整步骤、独立成功回执、无跳过记录或同次命令零退出","source_id":"/website_slides:TestUiPublisher.test_course_publisher_elearning_manager"}
+{"product":"wiki","reason":"未在原始版本读到完整可见证据","source_id":"-8856167852185450435"}
+{"product":"wiki","reason":"未在原始版本读到完整可见证据","source_id":"-7464350986462821618"}
+{"product":"wiki","reason":"未在原始版本读到完整可见证据","source_id":"-2520046502679470257"}
+{"product":"wiki","reason":"未在原始版本读到完整可见证据","source_id":"-7347094240747004920"}
+{"product":"wiki","reason":"未在原始版本读到完整可见证据","source_id":"4258774345472766325"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-stacked-bar-chart"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-stacked-area-chart"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-pie-chart"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-donut-chart"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-donut-chart-labelled"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-contour-plot"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-flight-passengers"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-timelines"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-serpentine-timeline"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-pacman"}
+{"product":"vega","reason":"保留一个评测目标，单一参数变化不另计。对应 VL-line-step","source_id":"vega-lite-line_monotone"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-lite-trail_comet"}
+{"product":"vega","reason":"未取得完全一致的源描述和有效的 SVG","source_id":"vega-lite-line_skip_invalid_mid_overlay"}
+{"product":"vega","reason":"保留一个评测目标，单一参数变化不另计。对应 VL-layer-point-errorbar-ci","source_id":"vega-lite-layer_point_errorbar_stdev"}
+{"product":"vega","reason":"相同渲染结果已入库","source_id":"vega-lite-interactive_legend"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"ellens-alien-game"}
+{"product":"python","reason":"近似任务或不适用的媒体题","source_id":"ghost-gobble-arcade-game"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"guidos-gorgeous-lasagna"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"plane-tickets"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"alphametics"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"micro-blog"}
+{"product":"python","reason":"近似任务或不适用的媒体题","source_id":"resistor-color-duo"}
+{"product":"python","reason":"近似任务或不适用的媒体题","source_id":"resistor-color-trio"}
+{"product":"python","reason":"缺完整的原始测试证明","source_id":"reverse-string-unicode-style"}

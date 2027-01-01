@@ -1,0 +1,18 @@
+name	url	heritage	practice	strength	limit	tasks
+Freefall	https://github.com/walidboulanouar/freefall/tree/fa158a33c32015ba89e0bc81e23e38678ca09824/tests/e2e_macos	U16 U22 U37 U72 U73	把应用复位、动作、终态和反例放在同一题中	可分辨完成声明与独立核实的结果，便于回归定位	默认模拟环境的成绩不能替代 Windows 和真实用户实测	LOCAL-decisions FILE-supervise MAIL-draft OD-121
+OSWorld	https://github.com/xlang-ai/OSWorld	U16 U21 U22 U32 U34 U57 U63	重置真实应用，用文件和系统状态判分	跨应用结果可独立复查	虚拟机、版本及数据准备成本高，不适合每次提交全跑	LOCAL-decisions LAB-filter FILE-supervise CALC-ROUND SLIDE-vertical GIT-basic-staging LIVE-dictation
+OSWorld-V2	https://github.com/xlang-ai/OSWorld-V2	U28 U61 U63 U65 U72	给长工作流补依赖、阶段产物和最终交付检查	适合考察长链路遗漏和恢复	需要领域环境，局部步骤成功不能推出完整交付	REPO-compare LOCAL-decisions LIVE-dictation FILE-supervise OD-121
+DuplexCUA-Bench	https://github.com/cybopal/full-duplex-cua-bench	U04 U06 U08 U09 U10 U68 U76	在指定事件处注入改口、叫停、简短回应与旁人语音	能单独量化干预造成的损失	语料、音频和触发时间必须可控，受限素材另行准备	FILE-supervise LIVE-turns LOCAL-decisions LOCAL-guard CTRL-pole
+ToolSandbox	https://github.com/apple/ToolSandbox	U25 U37 U53 U60 U69	以必达状态和全程禁用状态判分	允许不同正确路径，能识别先发再撤	每个应用要补真实状态观察器	OD-214 MAIL-draft ERP-061 ROUTE-berlin ERP-016
+Windows Agent Arena	https://github.com/microsoft/WindowsAgentArena	U01 U16 U18 U20 U22 U75 U77	复核 Windows 原生窗口、输入和工作软件	把 Windows 行为从模拟 Mac 中分离	需要独立系统镜像，不能证明其他平台对等	UV-install LOCAL-decisions LAB-comment FILE-preference FILE-supervise UV-upgrade LAB-peer
+Skydive-Arena	https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena	U08 U17 U19 U73 U76 U85	环境不暂停，以声音和画面的同一时刻判断动作	能看到迟到的正确动作是否已失去价值	受渲染、时钟与设备影响，单个分数难定位	LOCAL-decisions LOCAL-guard FILE-supervise CTRL-pole SLIDE-present
+Realtime-Bench	https://github.com/RealtimeAgents/Realtime-Bench	U64 U71 U73 U74 U76	同配置三轮，记录三轮均成功的目标与长尾	揭示偶然成功和实时节奏差异	对外运行要审查轨迹上传设置，不传真实用户桌面	ERP-008 FILE-reconnect FILE-supervise SQL-plan CTRL-pole
+WebArena Verified	https://github.com/ServiceNow/webarena-verified	U24 U25 U43 U49	用可重置站点和结构化字段回读	能发现只看页面提示造成的误判	跨站认证和页面改版仍需真实浏览器验证	OD-030 OD-214 OD-366 OD-073
+VisualWebArena	https://github.com/web-arena-x/visualwebarena	U08 U12 U17 U24 U43 U54	用同图异物、同名换图和重排候选检查指代	补上仅靠文本找控件的盲点	截图不能证明后台已保存	LOCAL-decisions OD-168 LOCAL-guard OD-030 OD-366 OD-222
+τ²-Bench	https://github.com/sierra-research/tau2-bench	U08 U09 U36 U43 U47 U65	区分用户与助手各自改变的状态，控制必要的追问	适合澄清、多轮协作和权限边界	工具轨迹不能证明桌面真实输入成功	LOCAL-decisions FILE-supervise OD-035 OD-366 OD-030
+WorkArena	https://github.com/ServiceNow/WorkArena	U40 U46 U47 U52 U53	带角色权限和依赖的企业工作流	跨表、工单与职责边界可审计	依赖专用业务环境，需要按企业制度改编	OD-173 OD-009 OD-030 ERP-006 ERP-061
+AppWorld	https://github.com/StonyBrookNLP/appworld	U38 U41 U42 U60 U63	将多个应用状态拆开核验，再检查跨应用一致性	便于识别一处写成另一处遗漏	模拟应用的接口完整性不能外推到真实桌面	ERP-042 OD-180 ROUTE-berlin LIVE-dictation
+StarDiveBench 中文题库	https://github.com/starixs/Skydive-benchmark/tree/be4ebbe0b1de8a09c41d54b4ff3c36bd657d0e46	U04 U09 U10 U50 U62 U63 U81	从已有 1,000 个母题及双声线中选择受控输入，独立评分	中文业务细节、改口和受保护对象有现成案例	需要单独验证端到端接入，盲测答案需与候选程序隔离	FILE-supervise LIVE-turns ERP-056 FILE-preference LIVE-dictation OD-305
+StarDive 工程约定	https://github.com/starixs/StarDive/blob/9a32ce935e274b4d24332c6e1263bc60ecb3ca60/docs/design/client-contract.md	U03 U04 U16 U18 U19 U67 U75	双端按同一用户意图验证真实范围、回执和动作状态	可追踪至平台、命令与契约用例	契约通过仍需应用结果与制品验收	LOCAL-guard FILE-supervise LOCAL-decisions LAB-comment SLIDE-present UV-upgrade
+StarDive 实时实验仓	https://github.com/starixs/StarDive/tree/39f5a68281bd4a17bc2181b1e06c3fc7ab0d41ed/src/freefall/live	U71 U73 U76 U77	复用真实时间适配器设计，记录请求与动作时刻	可对照已做过的端到端实验	单独实验仓的入口不能视为产品仓已启用	FILE-reconnect FILE-supervise CTRL-pole LAB-peer
+历史评测 E05	https://github.com/starixs/StarDive/blob/9a32ce935e274b4d24332c6e1263bc60ecb3ca60/docs/base/upstream.md	U06 U17 U72 U90	保留错误首击、中文停顿误切、迟到回执等评分反例	确保故意做错时评分器真能抓到	旧版组合和当前题目、输入种子有差异，不能跨版本直接比百分比	LIVE-turns LOCAL-guard OD-121 OD-177

@@ -1,0 +1,3 @@
+# Install beside the StarDive source in a dedicated observer environment.
+sherpa-onnx==1.13.8
+sherpa-onnx-core==1.13.8

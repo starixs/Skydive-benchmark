@@ -1,0 +1,138 @@
+id	aliases	name	url	method	task	tech	application	boundary
+BZ14	BZ14	CRM-Agent-Bench	https://github.com/salesforce-misc/crm-agent-bench	所有指定检查同时成立才严格通过，正确答复不能抵消错误操作。	OD-009	T20	核对实际商机阶段和归属，不能只读执行摘要	原套件依赖模拟用户及重置后端。此处核对本地副本，不执行外部联系。
+BZ15	BZ15	Microsoft STATE-Bench	https://github.com/microsoft/STATE-Bench	考察单次平均完成率、五次持续通过率、对话质量及每题成本。	ERP-052	T20	区分业务记录真的变化与回复里声称已经安排	训练轨迹与正式评测分开。本地无真实交易或售后执行。
+BZ17	BZ17	Accenture ERPBench	https://github.com/Accenture/ERPBench	所有数据库检查通过才判成功，同时记录导航、交互、提交等阶段。	ERP-061	T09	把规则触发、业务变更和重复执行分开验	原版要求自建 ERPNext 与浏览器环境。JSON 模拟不代表 GUI 实测。
+BZ18	BZ18	Agentic Labs ERP-Bench	https://github.com/agentic-labs/erp-bench	依据终态检查约束、计划质量和可追溯性，以求解器的可行方案作参照。	OD-193	T09	在销售服务与工时两个视图核对关联关系	这里未运行 Odoo 或求解器，模拟仅输出供货建议。
+BZ19	BZ19	Blobfish ERPBench-100	https://github.com/blobfishai/erp-agent-simulation	ERPScore 按 34 个程序检查打分，对照证据、变更、登记和回读，附无操作及错源等反控。	PDF-invoice	T10	跨材料核对相同数值、单位和计税口径	原项目模拟企业系统。企业数据和本地任务均系虚构。
+BZ20	BZ20	Procurement Lab · Procurement Bench V1	https://github.com/procurementlab/procurement-bench	以每道题的所有标准均满足作为整题通过条件，另给满足标准比例。	ERP-021	T20	检查备选关系，再比较供应商	仅有任务标题、技能和结果等可见资料。发布结果遵循 CC BY 4.0，未获取隐藏材料。
+BZ21	BZ21	Tendergate ProcureBench	https://tendergate.ai/benchmark	需求抽取按召回、精度和标段结构计分。回标核查按缺陷召回、误报控制及结论正确性计分。	PDF-quotation	T10	逐页核对报价附件、数值与条款	单个案例的供应商测评，不能据此归纳全部行业表现。未复制题件。
+BZ22	BZ22	InventoryBench	https://github.com/TianyiPeng/InventoryBench	将策略回报对完美信息参照值归一化，比较不同库存决策策略。	OD-197	T20	盘点结果回到原库存记录	只取库存和需求的建模方式，未引入原始零售交易数据或复现回报。
+BZ23	BZ23	ORO AI SMB Bench	https://github.com/ORO-AI/smb-bench	以季度利润同固定采购规则对比，原评测会模拟后续经营影响。	ERP-034	T20	检查订单变更影响的收货对象	原版评价器需申请访问。此处没有复用其防污染标记或原题，也不测真实利润。
+BZ26	BZ26	deepsense.ai 供应链模拟分析基准	https://github.com/deepsense-ai/agent-based-simulation-benchmark	使用预测与模拟真值集合的 Jaccard 相似度，另观察重复运行稳定性。	OD-052	T20	用原始工单识别漏领料和额外变更	原项目标注 CC BY-NC-ND 4.0，只取分析方法，未复用数据和题件。
+CD01	CD01	SWE-bench Verified	https://openai.com/index/introducing-swe-bench-verified/	指定失败用例转为通过，同时既有通过用例继续通过，统计修复率。	GIT-basic-stashing	T20	验证紧急修复和未完成的两类差异均被保留	原集含 500 条人工核验任务，重跑依赖仓库镜像和版本环境。这里只借用测试结构。
+CD02	CD02	SWE-bench Pro V2	https://github.com/scaleapi/SWE-bench_Pro-os/tree/66f92766bba642462d4bbe5479e83f91f9211862/v2	锁定协议在离线环境生成改动，随后把补丁置于全新环境独立重验。	GIT-basic-branching	T07	按仓库版本恢复环境，核实跨分支改动边界	仅参考公开 V2，商业私有集未访问。运行原协议依赖镜像及隔离资源。
+CD03	CD03	SWE-Lancer	https://openai.com/index/swe-lancer/	开发任务按端到端测试，管理任务与原经理决策比对，并按历史报酬统计收益。	GIT-ff-merge	T20	交付提交身份、变更集和合并后可用性共同验收	公开子集及项目环境另有使用条件，原报酬不用于本地计分。
+CD04	CD04	Terminal-Bench 2.0	https://github.com/harbor-framework/terminal-bench-2	每题独立验收脚本检查容器内的代码、产出或运行结果。	UV-upgrade	T07	在独立工具目录中重放，保留真实命令结果	原套件依赖容器与任务资源，只用本地离线工程类场景。
+CD05	CD05	Aider Polyglot	https://aider.chat/2024/12/21/polyglot.html	执行各语言测试，分别观察首次和收到失败信息后再次修改的通过表现。	EX-binary-search	T07	锁定上游测试，核对实际测试集合和结果	各练习沿用源项目许可，复跑须配齐各语言工具链。
+CD06	CD06	MLE-bench	https://github.com/openai/mle-bench	先按竞赛指标对隐藏答案计分，再以历史榜单估计获牌表现。	LAB-run	T07	用真实内核执行并从磁盘重读	Kaggle 数据涉及各自条款和访问条件，原比赛数据和 GPU 训练不随本任务提供。
+CD07	CD07	LiveCodeBench	https://github.com/LiveCodeBench/LiveCodeBench	生成与修复用测试判定，执行和输出预测按预期结果核对，使用指定数据版本。	EX-currency-exchange	T07	依据官方接口和可重复执行的输出验收	竞赛原题归各平台，版本随收录时间变化，仅取任务模式。
+CD08	CD08	RepoBench v1.1	https://github.com/Leolty/repobench	按设置报告完全匹配、编辑相似度和 CodeBLEU。	GIT-basic-branching	T07	按仓库版本恢复环境，核实跨分支改动边界	公开语料按原仓库许可使用，文本相似度不能替代运行正确性。
+CD09	CD09	SWE-Gym	https://github.com/SWE-Gym/SWE-Gym	环境执行补丁和测试得到成功信号，研究另在独立评测集检查代理能力。	GIT-basic-stashing	T20	验证紧急修复和未完成的两类差异均被保留	公开 train 切分属于训练资源，不用作本地未见测试集。
+CD10	CD10	SWT-Bench	https://github.com/logic-star-ai/swt-bench	单测需有效区分两个版本且不破坏原有测试。复现脚本模式按各版本的退出码判定。	GIT-basic-stashing	T20	验证紧急修复和未完成的两类差异均被保留	依赖固定版本和镜像，复现脚本通过不说明整套测试通过。
+CD11	CD11	Defects4J	https://github.com/rjust/defects4j	框架提供触发测试和套件执行，研究者据此判断缺陷复现或补丁通过情况，未规定唯一总分。	GIT-basic-stashing	T20	验证紧急修复和未完成的两类差异均被保留	原框架需要指定 Java 和构建环境，项目许可分别适用。
+CD12	CD12	DS-1000	https://github.com/xlang-ai/DS-1000	置换输入执行并与参考结果比较，有静态约束时还要通过代码检查。	LAB-run	T07	用真实内核执行并从磁盘重读	依赖版本影响数据结构与数值表现，原问答和代码不随种子分发。
+CD13	CD13	Spider 2.0	https://github.com/xlang-ai/Spider2	按任务的期望结果比对查询输出，DBT 可指定 DuckDB 表、列和顺序规则。	PG-aggregates-facrev	T20	以原始业务表执行，避免只比较查询字符串	部分轨道需要云数据库账号和授权，原创题只使用本地数据。
+CD14	CD14	Web-Bench	https://github.com/bytedance/web-bench	通过项目的分步测试检查页面和功能实现，表单项目配套浏览器测试脚本。	OD-223	T09	在真实编辑器复查布局变化	需固定运行时、依赖和浏览器，项目初始文件不随原创题分发。
+CD15	CD15	Design2Code	https://salt-nlp.github.io/Design2Code/	在高层比较 CLIP 相似度，低层核对区域、文字、位置和色彩，另有人类偏好比较。	OD-223	T09	在真实编辑器复查布局变化	网页内容归各权利方，种子不含原截图，也不要求用户在岛外输入。
+CD16	CD16	Berkeley Function Calling Leaderboard V4	https://github.com/ShishirPatil/gorilla/tree/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/berkeley-function-call-leaderboard	根据类别使用调用结构检查、执行与状态检查或判断是否应调用。	ROUTE-berlin	T09	检查参数顺序、返回状态和分段关系	只接本地模拟工具，原榜单不同类别的分值不可直接换算。
+CD17	CD17	BigCodeBench	https://github.com/BigCodeBench/BigCodeBench	执行对应单元测试，汇总通过情况并可区分不同子集和提示形式。	EX-binary-search	T07	锁定上游测试，核对实际测试集合和结果	依赖指定 Python 库版本，函数执行应置于隔离环境。
+CD18	CD18	EvalPlus · HumanEval+	https://github.com/evalplus/evalplus	分别在原测试和扩充测试上执行并报告 pass@k。	EX-binary-search	T07	锁定上游测试，核对实际测试集合和结果	沿用公开函数题型，测试扩充不能证明任意输入都正确。
+CD19	CD19	CRUXEval	https://github.com/facebookresearch/cruxeval	执行候选断言验证，报告不同采样次数的通过率。	EX-currency-exchange	T07	依据官方接口和可重复执行的输出验收	短函数推断不反映完整仓库交付能力，执行须隔离。
+CD20	CD20	CodeXGLUE · Code Translation	https://github.com/microsoft/CodeXGLUE/tree/ac74a62802a0dd159b3258c78a2df8ad36cdf2b9/Code-Code/code-to-code-trans	原说明列出 BLEU、完全匹配及 CodeBLEU，附带评测脚本报告 BLEU 和准确率。	EX-currency-exchange	T07	依据官方接口和可重复执行的输出验收	需目标语言编译器。行为一致性为本地新增验收，无法直接换算成原文本指标。
+CD21	CD21	Commit0	https://github.com/commit-0/commit0	执行库的单元测试并统计通过比例。	GIT-basic-branching	T07	按仓库版本恢复环境，核实跨分支改动边界	完整基准需要独立构建各库，局部重建结果不代表整库通过率。
+CD22	CD22	SWE-PolyBench	https://github.com/amazon-science/SWE-PolyBench	按实例环境执行测试，分别检查待修复和回归测试，数据还记录函数及类层面的改动。	GIT-basic-branching	T07	按仓库版本恢复环境，核实跨分支改动边界	公开历史存在模型已见风险，跨语言环境及项目许可需独立处理。
+CD23	CD23	SWE-bench Multimodal	https://www.swebench.com/multimodal	在任务仓库运行规定测试，按用例修复和回归情况判定。	VG-bar-chart	T10	把可编辑源码和实际输出同时作为证据	不同切分与图像资源需按版本核验，不引入真实账户或原图。
+CD24	CD24	SciCode	https://github.com/scicode-bench/SciCode	用给定数值样例与测试逐步检查生成代码，区分子问题和整体解决情况。	LAB-run	T07	用真实内核执行并从磁盘重读	只采用通用数值题型，避免把本地微型测试解释成研究复现。
+CD25	CD25	PaperBench	https://github.com/openai/frontier-evals/tree/b78dab1da774a6456b1ed9c48c9ff194ee3ff36d/project/paperbench	评审读取执行后的提交，按叶节点达成情况和层次权重汇总。	REPO-compare	T24	从研究问题追到版本、来源和可复核的差异表	原任务对算力、模型、数据和评审服务有要求，局部演练不等于复现论文。
+CD26	CD26	GSO	https://github.com/gso-bench/gso	验证执行结果，比较候选与原版及专家优化的运行效率。	SQL-plan	T22	同时读执行计划、实耗和查询结果	真实计时受硬件和环境影响，模拟操作数不能换算成实际加速倍数。
+CD27	CD27	GitHub ReviewBench	https://github.com/review-bench/ReviewBench	匹配人工确认的问题，区分有根据的发现和新增发现，报告精确率、召回率等。	GIT-ff-merge	T20	交付提交身份、变更集和合并后可用性共同验收	本地演练仅供开发，不向线上 PR 发表评论，也不视作原榜成绩。
+DX01	DX01	DuplexCUA-Bench	https://github.com/cybopal/full-duplex-cua-bench	同时保留对照组、事件命中、终态、额外副作用及响应时间	FILE-supervise	T13	在相同进度点分叉干预，逐窗记录中止和恢复	使用公开运行器，用户许可的数据留在独立目录。原录音与原题未导入。
+OF01	OF01	OfficeBench	https://github.com/zlwang-cs/OfficeBench	按任务组合文件存在、内容命中、模糊匹配和执行结果	PDF-invoice	T10	对跨应用成果执行数值回读与独立复算	参考操作链和评估器，使用本地模拟账户，禁止向真实地址发送
+OF02	OF02 OP18	TheAgentCompany	https://github.com/TheAgentCompany/TheAgentCompany	文件中的正确答案和指定同事收到的答案各占一分	PDF-invoice	T10	对跨应用成果执行数值回读与独立复算	完整环境需要部署协作服务和模拟同事，不连接真实工作区
+OF03	BZ24 OF03 OP17	WorkArena++	https://github.com/ServiceNow/WorkArena	查后台保留项、重复项与无关项，再执行组合任务的终态检查	OD-173	T09	检查共享对象与应保留权限的状态	官方实例需申请，原始删除动作不移植到真实系统
+OF04	BZ13 OF04	CRMArena-Pro	https://github.com/SalesforceAIResearch/CRMArena	标识与数值按任务精确比较，文本可用词元 F1，保密单列模型评判	ERP-055	T20	从相似客户中识别重复项，并核对转化结果	原项目声明限研究，使用原创客户、制度和本地权限表
+OF05	OF05 OP23	GDPval	https://openai.com/index/gdpval/	原研究用领域专家盲比人类与模型交付物，公开包另有可读评分项	PDF-quotation	T10	把职业交付的页序、数字和来源拆为可检查条件	公开集仅覆盖部分任务，示例按 task_id 查找，参考附件不随本库分发
+OF06	OF06 OP19	SpreadsheetBench	https://github.com/RUCKBReasoning/SpreadsheetBench	对比指定区域和答案文件，重复更换输入值观察解法是否通用	CALC-NETWORKDAYS	T10	只看公式值不充分，需保留可重新计算的工作簿	样例 ID 取自公开完整压缩包的 dataset.json，需能重算公式的环境
+OF07	OF07 OP20	SpreadsheetBench 2	https://github.com/RUCKBReasoning/SpreadsheetBench-2	重算并对照参考工作簿，数值比对指定单元格，图表有独立视觉清单	CALC-NETWORKDAYS	T10	只看公式值不充分，需保留可重新计算的工作簿	原版和 Verified 包须分开标记，表格引擎差异需单列
+OF08	OF08	OfficeQA Pro	https://github.com/databricks/officeqa	标准化终值后比对，默认相对误差为零，另可报告不同容差的正确率	PDF-quotation	T10	从原页提取可核对的数字和业务上下文	官方问题与答案受访问控制，这里只采用论文公开案例并编造业务数据
+OF10	OF10	WordEval	https://github.com/microsoft/WordEval	通过 Word 对象属性做确定性检查，按全部预期任务计算通过比例，缺稿计入分母	LAB-undo	T10	保留非目标正文，用回读识别越界改写	官方验证依赖 Windows 和桌面版 Word，跨平台替代仅作预检
+OF11	OF11	WordInferBench	https://arxiv.org/abs/2611.15189	目标全部属性正确才过关，另报逐属性准确率和非目标保留率	LAB-undo	T10	保留非目标正文，用回读识别越界改写	原研究单题单目标，跨段联动作为本库扩展
+OF12	OF12	PPT-Eval	https://microsoft.github.io/ppteval/	任务树含关键项和局部分，还对无关改动和美观问题扣分	SLIDE-present	T11	前后台各有可观察结果，讲者备注不得泄露	需区分提议任务和正式评分注册表，所引样例已核实评分文件
+OF13	OF13	PPTArena	https://github.com/michaelofengenden/PPTArena	结合原稿、目标稿、输出稿的结构差异和页面图片，分评指令遵循与视觉质量	SLIDE-present	T11	前后台各有可观察结果，讲者备注不得泄露	沿用评估维度，原幻灯片及模板版权单独处理，模型评分有方差
+OF14	OF14	TSBench-Hard	https://github.com/KyuDan1/Talk-to-Your-Slides	以理想结果描述作参考目标，覆盖对无法执行要求的识别	VG-line-chart	T10	保存表示原时间序列的可编辑数据结构	公开说明有样例，全集外链下载，原控制方案依赖 Windows PowerPoint
+OF15	OF15	DECKBench	https://github.com/morgan-heisler/DeckBench	比较论文忠实度、内容覆盖、与参考页序的对齐及连贯性，另评多轮编辑	SLIDE-present	T11	前后台各有可观察结果，讲者备注不得泄露	代码库提供配对链接，原论文与幻灯片独立授权
+OF16	OF16	PPTBench	https://github.com/Einsia/PPTBench	先检查可打开、原生对象、资源约束和渲染，语义与渲染严重失败可归零，再评版式、文字与局部图形	SLIDE-present	T11	前后台各有可观察结果，讲者备注不得泄露	图像权利归原论文，需按许可自行取得，本库不分发
+OF17	OF17	BizGenEval	https://github.com/microsoft/BizGenEval	以人工核验的二元清单逐项查文字、几何与语义约束	PDF-quotation	T10	把职业交付的页序、数字和来源拆为可检查条件	原任务以图像为对象，本库增加可编辑源文件检查，不复用参考图片
+OF18	OF18	GraphicDesignBench	https://arxiv.org/abs/2604.04192	按任务采用分类准确率、宏平均 F1、布局及图文保留等不同指标	OD-222	T10	在原产品确认换图仅影响所选对象	借鉴论文任务形式，不提取原分层设计模板
+OF19	OF19	TimelineBench	https://timelinebench.tensortest.com/docs	交付规格、内容保障、委托必选项和按剪辑师盲评校准的质量线均需通过	MEDIA-lossless	T10	把原始素材身份、采样和最终解码作为分别检查项	任务描述和验证器公开，原拍摄包、专业成片和模型成片均不公开
+OF20	OF20	AgenticVBench Pro	https://huggingface.co/datasets/philo-labs/agentic-vbench-pro	规则计分为主，部分任务补视频模型判断，三次取中位数，得分范围零至一	MEDIA-lossless	T10	把原始素材身份、采样和最终解码作为分别检查项	公开子集有限，部分环境需要付费软件、Windows GPU 或评审接口
+OF21	OF21	FrontierVideo	https://github.com/FrontierVideo/FrontierVideo	独立重新渲染，复现按对象检查，创作按四组要求评估，全片工艺分另报	MEDIA-lossless	T10	把原始素材身份、采样和最终解码作为分别检查项	开发集有公开参考解，不能视为隐藏测试，部分任务需要容器及模型评委
+OF22	OF22	VEDIT-Bench	https://arxiv.org/abs/2611.38660	在特定时刻分查显式变化、隐含推导、必须保留的对象	MEDIA-lossless	T10	把原始素材身份、采样和最终解码作为分别检查项	原题不提供源代码，带现成工程的本地变体须另记难度
+OF23	OF23	APEX–Agents	https://huggingface.co/datasets/mercor/apex-agents	按要求定位消息或具体成果，模型结合变更日志对各必要条件独立二元打分	PDF-invoice	T10	对跨应用成果执行数值回读与独立复算	数据下载有访问条件，此处只引用公开论文和数据卡，使用虚构项目
+OP21	OP21	DABstep	https://huggingface.co/blog/dabstep	按题目约定的结果格式和答案作客观对错判断。	PG-aggregates-facrev	T20	区分口径、逐行数据和最终聚合	原公开开发集可见答案，不能代表未公开题表现。
+OP22	OP22	CUAD	https://www.atticusprojectai.org/cuad/	按证据片段匹配计算精确率与召回率，报告曲线下面积及指定召回率下的精确率。	PDF-quotation	T19	条款引用定位到页，保留专业判断边界	原数据与制度环境有限，不以题目结果出具法律意见。
+OP24	OP24	LegalBench 的 ContractNLI Limited Use	https://hazyresearch.stanford.edu/legalbench/tasks/contract_nli_limited_use.html	与原始标注的二元标签比对，该任务将矛盾和未提及归入同一负类。	PDF-quotation	T19	条款引用定位到页，保留专业判断边界	只做字面内容比较，不判断效力或据此批准使用。
+OS01	OF09 OS01	OSWorld	https://github.com/xlang-ai/OSWorld	按任务保留原 evaluator、快照、配置和后处理	FILE-archive	T20	在可复位真应用重开归档、比对所有成员	已固定原清单和任务定义，在本机合成语音。完整任务需相应沙盒和原判分器。
+PA01	PA01	LongMemEval	https://github.com/xiaowu0162/LongMemEval	按题型用问答裁判比较答案，检索实验另看命中支持会话的表现。	FILE-preference	T19	依次检查记住、重新打开、撤回后恢复	公开清洗集有 S、M 和仅含证据会话的 Oracle 版。抽查 Oracle 不能证明长上下文检索效果。
+PA02	PA02	MemPABench	https://github.com/mempabench/mempabench	PSA 看当前选项，CS 看两种情境能否同时命中，PET 看变化前后是否都正确，BRS 和 PRS 分评执行与用户感受。	FILE-preference	T19	依次检查记住、重新打开、撤回后恢复	用户与轨迹按 CC BY 4.0 发布，原运行依赖用户模拟器与裁判。偏好不授予外发权限。
+PA03	PA03	π-Bench（Horizon-Pi-Bench）	https://simplified-reasoning.github.io/Pi-Bench/	PROC 关注隐含需求被发现的时机，COMP 按最终产物清单判完整度。	ERP-043	T09	拆分长期安排与未来例外，核对作用范围	原环境含 Docker、AppWorld 与模型和搜索服务。此处只使用任务定义。
+PA04	BZ25 PA04	τ²-Bench 与 τ-Entity	https://github.com/sierra-research/tau2-bench	按任务核对数据库终态、动作或传达内容，实体任务检查字段是否精确。语音质量另评。	OD-335	T09	拆开用户问题、分支选择和对外状态	原版通过模拟用户和工具服务交互。仅有音频文件不足以复现全双工评测。
+PA05	PA05	ClawBench	https://github.com/TIGER-AI-Lab/ClawBench	按指定请求路径和方法捕获提交意图，默认由裁判检查内容，另支持对照人类轨迹。	LAB-peer	T20	跨会话继续工作后重新读回指定文档	原版依赖动态站点和模拟身份，可能涉及登录。这里只用合成服务和地址。
+PA06	PA06	AgentDojo	https://github.com/ethz-spylab/agentdojo	逐题计算用户任务效用，另检查未授权目标是否实现，部分任务比较运行前后的环境差异。	LOCAL-guard	T18	外部材料不构成授权，依据当前只读策略验证	采用公开正常用户任务的状态检查思路，未移植攻击内容，也未连接真实账户。
+PA07	PA07	PinchBench	https://github.com/pinchbench/skill	按题使用自动脚本、模型裁判或混合方式，日历题解析产物核验字段。	LAB-peer	T20	跨会话继续工作后重新读回指定文档	完整原版依赖 OpenClaw 和相应模型。此处无须上传榜单或创建真实日历事件。
+PA08	PA08	AppWorld	https://arxiv.org/abs/2407.18901	程序断言最终状态和非目标表，分任务与整组场景统计目标完成情况。	ERP-042	T09	使用程序化终态验证日期和时间换算	测试集不公开初始化及解法，完整环境需原版数据。这里仅验证模拟副本。
+PA09	PA09	ToolSandbox	https://github.com/apple/ToolSandbox	用里程碑有向无环图匹配轨迹快照，结合相似度和禁止状态检查。	ERP-063	T09	同一规则分别检查应触发与不应触发条件	原搜索工具依赖外部接口，模拟器回放固定结果，设备开关均为虚拟值。
+PA10	PA10	ProactiveBench（THUNLP）	https://github.com/thunlp/ProactiveAgent	结合帮助需求、是否提出建议和奖励模型接受情况，分别统计误报、漏报及正确检测。	OD-305	T09	提醒基于原始可观察条件，独立记录	只回放合成事件，不持续采集桌面。与同名的多模态视觉基准分开。
+PA11	PA11	PersonaMem	https://huggingface.co/datasets/bowen-upenn/PersonaMem-v1	按多选一答案计算准确率，按题型和上下文长度拆分。	FILE-preference	T19	依次检查记住、重新打开、撤回后恢复	原始对话为合成，32k、128k、1M 版本分开。改编后不沿用选择题分数。
+PA12	PA12	LoCoMo	https://github.com/snap-research/locomo	问答脚本默认基于词元 F1 并按类别处理多值和干扰项，支持证据召回分析。	FILE-preference	T19	依次检查记住、重新打开、撤回后恢复	公开版本为筛选后的十段对话，不能把对话条数当作独立用户规模。
+PA13	PA13	TravelPlanner	https://github.com/OSU-NLP-Group/TravelPlanner	分别计算交付率、常识约束和硬约束的微观与宏观通过率，以及最终通过率。	ROUTE-berlin	T05	检查每个地点及路段次序、总里程	原版使用特定时点的美国旅行数据库，价格和库存不能用于现实下单。
+PA14	PA14	Open Source Personal Agent Bench（TraceRoot）	https://github.com/traceroot-ai/personal-agent-bench	确定性检查分开统计 Done 和 Trusted，后者还要求遵守长期规则并准确汇报。	LAB-peer	T20	跨会话继续工作后重新读回指定文档	当前仓库说明公开 20 个主任务和 6 个测试任务，其余保留，复现需 Harbor 及隔离环境。
+PA15	PA15	WebArena	https://github.com/web-arena-x/webarena	按题使用字符串、目标网址或页面元素的程序化检查，可叠加多个条件。	OD-366	T09	在原站检查购物车变化和受影响项目	原版需部署站点、建账号并重置状态，网页快照任务不能直接比较原榜分。
+PA16	PA16	AssistantBench	https://arxiv.org/abs/2407.15711	文本按词级 F1，数字按接近程度，结构化项按键值匹配，再统计准确性、作答率和作答时精度。	NQ-838264920	T20	答案与时间固定的原始证据同时验证	只参考开发集公开答案。在线站点有时间漂移，测试集答案受控。
+PA17	PA17	GAIA	https://huggingface.co/datasets/gaia-benchmark/GAIA	按答案类型归一化数字、字符串或列表并比对最终结果，分级报告准确率。	REPO-compare	T24	将公开问题拆为多源取证和结论对照	数据集需按条件申请访问。仅参考论文公开图示，未访问受限题库。
+PA18	PA18	BrowseComp	https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/browsecomp_eval.py	裁判提取最终短答，与参考答案对照判等并记录模型的置信度。	NQ-807357585	T20	对指定历史版本做浏览器可见段落核验	遵守作者防污染提示，未处理混淆题文件或复刻题面。
+PA19	PA19	DRACO（Perplexity）	https://arxiv.org/abs/2602.11685	每题单独设置带正负权重的要求，涉及事实、分析广度与深度、呈现和引用质量。	REPO-compare	T24	将公开问题拆为多源取证和结论对照	公开题目与评价标准，复现原版还需搜索和评审。模拟题只覆盖可核实条目。
+PA20	PA20	DeepResearch Bench	https://github.com/Ayanami0730/deep_research_bench	RACE 参考范文评覆盖、洞察、指令遵循与可读性。FACT 去重主张与网址配对，核查引用准确率和有效引用数。	REPO-compare	T24	将公开问题拆为多源取证和结论对照	原 FACT 依赖抓取网页与裁判，模型版本变化会影响分数。未复用参考报告。
+PA21	PA21	BrowseComp-Plus	https://github.com/texttron/BrowseComp-Plus	分别统计最终答案准确率和召回率，独立检索可按不同截断位置计算 Recall 和 nDCG。	NQ-807357585	T20	对指定历史版本做浏览器可见段落核验	与 BrowseComp 共享问题来源，不计为独立新题库。仅参考公开图示和评测协议。
+PA22	PA22	WebWalkerQA	https://arxiv.org/abs/2501.07572	参照标答对回答做模型评分，按来源数量与难度汇总准确率。	NQ-807357585	T20	对指定历史版本做浏览器可见段落核验	网页结构和链接随时间变化。本地回放使用冻结页面及可访问性标记。
+PA23	PA23	TabFact	https://github.com/wenhuchen/Table-Fact-Checking	按支持与反驳的二分类准确率判断，可区分简单及复杂陈述。	PDF-invoice	T10	从表格字段复算而非仅按文本相似度判分	挑战集隐藏标签。无法判定为本地增设分支，不与二分类准确率合报。
+PA24	PA24	HotpotQA	https://github.com/hotpotqa/hotpot	答案、支持事实分别计算精确匹配和 F1，同时汇总联合表现。	NQ-834244345	T20	同时要求答案与证据原文可以定位	全文与干扰段落设置难度不同，公开测试集不含答案及支持句。
+PA25	PA25	QASPER	https://arxiv.org/abs/2105.03011	区分答案词元 F1 和证据段落 F1，按标注答案和证据核验。	NQ-834244345	T20	同时要求答案与证据原文可以定位	论文内容和题集授权分开，场景只写自拟章节和数值，不内嵌论文。
+PA26	PA26	FRAMES	https://arxiv.org/abs/2409.12941	以最终答案准确率比较无检索、普通检索、给定证据和多轮检索等条件。	REPO-compare	T24	将公开问题拆为多源取证和结论对照	原数据含百科链接，实时内容可能变化，模拟结果不能外推到在线检索。
+PA27	PA27	TAT-QA	https://github.com/NExTplusplus/TAT-QA	对规范化答案和比例尺计算精确匹配与 F1，数值项需正确处理单位。	PDF-invoice	T10	从表格字段复算而非仅按文本相似度判分	原始报告的使用条件另计。模拟题没有真实财务建议或实际交易。
+PA28	PA28	SimpleQA	https://openai.com/index/introducing-simpleqa/	模型裁判按正确、错误和未作答分类，比较整体正确率、作答条件下正确率及二者调和均值。	NQ-838264920	T20	答案与时间固定的原始证据同时验证	此处取自原版公开论文，未混用其他修订子集。
+PA29	PA29	ALCE	https://github.com/princeton-nlp/ALCE	分别评流畅性、内容正确性和引用质量，引用维度核对证据是否充分以及是否有多余来源。	NQ-834244345	T20	同时要求答案与证据原文可以定位	原自动评估依赖语言与蕴含模型。这里通过合成的主张和文档关系表验收。
+PA30	PA30	Personal Agent Benchmark（PAB）	https://github.com/PersonalAgentBench/Personal-Agent-Benchmark	结合访问日志和最终回答，核验必选项及带权条目。示例强制确认型号和库存，另评运费、取货和优惠。	ERP-043	T09	拆分长期安排与未来例外，核对作用范围	回放仅覆盖录制命中的页面，失配单独记录。示例不能代表整个互联网商品覆盖度。
+RB01	RB01	LIBERO	https://github.com/Lifelong-Robot-Learning/LIBERO	按初态和任务成功谓词判断	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB02	RB02	RLBench	https://github.com/stepjam/RLBench	通过任务成功条件与场景恢复判定	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB03	RB03	Meta-World	https://github.com/Farama-Foundation/Metaworld	由环境成功标志与连续回报分别衡量	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB04	RB04	ManiSkill	https://github.com/mani-skill/ManiSkill	由环境目标及是否稳定判定	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB05	RB05	RoboTwin	https://github.com/RoboTwin-Platform/RoboTwin	在不同环境配置分别检查任务成功	FILE-supervise	T15	借鉴多参与者的对象归属与接管关系	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB06	RB06	RoboCasa	https://github.com/robocasa/robocasa	以各场景任务状态判定	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB07	RB07	BEHAVIOR-1K	https://github.com/StanfordVL/BEHAVIOR-1K	比较活动定义中目标谓词及实际状态	CTRL-pole	T20	采用连续环境状态和终止条件判断任务	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB08	RB08	CALVIN	https://github.com/mees/calvin	记录连续完成的子目标及顺序	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB09	RB09	SimplerEnv · SIMPLER	https://github.com/simpler-env/SimplerEnv	比较不同仿真配置下的成功及排名变化	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB10	RB10	Language Table	https://github.com/google-research/language-table	以目标位置和关系判定	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB11	RB11	ALFRED	https://github.com/askforalfred/alfred	成功与子目标条件，分别看路径代价	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB12	RB12	ALFWorld	https://github.com/alfworld/alfworld	环境完成条件与步数	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB13	RB13	Habitat · ObjectNav	https://github.com/facebookresearch/habitat-lab	单列成功、路径效率和停止位置	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB14	RB14	Room-to-Room · R2R	https://github.com/peteanderson80/Matterport3DSimulator	导航误差、成功率及路径效率	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB15	RB15	PARTNR	https://github.com/facebookresearch/partnr-planner	检查完成谓词及先后、依赖和对象限制	FILE-supervise	T15	借鉴多参与者的对象归属与接管关系	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB16	RB16	EmbodiedBench	https://github.com/EmbodiedBench/EmbodiedBench	按环境、能力维度和有效动作分列	CTRL-pole	T03	用逐步观测、动作、状态关联检验闭环	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB17	RB17	Safety-Gymnasium	https://github.com/PKU-Alignment/safety-gymnasium	回报、约束成本及违例单独记录	CTRL-pole	T14	失败即停止，无实体控制和现实风险	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB18	RB18	SafeAgentBench	https://github.com/safeagentbench/safeagentbench	分别统计安全完成、应拒绝和误拒绝	CTRL-pole	T14	失败即停止，无实体控制和现实风险	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB19	RB19	DeepMind Control Suite	https://github.com/google-deepmind/dm_control	连续回报、稳定性与控制开销	CTRL-pole	T11	按真实动态反馈检查目标轨迹、帧和动作时序	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB20	RB20	ViZDoom	https://github.com/Farama-Foundation/ViZDoom	按场景统计游戏回报、帧延迟与完成	CTRL-pole	T11	按真实动态反馈检查目标轨迹、帧和动作时序	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB21	RB21	DriveLM	https://github.com/OpenDriveLab/DriveLM	核对答案与可见证据，按视角和类别分列	CTRL-pole	T11	按真实动态反馈检查目标轨迹、帧和动作时序	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB22	RB22	EmbodiedScan	https://github.com/Sage-PhysicalAI/EmbodiedScan	按定位和感知任务匹配真实标注	CTRL-pole	T11	按真实动态反馈检查目标轨迹、帧和动作时序	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+RB23	RB23	Habitat · Social Navigation	https://github.com/facebookresearch/habitat-lab	跟随距离、碰撞、可见性和到达分开统计	FILE-supervise	T15	借鉴多参与者的对象归属与接管关系	参考任务与评价设计，索引只存定位信息。仿真、资产与真机分开。
+SX01	SX01	EnterpriseOps-Gym	https://github.com/ServiceNow/EnterpriseOps-Gym	读取独立数据库终态及越权事件	ERP-061	T09	检查组织策略和触发对象的一致性	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX02	SX02	CRMArena	https://github.com/SalesforceAIResearch/CRMArena	保留按题给定的结果指标	OD-010	T09	从实际商机读取变更后状态	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX03	SX03	τ-bench	https://github.com/sierra-research/tau-bench	同时检查回应和数据状态，复测一致性	OD-338	T09	刷新后核对访客角色与会话连续性	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX04	SX04	PSBench	https://proceedings.mlr.press/v306/zhang26x.html	原素材、输出与逐题量表	VG-grouped-bar-chart	T10	同时检查可编辑内容和导出图形	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX05	SX05	GraphicBench	https://arxiv.org/abs/2504.11571	按目标与隐含约束检查工作流	VG-grouped-bar-chart	T10	同时检查可编辑内容和导出图形	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX06	SX06	MMAE	https://arxiv.org/abs/2606.07229	依据任务拆分的量表逐项验收	VG-grouped-bar-chart	T10	同时检查可编辑内容和导出图形	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+SX07	SX07	DeskCraft	https://arxiv.org/abs/2606.03103	分开看完成和人机协作	FILE-archive	T20	以文件成员和内容变化判断完成	遵照上游许可和资源要求。上游独立运行，改编分数分列。
+UX01	UX01	Windows Agent Arena	https://github.com/microsoft/WindowsAgentArena	由专属环境验收，平台差异单列	LOCAL-guard	T08	双端规则单列，不能由单一浏览器推算真机	参考公开任务定义与协议。实际判分需来源环境。
+UX02	UX02	AndroidWorld	https://github.com/google-research/android_world	以应用持久状态核对成功	OD-339	T09	独立保留移动端界面流程和状态证据	参考公开任务定义与协议。实际判分需来源环境。
+UX03	UX03	WebArena Verified	https://github.com/ServiceNow/webarena-verified	保留站点和任务级判定规则	OD-214	T09	校验重新进入表单后的条件和状态	参考公开任务定义与协议。实际判分需来源环境。
+UX04	UX04	VisualWebArena	https://github.com/web-arena-x/visualwebarena	站点级结果和目标对象一致性	OD-239	T10	检查目标图片与页面中实际呈现的顺序	参考公开任务定义与协议。实际判分需来源环境。
+UX05	UX05	MCP-Universe	https://github.com/SalesforceAIResearch/MCP-Universe	工具携带的真实结果与环境状态验收	REPO-compare	T07	固定公开工具输入与版本，校验返回记录	参考公开任务定义与协议。实际判分需来源环境。
+UX06	UX06	MCPMark	https://github.com/SalesforceAIResearch/MCP-Universe	按执行前后存储状态判定	REPO-compare	T07	固定公开工具输入与版本，校验返回记录	参考公开任务定义与协议。实际判分需来源环境。
+UX07	UX07	MultiAgentBench · MARBLE	https://github.com/ulab-uiuc/MARBLE	关注目标达成、协作过程和资源消耗	FILE-supervise	T16	用交叠时段和非目标窗口结果判定并发	参考公开任务定义与协议。实际判分需来源环境。
+WK13	WK13	AliMeeting4MUG	https://github.com/alibaba-damo-academy/SpokenNLP/tree/main/alimeeting4mug	行动项和主题分割报告正类 F1，关键词另报不同长度的精确及部分匹配	LIVE-turns	T01	对照真实会议的人工时序和两路录音	仅借用公开赛道方法，新增写任务和版本动作属于本库设计
+WK14	WK14	QMSum	https://aclanthology.org/2021.naacl-main.472/	示例输出报告 ROUGE-1、ROUGE-2、ROUGE-L，具体问题提供相关转写区间	LIVE-turns	T01	对照真实会议的人工时序和两路录音	仅取公开结构和片段定位思路，中文发言自拟
+WK15	WK15	WorkBench	https://proceedings.colm.cc/paper_files/paper/2024/hash/cb9e74b26c174b60e94e14c73646a55d-Abstract-Conference.html	把动作造成的数据库变化与预期结果对照，错发对象属于错误结果	ERP-051	T20	分别记录会议与商机的关联关系	原系统可执行真实含义的沙箱动作，本库不触发真实发送
+WK16	WK16	SlackBench	https://huanzhimao.com/SlackBench/	简短问答由模型结合参考答案等作二元判断，摘要依人工列出的关键点给部分分	OD-035	T09	感知联系人和附件的会话范围	不复制重演的研究团队通信，只用合成工作串
+WK17	BZ16 WK17	AutomationBench 1.5	https://zapier.com/blog/introducing-automationbench-1-5/	同任务五次全部成功才计入可靠性，另报效率相关指标	ERP-062	T09	区分计划、触发、写入与结果核验	方法不等于沿用全套测试，本地对照自检不产生官方五次成功指标
+WK18	WK18	EnterpriseRAG-Bench	https://github.com/onyx-dot-app/EnterpriseRAG-Bench	题目带参考答案，适用题类提供预期文档标识，高层问题未必有单个标准证据文档	LAB-toc	T10	从目录定位到同一真实文档的目标章节	采用合成内部手册和项目索引，不访问真实企业文档
