@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>屏幕定位实测 · StarDive Benchmark</title>
+<style>
+:root{--bg:#f5f6f1;--paper:#fff;--ink:#172927;--secondary:#536761;--line:#d7dfdb;--teal:#00695e;--subtle:#e4f3ec;--warm:#934516;--muted:#866329;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums}button,select,input{font:inherit;color:inherit}button,select,a{cursor:pointer}a{color:var(--teal);text-underline-offset:4px}button{border:0;padding:0;background:none}button:disabled{cursor:default;opacity:.45}[hidden]{display:none!important}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c7812f;outline-offset:2px}b,strong,h1,h2,h3{font-weight:650}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,2.1vw,34px);letter-spacing:-.04em;line-height:1.25}h2{font-size:20px}code{font:12px/1.6 var(--mono);overflow-wrap:anywhere}header{background:#122725;color:#ecf6f1}.head,main,footer{max-width:1670px;margin:auto;padding-inline:clamp(17px,3.9vw,74px)}.head,.row,.hero,.tools,nav,.keys,.mode{display:flex;align-items:center;gap:14px}.head{height:65px;gap:46px}.head a{color:inherit;text-decoration:none;white-space:nowrap}.head nav{height:100%;gap:29px;font-weight:520}.head nav a{height:100%;display:flex;align-items:center;position:relative}.head nav a.active:after{content:"";background:#82ddbd;height:3px;inset:auto 0 0;position:absolute}.logo{font-size:20px;letter-spacing:-.6px;font-weight:680;display:flex;align-items:center;gap:10px}.logo i{width:20px;height:19px;display:block;border-left:8px solid #82ddbd;border-right:8px solid #82ddbd;transform:skew(-15deg)}.head small{margin-left:auto;color:#c5d6cc;font-size:13px}.hero{padding:29px 0 23px;justify-content:space-between;flex-wrap:wrap}.hero p,.fine{font-size:13px;color:var(--secondary)}.hero p{margin-top:6px}.counts{display:flex;gap:clamp(14px,2.4vw,42px);align-items:flex-start}.counts strong{display:block;color:var(--ink);font-size:clamp(20px,2vw,29px);font-weight:590;letter-spacing:-.04em;line-height:1.25}.counts span{font-size:13px;color:var(--secondary)}.filters{display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1fr 1.15fr auto;gap:12px;align-items:end;margin-bottom:19px}.filters label{font-size:12px;color:var(--secondary);font-weight:560;min-width:0}.filters select{margin-top:5px;display:block;width:100%;padding:0 11px;background:#fff;border:1px solid #cdd8d3;height:40px;border-radius:7px;font-size:14px;font-weight:480;color:var(--ink);text-overflow:ellipsis}button.link{color:var(--teal);font-weight:620;line-height:40px;padding:0 3px}.grid{display:grid;gap:18px;align-items:stretch;grid-template-columns:minmax(0,1.93fr) minmax(360px,1fr)}.viewer{display:flex;flex-direction:column;min-width:0;background:#142b28;border-radius:12px;overflow:hidden;color:#fff;min-height:415px}.tools{justify-content:space-between}.top{padding:12px 17px 11px;color:#d1e0db;min-height:54px}.top .row{gap:9px}.top strong{color:#fff;font-size:15px}.top code{color:#bad1c7}.framearea{position:relative;min-height:352px;flex:1;overflow:hidden;display:grid;place-items:center;background:#0d1b19}.shell{position:relative;display:inline-block;line-height:0;max-width:100%;margin:auto}.shell img{height:auto;width:100%;display:block}.mark{position:absolute;border:2px solid #00b077;box-shadow:0 0 0 1px #fff,0 0 0 2px #182921a6;pointer-events:none;background:#68f4ba30}.point{position:absolute;transform:translate(-50%,-50%);height:16px;width:16px;border-radius:50%;background:#c84813;border:3px solid #fff;box-shadow:0 0 0 1px #8e350dcc,0 1px 7px #111b;pointer-events:none}.point.good{background:#04775e;box-shadow:0 0 0 1px #004939,0 1px 6px #111b}.mode{gap:6px;flex-wrap:wrap}.mode button,.tool{padding:5px 10px;border-radius:5px;white-space:nowrap;color:#c6dad3;font-size:13px}.mode button.active{color:#10211c;background:#d9eee6;font-weight:630}.tool{border:1px solid #536c66}.footer{padding:12px 16px 13px;display:flex;flex-direction:column;gap:11px}.keys{gap:13px;flex-wrap:wrap;color:#c7d6d1;font-size:12px}.key{display:inline-flex;align-items:center;gap:5px}.key i{width:10px;height:10px;border:1.8px solid #61e7ae}.key:nth-child(2) i{border:2px solid white;border-radius:50%;background:#ea7d41}.keys label{margin-left:auto}.keys input{accent-color:#4adea1;vertical-align:middle}.footnote{font-size:12px;color:#bfd2cb;letter-spacing:.01em}.error{color:#e2efea;padding:2em;max-width:410px}.card,.analysis{background:var(--paper);border:1px solid var(--line);border-radius:12px;min-width:0}.card{padding:19px 21px 17px;display:flex;flex-direction:column}.card .badge{font-size:12px;color:var(--teal);font-weight:600}.pill{white-space:nowrap;font-size:12px;border-radius:5px;padding:2px 8px;background:var(--subtle);color:var(--teal);font-weight:600}.pill.lost{background:#feeee2;color:var(--warm)}.card h2{margin:7px 0 5px;line-height:1.4}.card p{line-height:1.7}.cond{margin-top:9px;color:var(--secondary);font-size:13px}.card h3{font-size:14px}.rule{border-top:1px solid var(--line);margin:15px 0 11px}.stages{display:grid;gap:3px;margin-top:8px}.stages button{display:grid;grid-template-columns:1.07fr 1.17fr .85fr;align-items:center;text-align:left;gap:3px;border:1px solid transparent;border-radius:6px;font-size:13px;padding:6px 9px}.stages button:hover{background:#f0f4f2}.stages button.selected{background:#edf6f2;border-color:#8fc6b8}.stages b{font-size:13px}.stages span{font:12px var(--mono);color:#52665f}.stages em{font-style:normal;text-align:right;font-weight:580;color:var(--teal)}.stages em.miss{color:var(--warm)}.markline{background:#f6f8f6;border:1px solid #e4ebe7;padding:8px 11px;margin:10px 0 0;border-radius:6px;color:#41564f;font:12px/1.6 var(--mono)}.markline strong{display:block;font:600 13px system-ui;color:var(--teal);margin-bottom:3px}.card details{margin-top:10px;font-size:13px;color:#425750}.card summary{cursor:pointer;color:var(--teal)}.values{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:10px 0 1px}.values dt{color:#5b706a}.values dd{margin:0;overflow-wrap:anywhere}.source{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.source a{font-size:13px}.source code{color:var(--secondary)}.pager{display:flex;align-items:center;gap:14px}.pager button{border:1px solid #c5d2cb;border-radius:6px;background:white;padding:4px 12px;font-size:14px}.pager button:hover{background:#e6f3ec}.navrow{padding:15px 0 19px;gap:11px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}.navrow p{font-size:13px;color:var(--secondary)}.analysis{margin-bottom:18px;padding:19px 23px 16px}.analysis .tools{margin-bottom:13px;flex-wrap:wrap}.switch{display:flex;background:#f1f4f1;padding:3px;border-radius:7px;gap:4px}.switch button{padding:4px 13px;font-size:13px;white-space:nowrap;color:var(--secondary);border-radius:5px}.switch .active{background:#fff;box-shadow:0 1px 3px #0d1b1921;color:var(--teal);font-weight:630}.scroll{overflow:auto;max-height:413px;overscroll-behavior:contain}table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;font-size:13px}th,td{padding:8px 13px;text-align:right;border-bottom:1px solid #e7ece8}th{background:#edf2ef;color:#415c52;font-weight:570;position:sticky;top:0;z-index:2}th:first-child,td:first-child{text-align:left;position:sticky;left:0}th:first-child{z-index:3}td:first-child{background:#fff}td button{color:var(--teal);font-weight:600}td button:hover{text-decoration:underline}tr.picked td{background:#eff7f2}tr:last-child td{border-bottom:0}.bar{height:6px;width:68px;background:#e5eeeb;display:inline-block;margin-right:10px;vertical-align:middle;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:#388c79}.note{padding:11px 3px 0;color:var(--secondary);font-size:12px}.empty{margin-bottom:24px;text-align:center;padding:90px 25px}.empty h2{margin-bottom:10px}.methods{line-height:1.85;color:#465c54}.methods summary{font-weight:620;cursor:pointer;color:var(--ink);font-size:15px}.methods p{margin-top:9px}.methods a{white-space:nowrap}footer{padding-bottom:35px;display:flex;justify-content:space-between;color:#5c7168;gap:20px;font-size:12px}dialog{border:none;border-radius:8px;padding:0;background:#132420;color:white;max-width:96vw;max-height:94vh;width:max-content}dialog::backdrop{background:#071310cf}.popbody{overflow:auto;max-height:calc(94vh - 54px);display:grid;place-items:center}dialog .shell{max-width:none}dialog .top{position:sticky;top:0;left:0}
+@media(max-width:1100px){.hero{gap:18px}.grid{grid-template-columns:1.6fr minmax(335px,1fr)}.head{gap:24px}.head nav{gap:20px}.head small{display:none}.filters{gap:7px}.card{padding:16px}.top{flex-wrap:wrap;gap:5px}.keys label{margin:0}.tools{flex-wrap:wrap;gap:7px}.head nav a{font-size:13px}}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.framearea{min-height:245px}.filters{grid-template-columns:1fr 1fr}.filters button.link{grid-column:2;justify-self:end;line-height:39px}.head{height:auto;align-items:flex-start;flex-direction:column;gap:7px;padding-top:12px}.head nav{height:36px;gap:20px}.card{padding:19px}.counts{width:100%;justify-content:space-between;flex-wrap:wrap}.analysis{padding:14px}th,td{padding:7px 10px}footer{flex-wrap:wrap;gap:4px}}
+@media(max-width:510px){.hero{padding:21px 0 15px}.counts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.filters{margin-bottom:12px}.framearea{min-height:160px}.keys{gap:7px}.pager{width:100%;justify-content:space-between}.top,.footer{padding:11px}.head nav{gap:16px}.head nav a{font-size:12px}.top strong{font-size:14px}.stages button{padding:6px}.tool,.mode button{font-size:12px}.scroll th:first-child,.scroll td:first-child{max-width:142px;white-space:normal}.switch button{padding:4px 10px}.card{padding:15px}.keys label{margin-left:0}.filters select{font-size:13px}.analysis .tools{gap:10px}.analysis h2{font-size:18px}.analysis .fine{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="head"><a class="logo" href="index.html"><i></i>StarDive Benchmark</a><nav><a href="index.html">任务矩阵</a><a href="replay.html">工作窗回放</a><a class="active" href="screens.html">屏幕定位实测</a></nav><small>原版应用实录　·　完整 Agent 未运行</small></div></header>
+<main>
+<section class="hero"><div><h1>在杂乱的桌面上找目标</h1><p id="summary"></p></div><div id="stats" class="counts"></div></section>
+<section class="filters" aria-label="案例筛选">
+<label>渲染尺寸与浏览器倍率<select id="key"></select></label>
+<label>窗口布局<select id="layout"></select></label>
+<label>目标任务<select id="goal"></select></label>
+<label>首帧控件短边<select id="pixels"></select></label>
+<label>视觉对照结果<select id="result"></select></label>
+<button class="link" id="reset">清空筛选</button>
+</section>
+<section id="empty" class="card empty" hidden><h2>没有符合全部条件的记录</h2><p>网页缩放只用于浏览器内的任务，也可清空结果筛选。</p><button class="link" id="clear">查看全部案例</button></section>
+<div id="display">
+<section class="grid">
+<div class="viewer">
+ <div class="top tools"><div class="row"><strong id="scene"></strong><code id="raster"></code></div><button class="tool" id="zoom">放大画面 ↗</button></div>
+ <div class="framearea" id="field"><div class="shell" id="photo"><img id="frame" alt="隔离桌面原产品记录"><div class="mark"></div><div class="point"></div></div><p class="error" id="error" hidden></p></div>
+ <div class="footer">
+ <div class="tools"><div class="mode" id="mode"></div><span class="footnote" id="caption"></span></div>
+ <div class="keys"><span class="key"><i></i>实际控件</span><span class="key"><i></i>预测点，绿色命中、橙色偏离</span><span id="exposure"></span><label><input type="checkbox" checked id="marks"> 显示标记</label></div>
+ </div>
+</div>
+<aside class="card" id="right">
+<div class="tools"><b class="badge" id="product"></b><span id="outcome" class="pill"></span></div>
+<h2 id="task"></h2><p id="request"></p><p id="condition" class="cond"></p>
+<div class="rule"></div>
+<div class="tools"><h3>同一帧的四轮定位</h3><span class="fine">选择一轮查看落点</span></div>
+<div class="stages" id="steps"></div>
+<div class="markline" id="coords"></div>
+<details id="evidence"><summary>原应用操作结果与证据</summary><dl class="values" id="values"></dl></details>
+<div class="source"><a id="upstream" target="_blank" rel="noopener noreferrer">原始材料 ↗</a><code id="ticket"></code></div>
+</aside>
+</section>
+<div class="navrow"><div class="pager"><button id="prev">← 上一例</button><span id="position" aria-live="polite"></span><button id="next">下一例 →</button></div><p id="info"></p></div>
+</div>
+<section class="analysis">
+<div class="tools"><div><h2>哪些情况更容易点偏</h2><p class="fine">保留其余筛选条件，按所选维度比较。点击行名切换筛选。</p></div><div class="switch" id="dimension"><button data-dim="key" class="active">屏幕</button><button data-dim="layout">布局</button><button data-dim="goal">任务</button><button data-dim="pixels">控件大小</button></div></div>
+<div class="scroll"><table><thead><tr><th id="group">屏幕条件</th><th>案例</th><th>首轮命中</th><th>末轮命中</th><th>后续纠正</th><th>后续偏离</th><th>四轮均未中</th><th>平均未中轮数</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="note">每项独立任务可在多种环境下重复观察。各行保留其他筛选条件，组间应用和布局构成可能不同。控件短边按可操作画面投影到首帧后的实际尺寸分组，分组线仅用于分析。平均未中轮数从第一轮算到第一次命中，始终未中记 4 轮。</p>
+</section>
+<details class="analysis methods"><summary>测量方法、坐标和证据边界</summary>
+<p>所有操作都发生在一次性的 Linux 图形桌面。记录包括 7 个应用程序、8 个顶层窗口和 8 个浏览器标签页。通过原生窗口顺序和控件位置计算遮挡，先恢复目标，再用真实指针输入操作。原应用回读结果、其他窗口状态与源文件独立复核。最小化的窗口会从当前层叠顺序里消失。</p>
+<p>视觉对照用单独采集的清晰控件样本匹配图像。StarDive 原版组件处理全屏预览、全屏复核、区域观察、局部细看四种输入。预测只用图像。点击安全检查另取原应用控件位置，实际点击与视觉预测分别计分。遮挡时以恢复后的可操作画面作为四轮定位输入。控件位于菜单内时，先定位展开按钮，再核对实际子菜单点击。</p>
+<p>渲染尺寸表示实际采集到的像素数。浏览器按设备倍率和页面缩放渲染，桌面工具包按自身缩放渲染。高密度画布模拟相应尺寸，原生显示链路、真实模型表现和真人监督仍待真机验收。请以面板、系统点、渲染图和模型帧各自的尺寸为准。</p>
+<p><a href="realbench/guide/DISPLAYS.md">复跑和来源说明 ↗</a>　<a href="https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide" rel="noopener" target="_blank">桌面统计 ↗</a>　<a href="https://github.com/starixs/Skydive-benchmark" target="_blank" rel="noopener">题库仓库 ↗</a></p>
+</details>
+</main>
+<footer><span>StarDive Benchmark　/　T25 杂乱桌面　·　T26 分辨率与缩放</span><code id="version"></code></footer>
+<dialog id="larger"><div class="top tools"><div class="mode"><button id="fit">适合窗口</button><button id="actual">实际尺寸</button></div><button id="close" class="tool">关闭 ×</button></div><div class="popbody" id="popbody"></div></dialog>
+<script id="records" type="application/json">__EXPOSURES__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('records').textContent);
+const {plan,entries,local}=data, byId=items=>Object.fromEntries(items.map(v=>[v.id,v]));
+const displays=byId(plan.profiles), tasks=byId(plan.goals), layouts=byId(plan.layouts);
+const fmt=v=>v.toLocaleString('zh-CN'), percent=(n,d)=>d?(n*100/d).toFixed(1)+'%':'—';
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const phases=['全屏预览','全屏复核','区域观察','局部细看'];
+const states={before:'初始画面',prior:'变化前',reveal:'恢复目标',after:'操作结果'};
+const statuses={miss:'四轮均未中',lost:'首轮命中，末轮偏离',gain:'首轮偏离，末轮纠正',steady:'首尾均命中',partial:'仅中间命中'};
+function status(r){return r.hits[0]?(r.hits[3]?'steady':'lost'):(r.hits[3]?'gain':(r.hits.includes(1)?'partial':'miss'))}
+function caption(p){return p.raster.join(' × ')+'  ·  '+Math.round(p.browser_dpr*100)+'%'+(p.zoom!==100?'  /  网页 '+p.zoom+'%':'')}
+const sizes=[['p0','不足 8 px'],['p8','8 至不足 16 px'],['p16','16 至不足 24 px'],['p24','24 至不足 32 px'],['p32','32 px 及以上']];
+const groups={pixels:sizes,key:plan.profiles.map(p=>[p.id,caption(p)]),layout:plan.layouts.map(l=>[l.id,l.title]),goal:plan.goals.map(g=>[g.id,g.title+' · '+g.product]),result:Object.entries(statuses)};
+const titles={pixels:'控件大小',key:'屏幕条件',layout:'窗口布局',goal:'目标任务',result:'结果'};
+let dimension='key',selection=entries,active=null,step=0,phase='before',version=0;
+const sources={},loading={};
+window.addScreenCaptures=frames=>Object.assign(sources,frames);
+function requestImage(key){
+ if(local)return Promise.resolve();
+ if(!loading[key])loading[key]=new Promise((resolve,reject)=>{
+   const file=document.createElement('script');
+   file.onload=resolve;file.onerror=reject;
+   file.src='realbench/captures/'+key+'.js';document.head.appendChild(file);
+ });
+ return loading[key];
+}
+function selected(r,ignore=''){
+ return Object.keys(groups).every(k=>k===ignore||!$(k).value||$(k).value===(k==='result'?status(r):r[k]));
+}
+function measure(rows){
+ const n=rows.length,sum=f=>rows.reduce((a,r)=>a+Number(f(r)),0);
+ return {n,first:sum(r=>r.hits[0]),last:sum(r=>r.hits[3]),wins:sum(r=>status(r)==='gain'),losses:sum(r=>status(r)==='lost'),miss:sum(r=>status(r)==='miss'),extra:n?(sum(r=>r.hits.includes(1)?r.hits.indexOf(1):4)/n).toFixed(2):'—'};
+}
+function compare(){
+ $('group').textContent=titles[dimension];
+ const by=new Map(groups[dimension].map(([k])=>[k,[]]));
+ for(const r of entries)if(selected(r,dimension))by.get(r[dimension]).push(r);
+ const bar=(n,d)=>'<td><span class="bar"><i style="display:block;width:'+percent(n,d)+'"></i></span>'+percent(n,d)+'</td>';
+ $('compare').innerHTML=groups[dimension].map(([k,name])=>{
+   const m=measure(by.get(k));if(!m.n)return '';
+   return '<tr class="'+(k===$(dimension).value?'picked':'')+'"><td><button data-value="'+esc(k)+'">'+esc(name)+'</button></td><td>'+fmt(m.n)+'</td>'+bar(m.first,m.n)+bar(m.last,m.n)+'<td>'+m.wins+'</td><td>'+m.losses+'</td><td>'+m.miss+'</td><td>'+m.extra+'</td></tr>';
+ }).join('')||'<tr><td colspan="8">其他筛选条件下没有记录</td></tr>';
+}
+function update(preferred){
+ selection=entries.filter(r=>selected(r));
+ const m=measure(selection);
+ $('stats').innerHTML=[['当前案例',fmt(m.n)],['首轮命中',percent(m.first,m.n)],['末轮命中',percent(m.last,m.n)],['四轮均未中',fmt(m.miss)]].map(([k,v])=>'<span><strong>'+v+'</strong>'+k+'</span>').join('');
+ $('empty').hidden=m.n>0;$('display').hidden=!m.n;compare();
+ if(m.n)show(selection.find(r=>r.id===preferred)||selection[0]);else{active=null;version++}
+}
+function mark(){
+ if(!active)return;
+ const r=active,p=displays[r.key],[w,h]=p.raster,[x,y,cw,ch]=r.box;
+ const [u,v]=r.points[step],hit=!!r.hits[step],right=phase===(r.shots.reveal?'reveal':'before');
+ const b=$('photo').querySelector('.mark'),q=$('photo').querySelector('.point');
+ b.hidden=q.hidden=!$('marks').checked||!right;
+ b.style.cssText='left:'+100*x/w+'%;top:'+100*y/h+'%;width:'+100*cw/w+'%;height:'+100*ch/h+'%';
+ q.style.cssText='left:'+u/10+'%;top:'+v/10+'%';q.classList.toggle('good',hit);
+ $('coords').innerHTML='<strong>'+phases[step]+'　'+(hit?'命中目标':'未命中')+'</strong>预测 ('+Math.round(u*w/1000)+', '+Math.round(v*h/1000)+')　实际中心 ('+r.clicks[0].join(', ')+')<br>目标 '+cw+' × '+ch+' px　换算误差 '+r.error.toFixed(2)+' px<br>全屏预览中的控件约 '+(cw*r.tile[0][0]/w).toFixed(1)+' × '+(ch*r.tile[0][1]/h).toFixed(1)+' px';
+ $('steps').querySelectorAll('button').forEach((a,i)=>{a.classList.toggle('selected',step===i);a.setAttribute('aria-pressed',String(step===i))});
+ $('exposure').textContent=right?('该轮使用'+(phase==='reveal'?'恢复后':'当前')+'画面'):'当前画面不参与四轮计分';
+}
+function fit(){
+ if(!active)return;
+ const ratio=displays[active.key].raster;
+ const w=Math.min($('field').clientWidth,Math.max(270,Math.min(635,window.innerHeight*.62))*ratio[0]/ratio[1]);
+ $('photo').style.width=w+'px';
+}
+async function view(stage){
+ phase=stage;
+ const r=active, i=++version, key=r.id+'-'+stage;
+ $('mode').querySelectorAll('button').forEach(b=>{b.classList.toggle('active',b.dataset.phase===stage);b.setAttribute('aria-pressed',String(b.dataset.phase===stage))});
+ $('caption').textContent=(local?'原尺寸记录':'隔离桌面预览')+' · '+states[stage];
+ $('frame').alt=layouts[r.layout].title+'，'+tasks[r.goal].product+'，'+states[stage];
+ $('error').hidden=true;$('photo').style.visibility='hidden';$('zoom').disabled=true;
+ try{
+   await requestImage(r.key);
+   if(i!==version)return;
+   if(!local&&sources[key]?.[0]!==r.shots[stage])throw Error('index');
+   $('frame').src=local?'../屏幕实测/原始画面/'+r.key+'/'+key+'.png':'data:image/webp;base64,'+sources[key][1];
+   await $('frame').decode();
+   if(i!==version)return;
+   $('photo').hidden=false;fit();mark();$('photo').style.visibility='visible';$('zoom').disabled=false;
+ }catch(e){
+   if(i!==version)return;
+   $('photo').hidden=true;
+   $('error').textContent=local?'未找到这条原始画面，请保留相邻的屏幕实测目录。':'缺少画面文件，请下载完整仓库，并保留 realbench/captures 文件夹。';
+   $('error').hidden=false;
+ }
+}
+function show(r){
+ active=r;step=0;const p=displays[r.key],t=tasks[r.goal],l=layouts[r.layout],pos=selection.indexOf(r),state=status(r);
+ $('position').textContent=fmt(pos+1)+' / '+fmt(selection.length);
+ $('prev').disabled=pos===0;$('next').disabled=pos===selection.length-1;
+ $('scene').textContent=l.title;
+ $('raster').textContent=p.raster.join(' × ')+'  ·  '+r.scale.toFixed(2).replace(/0$/,'')+'×' + (p.zoom!==100?'   网页 '+p.zoom+'%':'');
+ $('product').textContent=t.kind+'　/　'+t.product;
+ $('outcome').textContent=statuses[state];$('outcome').classList.toggle('lost',!r.hits[3]);
+ $('task').textContent=t.title;$('request').textContent=t.request;
+ $('condition').textContent=l.condition+(r.reflow.length?'。演示区宽度从 '+r.reflow[0].toFixed(2)+' 变为 '+r.reflow[2].toFixed(2)+'，超过 '+r.reflow[1]+' 后才恢复翻页按钮':'')+'。操作前目标控件可见 '+Math.round(r.visible*100)+'%，目标窗口内容可见 '+Math.round(r.cover*100)+'%。';
+ $('steps').innerHTML=phases.map((name,i)=>'<button data-step="'+i+'"><b>'+(i+1)+'　'+name+'</b><span>'+r.tile[i].join(' × ')+'</span><em class="'+(r.hits[i]?'':'miss')+'">'+(r.hits[i]?'命中':'未中')+'</em></button>').join('');
+ $('ticket').textContent=r.id;$('upstream').href=t.source;
+ const report=[['数据来源',t.line+' · 测试配置中运行原软件'],['验收目标',t.success],['原操作',r.menu?'先打开更多操作，再点信息':r.reflow.length?'确认滚动阅读模式，加宽窗口，再点原生翻页控件':'已核对焦点并点击正确控件'],['操作前',JSON.stringify(r.prior)],['操作后',JSON.stringify(r.after)],['窗口顺序',r.layers.join(' → ')],['浏览器倍率',p.browser_dpr+'×，页面 '+p.zoom+'%'],['桌面工具包',p.gtk_scale+'×'],['画面摘要',r.shots.before],['结果摘要',r.result],['本地复核','python bench.py screens --profile '+p.id+' --layout '+l.id+' --goal '+t.id+' --list']];
+ $('values').innerHTML=report.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('');
+ const available=['prior','before','reveal','after'].filter(k=>(local&&(r.shots[k]||k==='after'))||(!local&&r.shots[k]&&k!=='prior'));
+ $('mode').innerHTML=available.map(k=>'<button data-phase="'+k+'">'+states[k]+'</button>').join('');
+ $('info').textContent=(r.shots.reveal?'先恢复再点。':'')+'视觉对照独立计分，原应用参考操作已核实。'+(!local?'预览只用于查看。':'');
+ try{history.replaceState(null,'','#'+r.id)}catch(e){}
+ view('before');
+}
+function clear(){Object.keys(groups).forEach(k=>$(k).value='');update('fhd125.twin.web')}
+for(const [k,items] of Object.entries(groups)){
+ $(k).innerHTML='<option value="">全部'+titles[k]+'</option>'+items.map(([id,n])=>'<option value="'+esc(id)+'">'+esc(n)+'</option>').join('');
+ $(k).onchange=()=>update(active?.id)
+}
+$('summary').textContent=plan.profiles.length+' 种显示条件、'+plan.layouts.length+' 种窗口布局、'+plan.goals.length+' 项原产品操作。下列命中率来自图像匹配对照。';
+$('version').textContent='数据版本 '+data.revision.slice(0,14);
+$('reset').onclick=$('clear').onclick=clear;
+$('dimension').onclick=e=>{
+ const k=e.target.closest('button')?.dataset.dim;
+ if(!k)return;
+ dimension=k;$('dimension').querySelectorAll('button').forEach(v=>v.classList.toggle('active',v.dataset.dim===k));compare()
+};
+$('compare').onclick=e=>{const k=e.target.closest('button')?.dataset.value;if(!k)return;$(dimension).value=$(dimension).value===k?'':k;update(active?.id);document.querySelector('.filters').scrollIntoView()};
+$('steps').onclick=e=>{const k=e.target.closest('button')?.dataset.step;if(k===undefined)return;step=Number(k);const correct=active.shots.reveal?'reveal':'before';if(phase!==correct)view(correct);else mark()};
+$('mode').onclick=e=>{const k=e.target.closest('button')?.dataset.phase;if(k)view(k)};
+$('prev').onclick=()=>show(selection[selection.indexOf(active)-1]);$('next').onclick=()=>show(selection[selection.indexOf(active)+1]);
+$('marks').onchange=mark;window.addEventListener('resize',fit);
+function scaleDialog(original){
+ const clone=$('photo').cloneNode(true);
+ [clone,...clone.querySelectorAll('[id]')].forEach(e=>e.removeAttribute('id'));
+ const r=displays[active.key].raster;
+ clone.style.width=(original?$('frame').naturalWidth:Math.min(window.innerWidth*.93,(window.innerHeight*.91-60)*r[0]/r[1]))+'px';
+ $('popbody').replaceChildren(clone);
+ $('fit').classList.toggle('active',!original);$('actual').classList.toggle('active',original);
+ if(original){const box=active.box;requestAnimationFrame(()=>{$('popbody').scrollLeft=box[0]-$('popbody').clientWidth/2;$('popbody').scrollTop=box[1]-$('popbody').clientHeight/2})}
+}
+$('zoom').onclick=()=>{scaleDialog(false);$('larger').showModal()};
+$('close').onclick=()=>$('larger').close();
+$('fit').onclick=()=>scaleDialog(false);
+$('actual').hidden=!local;$('actual').onclick=()=>scaleDialog(true);
+$('larger').onclose=()=>$('popbody').replaceChildren();
+document.addEventListener('keydown',e=>{
+ if($('larger').open||!active||e.target.closest('select,input,button,summary,a')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight')$('next').click();
+ if(e.key==='ArrowLeft')$('prev').click()
+});
+update(location.hash.slice(1)||'fhd125.twin.web');
+</script>
+</body>
+</html>

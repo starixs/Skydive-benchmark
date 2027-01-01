@@ -115,6 +115,19 @@ def parser():
     issue = cmd.add_parser("attest", help="独立复核设备、模型、验收记录后签发发布证明")
     for x in ("levels", "subject", "key", "file"):
         issue.add_argument("--" + x, type=Path, required=True)
+    display = cmd.add_parser("screens", help="列出和复判实际桌面的屏幕条件、目标及各轮定位")
+    display.add_argument("--profile")
+    display.add_argument(
+        "--pixels", choices=("p0", "p8", "p16", "p24", "p32"), help="按首帧控件短边分组，组名为下界"
+    )
+    display.add_argument("--layout")
+    display.add_argument("--goal")
+    display.add_argument("--list", action="store_true")
+    verify = cmd.add_parser("verify-screens", help="从真实桌面记录重新核对坐标、遮挡及操作反馈")
+    verify.add_argument("file", type=Path)
+    regression = cmd.add_parser("compare-screens", help="比较同一组原始画面的新定位，逐例退步返回 1")
+    regression.add_argument("file", type=Path)
+    verify.add_argument("--captures", type=Path, help="另从原始截图复核全部摘要")
     return p
 
 
@@ -150,6 +163,31 @@ def supervise(catalog, args):
 
 def dispatch(catalog, args):
     cmd = args.command
+    from .displays import audit, device
+
+    if cmd == "screens":
+        source = catalog.screens
+        group = [
+            r
+            for r in source["rows"]
+            if all(getattr(args, k) in (None, r[k]) for k in ("profile", "goal", "layout", "pixels"))
+        ]
+        require(group, "no matching screen cases")
+        if args.list:
+            goals = {v["id"]: v for v in source["plan"]["goals"]}
+            return [dict(trial=r, task=goals[r["goal"]]) for r in group]
+        return dict(
+            aggregate=audit.group(group),
+            agent_status="not_run",
+            conditions={
+                k: [s for s in source["plan"][k + "s"] if any(r[k] == s["id"] for r in group)]
+                for k in ("profile", "layout", "goal")
+            },
+        )
+    if cmd == "compare-screens":
+        return audit.compare(args.file, catalog.screens["plan"])
+    if cmd == "verify-screens":
+        return audit.recheck(catalog.screens["plan"], args.file, args.captures)
     if cmd in ("audit", "stats"):
         return catalog.summary()
     if cmd == "status":
@@ -204,6 +242,7 @@ def dispatch(catalog, args):
         ids = integration.required(catalog, args.level)
         return dict(
             blind.prepare(catalog, catalog.select(ids), args.out),
+            display_plan=device.prepare(catalog, args.out, args.level),
             level=args.level,
             repeats=integration.repeats(args.level),
             platforms=integration.PLATFORMS,
@@ -213,7 +252,12 @@ def dispatch(catalog, args):
     if cmd == "pack":
         return blind.prepare(catalog, picked(catalog, args), args.out)
     if cmd == "audit-pack":
-        return dict(requests=blind.audit_pack(catalog, args.directory))
+        result = dict(requests=blind.audit_pack(catalog, args.directory))
+        if (args.directory / "screens").exists() or (
+            args.directory / "private" / "screen-plan.json"
+        ).exists():
+            result["screens"] = len(device.read_plan(catalog, args.directory)["targets"])
+        return result
     if cmd == "grade":
         return blind.grade(catalog, args.directory, args.replies, args.home)
     raise ValueError("unknown subcommand")

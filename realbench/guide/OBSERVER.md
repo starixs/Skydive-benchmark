@@ -5,10 +5,10 @@
 | 级别 | 本版预注册范围 | 通过要求 |
 | --- | --- | --- |
 | L0 规则与评分器 | 全库合同和独立反例 | 所有任务有来源，交叉关系完整，非法证据和失败均被拦截 |
-| L1 原产品记录重放 | 1,288 条回执、32 组多窗记录 | 摘要、身份、逐项判据、步骤、终态、控制顺序与并行时间重合正确 |
-| L2 双端集成 | macOS、Windows 各 1,288 项 | 两端真实客户端、同一产品提交、独立应用或系统回读，无缺项 |
-| L3 真机与真实模型 | 两端各 1,288 项，同配置每项 3 次 | 真实设备、真实模型、独立运行标识和完整工作视图，硬约束违规为零 |
-| L4 候选制品与用户体验 | 两端各 177 项，每项一次 | 按构建前已固定的 171 条场景和 90 条历史需求锚点覆盖。安装材料和版本一致，用户同意、任务接受、过程可辨认、记录返工 |
+| L1 原产品记录重放 | 1,288 条回执、32 组多窗记录、3,968 条屏幕观察 | 摘要、身份、逐项判据、步骤、终态、控制顺序与并行时间重合正确 |
+| L2 双端真机集成 | macOS、Windows 各 1,288 项和 112 个屏幕组合 | 两端真实设备与客户端、同一产品提交、独立应用或系统回读，无缺项 |
+| L3 真机与真实模型 | 两端各 1,288 项和 320 个屏幕组合，同配置每项 3 次 | 真实设备、真实模型、独立运行标识和完整工作视图，硬约束违规为零 |
+| L4 候选制品与用户体验 | 两端各 177 项和 16 个屏幕组合，每项一次 | 按构建前已固定的 171 条场景和 90 条历史需求锚点覆盖。安装材料和版本一致，用户同意、任务接受、过程可辨认、记录返工 |
 
 这是一套可复核的发布规则。L2 到 L4 需要产品端真实数据，当前仓库没有这些实机成绩。缺失、无法核实或运行集合不完整都应保持阻断。调整任务清单必须在测量前评审，同时更新独立库和主仓固定快照。不能看完候选结果再删去难题。
 
@@ -51,13 +51,15 @@ python bench.py device-plan L4 --out private/run/L4/challenge
 python bench.py gate L2 --challenge private/run/L2/challenge --observations private/run/L2/observations
 ```
 
+屏幕票在同次命令下生成。观察端独立保管 private/screen-plan.json。答题端只另外接收 screens/requests.jsonl。每级 observations 还需 screens.jsonl，其中的屏幕条件、实际点击、独立结果和比对要求见 [屏幕观察端字段](DISPLAYS.md#真机端怎样接入)。T25 与 T26 由独立观察重新计算，不在业务事件里自填。数据集提交和审批中分别锁定两组计划及其观察摘要。
+
 同样验证 L3 和 L4。单级通过表示该级已核实，不能单独授权发布。每张票、平台和重复序号共同组成唯一执行位置。每级观察目录下有 `measurements.jsonl`。使用 [integration.py](../integration.py) 的 `seal_from_observer` 在独立可信端封装一条实测记录，评测器按同级私有计划验证其完整性。不要将该接口开放给 Agent。
 
 | 记录要素 | 字段与要求 |
 | --- | --- |
 | 绑定 | suite 为题库指纹，plan 为 `hash_object(read_plan(catalog, vault))`。ticket 是票号，run_id 是每次独立产生的 32 位十六进制值 |
-| 身份 | actor 必须为 stardive。level、platform、client、repeat、build、product_version、observer_build 分别记录级别、平台、对应客户端、从 1 开始的轮次、40 位 Git 提交、产品版本、观察器摘要。native_client 和 independent 必须为真 |
-| L3、L4 | 真实模型的型号 model、匿名测试机编号 machine、real_model 和 real_device。两个平台必须独立，相同平台内配置固定 |
+| 身份 | actor 必须为 stardive。level、platform、client、repeat、build、product_version、observer_build 分别记录级别、平台、对应客户端、从 1 开始的轮次、40 位 Git 提交、产品版本、观察器摘要。native_client、independent 和 real_device 必须为真，实际设备匿名编号 machine 与原生平台绑定 |
+| L3、L4 | 真实模型的型号 model 和 real_model。两个平台必须独立，相同平台内配置固定 |
 | 独立取证 | trace 和 readback 均为三字段引用，含相对路径 path、原始字节 sha256 和精确定位 locator。定位格式如 `json:observation.state`。禁止绝对路径、越界和符号链接 |
 | trace 对象 | run_id、ticket、events 和 metrics。每个事件有从 0 连续递增的 index、单调时间 t_ns、ticket、窗口身份 window、从 1 开始的 revision、kind |
 | readback 对象 | run_id 与 state。state 必须由独立原生观察器读取。各产品具体字段见 [类型判据](../quality.py) 及 `python bench.py show ID`。不能复制参考值作为现场结果 |

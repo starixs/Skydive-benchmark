@@ -21,7 +21,7 @@
 </div></header>
 <main>
 <div class="view" id="tasks">
-<div class="hero"><div><h1>技术能力 × 用户任务</h1><p>选一个交叉点，查看对应岗位在原产品里要完成的任务。</p></div><div class="stat" id="stats"></div></div>
+<div class="hero"><div><h1>技术能力 × 用户任务</h1><p>选一个交叉点查看原产品任务。 <a href="screens.html" class="link">查看杂乱桌面与屏幕缩放 ↗</a></p></div><div class="stat" id="stats"></div></div>
 <div class="panel heat">
  <div class="tray"><h2>岗位与能力覆盖</h2><div class="overview"><span>颜色表示关联题数，深色表示更多</span><span class="swatch" id="swatch"></span><button id="toggleHeat" class="link">收起矩阵 ↑</button></div></div>
  <div id="heatinner"><div class="tablewrap"><table id="heatmap" class="grid" aria-label="岗位与技术能力矩阵"></table></div>
@@ -44,8 +44,8 @@
 </div>
 </div>
 <div class="view" id="measures" hidden>
- <div class="hero"><div><h1>指标与实测</h1><p>原产品、StarDive 本地组件、独立检查分别统计。只有实测数据参与计算。</p></div><div class="stat" id="measurestats"></div></div>
- <div class="note">尚无完整 StarDive Agent 的双端成绩。下方原产品参考操作由评测器执行，组件数据只说明对应模块的表现。</div>
+ <div class="hero"><div><h1>指标与实测</h1><p>原产品、视觉对照、StarDive 组件和独立检查分别统计。只有实测数据参与计算。</p></div><div class="stat" id="measurestats"></div></div>
+ <div class="note">尚无完整 StarDive Agent 的双端成绩。原产品参考操作由评测器执行。视觉对照用原版组件传图，再用固定图像模板定位。<a href="screens.html">查看屏幕实测 ↗</a></div>
  <div class="metrics"><aside id="metricnav" class="menu panel"></aside><section id="metricinfo" class="detail panel metricDetail"></section></div>
  <section class="panel area" id="wallstats"></section>
 </div>
@@ -83,7 +83,7 @@ python bench.py audit-pack challenges/run-01</code></pre>
 const get=id=>document.getElementById(id),lib=JSON.parse(get('library').textContent),sum=lib.summary,ls=lib.lines,skills=lib.capabilities;
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const entries=x=>Object.fromEntries(x.map(v=>[v.id,v])),lines=entries(ls),caps=entries(skills),jobs=entries(lib.tasks);
-const labels={reference:'原产品',component:'组件',audit:'评测器',stardive:'StarDive Agent'},roles={reference:'原产品参考操作',component:'StarDive 组件测量',audit:'评测器自检'};
+const labels={pixel:'视觉对照',reference:'原产品',component:'组件',audit:'评测器',stardive:'StarDive Agent'},roles={reference:'原产品参考操作',component:'StarDive 组件测量',audit:'评测器自检'};
 const unique=arr=>[...new Set(arr)],order=['FILE-supervise','MAIL-draft','LIVE-dictation','LOCAL-guard','LOCAL-decisions','ERP-000','PDF-quotation','PDF-invoice','ROUTE-berlin','GIT-basic-stashing'];
 const all=[...order.map(k=>jobs[k]),...lib.tasks.filter(t=>!order.includes(t.id))],families=unique(ls.map(l=>l.family)),domains=unique(skills.map(x=>x.domain));
 const fmt=v=>v.toLocaleString('zh-CN'),stat=(id,stats)=>get(id).innerHTML=stats.map(([label,n])=>'<span><strong>'+fmt(n)+'</strong>'+label+'</span>').join('');
@@ -95,7 +95,7 @@ get('version').textContent='数据版本 '+sum.revision.slice(0,16);
 const link=(href,txt)=>'<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(txt)+' ↗</a>';
 const showTask=(id,text)=>'<button data-task="'+esc(id)+'" class="tag" title="'+esc(jobs[id].title)+'">'+esc(text||id)+'</button>';
 const showCap=id=>'<button data-skill="'+id+'" class="tag">'+id+' '+esc(caps[id].capability)+'</button>';
-const shortNames='收音 意图 画面 打断 规划 交接 工具 桌面 业务 文档 展示 进度 改口 接管 归属 并行 监督 授权 隐私 核实 恢复 成本 平台 证据'.split(' ');
+const shortNames='收音 意图 画面 打断 规划 交接 工具 桌面 业务 文档 展示 进度 改口 接管 归属 并行 监督 授权 隐私 核实 恢复 成本 平台 证据 杂乱 清晰度'.split(' ');
 const hue=['#ecf3ef','#d1e9e0','#a2d5c5','#69b2a0','#267d72','#07544d'];
 get('swatch').innerHTML=hue.map(x=>'<b style="background:'+x+'"></b>').join('');
 let tech='',current='FILE-supervise',activeMetric='T01',referenceMode='focus',filtered=[],shown=0;
@@ -189,7 +189,7 @@ function show(id){
  get('inspector').innerHTML='<div class="tray"><code class="key">'+id+'</code><span class="status">'+roles[j.actor]+'</span></div><h2>'+esc(j.title)+'</h2><div class="crumb">'+[l.family,l.role,l.scope,l.industry,l.scenario].map(esc).join('<i>›</i>')+'</div>'+
  '<p class="goal">'+esc(j.request)+'</p><dl class="spec">'+info.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><div class="divider"></div>'+
  '<div class="tray"><h3>在原产品复跑</h3><button class="link sm" id="copy">复制命令</button></div>'+cmdHtml(prep+'\n'+args)+
- '<div class="line">'+(j.id==='FILE-supervise'?'<a class="action" href="replay.html">查看工作窗回放 ↗</a>':'')+'<button class="link" data-route="gates">配置与门禁 →</button><span class="status off">完整 Agent 未运行</span></div>'+
+ '<div class="line">'+(j.id==='FILE-supervise'?'<a class="action" href="replay.html">查看工作窗回放 ↗</a>':'')+(l.capabilities.includes('T25')?'<a class="action" href="screens.html#'+({DW02:'fhd125.twin.web',SL02:'hi14.switch.deck',C04:'hi15.shrink.sheet',AR01:'wuxga.covered.page',OR07:'uhd.sliver.detail'})[l.id]+'">对照该场景的屏幕实测 ↗</a>':'')+'<button class="link" data-route="gates">配置与门禁 →</button><span class="status off">完整 Agent 未运行</span></div>'+
  '<details><summary>查看证据与来源许可</summary><p>'+esc(j.time)+' · UTC</p><p>'+esc(p.license)+'</p><p class="minor">观察摘要 SHA-256</p><code class="minor">'+j.proof+'</code>'+cmdHtml('python bench.py show '+id)+'</details>';
  get('copy').onclick=async()=>{const b=get('copy');try{await navigator.clipboard.writeText(prep+'\n'+args);b.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(document.querySelector('#inspector .cmd code'));let q=window.getSelection();q.removeAllRanges();q.addRange(r);b.textContent='命令已选中'}};
 }
@@ -203,6 +203,7 @@ filters.forEach((x,i)=>get(x).onchange=()=>{filters.slice(i+1).filter(n=>n!=='ty
 function score(x){
  if(x.unit==='ms')return 'P95 '+x.p95+' ms · 峰值 '+(+x.maximum.toFixed(3))+' ms · n='+x.n;
  if('total'in x)return x.total+' 次 · n='+x.n;
+ if(x.metric==='T26.3')return x.value.toFixed(3)+' 轮（'+x.numerator+' / '+x.denominator+'）';
  const rate=x.metric==='T16.1';
  return (rate?x.value.toFixed(1)+' 项/分':(100*x.value).toFixed(2)+'%')+'（'+x.numerator+' / '+(+x.denominator.toFixed(4))+'）';
 }

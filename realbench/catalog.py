@@ -79,7 +79,7 @@ def table(filename):
 
 def technical():
     data = indexed(table("capabilities.tsv"))
-    require(set(data) == {f"T{i:02d}" for i in range(1, 25)}, "missing technical capability")
+    require(set(data) == {f"T{i:02d}" for i in range(1, 27)}, "missing technical capability")
     for key, v in data.items():
         metrics = []
         for n in range(1, 5):
@@ -200,7 +200,9 @@ def ledger_name(path, root):
 
 
 def fingerprint():
-    registered = sorted([p for root in (DATA, EVIDENCE) for p in root.rglob("*") if p.is_file()])
+    registered = sorted(
+        [p for root in (DATA, EVIDENCE, HERE / "captures") for p in root.rglob("*") if p.is_file()]
+    )
     return {ledger_name(p, HERE): file_sha(p) for p in registered}
 
 
@@ -223,6 +225,9 @@ class Catalog:
         self.rejected = lines(EVIDENCE / "excluded.jsonl")
         self.matrix = matrix.inspect(decode((EVIDENCE / "matrix.json").read_bytes()))
         self.validate()
+        from .displays.audit import inspect_all
+
+        self.screens = inspect_all(self.lines)
 
     def validate(self):
         require(set(self.jobs) == set(self.observations), "a task or its readback is missing")
@@ -389,4 +394,5 @@ class Catalog:
             excluded=len(self.rejected),
             agent="not_run",
             matrix=self.matrix["summary"],
+            screens=self.screens["summary"],
         )

@@ -1,0 +1,82 @@
+{
+  "files/conditionalformatting.ods": {
+    "sha256": "0123bf214e23082b814e9ba7173433840e23661acc8caf72f97721ac89c6e0d8",
+    "size": 27042,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/conditionalformatting.ods"
+  },
+  "files/function_fourier.ods": {
+    "sha256": "572d775af1cb1b0a380bd90613c51aa47834fbb1b2e4bad4d6ed763548f6f121",
+    "size": 23547,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/function_fourier.ods"
+  },
+  "files/functions_ifs.ods": {
+    "sha256": "2be3f3e2c2dd20ca444030188ad6d64e88f6d8d51df14fec758a57783ee4d43f",
+    "size": 19895,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/functions_ifs.ods"
+  },
+  "files/imtrigon.ods": {
+    "sha256": "85d394c50367115ca20ba84690497849bda057290dfb7109c362a3a7db25849e",
+    "size": 19559,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/imtrigon.ods"
+  },
+  "files/pivot.ods": {
+    "sha256": "0ad928950a48c687579bfa4eac2e849616cf5dab95680e1fab57e92a5a5a73b1",
+    "size": 27232,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/pivot.ods"
+  },
+  "files/statistics_data.ods": {
+    "sha256": "c58190bf14707cc53bbf7c1f297eadac41a771d47ba58ec4f6f27a6ab872c392",
+    "size": 22735,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/statistics_data.ods"
+  },
+  "files/trigon.ods": {
+    "sha256": "df1e9094ec37e5a4768fa1b7d699de781adb5e9819c441bbe9f8a77445cf47c3",
+    "size": 14861,
+    "url": "https://raw.githubusercontent.com/LibreOffice/help/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN/trigon.ods"
+  },
+  "images/drop-down-print-pdf.png": {
+    "sha256": "1109bd161b133c65e962576deea4a92381f5b0bcb45b1872a2aadee4e24a0c44",
+    "size": 5842,
+    "url": "https://raw.githubusercontent.com/odoo/documentation/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/drop-down-print-pdf.png"
+  },
+  "images/example-voc-header.png": {
+    "sha256": "7384f9427a3c34c3b48a8d8bd8bb5ee55f234739c7f8ea49db5728f895610abb",
+    "size": 9184,
+    "url": "https://raw.githubusercontent.com/odoo/documentation/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/example-voc-header.png"
+  },
+  "images/quote-builder-headers.png": {
+    "sha256": "5d89acfcc00a752a7223143bfc05afb2fbd26cff04fa9c3aa8f09366f847d526",
+    "size": 7618,
+    "url": "https://raw.githubusercontent.com/odoo/documentation/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/quote-builder-headers.png"
+  },
+  "loyalty02.png": {
+    "sha256": "0d0f664d1791f4cbb34990f70e5ba9003b0fed5031f4a6f65dd75f9c23101746",
+    "size": 42239,
+    "url": "https://raw.githubusercontent.com/odoo/documentation/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/point_of_sale/pricing/loyalty/loyalty02.png"
+  },
+  "notes/files.md": {
+    "sha256": "a99223ca1924245bc5aa6a89de740249588fa842236f59313123a886ba4a1ca6",
+    "size": 9369,
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/docs/source/user/files.md"
+  },
+  "notes/interface.md": {
+    "sha256": "d9e5bd3c0426010d6a1189613fc3f05a97f71e8513ccc844d3714901a4deffc9",
+    "size": 13225,
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/docs/source/user/interface.md"
+  },
+  "notes/notebook.md": {
+    "sha256": "b93cf2f424ab5d71e200057b294bf44708cc1e78a817a4898c33a239bcb5a0f8",
+    "size": 14314,
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/docs/source/user/notebook.md"
+  },
+  "notes/workspaces.md": {
+    "sha256": "497c4027ffc8b1deede11341162a43b4180f7e06a49a25abdd59958d8b321213",
+    "size": 4698,
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/docs/source/user/workspaces.md"
+  },
+  "odoo-docs/sample_quotation.pdf": {
+    "sha256": "6d2b0e6b3b913a06d0195062383c2a6336fd7e63fdf460ac10add6260b452780",
+    "size": 1238287,
+    "url": "https://raw.githubusercontent.com/odoo/documentation/9a850cb73dff04c0b82be550bf68431aad712122/content/applications/sales/sales/sales_quotations/pdf_quote_builder/add_pdf_quotes/sample_quotation.pdf"
+  }
+}

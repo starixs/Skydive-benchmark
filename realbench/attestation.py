@@ -10,6 +10,7 @@ from pathlib import Path
 
 from . import integration
 from .catalog import file_sha
+from .displays.device import policy as display_policy
 from .encoding import EVIDENCE, HERE, decode, encode, hash_object, inside, require
 
 CONTEXT = b"StarDive-Benchmark-Release/v1\0"
@@ -31,7 +32,12 @@ def git_revision():
 
 def suites(catalog):
     return {
-        level: dict(tasks=len(tasks), task_digest=hash_object(tasks), repeats=integration.repeats(level))
+        level: dict(
+            tasks=len(tasks),
+            task_digest=hash_object(tasks),
+            repeats=integration.repeats(level),
+            **display_policy(catalog.screens["plan"], level),
+        )
         for level in ("L2", "L3", "L4")
         for tasks in [integration.required(catalog, level)]
     }
@@ -57,7 +63,7 @@ def snapshot(catalog, revision):
     matrix = decode((EVIDENCE / "matrix.json").read_bytes())
     return dict(
         schema="stardive-smoke/1",
-        repository="starixs/Skydive-benchmark",
+        repository_id=1512268507,
         revision=revision,
         suite=catalog.revision,
         plans=suites(catalog),
@@ -65,6 +71,13 @@ def snapshot(catalog, revision):
         prior={k: v["task_ids"].split() for k, v in catalog.prior.items()},
         scopes={k: v["capabilities"] for k, v in catalog.lines.items()},
         checks=cases,
+        display_profiles=catalog.screens["plan"]["profiles"],
+        display_goals={v["id"]: v["line"] for v in catalog.screens["plan"]["goals"]},
+        display_layouts=[k["id"] for k in catalog.screens["plan"]["layouts"]],
+        screens=[
+            [r["id"], r["target"], r["roundtrip"], r["dpr"], r["initial"], hash_object(r), r["reflow"]]
+            for r in catalog.screens["rows"]
+        ],
         windows=matrix,
         window_digest=hash_object(matrix),
     )
@@ -75,7 +88,7 @@ def write_snapshot(catalog, destination):
     # Structured, diffable source. One receipt per line and one profile per line.
     lines = ["{"]
     for name in sorted(data):
-        if name in ("tasks", "windows"):
+        if name in ("tasks", "windows", "screens", "display_profiles"):
             lines.append("  " + encode(name) + ": [")
             lines.append(",\n".join("    " + encode(v) for v in data[name]))
             lines.append("  ],")
@@ -141,8 +154,17 @@ def sign(catalog, artifacts, subject_file, key_file, out):
         seen.add(evidence)
         require(result["plan"] not in plans, "separate the blinded level plans")
         plans.add(result["plan"])
+        require(
+            result["displays"]["screen_observed"] == policy["screens"] * 2 * policy["repeats"],
+            "missing device displays",
+        )
+        require(
+            result["displays"]["screen_receipts"] == file_sha(inside(work / "observations", "screens.jsonl")),
+            "modified display measurements",
+        )
         levels[level] = dict(
             **policy,
+            **result["displays"],
             platforms=["macos", "windows"],
             status="verified",
             observed=result["rows"],

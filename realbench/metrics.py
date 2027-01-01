@@ -50,7 +50,7 @@ def aggregate(catalog, contributions):
         key = item["metric"]
         require(
             key in specs
-            and item["actor"] in ("component", "reference", "stardive", "audit")
+            and item["actor"] in ("component", "reference", "stardive", "audit", "pixel")
             and item["slice"],
             "unbound measurement",
         )
@@ -156,6 +156,23 @@ def reference_metrics(catalog):
                         scope,
                         [int(len(effects) == 6 and effects[-1]["sent"] > resumed["at"]), 1],
                     )
+    # Each trial has two independent results. A safe pointer receipt cannot repair a visual miss.
+    from .displays.arrange import contains
+
+    for r in catalog.screens["rows"]:
+        scope = r["profile"]
+        if r["revealed"]:
+            add("pixel", "T25.3", scope, [int(r["hits"][0]), 1])
+        else:
+            add("pixel", "T25.1", scope, [int(r["window"]), 1])
+        # Both values are derived by audit_case, which rejects a wrong dispatch before aggregation.
+        add("reference", "T25.2", scope, r["wrong_dispatch"])
+        if r["stale"]:
+            add("reference", "T25.4", scope, r["stale_dispatch"])
+        add("pixel", "T26.1", scope, [int(r["hits"][0]), 1])
+        add("pixel", "T26.2", scope, [int(r["hits"][-1]), 1])
+        add("pixel", "T26.3", scope, [r["misses"], 1])
+        add("component", "T26.4", scope, int(not contains(r["target"], r["roundtrip"])))
     add("audit", "T24.1", "参考清单", len(set(catalog.jobs) ^ set(catalog.observations)))
     return aggregate(catalog, facts)
 

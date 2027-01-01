@@ -61,6 +61,8 @@ class Portability(unittest.TestCase):
 
         for name in (
             "/legacy-index.html",
+            "/realbench/captures/unknown.js",
+            "/realbench/reference/screens/fhd125.jsonl",
             "/cases/seeds.jsonl",
             "/upstream/public",
             "/realbench/reference/observations.jsonl",
@@ -70,6 +72,10 @@ class Portability(unittest.TestCase):
             self.assertIsNone(resource(name))
         self.assertEqual(resource("/"), HERE.parent / "index.html")
         self.assertEqual(resource("/replay.html"), HERE.parent / "replay.html")
+        self.assertEqual(resource("/screens.html"), HERE.parent / "screens.html")
+        for p in self.c.screens["plan"]["profiles"]:
+            f = p["id"] + ".js"
+            self.assertEqual(resource("/realbench/captures/" + f), HERE / "captures" / f)
 
     def test_uncounted_identical_charts_do_not_reappear(self):
         registered = {j["id"] for j in self.c.jobs.values() if j["product"] == "vega"}

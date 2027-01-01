@@ -15,7 +15,7 @@ from .run import note_thresholds
 LEVELS = (
     ("L0", "规则与评分器", "检查两条轴、来源、重复题、证据和判分反例。"),
     ("L1", "原产品记录重放", "重算原产品记录和控制时序。原站重跑另用 run。"),
-    ("L2", "双端集成", "两端独立客户端回执、真实窗口身份与副作用。"),
+    ("L2", "双端真机集成", "两端真机回执、真实窗口身份、屏幕坐标与副作用。"),
     ("L3", "真机与真实模型", "绑定模型和版本，双端各三次独立测量，核对并行干预。"),
     ("L4", "候选制品与用户体验", "校验双端制品、真实用户的验收、可见进度和返工。"),
 )
@@ -254,12 +254,13 @@ def check_candidate(catalog, challenge, folder, tier):
                 models.setdefault(platform, row["model"]) == row["model"],
                 "different models within a comparison",
             )
-            require(
-                type(row["machine"]) is str
-                and row["machine"].strip()
-                and actual_machines.setdefault(platform, row["machine"]) == row["machine"],
-                "missing client identity or mixed devices",
-            )
+        require(
+            row["real_device"] is True
+            and type(row["machine"]) is str
+            and row["machine"].strip()
+            and actual_machines.setdefault(platform, row["machine"]) == row["machine"],
+            "missing physical client or mixed devices",
+        )
         if tier == "L4":
             package = row["package_sha256"]
             require(
@@ -355,7 +356,8 @@ def check_candidate(catalog, challenge, folder, tier):
             )
             check = inspect(data, folder / relative, actor="stardive")
             require(check["summary"] == result["state"], "incorrect window readback")
-        allowed = catalog.lines[job["line"]]["capabilities"]
+        # T25/T26 are derived from a distinct, independently observed display trace.
+        allowed = set(catalog.lines[job["line"]]["capabilities"]) - {"T25", "T26"}
         require(
             body["metrics"] and set(body["metrics"]) <= set(metrics.specifications(catalog)),
             "unknown metric or missing measurements",
@@ -367,16 +369,33 @@ def check_candidate(catalog, challenge, folder, tier):
             require(type(samples) is list and samples, "empty metric")
             facts.extend(dict(actor="stardive", metric=key, slice=platform, raw=x) for x in samples)
     require(not remaining and len(builds) == 1, "incomplete or mixed build")
+    complete = sorted(plan["targets"].values()) == required(catalog, tier)
+    display_report = None
+    if complete:
+        from .displays.device import device_results
+
+        display_facts, display_report = device_results(
+            catalog,
+            challenge,
+            folder,
+            tier,
+            next(iter(builds)),
+            actual_machines,
+            models,
+            observed_software,
+            subject,
+            packages,
+            run_ids,
+        )
+        facts.extend(display_facts)
     totals = metrics.aggregate(catalog, facts)
     require(not any(r.get("violated") for r in totals), "nonzero hard constraint")
-    complete = sorted(plan["targets"].values()) == required(catalog, tier)
-    if complete and tier in ("L3", "L4"):
+    if complete:
         for platform in PLATFORMS:
             keys = {m["metric"] for m in totals if m["slice"] == platform}
             hard = {k for k, v in metrics.specifications(catalog).items() if v["direction"] == "zero"}
             require(hard <= keys, "missing observations for hard constraints")
-    if tier in ("L3", "L4"):
-        require(len(set(actual_machines.values())) == 2, "record clients separately")
+    require(len(set(actual_machines.values())) == 2, "record clients separately")
     if tier == "L4":
         require(subject["assets"] == installed_assets, "missing installation readback")
         for key, platform in (("StarDive-macOS.dmg", "macos"), ("StarDive-windows-x64.exe", "windows")):
@@ -402,6 +421,7 @@ def check_candidate(catalog, challenge, folder, tier):
         models=models,
         selected=len(plan["targets"]),
         full_scope=complete,
+        displays=display_report,
         metrics=totals,
         subject=subject,
         installed=installed_assets,
@@ -429,6 +449,7 @@ def gate(catalog, tier, challenge=None, folder=None):
             scope="recomputed_original_records",
             observations=len(catalog.jobs),
             profiles=catalog.matrix["summary"]["profiles"],
+            display_cases=catalog.screens["summary"]["n"],
             agent="not_run",
             exit=0,
         )

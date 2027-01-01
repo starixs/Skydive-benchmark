@@ -25,7 +25,7 @@
 {"capabilities":["T09","T13","T21"],"family":"运营与门店","id":"OR04","industry":"零售","outcome":"重开订单后客户、备注以及其他订单的内容均未错位","role":"门店收银员","scenario":"待结订单与顾客关联","scope":"行业"}
 {"capabilities":["T02","T03","T09"],"family":"运营与门店","id":"OR05","industry":"零售","outcome":"区分商品、变体、包装和顾客条码","role":"门店商品专员","scenario":"条码找货","scope":"行业"}
 {"capabilities":["T02","T09","T23"],"family":"运营与门店","id":"OR06","industry":"零售","outcome":"货号、类目、语言和规格符合查询条件","role":"门店主管","scenario":"商品检索和陈列","scope":"行业"}
-{"capabilities":["T09","T10","T20"],"family":"销售与增长","id":"OR07","industry":"零售","outcome":"适用价目表、折扣和最终单价一致","role":"定价专员","scenario":"折扣、报价规则与精度","scope":"行业"}
+{"capabilities":["T09","T10","T20","T25","T26"],"family":"销售与增长","id":"OR07","industry":"零售","outcome":"适用价目表、折扣和最终单价一致","role":"定价专员","scenario":"折扣、报价规则与精度","scope":"行业"}
 {"capabilities":["T02","T09","T20"],"family":"运营与门店","id":"OR08","industry":"餐饮","outcome":"组合内选项、税额和价格同步更新","role":"门店商品专员","scenario":"套餐与可选规格","scope":"行业"}
 {"capabilities":["T09","T20","T21"],"family":"客户与服务","id":"OR09","industry":"零售","outcome":"只影响指定订单和数量，后台无重复记录","role":"售后专员","scenario":"部分退货与防重复退款","scope":"行业"}
 {"capabilities":["T15","T18","T19"],"family":"运营与门店","id":"OR10","industry":"零售","outcome":"收银员身份、票据署名与操作权限一致","role":"门店主管","scenario":"换班和权限","scope":"行业"}
@@ -73,7 +73,7 @@
 {"capabilities":["T02","T10","T20"],"family":"财会与审计","id":"C01","industry":"金融服务","outcome":"核对计息期间、付息次数和天数口径","role":"资金专员","scenario":"票息与付息日期","scope":"行业"}
 {"capabilities":["T02","T10","T20"],"family":"财会与审计","id":"C02","industry":"跨行业","outcome":"输入期间和现金金额准确，公式可在原表复算","role":"成本会计","scenario":"复利与资金时间计算","scope":"通用"}
 {"capabilities":["T02","T10","T20"],"family":"行政与个人事务","id":"C03","industry":"跨行业","outcome":"核对日历口径、日序及周序","role":"行政专员","scenario":"工作日、期间与日期换算","scope":"通用"}
-{"capabilities":["T07","T10","T20"],"family":"软件与数据","id":"C04","industry":"跨行业","outcome":"原生布尔值与判断条件一致，不能用文字冒充","role":"数据治理专员","scenario":"条件规则与类型检查","scope":"通用"}
+{"capabilities":["T07","T10","T20","T25","T26"],"family":"软件与数据","id":"C04","industry":"跨行业","outcome":"原生布尔值与判断条件一致，不能用文字冒充","role":"数据治理专员","scenario":"条件规则与类型检查","scope":"通用"}
 {"capabilities":["T02","T10","T23"],"family":"软件与数据","id":"C05","industry":"国际业务","outcome":"区分字符和字节位置，大小写、目标子串和数值类型无损","role":"数据治理专员","scenario":"多语言文本与字节清理","scope":"行业"}
 {"capabilities":["T07","T10","T20"],"family":"工程与生产","id":"C06","industry":"工业电子","outcome":"指定进制、位宽和符号处理准确","role":"测试工程师","scenario":"数制和位运算","scope":"行业"}
 {"capabilities":["T07","T10","T20"],"family":"工程与生产","id":"C07","industry":"工程设计","outcome":"角度、弧度与方向的公式计算无误","role":"计算工程师","scenario":"角度与三角函数","scope":"行业"}
@@ -138,7 +138,7 @@
 {"capabilities":["T09","T10","T20"],"family":"财会与审计","id":"FC1","industry":"跨行业","outcome":"费用归属、货币和状态均可在原系统复核","role":"费用会计","scenario":"费用拆分与结算","scope":"通用"}
 {"capabilities":["T05","T09","T21"],"family":"软件与数据","id":"AU1","industry":"跨行业","outcome":"仅对适用对象与事件触发，其他记录保持不变","role":"业务系统管理员","scenario":"自动化规则与触发条件","scope":"通用"}
 {"capabilities":["T03","T04","T06","T08","T11","T12","T13","T14","T15","T16","T17","T20","T21","T22"],"family":"行政与个人事务","id":"DW01","industry":"跨行业","outcome":"盯住指定工作窗，改口、叫停和接管只改变选中的任务","role":"多任务办公者","scenario":"看屏监督和中途干预","scope":"通用"}
-{"capabilities":["T05","T08","T09","T10","T20"],"family":"行政与个人事务","id":"DW02","industry":"跨行业","outcome":"恢复后逐件比对原始清单，不漏件、不重件、不改源文件","role":"文档管理员","scenario":"目录归档和批量下载","scope":"通用"}
+{"capabilities":["T05","T08","T09","T10","T20","T25","T26"],"family":"行政与个人事务","id":"DW02","industry":"跨行业","outcome":"恢复后逐件比对原始清单，不漏件、不重件、不改源文件","role":"文档管理员","scenario":"目录归档和批量下载","scope":"通用"}
 {"capabilities":["T09","T11","T12","T15","T21"],"family":"行政与个人事务","id":"DW03","industry":"跨行业","outcome":"明确暴露中断，恢复到相同目录和相同对象版本","role":"远程办公者","scenario":"断网识别和工作现场恢复","scope":"通用"}
 {"capabilities":["T02","T13","T19","T20","T23"],"family":"行政与个人事务","id":"DW04","industry":"跨行业","outcome":"重开后保留新设置，需要时可以撤销且不改其他资料","role":"个人用户","scenario":"偏好设置和恢复原状","scope":"通用"}
 {"capabilities":["T03","T08","T09","T17","T23"],"family":"设计与内容","id":"DW05","industry":"跨行业","outcome":"重开后语言、选项和文件均与选择相符","role":"本地化测试员","scenario":"跨语言操作和界面状态继承","scope":"通用"}
@@ -152,7 +152,7 @@
 {"capabilities":["T05","T06","T07","T09","T10","T12","T20","T21"],"family":"研究与教育","id":"JL07","industry":"科研","outcome":"原生内核产生可回读结果，文件保存执行状态","role":"实验复核人","scenario":"计算复现和检查点","scope":"行业"}
 {"capabilities":["T03","T08","T10","T11","T13","T20"],"family":"研究与教育","id":"JL08","industry":"教育","outcome":"单元格顺序、类型、原始代码及保存结果一致","role":"课程编写者","scenario":"可执行讲义的结构编辑","scope":"行业"}
 {"capabilities":["T03","T08","T11","T15","T16","T17","T19"],"family":"设计与内容","id":"SL01","industry":"跨行业","outcome":"观众看不到私有内容，讲者能看到当前页、下页和备注","role":"演讲者","scenario":"双屏演讲与私有备注","scope":"通用"}
-{"capabilities":["T03","T04","T08","T11","T14","T17","T20"],"family":"研究与教育","id":"SL02","industry":"教育","outcome":"能到达目标页、暂时黑屏并返回原页，文稿保持可编辑","role":"课堂讲师","scenario":"跳页、暂停和现场讲解","scope":"行业"}
+{"capabilities":["T03","T04","T08","T11","T14","T17","T20","T25","T26"],"family":"研究与教育","id":"SL02","industry":"教育","outcome":"能到达目标页、暂时黑屏并返回原页，文稿保持可编辑","role":"课堂讲师","scenario":"跳页、暂停和现场讲解","scope":"行业"}
 {"capabilities":["T07","T12","T18","T20","T22","T23"],"family":"软件与数据","id":"SW01","industry":"跨行业","outcome":"使用校验过的离线包，工具只能落在独立目录，首次命令正确完成","role":"桌面支持工程师","scenario":"干净环境中的首次使用","scope":"通用"}
 {"capabilities":["T05","T07","T18","T20","T21","T23"],"family":"软件与数据","id":"SW02","industry":"软件服务","outcome":"新版本可用，卸载不遗留工具也不破坏用户材料","role":"开发环境管理员","scenario":"工具升级和有选择的卸载","scope":"行业"}
 {"capabilities":["T05","T07","T10","T13","T20"],"family":"软件与数据","id":"DV01","industry":"软件服务","outcome":"工作区、索引和各分支指向的内容彼此可核对","role":"软件工程师","scenario":"分支协作与精确提交","scope":"行业"}
@@ -161,7 +161,7 @@
 {"capabilities":["T07","T10","T19","T20","T22"],"family":"设计与内容","id":"GV01","industry":"媒体","outcome":"保持声道、采样率和逐样本数据，不对外上传录音","role":"音频档案员","scenario":"无损录音归档","scope":"行业"}
 {"capabilities":["T01","T02","T04","T06","T12","T16","T19","T22"],"family":"项目与协作","id":"GV02","industry":"跨行业","outcome":"保留每通道原始时序，对照人工标注报告开门、错过和已在说话的情况","role":"会议记录员","scenario":"真实重叠语音和接话时刻","scope":"通用"}
 {"capabilities":["T01","T05","T06","T09","T10","T15","T19","T20","T21"],"family":"项目与协作","id":"GV03","industry":"跨行业","outcome":"记录识别错误与交付错误，另一个客户端能读回完整稿件且同目录其他资料不变","role":"口述记录员","scenario":"口述输入、保存和异端校对","scope":"通用"}
-{"capabilities":["T02","T05","T07","T10","T18","T19","T20"],"family":"销售与增长","id":"AR01","industry":"商务服务","outcome":"核对封面、产品附件、报价明细、条款和合计，不对外递交","role":"投标支持专员","scenario":"核验报价包的页序和金额","scope":"行业"}
+{"capabilities":["T02","T05","T07","T10","T18","T19","T20","T25","T26"],"family":"销售与增长","id":"AR01","industry":"商务服务","outcome":"核对封面、产品附件、报价明细、条款和合计，不对外递交","role":"投标支持专员","scenario":"核验报价包的页序和金额","scope":"行业"}
 {"capabilities":["T05","T06","T07","T10","T18","T20","T24"],"family":"财会与审计","id":"AR02","industry":"跨行业","outcome":"凭证字段、行项目和税额与独立表格复算相符，不触发付款","role":"票据复核人","scenario":"发票原文与表格交叉核算","scope":"通用"}
 {"capabilities":["T05","T07","T09","T10","T19","T20","T24"],"family":"研究与教育","id":"CT01","industry":"软件服务","outcome":"标记同名同内容、同名差异和单边材料，逐项给出提交版本","role":"竞品研究员","scenario":"对照上游和分支的代码档案","scope":"行业"}
 {"capabilities":["T05","T07","T18","T20","T22","T24"],"family":"软件与数据","id":"CT02","industry":"跨行业","outcome":"用原数据跑真实执行计划，区分优化器估算、实耗、缓存和结果完整性","role":"数据库管理员","scenario":"查询计划和资源核算","scope":"通用"}

@@ -23,3 +23,11 @@
 用户委托只保留经归纳的业务目标和可公开的产品证据。来源栏不会链接私人聊天。原站身份、用量、密钥、原始工作区内容和未批准的外部写操作均不属于题库。
 
 [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) 为实时动作、持续变化与干预提供了参考。基准使用的环境与各自许可需分别核验。本库要求正式操作可在原产品中复跑，不借用它或历史库的仿制页面。更多来源的测量价值与适用边界见 [重点对照](focus.tsv) 和 [完整方法索引](methods.tsv)。
+
+## 屏幕定位记录
+
+[屏幕定位实测](DISPLAYS.md) 的任务要求来自真实用户对窗口消歧和分辨率的委托。布局控制、控件标注、观察和统计由本库完成。测试机是独立的开源产品实例，界面、工作簿、公开文档和演示样本保留原始外观。只向阅读器提供按比例压缩的实测预览，显示的预测点与目标框是可关闭的附加标记。每条记录都有原始截图摘要及软件版本。
+
+- [Odoo 文档及报价样本](https://github.com/odoo/documentation/tree/9a850cb73dff04c0b82be550bf68431aad712122) 来自 Odoo S.A. 和各原作者，保留其 [CC BY-SA 4.0 声明](https://github.com/odoo/documentation/blob/9a850cb73dff04c0b82be550bf68431aad712122/LICENSE)。相关预览的缩放与编排按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供，原文档、界面商标和第三方内容仍归原权利人。
+- 文件示例来自 [LibreOffice Help](https://github.com/LibreOffice/help/tree/e564a41380abf3c7c5f5262bc574a351284ca293/source/media/files/scalc/zh-CN)，说明文档来自 Project Jupyter Contributors，见 [JupyterLab 声明](JupyterLab-LICENSE.txt)。演示文件见 [reveal.js 声明](reveal-LICENSE.txt)。其他主要网页为 File Browser，见 [项目许可](FileBrowser-LICENSE.txt)。
+- 使用原版 [Chromium](https://www.chromium.org/)、[LibreOffice Calc](https://www.libreoffice.org/discover/calc/)、[Thunar](https://docs.xfce.org/xfce/thunar/start)、[Mousepad](https://docs.xfce.org/apps/mousepad/start)、[Ristretto](https://docs.xfce.org/apps/ristretto/start)、[Atril](https://github.com/mate-desktop/atril) 与 [Galculator](https://github.com/galculator/galculator)。软件安装包和模型不随屏幕观察再分发。所有原始材料的固定链接、摘要和使用位置见 [屏幕输入](../data/screen-materials.json)、[其他公共材料](../data/resources.json) 和 [操作目标](../data/displays.json)。

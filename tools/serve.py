@@ -1,6 +1,7 @@
 """Serve only the offline catalogue, replay and guide on loopback."""
 
 import argparse
+import json
 import mimetypes
 import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -9,11 +10,21 @@ from pathlib import Path as P
 root = P(__file__).resolve().parents[1]
 
 
+SCREENS = {
+    f"/realbench/captures/{p['id']}.js"
+    for p in json.loads((root / "realbench/data/displays.json").read_bytes())["profiles"]
+    if re.fullmatch("[a-z0-9-]+", p["id"])
+}
+STATIC = {"/", "/index.html", "/screens.html", "/replay.html", "/README.md", "/realbench/guide/DISPLAYS.md"}
+
+
 def resource(path):
     # Never expose answer data, old simulations or private observer directories.
-    if path in ("/", "/index.html", "/replay.html", "/README.md"):
+    if path in STATIC or path in SCREENS:
         file = root / ("index.html" if path == "/" else path[1:])
-        return file if file.is_file() and not file.is_symlink() else None
+        if any(item.is_symlink() for item in (file, *[p for p in file.parents if p.is_relative_to(root)])):
+            return None
+        return file if file.is_file() and file.resolve().is_relative_to(root) else None
     return None
 
 
@@ -24,6 +35,8 @@ class ReadOnly(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         mime = mimetypes.guess_type(str(f))[0] or "application/octet-stream"
+        if f.suffix == ".js":
+            mime = "text/javascript"
         if f.suffix in (
             ".md",
             ".txt",

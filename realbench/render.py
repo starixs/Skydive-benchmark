@@ -181,3 +181,47 @@ def observation_summary(job, o):
     if p == "deck":
         return f"真实放映画面 · {len(o['sequence'])} 个事件"
     return f"原生界面 · {len(o['checks'])} 个独立核验点"
+
+
+def screens(catalog, *, local=False):
+    """Offer small genuine compositor previews publicly, with full-size recordings in local evidence exports."""
+    from .displays.audit import PUBLIC
+    from .encoding import lines
+
+    plan = catalog.screens["plan"]
+    index = {r["id"]: r for r in catalog.screens["rows"]}
+    entries = []
+    for p in plan["profiles"]:
+        for raw in lines(PUBLIC / (p["id"] + ".jsonl"))[1:]:
+            item = index[raw["id"]]
+            main = next(f for f in raw["frames"] if f["kind"] == "before")
+            stages = {f["kind"]: f["sha"] for f in raw["frames"]}
+            entries.append(
+                dict(
+                    id=item["id"],
+                    key=p["id"],
+                    layout=item["layout"],
+                    goal=item["goal"],
+                    hits=[int(a) for a in item["hits"]],
+                    pixels=item["pixels"],
+                    short=item["first_frame_short_side"],
+                    picked=item["window"],
+                    box=item["target"],
+                    menu=item["menu"],
+                    reflow=item["reflow"],
+                    points=item["projections"],
+                    tile=item["tiles"],
+                    scale=item["dpr"],
+                    visible=item["initial"],
+                    cover=item["visible"],
+                    error=item["error"],
+                    layers=[q for q, _ in main["stack"]],
+                    shots=stages,
+                    result=item["proof"],
+                    prior=raw["before"],
+                    after=raw["after"],
+                    clicks=raw["points"],
+                )
+            )
+    payload = dict(plan=plan, entries=entries, local=local, revision=catalog.revision)
+    return (UI / "screens.html").read_text(encoding="utf8").replace("__EXPOSURES__", embed(payload))
