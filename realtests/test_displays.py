@@ -39,9 +39,43 @@ class ScreenContract(unittest.TestCase):
             len(self.header["session"]["templates"][name]),
         )
 
+    def test_december_desktop_sizes_use_the_displayed_geometry(self):
+        # China and worldwide desktop samples. Keep the November outliers
+        # alongside the new entry. Size substitutions cannot preserve coverage.
+        observed = {
+            tuple(p["raster"]) for p in self.profiles.values() if p["zoom"] == 100 and p["browser_dpr"] == 1
+        }
+        self.assertTrue(
+            {
+                (1920, 1080),
+                (1536, 864),
+                (1366, 768),
+                (1280, 720),
+                (2560, 1440),
+                (1440, 900),
+                (1707, 1067),
+                (1800, 1125),
+                (1280, 1200),
+                (2560, 1600),
+            }
+            <= observed
+        )
+        header, *records = lines(audit.PUBLIC / "cn1800.jsonl")
+        profile = self.profiles["cn1800"]
+        self.assertEqual(header["session"]["profile"], profile)
+        rows = list(audit.inspect_profile(PLAN, profile, header["session"], header["software"], records))
+        self.assertEqual(len(rows), 112)
+        self.assertEqual(sum(r["stale"] for r in rows), 21)
+        self.assertEqual(sum(r["revealed"] for r in rows), 35)
+        for field, value in [("raster", [1800, 1126]), ("browser_dpr", 1.25)]:
+            with self.subTest(field=field), self.assertRaises(Invalid):
+                changed = copy.deepcopy(PLAN)
+                next(p for p in changed["profiles"] if p["id"] == "cn1800")[field] = value
+                audit.valid_plan(changed)
+
     def test_display_conditions_are_not_counted_as_new_tasks(self):
-        self.assertEqual(len(self.profiles), 40)
-        self.assertEqual(sum(v["zoom"] == 100 for v in self.profiles.values()), 32)
+        self.assertEqual(len(self.profiles), 41)
+        self.assertEqual(sum(v["zoom"] == 100 for v in self.profiles.values()), 33)
         self.assertEqual(len(PLAN["goals"]), 7)
         self.assertEqual(len(self.actual), 112)
         self.assertEqual(sum(v["revealed"] for v in self.actual), 35)

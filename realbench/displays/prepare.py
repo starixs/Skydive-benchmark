@@ -64,7 +64,8 @@ def export_product(root, repo, revision):
                     continue
                 f = root / item.name
                 require(
-                    f.resolve().is_relative_to(root / "src/freefall") and ".." not in f.parts, "bad source path"
+                    f.resolve().is_relative_to(root / "src/freefall") and ".." not in f.parts,
+                    "bad source path",
                 )
                 f.parent.mkdir(parents=True, exist_ok=True)
                 with f.open("xb") as dest:

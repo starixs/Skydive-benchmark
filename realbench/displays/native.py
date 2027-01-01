@@ -157,7 +157,9 @@ class Apps:
             "--root",
             public,
         )
-        self.start("python3", "-m", "http.server", self.slides, "--bind", "127.0.0.1", folder=self.m / "reveal")
+        self.start(
+            "python3", "-m", "http.server", self.slides, "--bind", "127.0.0.1", folder=self.m / "reveal"
+        )
         self.start("thunar", self.m / "files")
         self.start("mousepad", self.m / "notes/files.md")
         self.start("ristretto", self.m / "images/drop-down-print-pdf.png")
@@ -320,7 +322,9 @@ class Apps:
         self.driver.switch_to.window(self.tabs[name])
         self.chosen = name
         wait(
-            lambda: self.driver.execute_script("return document.visibilityState") == "visible", "hidden tab", 5
+            lambda: self.driver.execute_script("return document.visibilityState") == "visible",
+            "hidden tab",
+            5,
         )
         return self.driver.title
 
@@ -371,7 +375,9 @@ class Apps:
                 "data-bar"
                 if self.a11y("sheet").getState().contains(self.at.STATE_SELECTED)
                 else (
-                    "color-scale" if self.a11y("first").getState().contains(self.at.STATE_SELECTED) else "other"
+                    "color-scale"
+                    if self.a11y("first").getState().contains(self.at.STATE_SELECTED)
+                    else "other"
                 )
             )
         if name == "image":
@@ -456,7 +462,9 @@ class Apps:
                     self.input(key)
             wait(
                 lambda: (
-                    abs(self.driver.execute_script("return window.devicePixelRatio") - self.scale * zoom / 100)
+                    abs(
+                        self.driver.execute_script("return window.devicePixelRatio") - self.scale * zoom / 100
+                    )
                     < 0.01
                 ),
                 "cannot set page zoom",
@@ -472,7 +480,9 @@ class Apps:
             need(self.driver.current_window_handle == self.tabs[name], "wrong tab")
         time.sleep(0.055)
         system("xdotool", "mousedown", "1", "sleep", "0.048", "mouseup", "1")
-        need(int(system("xdotool", "getactivewindow"), 0) == int(self.xid(name), 0), "wrong focus after click")
+        need(
+            int(system("xdotool", "getactivewindow"), 0) == int(self.xid(name), 0), "wrong focus after click"
+        )
 
     def reset(self, name):
         self.park_cursor()
@@ -550,9 +560,13 @@ def reached(name, value):
         )
     return (
         value
-        == {"deck": "/1", "sheet": "data-bar", "search": True, "page": "2", "image": "example-voc-header.png"}[
-            name
-        ]
+        == {
+            "deck": "/1",
+            "sheet": "data-bar",
+            "search": True,
+            "page": "2",
+            "image": "example-voc-header.png",
+        }[name]
     )
 
 
