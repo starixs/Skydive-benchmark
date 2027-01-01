@@ -62,13 +62,21 @@ def valid_plan(plan, workstreams=None):
         key = (*p["raster"], p["browser_dpr"], p["zoom"])
         require(key not in conditions, "duplicate display setting")
         conditions.add(key)
-    expected = [
-        (1280, 720),
-        (1366, 768),
-        (1440, 900),
-        (1536, 864),
+    # Eight distinct unscaled desktop sizes among the six leading
+    # worldwide and Chinese web samples, plus two earlier China entries.
+    web_sizes = {
         (1920, 1080),
+        (1536, 864),
+        (1366, 768),
+        (1280, 720),
         (2560, 1440),
+        (1440, 900),
+        (1707, 1067),
+        (1800, 1125),
+        (1280, 1200),
+        (2560, 1600),
+    }
+    expected = [
         (3440, 1440),
         (3840, 2160),
         (2880, 1864),
@@ -79,11 +87,12 @@ def valid_plan(plan, workstreams=None):
         (6016, 3384),
     ]
     require(
-        len(conditions) == 40
-        and sum(x[3] == 100 for x in conditions) == 32
+        len(conditions) == 41
+        and sum(x[3] == 100 for x in conditions) == 33
         and all(x in {k[:2] for k in conditions} for x in expected),
         "missing screen conditions",
     )
+    require({(w, h, 1, 100) for w, h in web_sizes} <= conditions, "missing unscaled desktop size")
     require({(3840, 2160, s, 100) for s in [1, 1.25, 1.5, 1.75, 2]} <= conditions, "missing UHD scale")
     for key, item in layouts.items():
         require(
@@ -495,7 +504,7 @@ def inspect_all(workstreams=None, directory=PUBLIC):
         head, *records = lines(directory / (p + ".jsonl"))
         result.extend(inspect_profile(plan, profile, head["session"], head["software"], records))
     require(
-        len(result) == 3968 and len({r["id"] for r in result}) == len(result), "incomplete display reference"
+        len(result) == 4080 and len({r["id"] for r in result}) == len(result), "incomplete display reference"
     )
     return dict(plan=plan, rows=result, summary=summary(plan, result))
 

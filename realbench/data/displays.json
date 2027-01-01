@@ -80,6 +80,17 @@
       "zoom": 100
     },
     {
+      "id": "cn1800",
+      "title": "国内网页统计常见尺寸",
+      "raster": [
+        1800,
+        1125
+      ],
+      "browser_dpr": 1,
+      "gtk_scale": 1,
+      "zoom": 100
+    },
+    {
       "id": "fhd",
       "title": "全高清",
       "raster": [
